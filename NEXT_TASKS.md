@@ -16,6 +16,7 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 **Checkpoint 13 Desember 2026:** 624/624 pasal memiliki status; 365 halaman dirender dan OCR independen dibandingkan terhadap 624 pasal + 136 halaman penjelasan. 17 pasal verified_source, 607 masih needs_review (506 dengan selisih OCR masuk karantina).
 
 - [ ] Cocokkan isi setiap pasal dengan tampilan halaman PDF sumber. Prioritaskan angka pidana, kategori denda, nilai rupiah, nomor ayat/huruf, definisi, negasi (`tidak`), dan rujukan antar pasal. Tetap catat status setiap pasal, termasuk yang belum diperiksa.
+- [ ] Audit kata demi kata 51 butir normatif UU 1/2026 dalam `data/curated/amendments_2026.jsonl`; pemetaan operasi sudah terverifikasi pada Task 3, tetapi `text_2026_candidate` masih OCR dan tidak boleh masuk indeks aktif.
 - [x] Tinjau `ignored_heading_candidates` dalam laporan JSON: 72/72 selesai: 69 judul pasal sebenarnya berada di halaman berikutnya (penanda bawah halaman sebelumnya keliru diterima), 3 rujukan silang.
 - [x] Tinjau tiga selisih dengan delapan pasal pilot: 487, 494, 495. Perbandingan teks otomatis hanya membantu menemukan selisih; keputusan koreksi harus merujuk PDF.
 - [x] Untuk setiap koreksi yang dilakukan, simpan teks sebelum/sesudah, ID unit, halaman PDF, alasan, tanggal, dan pemeriksa dalam `audit/corrections.jsonl`. Jangan memperbaiki angka/huruf berdasarkan tebakan model.
@@ -36,14 +37,14 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 
 ## 3. Petakan perubahan UU 1/2026
 
-**Checkpoint kandidat 13 Desember 2026:** 55/55 butir punya target dan operasi kandidat dalam `data/curated/amendments_2026.jsonl`. Seluruhnya `needs_review`; 54 teks target UU 2023 juga `needs_review`, sedangkan Pasal 599A belum ada di 2023. Butir 20, 44, dan 55 melintasi lebih dari dua halaman; butir 55 mencapai 13 halaman; batas akhirnya sebelum BAB IV pada halaman 50 sudah diperiksa visual dan judul BAB IV dipotong dari matriks kandidat. Pemetaan ini belum lolos pembacaan visual seluruh butir atau penetapan bunyi efektif.
+**Audit pemetaan selesai 13 Desember 2026:** seluruh 55 butir Pasal VII mempunyai target, operasi, subunit, dan batas awal/akhir yang dicocokkan dengan citra PDF halaman 9–50. Jejak per butir ada di `audit/amendment_visual_reviews_2026.jsonl`; matriks ada di `data/curated/amendments_2026.jsonl`. Empat perubahan penjelasan memiliki perbandingan bunyi lama/baru yang dicocokkan visual dalam `data/curated/explanation_changes_2026.jsonl`. Ini pengesahan **pemetaan**, bukan pengesahan semua teks OCR atau status hukum efektif.
 
-- [ ] Baca seluruh 55 butir Pasal VII terhadap PDF; identifikasi pasal UU 1/2023 yang diubah, ditambah, dihapus, atau hanya penjelasannya yang berubah.
-- [x] Simpan tabel kandidat `data/curated/amendments_2026.jsonl`: nomor butir, target pasal/ayat, jenis operasi, teks 2023, teks 2026, halaman kedua PDF, dan status pemeriksaan.
-- [ ] Periksa bahwa setiap butir 1–55 terpetakan atau masuk karantina dengan alasan. Butir panjang yang berlanjut lintas halaman harus diperiksa batas awal/akhirnya.
+- [x] Baca seluruh 55 butir Pasal VII terhadap PDF; identifikasi pasal UU 1/2023 yang diubah, ditambah, dihapus, atau hanya penjelasannya yang berubah.
+- [x] Simpan tabel `data/curated/amendments_2026.jsonl`: nomor butir, target pasal/ayat, jenis operasi, teks 2023, teks 2026, halaman kedua PDF, dan status pemeriksaan. Teks yang belum diverifikasi diberi `needs_review`.
+- [x] Periksa bahwa setiap butir 1–55 terpetakan atau masuk karantina dengan alasan. Semua 55 terpetakan; batas butir lintas halaman 20, 44, dan 55 diperiksa. Item 55 berakhir sebelum BAB IV pada halaman 50.
 - [x] Arsipkan bagian UU 1/2026 yang mengatur UU lain dalam `data/pages/`; jangan memasukkannya otomatis sebagai pasal KUHP.
 
-**Selesai bila:** matriks perubahan memiliki satu jejak untuk setiap butir, tanpa menimpa teks awal atau menebak target yang ambigu.
+**Selesai bila:** matriks perubahan memiliki satu jejak untuk setiap butir, tanpa menimpa teks awal atau menebak target yang ambigu. **Terpenuhi untuk pemetaan struktural.** Audit isi pasal 2023/2026 yang masih berstatus `needs_review` berada pada Task 1; penentuan bunyi efektif dan status hukum berada pada Task 4. Tidak ada promosi ke indeks RAG aktif.
 
 ## 4. Periksa status dan buat snapshot KUHP
 

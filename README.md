@@ -91,10 +91,11 @@ Script kurasi hanya menggunakan pustaka standar Python dan tidak mengubah PDF, e
 
 Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan prioritas review; tidak diterapkan sebagai koreksi otomatis. Lanjutkan review visual dengan menambah bukti ke audit/visual_findings.jsonl, lalu jalankan ulang seluruh pipeline. Pada checkpoint Task 1–2, Task 3–5 dan fine-tuning belum dikerjakan.
 
-## Pemetaan kandidat Task 3 (13 Desember 2026)
+## Audit pemetaan Task 3 (13 Desember 2026)
 
-`data/curated/amendments_2026.jsonl` memuat 55/55 butir Pasal VII UU 1/2026 dengan target Pasal KUHP, jenis operasi kandidat, teks sumber 2023, teks butir 2026, halaman PDF, dan hash sumber. Bangun ulang dari root repository:
+`data/curated/amendments_2026.jsonl` memuat 55/55 butir Pasal VII dengan target, operasi dan subunit yang telah dicocokkan visual pada PDF. `audit/amendment_visual_reviews_2026.jsonl` menyimpan jejak halaman 9–50 per butir. Empat bunyi penjelasan yang berubah tersedia di `data/curated/explanation_changes_2026.jsonl` setelah perbandingan kedua PDF. Bangun ulang matriks dari root repository:
 
     python scripts/build_amendments_2026.py
+    python -m unittest discover -s tests -v
 
-Semua pemetaan masih `needs_review`; 54 target lama pada 2023 juga belum lolos verifikasi teks. Butir 47 menyisipkan Pasal 599A sehingga tidak memiliki teks 2023. Empat butir hanya mengubah penjelasan; tautan konteks penjelasannya belum membuktikan teks pengganti. Matriks ini tidak boleh dimuat sebagai snapshot KUHP efektif atau indeks RAG aktif. Lihat `NEXT_TASKS.md` dan `audit/QA_REPORT.md` untuk pekerjaan visual yang tersisa.
+`mapping_review_status=verified_source` hanya berlaku untuk target, operasi, subunit, dan batas butir. Semua 55 baris masih `review_status=needs_review` karena sebagian besar isi pasal hasil OCR belum diperiksa kata demi kata. Pasal 599A adalah sisipan, tanpa teks lama pada 2023. Jangan memuat matriks sebagai snapshot KUHP efektif atau indeks RAG aktif. Sisa audit teks ada pada Task 1; pemeriksaan status hukum dan konsolidasi versi ada pada Task 4.

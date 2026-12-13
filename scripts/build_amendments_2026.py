@@ -1,9 +1,11 @@
-"""Build a conservative, source-linked candidate map for Pasal VII UU 1/2026.
+"""Build a source-linked amendment map for Pasal VII UU 1/2026.
 
-Run from the KUHP_RAG_Dataset repository root. This does not verify OCR or
-determine which wording is currently effective.
+Run from the KUHP_RAG_Dataset repository root. The committed visual audit
+verifies amendment targets and operations, while most wording remains an OCR
+candidate. This does not determine which wording is currently effective.
 """
 import json
+import re
 from pathlib import Path
 
 
@@ -24,11 +26,55 @@ DETAILS = {
     1: "ayat (3) dan (5) diubah", 2: "ayat (3) dihapus",
     13: "ayat (1) huruf b diubah", 15: "ayat (3) diubah",
     16: "ayat (1) diubah",
+    17: "ayat (2) dan (5) dihapus; ayat (1), (4), dan (6) diubah",
     25: "ayat (1) diubah", 37: "ayat (1) diubah",
     38: "ayat (1) diubah", 40: "ayat (1) diubah",
-    45: "ayat (1) diubah",
+    45: "ayat (1) diubah", 46: "ayat (2) diubah",
     55: "ayat (1) huruf v dan ayat (14) dihapus; ayat (1) huruf b, r, w, y, z, aa; ayat (6), (18) diubah",
 }
+
+
+def affected_units(number, target):
+    """Operations on explicit subunits, transcribed from the amendment lead-in."""
+    def unit(kind, op, paragraph=None, letter=None):
+        result = {"unit_type": kind, "operation": op}
+        if paragraph is not None:
+            result["paragraph"] = paragraph
+        if letter is not None:
+            result["letter"] = letter
+        return result
+
+    changes = {
+        1: [unit("ayat", "diubah", 3), unit("ayat", "diubah", 5)],
+        2: [unit("ayat", "dihapus", 3)],
+        6: [unit("ayat", "ditambahkan", 6)],
+        13: [unit("huruf", "diubah", 1, "b")],
+        15: [unit("ayat", "diubah", 3)],
+        16: [unit("ayat", "diubah", 1)],
+        17: [unit("ayat", "dihapus", p) for p in (2, 5)] +
+            [unit("ayat", "diubah", p) for p in (1, 4, 6)],
+        21: [unit("ayat", "ditambahkan", 3)],
+        25: [unit("ayat", "diubah", 1)],
+        26: [unit("ayat", "ditambahkan", 3)],
+        37: [unit("ayat", "diubah", 1)],
+        38: [unit("ayat", "diubah", 1)],
+        39: [unit("penjelasan_ayat", "diubah", 3)],
+        40: [unit("ayat", "diubah", 1)],
+        42: [unit("penjelasan_ayat", "diubah", 1)],
+        43: [unit("penjelasan_ayat", "diubah", 1)],
+        45: [unit("ayat", "diubah", 1)],
+        46: [unit("ayat", "diubah", 2)],
+        52: [unit("ayat", "ditambahkan", 3)],
+        55: [unit("huruf", "dihapus", 1, "v"), unit("ayat", "dihapus", 14)] +
+            [unit("huruf", "diubah", 1, letter) for letter in ("b", "r", "w", "y", "z", "aa")] +
+            [unit("ayat", "diubah", p) for p in (6, 18)],
+    }
+    if number == 4:
+        return [unit("penjelasan_pasal", "diubah")]
+    if number in changes:
+        return changes[number]
+    return [unit("pasal", "dihapus" if number in DELETED_ARTICLE else
+                 "disisipkan" if number == 47 else "diubah")]
 
 
 def rows(path):
@@ -54,12 +100,43 @@ def main():
     items = rows("data/candidates/uu_2026_kuhp_amendment_items.jsonl")
     normative = {str(x["article"]): x for x in rows("data/curated/normative_units.jsonl")}
     explanation = rows("data/curated/explanations.jsonl")
+    visual_reviews = {x["item_number"]: x for x in rows("audit/amendment_visual_reviews_2026.jsonl")}
+    replacements = {x["item_number"]: x for x in rows("data/curated/explanation_changes_2026.jsonl")}
     assert [x["item_number"] for x in items] == list(range(1, 56)), "55 numbered items required"
+    assert set(visual_reviews) == set(range(1, 56)), "Visual mapping audit must cover all 55 items"
+    assert set(replacements) == set(EXPLANATION_ONLY), "Four explanation replacements required"
     mapped = []
     for item in items:
         number = item["item_number"]
         target = str(TARGETS[number - 1])
+        visual = visual_reviews[number]
+        assert visual["target_article_verified"] == target
+        assert visual["operation_verified"] == operation(number)
+        assert visual["source_sha256"] == item["source_sha256"]
+        assert visual["mapping_review_status"] == "verified_source"
+        assert visual["visual_pdf_pages"] and visual["visual_pdf_pages"][-1] <= 50
+        assert set(visual["visual_pdf_pages"]).issubset(item["pdf_pages"])
+        assert visual["instruction_detail_verified"] == DETAILS.get(number, ADDED_AYAT.get(number))
         text_2026 = item["text"]
+        # Printed continuation cues on page bottoms belong to the *next*
+        # item, while some extracted items begin with that cue repeated before
+        # their actual heading on the following page. Keep the original item
+        # intact in data/candidates and trim only this curated field.
+        heading = re.compile(rf"(?<!\d){number}\.\s*Ketentuan", re.IGNORECASE)
+        matches = list(heading.finditer(text_2026[:800]))
+        if len(matches) > 1:
+            text_2026 = text_2026[matches[-1].start():]
+        if number == 22:
+            true_heading = re.search(r"22\.\s*Ketenluan\s+Pasal\s+132", text_2026)
+            assert true_heading, "Expected visually checked OCR heading of item 22"
+            text_2026 = text_2026[true_heading.start():]
+        teaser_pattern = {5: r"6\.\s*Ketentuan\s*\.\s*\.\s*\.",
+                          9: r"1O\.\s*Ketentuan\s*\.\s*\.\s*\.",
+                          48: r"49\.\s*Ketentuan\s*\.\s*\.\s*\."}
+        if number in teaser_pattern:
+            teaser = re.search(teaser_pattern[number], text_2026)
+            assert teaser, f"Expected verified footer teaser in item {number}"
+            text_2026 = text_2026[:teaser.start()].rstrip()
         if number == 55:
             assert text_2026.count("BAB IV") == 1, "Expected closing chapter heading"
             text_2026 = text_2026.split("BAB IV", 1)[0].rstrip()
@@ -77,6 +154,16 @@ def main():
                                 x.get("context", {}).get("roman") == "VII" and
                                 x.get("context", {}).get("item") == number]
             assert explanation_2023 and explanation_2026, f"Missing explanation context: {number}"
+            replacement = replacements[number]
+            assert replacement["target_article"] == target
+            assert replacement["source_2023_sha256"] == source["source_sha256"]
+            assert replacement["source_2026_sha256"] == item["source_sha256"]
+            assert replacement["text_review_status"] == "verified_source"
+            assert replacement["source_2023_pdf_page"] in {p for x in explanation_2023 for p in x["pdf_pages"]}
+            assert replacement["source_2026_pdf_page"] in {p for x in explanation_2026 for p in x["pdf_pages"]}
+            assert replacement["target_paragraph"] == {4: None, 39: 3, 42: 1, 43: 1}[number]
+        else:
+            replacement = None
         mapped.append({
             "mapping_id": f"UU-1-2026:pasal-vii:item-{number}:map",
             "item_number": number,
@@ -84,7 +171,11 @@ def main():
             "target_article": target,
             "target_reference": EXPLANATION_ONLY.get(number, f"Pasal {target}"),
             "target_detail_candidate": DETAILS.get(number, ADDED_AYAT.get(number)),
+            "affected_units_verified": affected_units(number, target),
             "operation_candidate": operation(number),
+            "operation_verified": visual["operation_verified"],
+            "mapping_review_status": visual["mapping_review_status"],
+            "mapping_visual_review_id": visual["review_id"],
             "source_2023_unit_id": source["unit_id"] if source else None,
             "source_2023_pdf_pages": source["pdf_pages"] if source else [],
             "source_2023_sha256": source["source_sha256"] if source else None,
@@ -92,25 +183,30 @@ def main():
             "text_2023_candidate": source["text"] if source else None,
             "text_2023_review_status": source["review_status"] if source else None,
             "source_2026_pdf_pages": item["pdf_pages"],
+            "source_2026_pdf_pages_visual": visual["visual_pdf_pages"],
             "source_2026_sha256": item["source_sha256"],
             "source_2026_official_url": item["official_url"],
             "text_2026_candidate": text_2026,
             "text_2026_kind": "whole_amendment_item_not_clean_replacement_article",
+            "text_2023_affected_explanation_verified": replacement["text_2023_verified"] if replacement else None,
+            "text_2026_affected_explanation_verified": replacement["text_2026_verified"] if replacement else None,
+            "affected_explanation_review_status": replacement["text_review_status"] if replacement else None,
+            "affected_explanation_id": replacement["replacement_id"] if replacement else None,
             "explanation_2023_candidates": [
                 {"unit_id": x["unit_id"], "pdf_pages": x["pdf_pages"], "text": x["text"],
                  "review_status": x["review_status"]} for x in explanation_2023],
             "explanation_2026_context_candidates": [
                 {"unit_id": x["unit_id"], "pdf_pages": x["pdf_pages"], "text": x["text"],
                  "review_status": x["review_status"]} for x in explanation_2026],
-            "mapping_status": "candidate_mapped",
+            "mapping_status": "verified_source",
             "review_status": "needs_review",
             "review_notes": (
-                "Verify amendment item against PDF image, OCR, item boundaries and affected subunits. "
-                "For explanation-only items, verify replacement wording in the explanation PDF; "
-                "2026 explanation context is not yet proven to be that replacement."
+                "Target, operation, item boundaries and affected explanation text verified against PDF images. "
+                "The other explanation context is not a replacement for the named unit. "
+                "Article source text remains separately under Task 1 review; do not load as effective law."
                 if number in EXPLANATION_ONLY else
-                "Verify amendment item against PDF image, OCR, item boundaries and affected subunits. "
-                "Do not load this candidate as effective law."
+                "Target, operation and item boundaries verified against PDF images. "
+                "Full OCR wording and 2023 article text remain under review; do not load as effective law."
             ),
         })
     assert {x["item_number"] for x in mapped} == set(range(1, 56))

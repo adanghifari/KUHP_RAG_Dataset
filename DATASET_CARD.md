@@ -18,7 +18,9 @@
 | `data/pages/UU-1-2023.jsonl` | 345 halaman | arsip mentah |
 | `data/pages/UU-1-2026.jsonl` | 260 halaman | arsip mentah |
 | `data/candidates/kuhp_2023_articles.jsonl` | 624 pasal | `needs_review` |
-| `data/candidates/uu_2026_kuhp_amendment_items.jsonl` | 55 butir | `needs_review` |
+| `data/candidates/uu_2026_kuhp_amendment_items.jsonl` | 55 butir | ekstraksi mentah; `needs_review` |
+| `data/curated/amendments_2026.jsonl` | 55 butir | pemetaan visual terverifikasi; teks pasal masih `needs_review` |
+| `data/curated/explanation_changes_2026.jsonl` | 4 unit | bunyi lama/baru dicocokkan visual |
 | `data/rag/candidate_chunks.jsonl` | 815 potongan | `needs_review` |
 | `data/rag/verified_pilot_chunks.jsonl` | 8 pasal | pemeriksaan visual pilot terbatas |
 
@@ -37,7 +39,7 @@ Teks diambil dari lapisan PDF menggunakan PyMuPDF dengan pengurutan spasial. Nom
 
 ## Batasan penting
 
-OCR PDF diketahui mengandung kesalahan huruf/angka, urutan objek teks dapat berbeda dari urutan baca, dan penanda kelanjutan halaman dapat menyerupai judul pasal. Cakupan 624 judul adalah **cakupan struktur**, bukan bukti semua isi pasal akurat. Butir 2026 masih perlu dipetakan ke versi pasal 2023. Dua PDF saja belum cukup untuk memastikan seluruh pengaruh putusan pengadilan atau perubahan lain pada tanggal penggunaan. Periksa sumber resmi sebelum menaikkan status unit.
+OCR PDF diketahui mengandung kesalahan huruf/angka, urutan objek teks dapat berbeda dari urutan baca, dan penanda kelanjutan halaman dapat menyerupai judul pasal. Cakupan 624 judul adalah **cakupan struktur**, bukan bukti semua isi pasal akurat. Butir 2026 sudah dipetakan ke pasal 2023, tetapi sebagian besar bunyi pasal hasil OCR dan status hukum efektifnya belum diverifikasi. Dua PDF saja belum cukup untuk memastikan seluruh pengaruh putusan pengadilan atau perubahan lain pada tanggal penggunaan. Periksa sumber resmi sebelum menaikkan status unit.
 
 
 
@@ -48,3 +50,7 @@ OCR PDF diketahui mengandung kesalahan huruf/angka, urutan objek teks dapat berb
 - Seluruh 624 pasal dan 136 halaman penjelasan memiliki crosscheck OCR dari tampilan 365 halaman PDF. Mesin OCR en-US merupakan alat diagnostik; hasil tidak dipromosikan otomatis.
 - 72 judul yang diabaikan dan tiga selisih pilot telah diputuskan secara visual. 81 koreksi terdokumentasi; 506 catatan perbedaan OCR pasal dan 37 relasi penjelasan belum diputuskan berada di karantina.
 - verified_source tidak menyatakan teks berlaku saat ini. Tidak ada snapshot hukum efektif, tidak ada indeks aktif baru, dan tidak ada data fine-tuning.
+
+## Audit Task 3 (13 Desember 2026)
+
+Semua 55 target, operasi, subunit, dan batas butir Pasal VII UU 1/2026 dicocokkan dengan citra PDF halaman 9–50. Catatan per butir ada di `audit/amendment_visual_reviews_2026.jsonl`. Empat bunyi penjelasan yang berubah dibandingkan dengan citra kedua PDF. Pemetaan terverifikasi tidak berarti teks pasal atau keberlakuan hukumnya terverifikasi: 54 pasal lama dan 51 butir normatif baru masih perlu audit teks, lalu Task 4 perlu mengecek status hukum. Tidak ada indeks aktif baru yang dibuat.
