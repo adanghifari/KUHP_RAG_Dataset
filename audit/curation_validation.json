@@ -1,0 +1,41 @@
+{
+  "article_review_status": {
+    "verified_source": 17,
+    "needs_review": 607
+  },
+  "normative_unit_types": {
+    "pasal": 624,
+    "ayat": 597,
+    "huruf": 690
+  },
+  "heading_dispositions": {
+    "actual_heading_reassigned": 69,
+    "inline_reference_confirmed": 3
+  },
+  "explanations": {
+    "UU-1-2023": {
+      "general": 1,
+      "candidate_mapped": 898,
+      "needs_review": 37
+    },
+    "UU-1-2026": {
+      "general": 1,
+      "outside_kuhp": 24,
+      "amendment_context_only": 142
+    }
+  },
+  "explanation_units": 1103,
+  "explanation_review_status": {
+    "needs_review": 1100,
+    "verified_source": 3
+  },
+  "corrections": 81,
+  "quarantine": {
+    "explanation_mapping": 37,
+    "ocr_crosscheck": 506
+  },
+  "crosscheck_records": 760,
+  "article_differences": 518,
+  "source_verified": 17,
+  "result": "PASS: structural validation only; not active legal corpus"
+}

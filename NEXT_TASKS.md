@@ -13,19 +13,24 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 
 ## 1. Audit teks PDF dan OCR
 
+**Checkpoint 13 Desember 2026:** 624/624 pasal memiliki status; 365 halaman dirender dan OCR independen dibandingkan terhadap 624 pasal + 136 halaman penjelasan. 17 pasal verified_source, 607 masih needs_review (506 dengan selisih OCR masuk karantina).
+
 - [ ] Cocokkan isi setiap pasal dengan tampilan halaman PDF sumber. Prioritaskan angka pidana, kategori denda, nilai rupiah, nomor ayat/huruf, definisi, negasi (`tidak`), dan rujukan antar pasal. Tetap catat status setiap pasal, termasuk yang belum diperiksa.
-- [ ] Tinjau `ignored_heading_candidates` dalam laporan JSON: pastikan 72 kandidat yang diabaikan memang penanda ulang atau rujukan, bukan pasal yang hilang.
-- [ ] Tinjau tiga selisih dengan delapan pasal pilot: 487, 494, 495. Perbandingan teks otomatis hanya membantu menemukan selisih; keputusan koreksi harus merujuk PDF.
-- [ ] Untuk setiap koreksi, simpan teks sebelum/sesudah, ID unit, halaman PDF, alasan, tanggal, dan pemeriksa dalam `audit/corrections.jsonl`. Jangan memperbaiki angka/huruf berdasarkan tebakan model.
-- [ ] Unit yang tidak terbaca pasti masuk `audit/quarantine.jsonl` dengan alasan, bukan masuk indeks aktif.
+- [x] Tinjau `ignored_heading_candidates` dalam laporan JSON: 72/72 selesai: 69 judul pasal sebenarnya berada di halaman berikutnya (penanda bawah halaman sebelumnya keliru diterima), 3 rujukan silang.
+- [x] Tinjau tiga selisih dengan delapan pasal pilot: 487, 494, 495. Perbandingan teks otomatis hanya membantu menemukan selisih; keputusan koreksi harus merujuk PDF.
+- [x] Untuk setiap koreksi yang dilakukan, simpan teks sebelum/sesudah, ID unit, halaman PDF, alasan, tanggal, dan pemeriksa dalam `audit/corrections.jsonl`. Jangan memperbaiki angka/huruf berdasarkan tebakan model.
+- [x] Unit yang saat ini memiliki selisih OCR belum diputuskan atau pemetaan ambigu masuk `audit/quarantine.jsonl` dengan alasan, bukan masuk indeks aktif.
 
 **Selesai bila:** setiap Pasal 1–624 memiliki status review dan catatan sumber; semua selisih yang diketahui selesai atau dikarantina; tidak ada teks aktif tanpa halaman PDF dan hash sumber.
 
 ## 2. Pisahkan dan hubungkan penjelasan
 
-- [ ] Pecah 116 halaman penjelasan UU 1/2023 menjadi penjelasan umum dan penjelasan per pasal/ayat. Pertahankan teks mentah per halaman sebagai arsip.
-- [ ] Pecah 20 halaman penjelasan UU 1/2026 dan hubungkan bagian yang mengubah penjelasan KUHP. Jangan menganggap judul `Pasal X` di bagian penjelasan sebagai norma baru.
-- [ ] Simpan `unit_type` (`pasal`, `ayat`, `penjelasan`, dan sebagainya), `parent_id`, halaman, dan versi sumber. Rujukan silang yang belum jelas masuk daftar review.
+**Checkpoint 13 Desember 2026:** 1.103 unit dari 136/136 halaman, 624/624 judul penjelasan 2023 dan 55/55 Angka Pasal VII 2026. 898 unit 2023 memiliki parent kandidat; 37 relasi ambigu dikarantina. 142 unit 2026 terhubung konteks butir, 24 di luar KUHP, dan dua unit umum. Tiga teks penjelasan telah diverifikasi visual; sisanya belum.
+
+- [x] Pecah 116 halaman penjelasan UU 1/2023 menjadi penjelasan umum dan penjelasan per pasal/ayat. Pertahankan teks mentah per halaman sebagai arsip.
+- [x] Pecah 20 halaman penjelasan UU 1/2026 dan hubungkan bagian yang mengubah penjelasan KUHP. Jangan menganggap judul `Pasal X` di bagian penjelasan sebagai norma baru.
+- [x] Simpan `unit_type` (`pasal`, `ayat`, `penjelasan`, dan sebagainya), `parent_id`, halaman, dan versi sumber. Rujukan silang yang belum jelas masuk daftar review.
+- [ ] Selesaikan review visual teks dan relasi penjelasan; status candidate_mapped bukan pemetaan terverifikasi.
 
 **Selesai bila:** setiap unit penjelasan aktif menunjuk unit normatif yang tepat atau jelas ditandai sebagai penjelasan umum/belum dipetakan.
 
