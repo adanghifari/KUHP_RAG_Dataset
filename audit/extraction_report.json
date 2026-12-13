@@ -1,0 +1,3838 @@
+{
+  "source_snapshot_date": "2026-12-13",
+  "page_coverage": {
+    "UU-1-2023": {
+      "expected": 345,
+      "actual": 345,
+      "empty_or_unreadable": []
+    },
+    "UU-1-2026": {
+      "expected": 260,
+      "actual": 260,
+      "empty_or_unreadable": []
+    }
+  },
+  "articles_2023": {
+    "heading_events": [
+      {
+        "raw_heading": "Pasal 1",
+        "article": 1,
+        "pdf_page": 2
+      },
+      {
+        "raw_heading": "Pasal 2...",
+        "article": 2,
+        "pdf_page": 2
+      },
+      {
+        "raw_heading": "Pasal 3",
+        "article": 3,
+        "pdf_page": 3
+      },
+      {
+        "raw_heading": "Pasal 4",
+        "article": 4,
+        "pdf_page": 4
+      },
+      {
+        "raw_heading": "Pasal 5",
+        "article": 5,
+        "pdf_page": 4
+      },
+      {
+        "raw_heading": "Pasal 6",
+        "article": 6,
+        "pdf_page": 5
+      },
+      {
+        "raw_heading": "Pasal 7",
+        "article": 7,
+        "pdf_page": 5
+      },
+      {
+        "raw_heading": "Pasal 8",
+        "article": 8,
+        "pdf_page": 6
+      },
+      {
+        "raw_heading": "Pasal 9",
+        "article": 9,
+        "pdf_page": 6
+      },
+      {
+        "raw_heading": "Pasal 10",
+        "article": 10,
+        "pdf_page": 6
+      },
+      {
+        "raw_heading": "Pasal 11",
+        "article": 11,
+        "pdf_page": 7
+      },
+      {
+        "raw_heading": "Pasal 12",
+        "article": 12,
+        "pdf_page": 7
+      },
+      {
+        "raw_heading": "Pasal 13",
+        "article": 13,
+        "pdf_page": 7
+      },
+      {
+        "raw_heading": "Pasal 14",
+        "article": 14,
+        "pdf_page": 8
+      },
+      {
+        "raw_heading": "Pasal 15",
+        "article": 15,
+        "pdf_page": 8
+      },
+      {
+        "raw_heading": "Pasal 16",
+        "article": 16,
+        "pdf_page": 9
+      },
+      {
+        "raw_heading": "Pasal 17",
+        "article": 17,
+        "pdf_page": 9
+      },
+      {
+        "raw_heading": "Pasal 18. .  .",
+        "article": 18,
+        "pdf_page": 9
+      },
+      {
+        "raw_heading": "Pasal 19",
+        "article": 19,
+        "pdf_page": 10
+      },
+      {
+        "raw_heading": "Pasal 20",
+        "article": 20,
+        "pdf_page": 10
+      },
+      {
+        "raw_heading": "Pasal 21 . .  .",
+        "article": 21,
+        "pdf_page": 10
+      },
+      {
+        "raw_heading": "Pasa722",
+        "article": 22,
+        "pdf_page": 11
+      },
+      {
+        "raw_heading": "Pasal 23",
+        "article": 23,
+        "pdf_page": 11
+      },
+      {
+        "raw_heading": "Pasal 24",
+        "article": 24,
+        "pdf_page": 12
+      },
+      {
+        "raw_heading": "Pasal 25",
+        "article": 25,
+        "pdf_page": 12
+      },
+      {
+        "raw_heading": "Pasal 26...",
+        "article": 26,
+        "pdf_page": 12
+      },
+      {
+        "raw_heading": "Pasal 27",
+        "article": 27,
+        "pdf_page": 13
+      },
+      {
+        "raw_heading": "Pasal 28",
+        "article": 28,
+        "pdf_page": 13
+      },
+      {
+        "raw_heading": "Pasal 29",
+        "article": 29,
+        "pdf_page": 13
+      },
+      {
+        "raw_heading": "Pasal 30",
+        "article": 30,
+        "pdf_page": 14
+      },
+      {
+        "raw_heading": "Pasal 31",
+        "article": 31,
+        "pdf_page": 14
+      },
+      {
+        "raw_heading": "Pasal 32",
+        "article": 32,
+        "pdf_page": 14
+      },
+      {
+        "raw_heading": "Pasal 33",
+        "article": 33,
+        "pdf_page": 14
+      },
+      {
+        "raw_heading": "Pasal 34",
+        "article": 34,
+        "pdf_page": 14
+      },
+      {
+        "raw_heading": "Pasal 35...",
+        "article": 35,
+        "pdf_page": 14
+      },
+      {
+        "raw_heading": "Pasal 36",
+        "article": 36,
+        "pdf_page": 15
+      },
+      {
+        "raw_heading": "Pasal 37",
+        "article": 37,
+        "pdf_page": 15
+      },
+      {
+        "raw_heading": "Pasal 38",
+        "article": 38,
+        "pdf_page": 15
+      },
+      {
+        "raw_heading": "Pasal 39",
+        "article": 39,
+        "pdf_page": 15
+      },
+      {
+        "raw_heading": "Pasal 40",
+        "article": 40,
+        "pdf_page": 16
+      },
+      {
+        "raw_heading": "Pasal 41",
+        "article": 41,
+        "pdf_page": 16
+      },
+      {
+        "raw_heading": "Pasal 42",
+        "article": 42,
+        "pdf_page": 16
+      },
+      {
+        "raw_heading": "Pasal 43",
+        "article": 43,
+        "pdf_page": 16
+      },
+      {
+        "raw_heading": "Pasal 44",
+        "article": 44,
+        "pdf_page": 16
+      },
+      {
+        "raw_heading": "Pasal 45",
+        "article": 45,
+        "pdf_page": 17
+      },
+      {
+        "raw_heading": "Pasal 46",
+        "article": 46,
+        "pdf_page": 17
+      },
+      {
+        "raw_heading": "Pasal 47",
+        "article": 47,
+        "pdf_page": 17
+      },
+      {
+        "raw_heading": "Pasal 48",
+        "article": 48,
+        "pdf_page": 17
+      },
+      {
+        "raw_heading": "Pasal 49",
+        "article": 49,
+        "pdf_page": 18
+      },
+      {
+        "raw_heading": "Pasal 50",
+        "article": 50,
+        "pdf_page": 18
+      },
+      {
+        "raw_heading": "Pasal 5l",
+        "article": 51,
+        "pdf_page": 18
+      },
+      {
+        "raw_heading": "Pasal 52",
+        "article": 52,
+        "pdf_page": 19
+      },
+      {
+        "raw_heading": "Pasal 53",
+        "article": 53,
+        "pdf_page": 19
+      },
+      {
+        "raw_heading": "Pasal 54",
+        "article": 54,
+        "pdf_page": 19
+      },
+      {
+        "raw_heading": "Pasal 55",
+        "article": 55,
+        "pdf_page": 20
+      },
+      {
+        "raw_heading": "Pasal 56",
+        "article": 56,
+        "pdf_page": 20
+      },
+      {
+        "raw_heading": "Pasal 57",
+        "article": 57,
+        "pdf_page": 21
+      },
+      {
+        "raw_heading": "Pasal 58",
+        "article": 58,
+        "pdf_page": 21
+      },
+      {
+        "raw_heading": "Pasal 59",
+        "article": 59,
+        "pdf_page": 21
+      },
+      {
+        "raw_heading": "Pasal 60",
+        "article": 60,
+        "pdf_page": 21
+      },
+      {
+        "raw_heading": "Pasal 61",
+        "article": 61,
+        "pdf_page": 22
+      },
+      {
+        "raw_heading": "Pasal 62",
+        "article": 62,
+        "pdf_page": 22
+      },
+      {
+        "raw_heading": "Pasal 63",
+        "article": 63,
+        "pdf_page": 22
+      },
+      {
+        "raw_heading": "Pasal 64",
+        "article": 64,
+        "pdf_page": 22
+      },
+      {
+        "raw_heading": "Pasal 65...",
+        "article": 65,
+        "pdf_page": 22
+      },
+      {
+        "raw_heading": "Pasal 66",
+        "article": 66,
+        "pdf_page": 23
+      },
+      {
+        "raw_heading": "Pasal 67",
+        "article": 67,
+        "pdf_page": 23
+      },
+      {
+        "raw_heading": "Pasal 68...",
+        "article": 68,
+        "pdf_page": 23
+      },
+      {
+        "raw_heading": "Pasal 69",
+        "article": 69,
+        "pdf_page": 24
+      },
+      {
+        "raw_heading": "Pasal 7O",
+        "article": 70,
+        "pdf_page": 24
+      },
+      {
+        "raw_heading": "Pasal 71",
+        "article": 71,
+        "pdf_page": 25
+      },
+      {
+        "raw_heading": "Pasal T2",
+        "article": 72,
+        "pdf_page": 26
+      },
+      {
+        "raw_heading": "Pasal 73",
+        "article": 73,
+        "pdf_page": 26
+      },
+      {
+        "raw_heading": "Pasal74",
+        "article": 74,
+        "pdf_page": 27
+      },
+      {
+        "raw_heading": "Pasal 75",
+        "article": 75,
+        "pdf_page": 27
+      },
+      {
+        "raw_heading": "Pasal 76.  .  .",
+        "article": 76,
+        "pdf_page": 27
+      },
+      {
+        "raw_heading": "PasalTT ...",
+        "article": 77,
+        "pdf_page": 28
+      },
+      {
+        "raw_heading": "Pasal 78",
+        "article": 78,
+        "pdf_page": 29
+      },
+      {
+        "raw_heading": "Pasal 79",
+        "article": 79,
+        "pdf_page": 29
+      },
+      {
+        "raw_heading": "Pasal 8O",
+        "article": 80,
+        "pdf_page": 29
+      },
+      {
+        "raw_heading": "Pasal 81",
+        "article": 81,
+        "pdf_page": 30
+      },
+      {
+        "raw_heading": "Pasal 82",
+        "article": 82,
+        "pdf_page": 30
+      },
+      {
+        "raw_heading": "Pasal 83",
+        "article": 83,
+        "pdf_page": 31
+      },
+      {
+        "raw_heading": "Pasal 84",
+        "article": 84,
+        "pdf_page": 31
+      },
+      {
+        "raw_heading": "Pasal 85",
+        "article": 85,
+        "pdf_page": 31
+      },
+      {
+        "raw_heading": "Pasal 86",
+        "article": 86,
+        "pdf_page": 33
+      },
+      {
+        "raw_heading": "Pasal 87",
+        "article": 87,
+        "pdf_page": 33
+      },
+      {
+        "raw_heading": "Pasal 88",
+        "article": 88,
+        "pdf_page": 34
+      },
+      {
+        "raw_heading": "Pasal 89",
+        "article": 89,
+        "pdf_page": 34
+      },
+      {
+        "raw_heading": "Pasal 90",
+        "article": 90,
+        "pdf_page": 34
+      },
+      {
+        "raw_heading": "Pasal 9 I",
+        "article": 91,
+        "pdf_page": 35
+      },
+      {
+        "raw_heading": "Pasal 92",
+        "article": 92,
+        "pdf_page": 35
+      },
+      {
+        "raw_heading": "Pasal 93...",
+        "article": 93,
+        "pdf_page": 35
+      },
+      {
+        "raw_heading": "Pasal 94",
+        "article": 94,
+        "pdf_page": 36
+      },
+      {
+        "raw_heading": "Pasal 95",
+        "article": 95,
+        "pdf_page": 36
+      },
+      {
+        "raw_heading": "Pasal 96",
+        "article": 96,
+        "pdf_page": 37
+      },
+      {
+        "raw_heading": "Pasal 97",
+        "article": 97,
+        "pdf_page": 37
+      },
+      {
+        "raw_heading": "Pasal 98",
+        "article": 98,
+        "pdf_page": 37
+      },
+      {
+        "raw_heading": "Pasal 99",
+        "article": 99,
+        "pdf_page": 37
+      },
+      {
+        "raw_heading": "Pasal l0O",
+        "article": 100,
+        "pdf_page": 38
+      },
+      {
+        "raw_heading": "Pasal 101",
+        "article": 101,
+        "pdf_page": 38
+      },
+      {
+        "raw_heading": "Pasal 1O2 . .  .",
+        "article": 102,
+        "pdf_page": 38
+      },
+      {
+        "raw_heading": "Pasal 103",
+        "article": 103,
+        "pdf_page": 39
+      },
+      {
+        "raw_heading": "Pasal 104",
+        "article": 104,
+        "pdf_page": 39
+      },
+      {
+        "raw_heading": "Pasal 105",
+        "article": 105,
+        "pdf_page": 39
+      },
+      {
+        "raw_heading": "Pasal 106",
+        "article": 106,
+        "pdf_page": 40
+      },
+      {
+        "raw_heading": "Pasal 107",
+        "article": 107,
+        "pdf_page": 40
+      },
+      {
+        "raw_heading": "Pasal 108",
+        "article": 108,
+        "pdf_page": 40
+      },
+      {
+        "raw_heading": "Pasal 109",
+        "article": 109,
+        "pdf_page": 40
+      },
+      {
+        "raw_heading": "Pasal 110",
+        "article": 110,
+        "pdf_page": 40
+      },
+      {
+        "raw_heading": "Pasal 1 1 I",
+        "article": 111,
+        "pdf_page": 41
+      },
+      {
+        "raw_heading": "Pasal 112",
+        "article": 112,
+        "pdf_page": 41
+      },
+      {
+        "raw_heading": "Pasal 113",
+        "article": 113,
+        "pdf_page": 41
+      },
+      {
+        "raw_heading": "Pasal 114",
+        "article": 114,
+        "pdf_page": 42
+      },
+      {
+        "raw_heading": "Pasal 115",
+        "article": 115,
+        "pdf_page": 42
+      },
+      {
+        "raw_heading": "Pasal 116",
+        "article": 116,
+        "pdf_page": 42
+      },
+      {
+        "raw_heading": "Pasal 117",
+        "article": 117,
+        "pdf_page": 42
+      },
+      {
+        "raw_heading": "Pasal 118",
+        "article": 118,
+        "pdf_page": 43
+      },
+      {
+        "raw_heading": "Pasal 119",
+        "article": 119,
+        "pdf_page": 43
+      },
+      {
+        "raw_heading": "Pasal l2O",
+        "article": 120,
+        "pdf_page": 43
+      },
+      {
+        "raw_heading": "Pasal 121",
+        "article": 121,
+        "pdf_page": 44
+      },
+      {
+        "raw_heading": "Pasal 122",
+        "article": 122,
+        "pdf_page": 44
+      },
+      {
+        "raw_heading": "Pasal 123",
+        "article": 123,
+        "pdf_page": 45
+      },
+      {
+        "raw_heading": "Pasal 124",
+        "article": 124,
+        "pdf_page": 45
+      },
+      {
+        "raw_heading": "Pasal 125",
+        "article": 125,
+        "pdf_page": 45
+      },
+      {
+        "raw_heading": "Pasal 126",
+        "article": 126,
+        "pdf_page": 45
+      },
+      {
+        "raw_heading": "Pasal 127. .  .",
+        "article": 127,
+        "pdf_page": 45
+      },
+      {
+        "raw_heading": "Pasal 128",
+        "article": 128,
+        "pdf_page": 46
+      },
+      {
+        "raw_heading": "Pasal 129",
+        "article": 129,
+        "pdf_page": 46
+      },
+      {
+        "raw_heading": "Pasal 130. .  .",
+        "article": 130,
+        "pdf_page": 46
+      },
+      {
+        "raw_heading": "Pasal 131",
+        "article": 131,
+        "pdf_page": 47
+      },
+      {
+        "raw_heading": "Pasal 132",
+        "article": 132,
+        "pdf_page": 48
+      },
+      {
+        "raw_heading": "Pasal 133",
+        "article": 133,
+        "pdf_page": 48
+      },
+      {
+        "raw_heading": "Pasal 134",
+        "article": 134,
+        "pdf_page": 49
+      },
+      {
+        "raw_heading": "Pasal 135",
+        "article": 135,
+        "pdf_page": 49
+      },
+      {
+        "raw_heading": "Pasal 136",
+        "article": 136,
+        "pdf_page": 49
+      },
+      {
+        "raw_heading": "Pasal 137",
+        "article": 137,
+        "pdf_page": 50
+      },
+      {
+        "raw_heading": "Pasal 138",
+        "article": 138,
+        "pdf_page": 50
+      },
+      {
+        "raw_heading": "Pasal 139",
+        "article": 139,
+        "pdf_page": 50
+      },
+      {
+        "raw_heading": "Pasal 140",
+        "article": 140,
+        "pdf_page": 51
+      },
+      {
+        "raw_heading": "Pasal 141",
+        "article": 141,
+        "pdf_page": 51
+      },
+      {
+        "raw_heading": "Pasal 142",
+        "article": 142,
+        "pdf_page": 51
+      },
+      {
+        "raw_heading": "Pasal 143",
+        "article": 143,
+        "pdf_page": 51
+      },
+      {
+        "raw_heading": "Pasal 144",
+        "article": 144,
+        "pdf_page": 52
+      },
+      {
+        "raw_heading": "Pasal 145",
+        "article": 145,
+        "pdf_page": 52
+      },
+      {
+        "raw_heading": "Pasal 146",
+        "article": 146,
+        "pdf_page": 52
+      },
+      {
+        "raw_heading": "Pasal 147",
+        "article": 147,
+        "pdf_page": 52
+      },
+      {
+        "raw_heading": "Pasal 148",
+        "article": 148,
+        "pdf_page": 52
+      },
+      {
+        "raw_heading": "Pasal 149. .  .",
+        "article": 149,
+        "pdf_page": 52
+      },
+      {
+        "raw_heading": "Pasal 150",
+        "article": 150,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 151",
+        "article": 151,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 152",
+        "article": 152,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 153",
+        "article": 153,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 154",
+        "article": 154,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 155. .  .",
+        "article": 155,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 156",
+        "article": 156,
+        "pdf_page": 54
+      },
+      {
+        "raw_heading": "Pasal 157",
+        "article": 157,
+        "pdf_page": 54
+      },
+      {
+        "raw_heading": "Pasal 158",
+        "article": 158,
+        "pdf_page": 54
+      },
+      {
+        "raw_heading": "Pasal 159",
+        "article": 159,
+        "pdf_page": 54
+      },
+      {
+        "raw_heading": "Pasal 160. .  .",
+        "article": 160,
+        "pdf_page": 54
+      },
+      {
+        "raw_heading": "Pasal 161",
+        "article": 161,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 162",
+        "article": 162,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 163",
+        "article": 163,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 164",
+        "article": 164,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 165",
+        "article": 165,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 166",
+        "article": 166,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 167",
+        "article": 167,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 168. .  .",
+        "article": 168,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 169",
+        "article": 169,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal 170",
+        "article": 170,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal l7l",
+        "article": 171,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal 172",
+        "article": 172,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal 173",
+        "article": 173,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal 174 . .  .",
+        "article": 174,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal 175",
+        "article": 175,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 176",
+        "article": 176,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 177",
+        "article": 177,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 178",
+        "article": 178,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 179",
+        "article": 179,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 180",
+        "article": 180,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 181 ...",
+        "article": 181,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 182",
+        "article": 182,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 183",
+        "article": 183,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 184",
+        "article": 184,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 185",
+        "article": 185,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 186",
+        "article": 186,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 187",
+        "article": 187,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 188",
+        "article": 188,
+        "pdf_page": 59
+      },
+      {
+        "raw_heading": "Pasal 189",
+        "article": 189,
+        "pdf_page": 60
+      },
+      {
+        "raw_heading": "Pasal l9O",
+        "article": 190,
+        "pdf_page": 60
+      },
+      {
+        "raw_heading": "Pasal 191",
+        "article": 191,
+        "pdf_page": 61
+      },
+      {
+        "raw_heading": "Pasal 192",
+        "article": 192,
+        "pdf_page": 61
+      },
+      {
+        "raw_heading": "Pasal 193",
+        "article": 193,
+        "pdf_page": 61
+      },
+      {
+        "raw_heading": "Pasal 194 . ..",
+        "article": 194,
+        "pdf_page": 61
+      },
+      {
+        "raw_heading": "Pasal 195",
+        "article": 195,
+        "pdf_page": 62
+      },
+      {
+        "raw_heading": "Pasal 196",
+        "article": 196,
+        "pdf_page": 63
+      },
+      {
+        "raw_heading": "Pasal 197",
+        "article": 197,
+        "pdf_page": 63
+      },
+      {
+        "raw_heading": "Pasal 198 . .  .",
+        "article": 198,
+        "pdf_page": 63
+      },
+      {
+        "raw_heading": "Pasal 199",
+        "article": 199,
+        "pdf_page": 64
+      },
+      {
+        "raw_heading": "Pasal 200",
+        "article": 200,
+        "pdf_page": 64
+      },
+      {
+        "raw_heading": "Pasal 201",
+        "article": 201,
+        "pdf_page": 64
+      },
+      {
+        "raw_heading": "Pasal2O2 . .  .",
+        "article": 202,
+        "pdf_page": 64
+      },
+      {
+        "raw_heading": "Pasal 203",
+        "article": 203,
+        "pdf_page": 65
+      },
+      {
+        "raw_heading": "Pasal 204...",
+        "article": 204,
+        "pdf_page": 65
+      },
+      {
+        "raw_heading": "Pasal 205",
+        "article": 205,
+        "pdf_page": 66
+      },
+      {
+        "raw_heading": "Pasal 206",
+        "article": 206,
+        "pdf_page": 66
+      },
+      {
+        "raw_heading": "Pasa72O7 ...",
+        "article": 207,
+        "pdf_page": 66
+      },
+      {
+        "raw_heading": "Pasal 2O8",
+        "article": 208,
+        "pdf_page": 67
+      },
+      {
+        "raw_heading": "Pasal 2O9",
+        "article": 209,
+        "pdf_page": 67
+      },
+      {
+        "raw_heading": "Pasal 210",
+        "article": 210,
+        "pdf_page": 68
+      },
+      {
+        "raw_heading": "Pasal 211",
+        "article": 211,
+        "pdf_page": 68
+      },
+      {
+        "raw_heading": "Pasal2l2",
+        "article": 212,
+        "pdf_page": 68
+      },
+      {
+        "raw_heading": "Pasal 213",
+        "article": 213,
+        "pdf_page": 70
+      },
+      {
+        "raw_heading": "Pasal214",
+        "article": 214,
+        "pdf_page": 70
+      },
+      {
+        "raw_heading": "Pasal 215",
+        "article": 215,
+        "pdf_page": 70
+      },
+      {
+        "raw_heading": "Pasal 216",
+        "article": 216,
+        "pdf_page": 70
+      },
+      {
+        "raw_heading": "Pasal 217",
+        "article": 217,
+        "pdf_page": 71
+      },
+      {
+        "raw_heading": "Pasal 218",
+        "article": 218,
+        "pdf_page": 71
+      },
+      {
+        "raw_heading": "Pasal 219",
+        "article": 219,
+        "pdf_page": 71
+      },
+      {
+        "raw_heading": "Pasal 22O...",
+        "article": 220,
+        "pdf_page": 71
+      },
+      {
+        "raw_heading": "Pasal 221",
+        "article": 221,
+        "pdf_page": 72
+      },
+      {
+        "raw_heading": "Pasal 222",
+        "article": 222,
+        "pdf_page": 72
+      },
+      {
+        "raw_heading": "Pasa7223",
+        "article": 223,
+        "pdf_page": 72
+      },
+      {
+        "raw_heading": "Pasal 224",
+        "article": 224,
+        "pdf_page": 73
+      },
+      {
+        "raw_heading": "Pasal 225",
+        "article": 225,
+        "pdf_page": 73
+      },
+      {
+        "raw_heading": "Pasal 226",
+        "article": 226,
+        "pdf_page": 73
+      },
+      {
+        "raw_heading": "Pasal227",
+        "article": 227,
+        "pdf_page": 73
+      },
+      {
+        "raw_heading": "Pasal 228...",
+        "article": 228,
+        "pdf_page": 73
+      },
+      {
+        "raw_heading": "Pasal229",
+        "article": 229,
+        "pdf_page": 74
+      },
+      {
+        "raw_heading": "Pasal 230",
+        "article": 230,
+        "pdf_page": 74
+      },
+      {
+        "raw_heading": "Pasal 231",
+        "article": 231,
+        "pdf_page": 74
+      },
+      {
+        "raw_heading": "Pasal232",
+        "article": 232,
+        "pdf_page": 75
+      },
+      {
+        "raw_heading": "Pasal 233",
+        "article": 233,
+        "pdf_page": 75
+      },
+      {
+        "raw_heading": "Pasal 234",
+        "article": 234,
+        "pdf_page": 75
+      },
+      {
+        "raw_heading": "Pasal 235...",
+        "article": 235,
+        "pdf_page": 75
+      },
+      {
+        "raw_heading": "Pasal 236",
+        "article": 236,
+        "pdf_page": 76
+      },
+      {
+        "raw_heading": "Pasal 237",
+        "article": 237,
+        "pdf_page": 76
+      },
+      {
+        "raw_heading": "Pasal 238",
+        "article": 238,
+        "pdf_page": 76
+      },
+      {
+        "raw_heading": "Pasal 239...",
+        "article": 239,
+        "pdf_page": 76
+      },
+      {
+        "raw_heading": "Pasal 240",
+        "article": 240,
+        "pdf_page": 77
+      },
+      {
+        "raw_heading": "Pasal 241",
+        "article": 241,
+        "pdf_page": 77
+      },
+      {
+        "raw_heading": "Pasal 242",
+        "article": 242,
+        "pdf_page": 78
+      },
+      {
+        "raw_heading": "Pasal 243",
+        "article": 243,
+        "pdf_page": 78
+      },
+      {
+        "raw_heading": "Pasal 244",
+        "article": 244,
+        "pdf_page": 79
+      },
+      {
+        "raw_heading": "Pasal 245",
+        "article": 245,
+        "pdf_page": 79
+      },
+      {
+        "raw_heading": "Pasal 246",
+        "article": 246,
+        "pdf_page": 79
+      },
+      {
+        "raw_heading": "Pasal247  . ..",
+        "article": 247,
+        "pdf_page": 79
+      },
+      {
+        "raw_heading": "Pasal 248",
+        "article": 248,
+        "pdf_page": 80
+      },
+      {
+        "raw_heading": "Pasal 249",
+        "article": 249,
+        "pdf_page": 80
+      },
+      {
+        "raw_heading": "Pasal 25O...",
+        "article": 250,
+        "pdf_page": 80
+      },
+      {
+        "raw_heading": "Pasal 251",
+        "article": 251,
+        "pdf_page": 81
+      },
+      {
+        "raw_heading": "Pasal 252",
+        "article": 252,
+        "pdf_page": 81
+      },
+      {
+        "raw_heading": "Pasal 253",
+        "article": 253,
+        "pdf_page": 82
+      },
+      {
+        "raw_heading": "Pasal 254",
+        "article": 254,
+        "pdf_page": 82
+      },
+      {
+        "raw_heading": "Pasal 255",
+        "article": 255,
+        "pdf_page": 83
+      },
+      {
+        "raw_heading": "Pasal 256",
+        "article": 256,
+        "pdf_page": 83
+      },
+      {
+        "raw_heading": "Pasal 257",
+        "article": 257,
+        "pdf_page": 84
+      },
+      {
+        "raw_heading": "Pasal 258",
+        "article": 258,
+        "pdf_page": 84
+      },
+      {
+        "raw_heading": "Pasal 259",
+        "article": 259,
+        "pdf_page": 85
+      },
+      {
+        "raw_heading": "Pasal 260",
+        "article": 260,
+        "pdf_page": 85
+      },
+      {
+        "raw_heading": "Pasal 261",
+        "article": 261,
+        "pdf_page": 86
+      },
+      {
+        "raw_heading": "Pasal 262",
+        "article": 262,
+        "pdf_page": 86
+      },
+      {
+        "raw_heading": "Pasal 263",
+        "article": 263,
+        "pdf_page": 87
+      },
+      {
+        "raw_heading": "Pasa7264",
+        "article": 264,
+        "pdf_page": 87
+      },
+      {
+        "raw_heading": "Pasal 265",
+        "article": 265,
+        "pdf_page": 88
+      },
+      {
+        "raw_heading": "Pasal 266",
+        "article": 266,
+        "pdf_page": 88
+      },
+      {
+        "raw_heading": "Pasal 267",
+        "article": 267,
+        "pdf_page": 88
+      },
+      {
+        "raw_heading": "Pasal 268",
+        "article": 268,
+        "pdf_page": 88
+      },
+      {
+        "raw_heading": "Pasal 269",
+        "article": 269,
+        "pdf_page": 88
+      },
+      {
+        "raw_heading": "Pasal2TO",
+        "article": 270,
+        "pdf_page": 88
+      },
+      {
+        "raw_heading": "Pasal2TI",
+        "article": 271,
+        "pdf_page": 89
+      },
+      {
+        "raw_heading": "Pasal272",
+        "article": 272,
+        "pdf_page": 89
+      },
+      {
+        "raw_heading": "Pasal 273",
+        "article": 273,
+        "pdf_page": 89
+      },
+      {
+        "raw_heading": "Pasal 274",
+        "article": 274,
+        "pdf_page": 90
+      },
+      {
+        "raw_heading": "Pasal 275",
+        "article": 275,
+        "pdf_page": 90
+      },
+      {
+        "raw_heading": "Pasal 276",
+        "article": 276,
+        "pdf_page": 90
+      },
+      {
+        "raw_heading": "Pasal 277",
+        "article": 277,
+        "pdf_page": 91
+      },
+      {
+        "raw_heading": "Pasal278",
+        "article": 278,
+        "pdf_page": 91
+      },
+      {
+        "raw_heading": "Pasa|279",
+        "article": 279,
+        "pdf_page": 92
+      },
+      {
+        "raw_heading": "Pasal 280",
+        "article": 280,
+        "pdf_page": 92
+      },
+      {
+        "raw_heading": "Pasal 281",
+        "article": 281,
+        "pdf_page": 93
+      },
+      {
+        "raw_heading": "Pasal282",
+        "article": 282,
+        "pdf_page": 93
+      },
+      {
+        "raw_heading": "Pasal 283",
+        "article": 283,
+        "pdf_page": 94
+      },
+      {
+        "raw_heading": "Pasal 284",
+        "article": 284,
+        "pdf_page": 94
+      },
+      {
+        "raw_heading": "Pasal 285",
+        "article": 285,
+        "pdf_page": 94
+      },
+      {
+        "raw_heading": "Pasal 286...",
+        "article": 286,
+        "pdf_page": 94
+      },
+      {
+        "raw_heading": "Pasal 287",
+        "article": 287,
+        "pdf_page": 95
+      },
+      {
+        "raw_heading": "Pasal 288",
+        "article": 288,
+        "pdf_page": 95
+      },
+      {
+        "raw_heading": "Pasal 289...",
+        "article": 289,
+        "pdf_page": 95
+      },
+      {
+        "raw_heading": "Pasal 290",
+        "article": 290,
+        "pdf_page": 96
+      },
+      {
+        "raw_heading": "Pasal 291",
+        "article": 291,
+        "pdf_page": 96
+      },
+      {
+        "raw_heading": "Pasal292",
+        "article": 292,
+        "pdf_page": 97
+      },
+      {
+        "raw_heading": "Pasal 293",
+        "article": 293,
+        "pdf_page": 97
+      },
+      {
+        "raw_heading": "Pasal 294",
+        "article": 294,
+        "pdf_page": 98
+      },
+      {
+        "raw_heading": "Pasal 295",
+        "article": 295,
+        "pdf_page": 98
+      },
+      {
+        "raw_heading": "Pasal 296.  .  .",
+        "article": 296,
+        "pdf_page": 98
+      },
+      {
+        "raw_heading": "Pasal 297",
+        "article": 297,
+        "pdf_page": 99
+      },
+      {
+        "raw_heading": "Pasal 298",
+        "article": 298,
+        "pdf_page": 99
+      },
+      {
+        "raw_heading": "Pasal299",
+        "article": 299,
+        "pdf_page": 99
+      },
+      {
+        "raw_heading": "Pasal 3O0",
+        "article": 300,
+        "pdf_page": 100
+      },
+      {
+        "raw_heading": "Pasal 301",
+        "article": 301,
+        "pdf_page": 100
+      },
+      {
+        "raw_heading": "Pasal 302...",
+        "article": 302,
+        "pdf_page": 100
+      },
+      {
+        "raw_heading": "Pasal 303",
+        "article": 303,
+        "pdf_page": 101
+      },
+      {
+        "raw_heading": "Pasal 304",
+        "article": 304,
+        "pdf_page": 101
+      },
+      {
+        "raw_heading": "Pasal 3O5 . .  .",
+        "article": 305,
+        "pdf_page": 101
+      },
+      {
+        "raw_heading": "Pasal 306",
+        "article": 306,
+        "pdf_page": 102
+      },
+      {
+        "raw_heading": "Pasal 3O7...",
+        "article": 307,
+        "pdf_page": 102
+      },
+      {
+        "raw_heading": "Pasal 308",
+        "article": 308,
+        "pdf_page": 103
+      },
+      {
+        "raw_heading": "Pasal 3O9",
+        "article": 309,
+        "pdf_page": 103
+      },
+      {
+        "raw_heading": "Pasal 310...",
+        "article": 310,
+        "pdf_page": 103
+      },
+      {
+        "raw_heading": "Pasal 31 1",
+        "article": 311,
+        "pdf_page": 104
+      },
+      {
+        "raw_heading": "Pasal 312",
+        "article": 312,
+        "pdf_page": 104
+      },
+      {
+        "raw_heading": "Pasal 313",
+        "article": 313,
+        "pdf_page": 104
+      },
+      {
+        "raw_heading": "Pasal 314",
+        "article": 314,
+        "pdf_page": 105
+      },
+      {
+        "raw_heading": "Pasal 315",
+        "article": 315,
+        "pdf_page": 105
+      },
+      {
+        "raw_heading": "Pasal 316",
+        "article": 316,
+        "pdf_page": 105
+      },
+      {
+        "raw_heading": "Pasal 317",
+        "article": 317,
+        "pdf_page": 105
+      },
+      {
+        "raw_heading": "Pasal 318",
+        "article": 318,
+        "pdf_page": 106
+      },
+      {
+        "raw_heading": "Pasal 319",
+        "article": 319,
+        "pdf_page": 106
+      },
+      {
+        "raw_heading": "Pasal 320",
+        "article": 320,
+        "pdf_page": 106
+      },
+      {
+        "raw_heading": "Pasal 321",
+        "article": 321,
+        "pdf_page": 107
+      },
+      {
+        "raw_heading": "Pasal 322",
+        "article": 322,
+        "pdf_page": 107
+      },
+      {
+        "raw_heading": "Pasal 323",
+        "article": 323,
+        "pdf_page": 108
+      },
+      {
+        "raw_heading": "Pasal 324",
+        "article": 324,
+        "pdf_page": 108
+      },
+      {
+        "raw_heading": "Pasal 325",
+        "article": 325,
+        "pdf_page": 108
+      },
+      {
+        "raw_heading": "Pasal 326",
+        "article": 326,
+        "pdf_page": 109
+      },
+      {
+        "raw_heading": "Pasal 327",
+        "article": 327,
+        "pdf_page": 109
+      },
+      {
+        "raw_heading": "Pasal 328",
+        "article": 328,
+        "pdf_page": 110
+      },
+      {
+        "raw_heading": "Pasal 329",
+        "article": 329,
+        "pdf_page": 110
+      },
+      {
+        "raw_heading": "Pasal 33O...",
+        "article": 330,
+        "pdf_page": 110
+      },
+      {
+        "raw_heading": "Pasal 331",
+        "article": 331,
+        "pdf_page": 111
+      },
+      {
+        "raw_heading": "Pasal 332",
+        "article": 332,
+        "pdf_page": 111
+      },
+      {
+        "raw_heading": "Pasal 333",
+        "article": 333,
+        "pdf_page": 112
+      },
+      {
+        "raw_heading": "Pasal 334",
+        "article": 334,
+        "pdf_page": 113
+      },
+      {
+        "raw_heading": "Pasal 335...",
+        "article": 335,
+        "pdf_page": 113
+      },
+      {
+        "raw_heading": "Pasal 336",
+        "article": 336,
+        "pdf_page": 114
+      },
+      {
+        "raw_heading": "Pasal 337",
+        "article": 337,
+        "pdf_page": 114
+      },
+      {
+        "raw_heading": "Pasal 338",
+        "article": 338,
+        "pdf_page": 115
+      },
+      {
+        "raw_heading": "Pasal 339",
+        "article": 339,
+        "pdf_page": 115
+      },
+      {
+        "raw_heading": "Pasal 340",
+        "article": 340,
+        "pdf_page": 116
+      },
+      {
+        "raw_heading": "Pasal 341",
+        "article": 341,
+        "pdf_page": 116
+      },
+      {
+        "raw_heading": "Pasal 342",
+        "article": 342,
+        "pdf_page": 117
+      },
+      {
+        "raw_heading": "Pasal 343",
+        "article": 343,
+        "pdf_page": 117
+      },
+      {
+        "raw_heading": "Pasal 344",
+        "article": 344,
+        "pdf_page": 117
+      },
+      {
+        "raw_heading": "Pasal 345",
+        "article": 345,
+        "pdf_page": 118
+      },
+      {
+        "raw_heading": "Pasal 346",
+        "article": 346,
+        "pdf_page": 118
+      },
+      {
+        "raw_heading": "Pasal 347",
+        "article": 347,
+        "pdf_page": 118
+      },
+      {
+        "raw_heading": "Pasal 348...",
+        "article": 348,
+        "pdf_page": 118
+      },
+      {
+        "raw_heading": "Pasal 349",
+        "article": 349,
+        "pdf_page": 119
+      },
+      {
+        "raw_heading": "Pasal 350",
+        "article": 350,
+        "pdf_page": 119
+      },
+      {
+        "raw_heading": "Pasal 351",
+        "article": 351,
+        "pdf_page": 119
+      },
+      {
+        "raw_heading": "Pasal 352...",
+        "article": 352,
+        "pdf_page": 119
+      },
+      {
+        "raw_heading": "Pasal 353",
+        "article": 353,
+        "pdf_page": 120
+      },
+      {
+        "raw_heading": "Pasal 354",
+        "article": 354,
+        "pdf_page": 120
+      },
+      {
+        "raw_heading": "Pasal 355",
+        "article": 355,
+        "pdf_page": 120
+      },
+      {
+        "raw_heading": "Pasal 356",
+        "article": 356,
+        "pdf_page": 120
+      },
+      {
+        "raw_heading": "Pasal 357. .  .",
+        "article": 357,
+        "pdf_page": 120
+      },
+      {
+        "raw_heading": "Pasal 358",
+        "article": 358,
+        "pdf_page": 121
+      },
+      {
+        "raw_heading": "Pasal 359",
+        "article": 359,
+        "pdf_page": 121
+      },
+      {
+        "raw_heading": "Pasal 360",
+        "article": 360,
+        "pdf_page": 122
+      },
+      {
+        "raw_heading": "Pasal 361",
+        "article": 361,
+        "pdf_page": 122
+      },
+      {
+        "raw_heading": "Pasal 362",
+        "article": 362,
+        "pdf_page": 122
+      },
+      {
+        "raw_heading": "Pasal 363. .  .",
+        "article": 363,
+        "pdf_page": 122
+      },
+      {
+        "raw_heading": "Pasal 364",
+        "article": 364,
+        "pdf_page": 123
+      },
+      {
+        "raw_heading": "Pasal 365",
+        "article": 365,
+        "pdf_page": 123
+      },
+      {
+        "raw_heading": "Pasal 366.  .  .",
+        "article": 366,
+        "pdf_page": 123
+      },
+      {
+        "raw_heading": "Pasal 367",
+        "article": 367,
+        "pdf_page": 124
+      },
+      {
+        "raw_heading": "Pasal 368",
+        "article": 368,
+        "pdf_page": 124
+      },
+      {
+        "raw_heading": "Pasal 369",
+        "article": 369,
+        "pdf_page": 124
+      },
+      {
+        "raw_heading": "Pasal 370",
+        "article": 370,
+        "pdf_page": 125
+      },
+      {
+        "raw_heading": "Pasal 371",
+        "article": 371,
+        "pdf_page": 125
+      },
+      {
+        "raw_heading": "Pasal 372",
+        "article": 372,
+        "pdf_page": 125
+      },
+      {
+        "raw_heading": "Pasal 373",
+        "article": 373,
+        "pdf_page": 126
+      },
+      {
+        "raw_heading": "Pasal 374",
+        "article": 374,
+        "pdf_page": 126
+      },
+      {
+        "raw_heading": "Pasal 375",
+        "article": 375,
+        "pdf_page": 126
+      },
+      {
+        "raw_heading": "Pasal 376",
+        "article": 376,
+        "pdf_page": 127
+      },
+      {
+        "raw_heading": "Pasal 377",
+        "article": 377,
+        "pdf_page": 127
+      },
+      {
+        "raw_heading": "Pasal 378",
+        "article": 378,
+        "pdf_page": 127
+      },
+      {
+        "raw_heading": "Pasal 379...",
+        "article": 379,
+        "pdf_page": 127
+      },
+      {
+        "raw_heading": "Pasal 380",
+        "article": 380,
+        "pdf_page": 128
+      },
+      {
+        "raw_heading": "Pasal 381",
+        "article": 381,
+        "pdf_page": 128
+      },
+      {
+        "raw_heading": "Pasal 382",
+        "article": 382,
+        "pdf_page": 129
+      },
+      {
+        "raw_heading": "Pasal 383",
+        "article": 383,
+        "pdf_page": 129
+      },
+      {
+        "raw_heading": "Pasal 384",
+        "article": 384,
+        "pdf_page": 130
+      },
+      {
+        "raw_heading": "Pasal 385",
+        "article": 385,
+        "pdf_page": 130
+      },
+      {
+        "raw_heading": "Pasal 386",
+        "article": 386,
+        "pdf_page": 131
+      },
+      {
+        "raw_heading": "Pasal 387",
+        "article": 387,
+        "pdf_page": 131
+      },
+      {
+        "raw_heading": "Pasal 388",
+        "article": 388,
+        "pdf_page": 132
+      },
+      {
+        "raw_heading": "Pasal 389",
+        "article": 389,
+        "pdf_page": 133
+      },
+      {
+        "raw_heading": "Pasal 39O",
+        "article": 390,
+        "pdf_page": 133
+      },
+      {
+        "raw_heading": "Pasal 391",
+        "article": 391,
+        "pdf_page": 133
+      },
+      {
+        "raw_heading": "Pasal 392",
+        "article": 392,
+        "pdf_page": 134
+      },
+      {
+        "raw_heading": "Pasal 393",
+        "article": 393,
+        "pdf_page": 134
+      },
+      {
+        "raw_heading": "'   Pasal 394",
+        "article": 394,
+        "pdf_page": 135
+      },
+      {
+        "raw_heading": "Pasal 395",
+        "article": 395,
+        "pdf_page": 135
+      },
+      {
+        "raw_heading": "Pasal 396. .  .",
+        "article": 396,
+        "pdf_page": 135
+      },
+      {
+        "raw_heading": "Pasal 397",
+        "article": 397,
+        "pdf_page": 136
+      },
+      {
+        "raw_heading": "Pasal 398",
+        "article": 398,
+        "pdf_page": 136
+      },
+      {
+        "raw_heading": "Pasal 399",
+        "article": 399,
+        "pdf_page": 137
+      },
+      {
+        "raw_heading": "Pasal 400",
+        "article": 400,
+        "pdf_page": 137
+      },
+      {
+        "raw_heading": "Pasal 401",
+        "article": 401,
+        "pdf_page": 138
+      },
+      {
+        "raw_heading": "Pasal 4O2",
+        "article": 402,
+        "pdf_page": 138
+      },
+      {
+        "raw_heading": "Pasal 403",
+        "article": 403,
+        "pdf_page": 138
+      },
+      {
+        "raw_heading": "Pasal 404",
+        "article": 404,
+        "pdf_page": 138
+      },
+      {
+        "raw_heading": "Pasal 405...",
+        "article": 405,
+        "pdf_page": 138
+      },
+      {
+        "raw_heading": "Pasal 406",
+        "article": 406,
+        "pdf_page": 139
+      },
+      {
+        "raw_heading": "Pasal 407",
+        "article": 407,
+        "pdf_page": 139
+      },
+      {
+        "raw_heading": "Pasal 4O8",
+        "article": 408,
+        "pdf_page": 140
+      },
+      {
+        "raw_heading": "Pasal 409",
+        "article": 409,
+        "pdf_page": 140
+      },
+      {
+        "raw_heading": "Pasal 4 10",
+        "article": 410,
+        "pdf_page": 140
+      },
+      {
+        "raw_heading": "Pasal 41 1",
+        "article": 411,
+        "pdf_page": 140
+      },
+      {
+        "raw_heading": "Pasal 412",
+        "article": 412,
+        "pdf_page": 141
+      },
+      {
+        "raw_heading": "Pasal 413",
+        "article": 413,
+        "pdf_page": 141
+      },
+      {
+        "raw_heading": "Pasal 414",
+        "article": 414,
+        "pdf_page": 142
+      },
+      {
+        "raw_heading": "Pasal 415",
+        "article": 415,
+        "pdf_page": 142
+      },
+      {
+        "raw_heading": "Pasa] 416",
+        "article": 416,
+        "pdf_page": 142
+      },
+      {
+        "raw_heading": "Pasal 417",
+        "article": 417,
+        "pdf_page": 143
+      },
+      {
+        "raw_heading": "Pasal 418",
+        "article": 418,
+        "pdf_page": 143
+      },
+      {
+        "raw_heading": "Pasal 4 19",
+        "article": 419,
+        "pdf_page": 143
+      },
+      {
+        "raw_heading": "Pasal 420",
+        "article": 420,
+        "pdf_page": 144
+      },
+      {
+        "raw_heading": "Pasal 421",
+        "article": 421,
+        "pdf_page": 144
+      },
+      {
+        "raw_heading": "Pasal 422",
+        "article": 422,
+        "pdf_page": 144
+      },
+      {
+        "raw_heading": "Pasa1 423",
+        "article": 423,
+        "pdf_page": 144
+      },
+      {
+        "raw_heading": "Pasal 424",
+        "article": 424,
+        "pdf_page": 144
+      },
+      {
+        "raw_heading": "Pasal 425",
+        "article": 425,
+        "pdf_page": 145
+      },
+      {
+        "raw_heading": "PasaT 426",
+        "article": 426,
+        "pdf_page": 146
+      },
+      {
+        "raw_heading": "Pasal 427",
+        "article": 427,
+        "pdf_page": 146
+      },
+      {
+        "raw_heading": "Pasal 428",
+        "article": 428,
+        "pdf_page": 146
+      },
+      {
+        "raw_heading": "Pasal 429",
+        "article": 429,
+        "pdf_page": 147
+      },
+      {
+        "raw_heading": "Pasal 430",
+        "article": 430,
+        "pdf_page": 147
+      },
+      {
+        "raw_heading": "Pasal 431 ...",
+        "article": 431,
+        "pdf_page": 147
+      },
+      {
+        "raw_heading": "Pasal 432",
+        "article": 432,
+        "pdf_page": 148
+      },
+      {
+        "raw_heading": "Pasal 433",
+        "article": 433,
+        "pdf_page": 148
+      },
+      {
+        "raw_heading": "Pasal 434",
+        "article": 434,
+        "pdf_page": 149
+      },
+      {
+        "raw_heading": "Pasal 435",
+        "article": 435,
+        "pdf_page": 149
+      },
+      {
+        "raw_heading": "Pasal 436",
+        "article": 436,
+        "pdf_page": 150
+      },
+      {
+        "raw_heading": "Pasal 437",
+        "article": 437,
+        "pdf_page": 150
+      },
+      {
+        "raw_heading": "Pasal 438",
+        "article": 438,
+        "pdf_page": 150
+      },
+      {
+        "raw_heading": "Pasal 439",
+        "article": 439,
+        "pdf_page": 151
+      },
+      {
+        "raw_heading": "Pasal 440",
+        "article": 440,
+        "pdf_page": 151
+      },
+      {
+        "raw_heading": "Pasal 441",
+        "article": 441,
+        "pdf_page": 151
+      },
+      {
+        "raw_heading": "Pasal 442",
+        "article": 442,
+        "pdf_page": 152
+      },
+      {
+        "raw_heading": "Pasal 443",
+        "article": 443,
+        "pdf_page": 152
+      },
+      {
+        "raw_heading": "Pasal 444",
+        "article": 444,
+        "pdf_page": 152
+      },
+      {
+        "raw_heading": "Pasal 445",
+        "article": 445,
+        "pdf_page": 152
+      },
+      {
+        "raw_heading": "Pasal 446",
+        "article": 446,
+        "pdf_page": 153
+      },
+      {
+        "raw_heading": "Pasal 447",
+        "article": 447,
+        "pdf_page": 153
+      },
+      {
+        "raw_heading": "Pasal 448...",
+        "article": 448,
+        "pdf_page": 153
+      },
+      {
+        "raw_heading": "Pasal 449",
+        "article": 449,
+        "pdf_page": 154
+      },
+      {
+        "raw_heading": "Pasal 450",
+        "article": 450,
+        "pdf_page": 155
+      },
+      {
+        "raw_heading": "Pasal 451",
+        "article": 451,
+        "pdf_page": 155
+      },
+      {
+        "raw_heading": "Pasal 452",
+        "article": 452,
+        "pdf_page": 155
+      },
+      {
+        "raw_heading": "Pasal 453",
+        "article": 453,
+        "pdf_page": 156
+      },
+      {
+        "raw_heading": "Pasal 454",
+        "article": 454,
+        "pdf_page": 156
+      },
+      {
+        "raw_heading": "Pasal 455",
+        "article": 455,
+        "pdf_page": 157
+      },
+      {
+        "raw_heading": "Pasal 456",
+        "article": 456,
+        "pdf_page": 157
+      },
+      {
+        "raw_heading": "Pasal 457",
+        "article": 457,
+        "pdf_page": 158
+      },
+      {
+        "raw_heading": "Pasal 458",
+        "article": 458,
+        "pdf_page": 158
+      },
+      {
+        "raw_heading": "Pasal 459",
+        "article": 459,
+        "pdf_page": 159
+      },
+      {
+        "raw_heading": "Pasal 460",
+        "article": 460,
+        "pdf_page": 159
+      },
+      {
+        "raw_heading": "Pasal 461",
+        "article": 461,
+        "pdf_page": 159
+      },
+      {
+        "raw_heading": "Pasal 462",
+        "article": 462,
+        "pdf_page": 160
+      },
+      {
+        "raw_heading": "Pasal 463",
+        "article": 463,
+        "pdf_page": 160
+      },
+      {
+        "raw_heading": "Pasal 464",
+        "article": 464,
+        "pdf_page": 160
+      },
+      {
+        "raw_heading": "Pasal 465...",
+        "article": 465,
+        "pdf_page": 160
+      },
+      {
+        "raw_heading": "Pasal 466",
+        "article": 466,
+        "pdf_page": 161
+      },
+      {
+        "raw_heading": "Pasal 467",
+        "article": 467,
+        "pdf_page": 162
+      },
+      {
+        "raw_heading": "Pasal 468",
+        "article": 468,
+        "pdf_page": 162
+      },
+      {
+        "raw_heading": "Pasal 469",
+        "article": 469,
+        "pdf_page": 162
+      },
+      {
+        "raw_heading": "Pasal 47O",
+        "article": 470,
+        "pdf_page": 162
+      },
+      {
+        "raw_heading": "Pasal 471 ...",
+        "article": 471,
+        "pdf_page": 162
+      },
+      {
+        "raw_heading": "Pasal 472",
+        "article": 472,
+        "pdf_page": 163
+      },
+      {
+        "raw_heading": "Pasal 473",
+        "article": 473,
+        "pdf_page": 163
+      },
+      {
+        "raw_heading": "Pasal 474",
+        "article": 474,
+        "pdf_page": 165
+      },
+      {
+        "raw_heading": "Pasal 475",
+        "article": 475,
+        "pdf_page": 166
+      },
+      {
+        "raw_heading": "Pasal 476",
+        "article": 476,
+        "pdf_page": 166
+      },
+      {
+        "raw_heading": "Pasal 477",
+        "article": 477,
+        "pdf_page": 166
+      },
+      {
+        "raw_heading": "Pasal 478",
+        "article": 478,
+        "pdf_page": 167
+      },
+      {
+        "raw_heading": "Pasal 479",
+        "article": 479,
+        "pdf_page": 167
+      },
+      {
+        "raw_heading": "Pasal 48O",
+        "article": 480,
+        "pdf_page": 168
+      },
+      {
+        "raw_heading": "Pasal 481",
+        "article": 481,
+        "pdf_page": 168
+      },
+      {
+        "raw_heading": "Pasal 482",
+        "article": 482,
+        "pdf_page": 169
+      },
+      {
+        "raw_heading": "Pasal 483",
+        "article": 483,
+        "pdf_page": 169
+      },
+      {
+        "raw_heading": "Pasal 484",
+        "article": 484,
+        "pdf_page": 170
+      },
+      {
+        "raw_heading": "Pasal 485",
+        "article": 485,
+        "pdf_page": 170
+      },
+      {
+        "raw_heading": "Pasal 486",
+        "article": 486,
+        "pdf_page": 170
+      },
+      {
+        "raw_heading": "Pasal 487",
+        "article": 487,
+        "pdf_page": 170
+      },
+      {
+        "raw_heading": "Pasal 488...",
+        "article": 488,
+        "pdf_page": 170
+      },
+      {
+        "raw_heading": "Pasal 489",
+        "article": 489,
+        "pdf_page": 171
+      },
+      {
+        "raw_heading": "Pasal 49O",
+        "article": 490,
+        "pdf_page": 171
+      },
+      {
+        "raw_heading": "Pasal 491",
+        "article": 491,
+        "pdf_page": 171
+      },
+      {
+        "raw_heading": "Pasal 492",
+        "article": 492,
+        "pdf_page": 172
+      },
+      {
+        "raw_heading": "Pasal 493",
+        "article": 493,
+        "pdf_page": 172
+      },
+      {
+        "raw_heading": "Pasal 494",
+        "article": 494,
+        "pdf_page": 172
+      },
+      {
+        "raw_heading": "Pasal 495",
+        "article": 495,
+        "pdf_page": 172
+      },
+      {
+        "raw_heading": "Pasal 496.  .  .",
+        "article": 496,
+        "pdf_page": 172
+      },
+      {
+        "raw_heading": "Pasal 497",
+        "article": 497,
+        "pdf_page": 173
+      },
+      {
+        "raw_heading": "Pasal 498",
+        "article": 498,
+        "pdf_page": 173
+      },
+      {
+        "raw_heading": "Pasal 499",
+        "article": 499,
+        "pdf_page": 173
+      },
+      {
+        "raw_heading": "Pasal 500",
+        "article": 500,
+        "pdf_page": 174
+      },
+      {
+        "raw_heading": "Pasal 501",
+        "article": 501,
+        "pdf_page": 174
+      },
+      {
+        "raw_heading": "Pasal 502",
+        "article": 502,
+        "pdf_page": 174
+      },
+      {
+        "raw_heading": "Pasal 503",
+        "article": 503,
+        "pdf_page": 175
+      },
+      {
+        "raw_heading": "Pasal 504",
+        "article": 504,
+        "pdf_page": 175
+      },
+      {
+        "raw_heading": "Pasal 505...",
+        "article": 505,
+        "pdf_page": 175
+      },
+      {
+        "raw_heading": "Pasal 506",
+        "article": 506,
+        "pdf_page": 176
+      },
+      {
+        "raw_heading": "Pasal 507",
+        "article": 507,
+        "pdf_page": 176
+      },
+      {
+        "raw_heading": "Pasal 508",
+        "article": 508,
+        "pdf_page": 176
+      },
+      {
+        "raw_heading": "Pasal 5O9",
+        "article": 509,
+        "pdf_page": 176
+      },
+      {
+        "raw_heading": "Pasal 510",
+        "article": 510,
+        "pdf_page": 177
+      },
+      {
+        "raw_heading": "Pasal 51 1",
+        "article": 511,
+        "pdf_page": 177
+      },
+      {
+        "raw_heading": "Pasal 512",
+        "article": 512,
+        "pdf_page": 178
+      },
+      {
+        "raw_heading": "Pasal 513",
+        "article": 513,
+        "pdf_page": 178
+      },
+      {
+        "raw_heading": "Pasal 514",
+        "article": 514,
+        "pdf_page": 178
+      },
+      {
+        "raw_heading": "Pasal 515",
+        "article": 515,
+        "pdf_page": 179
+      },
+      {
+        "raw_heading": "Pasal 516",
+        "article": 516,
+        "pdf_page": 179
+      },
+      {
+        "raw_heading": "Pasal 517",
+        "article": 517,
+        "pdf_page": 180
+      },
+      {
+        "raw_heading": "Pasal 518",
+        "article": 518,
+        "pdf_page": 180
+      },
+      {
+        "raw_heading": "Pasal 5 19",
+        "article": 519,
+        "pdf_page": 180
+      },
+      {
+        "raw_heading": "Pasal 52O",
+        "article": 520,
+        "pdf_page": 181
+      },
+      {
+        "raw_heading": "Pasal 521",
+        "article": 521,
+        "pdf_page": 182
+      },
+      {
+        "raw_heading": "Pasal 522",
+        "article": 522,
+        "pdf_page": 182
+      },
+      {
+        "raw_heading": "Pasal 523",
+        "article": 523,
+        "pdf_page": 182
+      },
+      {
+        "raw_heading": "Pasal 524...",
+        "article": 524,
+        "pdf_page": 182
+      },
+      {
+        "raw_heading": "Pasal 525",
+        "article": 525,
+        "pdf_page": 183
+      },
+      {
+        "raw_heading": "Pasal 526",
+        "article": 526,
+        "pdf_page": 183
+      },
+      {
+        "raw_heading": "Pasal 527",
+        "article": 527,
+        "pdf_page": 183
+      },
+      {
+        "raw_heading": "Pasal 528",
+        "article": 528,
+        "pdf_page": 183
+      },
+      {
+        "raw_heading": "Pasal 529",
+        "article": 529,
+        "pdf_page": 184
+      },
+      {
+        "raw_heading": "Pasal 530",
+        "article": 530,
+        "pdf_page": 184
+      },
+      {
+        "raw_heading": "Pasal 531",
+        "article": 531,
+        "pdf_page": 184
+      },
+      {
+        "raw_heading": "Pasal 532",
+        "article": 532,
+        "pdf_page": 185
+      },
+      {
+        "raw_heading": "Pasal 533",
+        "article": 533,
+        "pdf_page": 185
+      },
+      {
+        "raw_heading": "Pasal 534...",
+        "article": 534,
+        "pdf_page": 185
+      },
+      {
+        "raw_heading": "Pasal 535",
+        "article": 535,
+        "pdf_page": 186
+      },
+      {
+        "raw_heading": "Pasal 536",
+        "article": 536,
+        "pdf_page": 186
+      },
+      {
+        "raw_heading": "Pasal 537",
+        "article": 537,
+        "pdf_page": 187
+      },
+      {
+        "raw_heading": "Pasal 538",
+        "article": 538,
+        "pdf_page": 187
+      },
+      {
+        "raw_heading": "Pasal 539",
+        "article": 539,
+        "pdf_page": 187
+      },
+      {
+        "raw_heading": "Pasal 54O...",
+        "article": 540,
+        "pdf_page": 187
+      },
+      {
+        "raw_heading": "Pasal 541",
+        "article": 541,
+        "pdf_page": 188
+      },
+      {
+        "raw_heading": "Pasal 542",
+        "article": 542,
+        "pdf_page": 188
+      },
+      {
+        "raw_heading": "Pasal 543",
+        "article": 543,
+        "pdf_page": 188
+      },
+      {
+        "raw_heading": "Pasal 544",
+        "article": 544,
+        "pdf_page": 189
+      },
+      {
+        "raw_heading": "Pasal 545",
+        "article": 545,
+        "pdf_page": 189
+      },
+      {
+        "raw_heading": "Pasal 546",
+        "article": 546,
+        "pdf_page": 189
+      },
+      {
+        "raw_heading": "Pasal 547...",
+        "article": 547,
+        "pdf_page": 189
+      },
+      {
+        "raw_heading": "Pasal 548",
+        "article": 548,
+        "pdf_page": 190
+      },
+      {
+        "raw_heading": "Pasal 549",
+        "article": 549,
+        "pdf_page": 190
+      },
+      {
+        "raw_heading": "Pasal 550",
+        "article": 550,
+        "pdf_page": 190
+      },
+      {
+        "raw_heading": "Pasal 551",
+        "article": 551,
+        "pdf_page": 190
+      },
+      {
+        "raw_heading": "Pasal 552",
+        "article": 552,
+        "pdf_page": 191
+      },
+      {
+        "raw_heading": "Pasal 553",
+        "article": 553,
+        "pdf_page": 191
+      },
+      {
+        "raw_heading": "Pasal 554...",
+        "article": 554,
+        "pdf_page": 191
+      },
+      {
+        "raw_heading": "Pasal 555",
+        "article": 555,
+        "pdf_page": 192
+      },
+      {
+        "raw_heading": "Pasal 556",
+        "article": 556,
+        "pdf_page": 192
+      },
+      {
+        "raw_heading": "Pasal 557 . .  .",
+        "article": 557,
+        "pdf_page": 192
+      },
+      {
+        "raw_heading": "Pasal 558",
+        "article": 558,
+        "pdf_page": 193
+      },
+      {
+        "raw_heading": "Pasal 559",
+        "article": 559,
+        "pdf_page": 193
+      },
+      {
+        "raw_heading": "Pasal 560",
+        "article": 560,
+        "pdf_page": 193
+      },
+      {
+        "raw_heading": "Pasal 561 ...",
+        "article": 561,
+        "pdf_page": 193
+      },
+      {
+        "raw_heading": "Pasal 562",
+        "article": 562,
+        "pdf_page": 194
+      },
+      {
+        "raw_heading": "Pasal 563",
+        "article": 563,
+        "pdf_page": 194
+      },
+      {
+        "raw_heading": "Pasal 564",
+        "article": 564,
+        "pdf_page": 194
+      },
+      {
+        "raw_heading": "Pasal 565. .  .",
+        "article": 565,
+        "pdf_page": 194
+      },
+      {
+        "raw_heading": "Pasal 566",
+        "article": 566,
+        "pdf_page": 195
+      },
+      {
+        "raw_heading": "Pasal 567",
+        "article": 567,
+        "pdf_page": 195
+      },
+      {
+        "raw_heading": "Pasal 568",
+        "article": 568,
+        "pdf_page": 195
+      },
+      {
+        "raw_heading": "Pasal 569",
+        "article": 569,
+        "pdf_page": 195
+      },
+      {
+        "raw_heading": "Pasal 570",
+        "article": 570,
+        "pdf_page": 196
+      },
+      {
+        "raw_heading": "Pasal 571",
+        "article": 571,
+        "pdf_page": 196
+      },
+      {
+        "raw_heading": "Pasal 572",
+        "article": 572,
+        "pdf_page": 196
+      },
+      {
+        "raw_heading": "Pasal 573",
+        "article": 573,
+        "pdf_page": 197
+      },
+      {
+        "raw_heading": "Pasal 574",
+        "article": 574,
+        "pdf_page": 197
+      },
+      {
+        "raw_heading": "Pasal 575",
+        "article": 575,
+        "pdf_page": 197
+      },
+      {
+        "raw_heading": "Pasal 576",
+        "article": 576,
+        "pdf_page": 198
+      },
+      {
+        "raw_heading": "Pasal 577",
+        "article": 577,
+        "pdf_page": 198
+      },
+      {
+        "raw_heading": "Pasal 578. .  .",
+        "article": 578,
+        "pdf_page": 198
+      },
+      {
+        "raw_heading": "Pasal 579",
+        "article": 579,
+        "pdf_page": 199
+      },
+      {
+        "raw_heading": "Pasal 580",
+        "article": 580,
+        "pdf_page": 200
+      },
+      {
+        "raw_heading": "Pasal 581",
+        "article": 581,
+        "pdf_page": 200
+      },
+      {
+        "raw_heading": "Pasal 582",
+        "article": 582,
+        "pdf_page": 200
+      },
+      {
+        "raw_heading": "Pasal 583",
+        "article": 583,
+        "pdf_page": 201
+      },
+      {
+        "raw_heading": "Pasal 584",
+        "article": 584,
+        "pdf_page": 201
+      },
+      {
+        "raw_heading": "Pasal 585",
+        "article": 585,
+        "pdf_page": 201
+      },
+      {
+        "raw_heading": "Pasal 586",
+        "article": 586,
+        "pdf_page": 201
+      },
+      {
+        "raw_heading": "Pasal 587...",
+        "article": 587,
+        "pdf_page": 201
+      },
+      {
+        "raw_heading": "Pasal 588",
+        "article": 588,
+        "pdf_page": 202
+      },
+      {
+        "raw_heading": "Pasal 589",
+        "article": 589,
+        "pdf_page": 202
+      },
+      {
+        "raw_heading": "Pasal 590",
+        "article": 590,
+        "pdf_page": 203
+      },
+      {
+        "raw_heading": "Pasal 59 1",
+        "article": 591,
+        "pdf_page": 203
+      },
+      {
+        "raw_heading": "Pasal 592",
+        "article": 592,
+        "pdf_page": 204
+      },
+      {
+        "raw_heading": "Pasal 593",
+        "article": 593,
+        "pdf_page": 204
+      },
+      {
+        "raw_heading": "Pasal 594",
+        "article": 594,
+        "pdf_page": 204
+      },
+      {
+        "raw_heading": "Pasal 595",
+        "article": 595,
+        "pdf_page": 205
+      },
+      {
+        "raw_heading": "Pasal 596",
+        "article": 596,
+        "pdf_page": 205
+      },
+      {
+        "raw_heading": "Pasal 597",
+        "article": 597,
+        "pdf_page": 205
+      },
+      {
+        "raw_heading": "Pasal 598",
+        "article": 598,
+        "pdf_page": 206
+      },
+      {
+        "raw_heading": "Pasal 599",
+        "article": 599,
+        "pdf_page": 206
+      },
+      {
+        "raw_heading": "Pasal 6OO",
+        "article": 600,
+        "pdf_page": 207
+      },
+      {
+        "raw_heading": "Pasal 6O1 ...",
+        "article": 601,
+        "pdf_page": 207
+      },
+      {
+        "raw_heading": "Pasal 6O2",
+        "article": 602,
+        "pdf_page": 208
+      },
+      {
+        "raw_heading": "Pasal 6O3",
+        "article": 603,
+        "pdf_page": 208
+      },
+      {
+        "raw_heading": "Pasal 6O4...",
+        "article": 604,
+        "pdf_page": 208
+      },
+      {
+        "raw_heading": "Pasal 605",
+        "article": 605,
+        "pdf_page": 209
+      },
+      {
+        "raw_heading": "Pasal 606",
+        "article": 606,
+        "pdf_page": 209
+      },
+      {
+        "raw_heading": "Pasal 607",
+        "article": 607,
+        "pdf_page": 210
+      },
+      {
+        "raw_heading": "Pasal 6O8",
+        "article": 608,
+        "pdf_page": 211
+      },
+      {
+        "raw_heading": "Pasal 609",
+        "article": 609,
+        "pdf_page": 212
+      },
+      {
+        "raw_heading": "Pasal 61O . .  .",
+        "article": 610,
+        "pdf_page": 212
+      },
+      {
+        "raw_heading": "Pasal 611...",
+        "article": 611,
+        "pdf_page": 213
+      },
+      {
+        "raw_heading": "Pasal 612",
+        "article": 612,
+        "pdf_page": 214
+      },
+      {
+        "raw_heading": "Pasal 613",
+        "article": 613,
+        "pdf_page": 214
+      },
+      {
+        "raw_heading": "Pasal 614",
+        "article": 614,
+        "pdf_page": 214
+      },
+      {
+        "raw_heading": "Pasal 615",
+        "article": 615,
+        "pdf_page": 215
+      },
+      {
+        "raw_heading": "Pasal 616",
+        "article": 616,
+        "pdf_page": 216
+      },
+      {
+        "raw_heading": "Pasal 617",
+        "article": 617,
+        "pdf_page": 216
+      },
+      {
+        "raw_heading": "Pasal 618",
+        "article": 618,
+        "pdf_page": 216
+      },
+      {
+        "raw_heading": "Pasal 619",
+        "article": 619,
+        "pdf_page": 216
+      },
+      {
+        "raw_heading": "Pasal 62O.  .  .",
+        "article": 620,
+        "pdf_page": 216
+      },
+      {
+        "raw_heading": "Pasal 621",
+        "article": 621,
+        "pdf_page": 217
+      },
+      {
+        "raw_heading": "Pasal622",
+        "article": 622,
+        "pdf_page": 217
+      },
+      {
+        "raw_heading": "Pasal 623",
+        "article": 623,
+        "pdf_page": 228
+      },
+      {
+        "raw_heading": "Pasai 624",
+        "article": 624,
+        "pdf_page": 228
+      }
+    ],
+    "ignored_heading_candidates": [
+      {
+        "raw_heading": "Pasal 2",
+        "article": 2,
+        "pdf_page": 3
+      },
+      {
+        "raw_heading": "Pasal 18",
+        "article": 18,
+        "pdf_page": 10
+      },
+      {
+        "raw_heading": "Pasal 2 I",
+        "article": 21,
+        "pdf_page": 11
+      },
+      {
+        "raw_heading": "Pasal 26",
+        "article": 26,
+        "pdf_page": 13
+      },
+      {
+        "raw_heading": "Pasal 35",
+        "article": 35,
+        "pdf_page": 15
+      },
+      {
+        "raw_heading": "Pasal 65",
+        "article": 65,
+        "pdf_page": 23
+      },
+      {
+        "raw_heading": "Pasal 68",
+        "article": 68,
+        "pdf_page": 24
+      },
+      {
+        "raw_heading": "Pasal76",
+        "article": 76,
+        "pdf_page": 28
+      },
+      {
+        "raw_heading": "Pasal TT",
+        "article": 77,
+        "pdf_page": 29
+      },
+      {
+        "raw_heading": "Pasal 93",
+        "article": 93,
+        "pdf_page": 36
+      },
+      {
+        "raw_heading": "Pasal 102",
+        "article": 102,
+        "pdf_page": 39
+      },
+      {
+        "raw_heading": "Pasal 127",
+        "article": 127,
+        "pdf_page": 46
+      },
+      {
+        "raw_heading": "Pasal 13O",
+        "article": 130,
+        "pdf_page": 47
+      },
+      {
+        "raw_heading": "Pasal 149",
+        "article": 149,
+        "pdf_page": 53
+      },
+      {
+        "raw_heading": "Pasal 155",
+        "article": 155,
+        "pdf_page": 54
+      },
+      {
+        "raw_heading": "Pasal 16O",
+        "article": 160,
+        "pdf_page": 55
+      },
+      {
+        "raw_heading": "Pasal 168",
+        "article": 168,
+        "pdf_page": 56
+      },
+      {
+        "raw_heading": "Pasal 174",
+        "article": 174,
+        "pdf_page": 57
+      },
+      {
+        "raw_heading": "Pasal 181",
+        "article": 181,
+        "pdf_page": 58
+      },
+      {
+        "raw_heading": "Pasal 194",
+        "article": 194,
+        "pdf_page": 62
+      },
+      {
+        "raw_heading": "Pasal 198",
+        "article": 198,
+        "pdf_page": 64
+      },
+      {
+        "raw_heading": "Pasal 2O2",
+        "article": 202,
+        "pdf_page": 65
+      },
+      {
+        "raw_heading": "Pasal 2O4",
+        "article": 204,
+        "pdf_page": 66
+      },
+      {
+        "raw_heading": "Pasal 2O7",
+        "article": 207,
+        "pdf_page": 67
+      },
+      {
+        "raw_heading": "Pasal 22O",
+        "article": 220,
+        "pdf_page": 72
+      },
+      {
+        "raw_heading": "Pasal 228",
+        "article": 228,
+        "pdf_page": 74
+      },
+      {
+        "raw_heading": "Pasal 235",
+        "article": 235,
+        "pdf_page": 76
+      },
+      {
+        "raw_heading": "Pasal 239",
+        "article": 239,
+        "pdf_page": 77
+      },
+      {
+        "raw_heading": "Pasal 247",
+        "article": 247,
+        "pdf_page": 80
+      },
+      {
+        "raw_heading": "Pasal 250",
+        "article": 250,
+        "pdf_page": 81
+      },
+      {
+        "raw_heading": "Pasal 286",
+        "article": 286,
+        "pdf_page": 95
+      },
+      {
+        "raw_heading": "Pasal 289",
+        "article": 289,
+        "pdf_page": 96
+      },
+      {
+        "raw_heading": "Pasal 296",
+        "article": 296,
+        "pdf_page": 99
+      },
+      {
+        "raw_heading": "Pasal 302",
+        "article": 302,
+        "pdf_page": 101
+      },
+      {
+        "raw_heading": "Pasal 305",
+        "article": 305,
+        "pdf_page": 102
+      },
+      {
+        "raw_heading": "Pasal 307",
+        "article": 307,
+        "pdf_page": 103
+      },
+      {
+        "raw_heading": "Pasal 310",
+        "article": 310,
+        "pdf_page": 104
+      },
+      {
+        "raw_heading": "Pasal 33O",
+        "article": 330,
+        "pdf_page": 111
+      },
+      {
+        "raw_heading": "Pasal 335",
+        "article": 335,
+        "pdf_page": 114
+      },
+      {
+        "raw_heading": "Pasal 348",
+        "article": 348,
+        "pdf_page": 119
+      },
+      {
+        "raw_heading": "Pasal 352",
+        "article": 352,
+        "pdf_page": 120
+      },
+      {
+        "raw_heading": "Pasal 357",
+        "article": 357,
+        "pdf_page": 121
+      },
+      {
+        "raw_heading": "Pasal 363",
+        "article": 363,
+        "pdf_page": 123
+      },
+      {
+        "raw_heading": "Pasal 366",
+        "article": 366,
+        "pdf_page": 124
+      },
+      {
+        "raw_heading": "Pasal 379",
+        "article": 379,
+        "pdf_page": 128
+      },
+      {
+        "raw_heading": "Pasal 396",
+        "article": 396,
+        "pdf_page": 136
+      },
+      {
+        "raw_heading": "Pasal 405",
+        "article": 405,
+        "pdf_page": 139
+      },
+      {
+        "raw_heading": "Pasal 30.",
+        "article": 30,
+        "pdf_page": 141
+      },
+      {
+        "raw_heading": "Pasal 431",
+        "article": 431,
+        "pdf_page": 148
+      },
+      {
+        "raw_heading": "Pasal 448",
+        "article": 448,
+        "pdf_page": 154
+      },
+      {
+        "raw_heading": "Pasal 459.",
+        "article": 459,
+        "pdf_page": 159
+      },
+      {
+        "raw_heading": "Pasal 465",
+        "article": 465,
+        "pdf_page": 161
+      },
+      {
+        "raw_heading": "Pasal 471",
+        "article": 471,
+        "pdf_page": 163
+      },
+      {
+        "raw_heading": "Pasal 488",
+        "article": 488,
+        "pdf_page": 171
+      },
+      {
+        "raw_heading": "Pasal 496",
+        "article": 496,
+        "pdf_page": 173
+      },
+      {
+        "raw_heading": "Pasal 505",
+        "article": 505,
+        "pdf_page": 176
+      },
+      {
+        "raw_heading": "Pasal 524",
+        "article": 524,
+        "pdf_page": 183
+      },
+      {
+        "raw_heading": "Pasal 534",
+        "article": 534,
+        "pdf_page": 186
+      },
+      {
+        "raw_heading": "Pasal 540",
+        "article": 540,
+        "pdf_page": 188
+      },
+      {
+        "raw_heading": "Pasal 547",
+        "article": 547,
+        "pdf_page": 190
+      },
+      {
+        "raw_heading": "Pasal 554",
+        "article": 554,
+        "pdf_page": 192
+      },
+      {
+        "raw_heading": "Pasal 557",
+        "article": 557,
+        "pdf_page": 193
+      },
+      {
+        "raw_heading": "Pasal 561",
+        "article": 561,
+        "pdf_page": 194
+      },
+      {
+        "raw_heading": "Pasal 565",
+        "article": 565,
+        "pdf_page": 195
+      },
+      {
+        "raw_heading": "Pasal 578",
+        "article": 578,
+        "pdf_page": 199
+      },
+      {
+        "raw_heading": "Pasal 587",
+        "article": 587,
+        "pdf_page": 202
+      },
+      {
+        "raw_heading": "Pasal 601",
+        "article": 601,
+        "pdf_page": 208
+      },
+      {
+        "raw_heading": "Pasal 604",
+        "article": 604,
+        "pdf_page": 209
+      },
+      {
+        "raw_heading": "Pasal 610",
+        "article": 610,
+        "pdf_page": 213
+      },
+      {
+        "raw_heading": "Pasal 611",
+        "article": 611,
+        "pdf_page": 214
+      },
+      {
+        "raw_heading": "Pasal 620",
+        "article": 620,
+        "pdf_page": 217
+      },
+      {
+        "raw_heading": "Pasal 608.",
+        "article": 608,
+        "pdf_page": 227
+      }
+    ],
+    "article_units": 624,
+    "min_article": 1,
+    "max_article": 624,
+    "missing_in_1_to_624": [],
+    "duplicate_numbers": {},
+    "out_of_sequence": [],
+    "empty_text_units": []
+  },
+  "amendments_2026": {
+    "section_start": 9,
+    "section_end": 50,
+    "item_headings": [
+      {
+        "item": 1,
+        "pdf_page": 9
+      },
+      {
+        "item": 2,
+        "pdf_page": 10
+      },
+      {
+        "item": 3,
+        "pdf_page": 11
+      },
+      {
+        "item": 4,
+        "pdf_page": 11
+      },
+      {
+        "item": 5,
+        "pdf_page": 11
+      },
+      {
+        "item": 6,
+        "pdf_page": 12
+      },
+      {
+        "item": 7,
+        "pdf_page": 12
+      },
+      {
+        "item": 8,
+        "pdf_page": 13
+      },
+      {
+        "item": 9,
+        "pdf_page": 14
+      },
+      {
+        "item": 10,
+        "pdf_page": 15
+      },
+      {
+        "item": 11,
+        "pdf_page": 15
+      },
+      {
+        "item": 12,
+        "pdf_page": 15
+      },
+      {
+        "item": 13,
+        "pdf_page": 16
+      },
+      {
+        "item": 14,
+        "pdf_page": 16
+      },
+      {
+        "item": 15,
+        "pdf_page": 17
+      },
+      {
+        "item": 16,
+        "pdf_page": 18
+      },
+      {
+        "item": 17,
+        "pdf_page": 18
+      },
+      {
+        "item": 18,
+        "pdf_page": 19
+      },
+      {
+        "item": 19,
+        "pdf_page": 19
+      },
+      {
+        "item": 20,
+        "pdf_page": 20
+      },
+      {
+        "item": 21,
+        "pdf_page": 22
+      },
+      {
+        "item": 22,
+        "pdf_page": 22
+      },
+      {
+        "item": 23,
+        "pdf_page": 23
+      },
+      {
+        "item": 24,
+        "pdf_page": 24
+      },
+      {
+        "item": 25,
+        "pdf_page": 25
+      },
+      {
+        "item": 26,
+        "pdf_page": 25
+      },
+      {
+        "item": 27,
+        "pdf_page": 26
+      },
+      {
+        "item": 28,
+        "pdf_page": 26
+      },
+      {
+        "item": 29,
+        "pdf_page": 26
+      },
+      {
+        "item": 30,
+        "pdf_page": 27
+      },
+      {
+        "item": 31,
+        "pdf_page": 27
+      },
+      {
+        "item": 32,
+        "pdf_page": 28
+      },
+      {
+        "item": 33,
+        "pdf_page": 28
+      },
+      {
+        "item": 34,
+        "pdf_page": 28
+      },
+      {
+        "item": 35,
+        "pdf_page": 29
+      },
+      {
+        "item": 36,
+        "pdf_page": 29
+      },
+      {
+        "item": 37,
+        "pdf_page": 30
+      },
+      {
+        "item": 38,
+        "pdf_page": 30
+      },
+      {
+        "item": 39,
+        "pdf_page": 31
+      },
+      {
+        "item": 40,
+        "pdf_page": 31
+      },
+      {
+        "item": 41,
+        "pdf_page": 31
+      },
+      {
+        "item": 42,
+        "pdf_page": 32
+      },
+      {
+        "item": 43,
+        "pdf_page": 32
+      },
+      {
+        "item": 44,
+        "pdf_page": 32
+      },
+      {
+        "item": 45,
+        "pdf_page": 34
+      },
+      {
+        "item": 46,
+        "pdf_page": 34
+      },
+      {
+        "item": 47,
+        "pdf_page": 35
+      },
+      {
+        "item": 48,
+        "pdf_page": 35
+      },
+      {
+        "item": 49,
+        "pdf_page": 36
+      },
+      {
+        "item": 50,
+        "pdf_page": 36
+      },
+      {
+        "item": 51,
+        "pdf_page": 37
+      },
+      {
+        "item": 52,
+        "pdf_page": 38
+      },
+      {
+        "item": 53,
+        "pdf_page": 38
+      },
+      {
+        "item": 54,
+        "pdf_page": 38
+      },
+      {
+        "item": 55,
+        "pdf_page": 38
+      }
+    ],
+    "item_units": 55,
+    "missing_in_sequence": [],
+    "duplicate_items": {},
+    "out_of_sequence": []
+  },
+  "pilot_comparison": [
+    {
+      "article": "476",
+      "found": true,
+      "pilot_pages": [
+        166
+      ],
+      "extracted_pages": [
+        166
+      ],
+      "normalized_similarity": 1.0,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "486",
+      "found": true,
+      "pilot_pages": [
+        170
+      ],
+      "extracted_pages": [
+        170
+      ],
+      "normalized_similarity": 1.0,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "492",
+      "found": true,
+      "pilot_pages": [
+        172
+      ],
+      "extracted_pages": [
+        172
+      ],
+      "normalized_similarity": 1.0,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "478",
+      "found": true,
+      "pilot_pages": [
+        167
+      ],
+      "extracted_pages": [
+        167
+      ],
+      "normalized_similarity": 1.0,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "487",
+      "found": true,
+      "pilot_pages": [
+        170
+      ],
+      "extracted_pages": [
+        170
+      ],
+      "normalized_similarity": 0.9753,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "493",
+      "found": true,
+      "pilot_pages": [
+        172
+      ],
+      "extracted_pages": [
+        172
+      ],
+      "normalized_similarity": 1.0,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "494",
+      "found": true,
+      "pilot_pages": [
+        172
+      ],
+      "extracted_pages": [
+        172
+      ],
+      "normalized_similarity": 0.9591,
+      "note": "Similarity is diagnostic, not legal verification"
+    },
+    {
+      "article": "495",
+      "found": true,
+      "pilot_pages": [
+        172
+      ],
+      "extracted_pages": [
+        172
+      ],
+      "normalized_similarity": 0.9961,
+      "note": "Similarity is diagnostic, not legal verification"
+    }
+  ],
+  "rag_candidate_chunks": 815,
+  "warning": "Candidate OCR text is not verified legal text; do not use it as an authoritative answer index."
+}
