@@ -6,6 +6,8 @@ Ekstraksi lokal dari [UU No. 1 Tahun 2023 tentang KUHP](https://peraturan.bpk.go
 
 **Ekstraksi dan pemisahan struktur selesai; audit visual teks penuh dan konsolidasi hukum belum selesai.** Arsip mencakup 345/345 halaman UU 2023 dan 260/260 halaman UU 2026. Kandidat Pasal 1–624 UU 2023 terdeteksi tanpa nomor terlewat. Bagian perubahan KUHP dalam Pasal VII UU 2026 dipecah menjadi 55 butir. Berkas kandidat awal masih berstatus `needs_review` karena lapisan teks PDF mengandung salah baca OCR. Lihat [laporan audit](audit/QA_REPORT.md).
 
+Rencana metode verifikasi ekstraksi berikutnya, menggunakan OCR gambar independen dan pemeriksaan selisih, ada di [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md). Metode baru ini belum dijalankan.
+
 `data/rag/verified_pilot_chunks.jsonl` memuat delapan pasal yang sebelumnya dibandingkan dengan tampilan PDF; hanya berkas pilot ini yang layak digunakan untuk demo jawaban terbatas dengan catatan cakupannya. `data/rag/candidate_chunks.jsonl` menyediakan 815 unit untuk kurasi dan uji retrieval, **belum layak menjadi sumber jawaban hukum tanpa review**. Unit kandidat terdiri dari 624 pasal 2023, 55 butir perubahan 2026, dan 136 halaman penjelasan dari kedua UU. Lampiran UU 2026 di luar KUHP tetap tersedia dalam arsip halaman.
 
 ## Struktur

@@ -13,16 +13,18 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 
 ## 1. Audit teks PDF dan OCR
 
+**Metode yang dipilih untuk pekerjaan berikutnya:** bandingkan ekstraksi PyMuPDF dengan OCR bahasa Indonesia yang membaca gambar halaman secara independen; periksa selisih bermakna dan sampel hasil yang sama. Spesifikasi lengkap, aturan status, serta kriteria selesainya ada di [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md). Pipeline baru belum dijalankan.
+
 **Checkpoint lanjutan 13 Desember 2026:** 624/624 pasal memiliki status; 36 pasal `verified_source`, 588 `needs_review` (494 dengan selisih OCR masuk karantina). OCR independen mencakup 365 halaman sebelumnya dan 42 halaman Pasal VII UU 1/2026 yang baru diperiksa. Dari 51 butir perubahan normatif, satu bunyi butir lengkap terverifikasi visual dan 50 masih memerlukan audit kata demi kata. Empat butir perubahan penjelasan memiliki bunyi unit yang berubah terverifikasi, tetapi teks item lengkap tetap ditahan. Rincian ada di `audit/QA_REPORT.md`.
 
-- [ ] Cocokkan isi setiap pasal dengan tampilan halaman PDF sumber. Prioritaskan angka pidana, kategori denda, nilai rupiah, nomor ayat/huruf, definisi, negasi (`tidak`), dan rujukan antar pasal. Tetap catat status setiap pasal, termasuk yang belum diperiksa.
-- [ ] Audit kata demi kata 51 butir normatif UU 1/2026 dalam `data/curated/amendments_2026.jsonl`; 1/51 selesai (butir 1), 50/51 menunggu. Pemetaan operasi terverifikasi pada Task 3, tetapi `text_2026_candidate` lainnya masih OCR dan tidak boleh masuk indeks aktif.
+- [ ] Bandingkan setiap pasal 2023 dengan OCR independen dari gambar PDF, periksa selisih bermakna secara visual, dan ambil sampel dari hasil yang sama. Prioritaskan angka pidana, kategori denda, nilai rupiah, nomor ayat/huruf, definisi, negasi (`tidak`), dan rujukan antar pasal. Catat status setiap pasal; kesamaan mesin bukan `verified_source`.
+- [ ] Terapkan pembandingan yang sama pada 51 butir normatif UU 1/2026; 1/51 sudah diperiksa visual (butir 1), 50/51 menunggu metode baru. Pemetaan operasi terverifikasi pada Task 3, tetapi `text_2026_candidate` lainnya masih OCR dan tidak boleh masuk indeks aktif.
 - [x] Tinjau `ignored_heading_candidates` dalam laporan JSON: 72/72 selesai: 69 judul pasal sebenarnya berada di halaman berikutnya (penanda bawah halaman sebelumnya keliru diterima), 3 rujukan silang.
 - [x] Tinjau tiga selisih dengan delapan pasal pilot: 487, 494, 495. Perbandingan teks otomatis hanya membantu menemukan selisih; keputusan koreksi harus merujuk PDF.
 - [x] Untuk setiap koreksi yang dilakukan, simpan teks sebelum/sesudah, ID unit, halaman PDF, alasan, tanggal, dan pemeriksa dalam `audit/corrections.jsonl`. Jangan memperbaiki angka/huruf berdasarkan tebakan model.
 - [x] Unit yang saat ini memiliki selisih OCR belum diputuskan atau pemetaan ambigu masuk `audit/quarantine.jsonl` dengan alasan, bukan masuk indeks aktif.
 
-**Selesai bila:** setiap Pasal 1–624 memiliki status review dan catatan sumber; semua selisih yang diketahui selesai atau dikarantina; tidak ada teks aktif tanpa halaman PDF dan hash sumber.
+**Selesai bila:** setiap Pasal 1–624 dan 55 butir perubahan mempunyai hasil pembandingan dan status teks; semua selisih bermakna selesai atau dikarantina; sampel hasil sama dan tingkat kesalahan yang lolos dilaporkan; tidak ada teks aktif tanpa halaman PDF dan hash sumber. Status `machine_agreement` harus dibedakan dari verifikasi visual dan tidak otomatis masuk indeks aktif.
 
 ## 2. Pisahkan dan hubungkan penjelasan
 
