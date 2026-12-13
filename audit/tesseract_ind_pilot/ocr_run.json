@@ -1,0 +1,8 @@
+{
+  "unique_pages": 45,
+  "configurations": 4,
+  "page_configuration_records": 180,
+  "failures": 0,
+  "wall_seconds_this_invocation": 447.9972637999999,
+  "note": "Cached durations are original processing times, not rerun wall time; holdout OCR computed but not used for configuration selection."
+}

@@ -1,0 +1,5 @@
+{
+  "result": "PASS",
+  "tests": 31,
+  "coverage": "Unit/regression tests plus actual direct PyMuPDF extraction on 103 selected pages. Not a full-corpus quality certificate."
+}

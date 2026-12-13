@@ -1,0 +1,15 @@
+{
+  "stage": "pilot_report",
+  "status": "completed_with_limitations",
+  "experiment_executed": true,
+  "sample_units": 72,
+  "gold_available": 58,
+  "gold_pending_initial": 0,
+  "agreement_visual_sample": 30,
+  "quarantined_units": 14,
+  "decision": "pilot_complete_inconclusive_for_full_corpus",
+  "next": "Fresh untouched confirmation and timed human review before proposing full-corpus execution; see REPORT.md.",
+  "tests_passed": 17,
+  "validation": "PASS",
+  "rebuild_artifacts_identical": 9
+}

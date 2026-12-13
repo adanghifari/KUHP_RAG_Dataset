@@ -13,9 +13,14 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 
 ## 1. Audit teks PDF dan OCR
 
-**Metode yang dipilih untuk pekerjaan berikutnya:** bandingkan ekstraksi PyMuPDF dengan OCR bahasa Indonesia yang membaca gambar halaman secara independen; periksa selisih bermakna dan sampel hasil yang sama. Spesifikasi lengkap, aturan status, serta kriteria selesainya ada di [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md). Pipeline baru belum dijalankan.
+**Metode yang dipilih:** bandingkan ekstraksi PyMuPDF dengan OCR bahasa Indonesia yang membaca gambar halaman secara independen; periksa selisih bermakna dan sampel hasil yang sama. Spesifikasi lengkap, aturan status, serta kriteria selesainya ada di [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md). Pilot terbatas sudah dijalankan; seluruh korpus belum.
 
 **Checkpoint lanjutan 13 Desember 2026:** 624/624 pasal memiliki status; 36 pasal `verified_source`, 588 `needs_review` (494 dengan selisih OCR masuk karantina). OCR independen mencakup 365 halaman sebelumnya dan 42 halaman Pasal VII UU 1/2026 yang baru diperiksa. Dari 51 butir perubahan normatif, satu bunyi butir lengkap terverifikasi visual dan 50 masih memerlukan audit kata demi kata. Empat butir perubahan penjelasan memiliki bunyi unit yang berubah terverifikasi, tetapi teks item lengkap tetap ditahan. Rincian ada di `audit/QA_REPORT.md`.
+
+**Checkpoint pilot Indonesia:** 72 unit unik (46 pasal, 12 butir, 14 penjelasan), 73 halaman; pilihan calibration 200 dpi/PSM 6. Antrean selisih 47 menjadi 40, belum merupakan penghematan waktu manusia. Audit agreement 30 unit (20 bukti lama, 10 baru), tanpa false agreement yang ditemukan; 14 unit pilot dikarantina, termasuk 4 kegagalan batas. Holdout sudah terpakai sebelum perbaikan parser TSV: buat konfirmasi baru yang belum dilihat, ukur durasi review, lalu tinjau hasil sebelum menyetujui pembandingan penuh. Ledger pilot terpisah; angka status korpus utama di atas tetap berlaku. Laporan: `audit/tesseract_ind_pilot/REPORT.md`.
+
+- [x] Jalankan pilot OCR `ind`, empat konfigurasi calibration, pembandingan unit dan audit agreement minimal 30 unit; laporkan hasil dan keterbatasan.
+- [ ] Jalankan konfirmasi baru setelah perbaikan parser dan ukur durasi review manusia sebelum mengusulkan perluasan korpus.
 
 - [ ] Bandingkan setiap pasal 2023 dengan OCR independen dari gambar PDF, periksa selisih bermakna secara visual, dan ambil sampel dari hasil yang sama. Prioritaskan angka pidana, kategori denda, nilai rupiah, nomor ayat/huruf, definisi, negasi (`tidak`), dan rujukan antar pasal. Catat status setiap pasal; kesamaan mesin bukan `verified_source`.
 - [ ] Terapkan pembandingan yang sama pada 51 butir normatif UU 1/2026; 1/51 sudah diperiksa visual (butir 1), 50/51 menunggu metode baru. Pemetaan operasi terverifikasi pada Task 3, tetapi `text_2026_candidate` lainnya masih OCR dan tidak boleh masuk indeks aktif.
@@ -29,6 +34,8 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 ## 2. Pisahkan dan hubungkan penjelasan
 
 **Checkpoint 13 Desember 2026:** 1.103 unit dari 136/136 halaman, 624/624 judul penjelasan 2023 dan 55/55 Angka Pasal VII 2026. 898 unit 2023 memiliki parent kandidat; 37 relasi ambigu dikarantina. 142 unit 2026 terhubung konteks butir, 24 di luar KUHP, dan dua unit umum. Tiga teks penjelasan telah diverifikasi visual; sisanya belum.
+
+Pilot Indonesia memproses 14 unit penjelasan terpisah di luar 12 butir perubahan. Bukti visual tambahan dicatat pada ledger pilot; belum digabungkan ke kurasi utama atau dipakai menyatakan seluruh relasi penjelasan selesai.
 
 - [x] Pecah 116 halaman penjelasan UU 1/2023 menjadi penjelasan umum dan penjelasan per pasal/ayat. Pertahankan teks mentah per halaman sebagai arsip.
 - [x] Pecah 20 halaman penjelasan UU 1/2026 dan hubungkan bagian yang mengubah penjelasan KUHP. Jangan menganggap judul `Pasal X` di bagian penjelasan sebagai norma baru.
@@ -69,3 +76,9 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 ## Batas tahap
 
 Dataset Q&A untuk fine-tuning adalah pekerjaan **setelah** korpus aktif lulus. Jangan mencampur teks PDF mentah, potongan RAG, dan contoh Q&A dalam satu split latihan. Jangan menjalankan training atau mengklaim seluruh KUHP sudah diverifikasi sebelum daftar di atas selesai.
+
+## Checkpoint otomatisasi V2
+
+Arah kerja: diagnosis pola dan perbaikan sistematis sebelum review residual. Target hasil akhir adalah nol konflik terbuka/karantina melalui penyelesaian berbukti; karantina tetap keadaan sementara selama pengembangan. Cakupan inventaris V2 1.758 unit tidak berarti seluruh isi sudah diproses.
+
+Persiapan, pengelompokan 40 konflik, empat perbaikan batas berbukti dan 22 test telah dijalankan. Integrasi PyMuPDF langsung tertahan dependensi; holdout baru dan gate efisiensi belum dievaluasi. Perincian: audit/automation_v2/REPORT.md. Full-corpus processing tetap menunggu kelulusan dan persetujuan terpisah.

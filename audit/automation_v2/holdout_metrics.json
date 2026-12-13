@@ -1,0 +1,46 @@
+{
+  "baseline": {
+    "units": 24,
+    "classes": {
+      "critical_text": 6,
+      "ordinary_text": 9,
+      "missing_or_boundary": 1,
+      "machine_agreement": 8
+    },
+    "measured_against_gold": 23,
+    "review_queue": 16,
+    "false_agreements": [],
+    "missed_error_spans": [],
+    "character_edits": 6,
+    "reference_characters": 6038,
+    "word_edits": 6,
+    "reference_words": 836,
+    "cer": 0.0009937065253395165,
+    "wer": 0.007177033492822967
+  },
+  "candidate": {
+    "units": 24,
+    "classes": {
+      "missing_or_boundary": 2,
+      "ordinary_text": 9,
+      "critical_text": 5,
+      "machine_agreement": 8
+    },
+    "measured_against_gold": 22,
+    "review_queue": 16,
+    "false_agreements": [],
+    "missed_error_spans": [],
+    "character_edits": 6,
+    "reference_characters": 5683,
+    "word_edits": 6,
+    "reference_words": 782,
+    "cer": 0.0010557803976772831,
+    "wer": 0.0076726342710997444
+  },
+  "review_queue_reduction": 0.0,
+  "comparison_frozen_before_gold": true,
+  "fresh_currency_coverage": false,
+  "audit_agreement_30_complete": false,
+  "full_corpus_gate": "NOT_PASSED",
+  "ocr_wall_seconds_this_invocation": 54.56142489999911
+}

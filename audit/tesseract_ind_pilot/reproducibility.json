@@ -1,0 +1,39 @@
+{
+  "result": "PASS",
+  "artifact_sha256": {
+    "calibration_unit_diffs.jsonl": "7df8de54405c5c688b202236bb21638835c34a42ec3341540f7f86f915106ab0",
+    "holdout_unit_diffs.jsonl": "63fa57ad1d901eab433dcc4d52d3a000ab9a3db2adc4f690a095c00b89a18df3",
+    "extension_unit_diffs.jsonl": "ae81f2c093b351aedcfde21caf3d47c26c9abd7424430742140236fc1a77c06c",
+    "calibration_metrics.json": "1a429c60da0ffd2f87b7453c8654d4f1e9bc8a2b6175869a10cef834c450a88c",
+    "holdout_metrics.json": "119a247d02bad7ce0312eb89195286d39da96c5e2c8d5aff016a55dc43e7a20a",
+    "metrics.json": "4e903a1f27487191daf693f37cef8b65f51043e52163decb678d3d2d72a3c533",
+    "adjudications.jsonl": "b7733261c9edeb06bea2f88a3d73b7b67b2bd6c0c90a1ace00fb2c5fb410fdcf",
+    "corrections.jsonl": "377f007efc92476f23f4d4825e862dfca915c5c07d7a6abea615aa865a4c1771",
+    "quarantine.jsonl": "f154109d81eb659b0656623813cc7106e1d251e8f6b59a34453d87f89251dfef"
+  },
+  "commands": [
+    [
+      "scripts/compare_tesseract_units.py",
+      "--split",
+      "calibration"
+    ],
+    [
+      "scripts/compare_tesseract_units.py",
+      "--split",
+      "holdout"
+    ],
+    [
+      "scripts/extend_tesseract_pilot.py"
+    ],
+    [
+      "scripts/summarize_tesseract_pilot.py"
+    ],
+    [
+      "scripts/validate_tesseract_pilot.py"
+    ],
+    [
+      "scripts/validate_curated.py"
+    ]
+  ],
+  "note": "Comparison/decisions reproduced exactly using verified OCR cache; original durations preserved. No new calibration tuning or full-corpus run."
+}

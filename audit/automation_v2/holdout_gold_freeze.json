@@ -1,0 +1,11 @@
+{
+  "selection_sha256": "65ef50a28ae8f753f5ed6bc8381900e217bf8d71aa78f4f3c6c571697e37793c",
+  "gold_sha256": "20be0f94919f598e7e1930ca9ebe550cdefaa43b311aa66707972207bef85d4f",
+  "gold_units": 24,
+  "comparison_not_opened": true,
+  "candidate_sha256": "71d52cc72c968d5a2f819525adfb161bbed2765756cefb15e22b47bbb7f30a40",
+  "limitations": [
+    "No fresh rupiah-bearing page available outside development; field not independently confirmed.",
+    "Two initial cross-page candidates rejected at gold preparation before OCR; pages excluded from replacement set."
+  ]
+}

@@ -115,3 +115,33 @@ Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan priori
     python -m unittest discover -s tests -v
 
 `mapping_review_status=verified_source` hanya berlaku untuk target, operasi, subunit, dan batas butir. Satu butir normatif mempunyai `text_2026_verified` setelah audit visual; 50 butir normatif lain masih menunggu. Ke-55 baris tetap `review_status=needs_review` karena bunyi lama, seluruh item, atau status hukum efektif belum selesai diperiksa. Pasal 599A adalah sisipan, tanpa teks lama pada 2023. Jangan memuat matriks sebagai snapshot KUHP efektif atau indeks RAG aktif. Sisa audit teks ada pada Task 1; pemeriksaan status hukum dan konsolidasi versi ada pada Task 4.
+
+## Pilot Tesseract Indonesia
+
+Pilot telah dieksekusi pada branch `experiment/tesseract-ind-pilot`: 48 unit awal dan 24 unit tambahan, mencakup 73 halaman sumber. Tesseract `ind`, LSTM, 200 dpi, PSM 6 dipilih dari empat konfigurasi calibration. Pada 72 unit berpasangan, antrean selisih turun dari 47 menjadi 40 (14,9%); setelah memasukkan 30 ID sampel audit yang sama, cakupan review menjadi 71 versus 70 unit. Ini belum membuktikan penghematan waktu manusia.
+
+Sampel agreement 30 unit memakai 20 transkripsi visual sebelumnya dan 10 pemeriksaan baru; tidak ditemukan false agreement pada sampel tersebut. Empat kegagalan batas dan 10 selisih tambahan tetap dikarantina. Bukti visual pilot tersedia untuk 58 unit, terpisah dari status korpus utama. Hash data kurasi baseline tetap utuh; jumlah global tetap 36/624 pasal 2023 terverifikasi.
+
+Bug parsing TSV tanda kutip diperbaiki setelah holdout terbuka. Hasil holdout yang diperbaiki bersifat deskriptif; konfirmasi baru yang belum dilihat dan pencatatan durasi review diperlukan sebelum perluasan korpus. Lihat [laporan pilot](audit/tesseract_ind_pilot/REPORT.md), [metrik](audit/tesseract_ind_pilot/metrics.json), dan [validasi](audit/tesseract_ind_pilot/validation.json). Task 1-2 tetap terbuka.
+
+Perintah dari root repo, memakai instalasi yang ditemukan pada perangkat ini:
+
+```powershell
+python scripts/execute_tesseract_pilot.py --tesseract "C:\Program Files\Tesseract-OCR\tesseract.exe" --tessdata "plan/tools/tessdata"
+python scripts/compare_tesseract_units.py --split calibration
+python scripts/compare_tesseract_units.py --split holdout
+python scripts/extend_tesseract_pilot.py
+python scripts/summarize_tesseract_pilot.py
+python scripts/validate_tesseract_pilot.py
+python -m unittest discover -s tests -v
+```
+
+`run_tesseract_pilot.py` adalah entry point persiapan/preflight; `execute_tesseract_pilot.py` menjalankan OCR. Model lokal, gambar, dan cache berada di `plan/`, yang diabaikan Git. Ledger gold dan sampel visual adalah bukti audit yang harus tetap tersedia; menjalankan ulang OCR tidak membuat transkripsi visual secara otomatis. Asal commit upstream model yang diberikan pengguna belum terautentikasi; SHA-256 dan tipe float LSTM tercatat.
+
+## Eksekusi otomatisasi V2
+
+Cakupan V2 dibekukan pada 1.758 target: 624 pasal, 55 butir dan 1.079 unit penjelasan termasuk dua penjelasan umum. Ke-24 unit penjelasan other_provisions dikecualikan dengan alasan. Ini inventaris, bukan hasil pembandingan seluruh korpus.
+
+Seluruh 40 konflik pilot memiliki kelompok kandidat diagnosis; empat rentang header tambahan dikonfirmasi pada delapan halaman dan diperbaiki dalam artefak pengembangan menggunakan aturan umum. Sebanyak 36 konflik teks masih memerlukan analisis penyebab. Konflik tidak langsung dilimpahkan ke manual. Kurasi utama tidak diubah.
+
+Adapter primer PyMuPDF langsung telah ditulis, tetapi integrasi dan evaluasi belum berjalan: modul belum tersedia dan pemasangan uv/pip dari root repo gagal. Validator persiapan serta 22 unit test lulus; ini tidak meluluskan pipeline V2. Holdout belum dipilih/dievaluasi dan full-corpus processing belum dijalankan. Lihat [checkpoint V2](audit/automation_v2/REPORT.md).

@@ -1,0 +1,18 @@
+{
+  "result": "PASS",
+  "identity": {
+    "law_id": "UU-1-2023",
+    "pdf_page": 170,
+    "dpi": 200,
+    "psm": 6,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "model_sha256": "1f6596041ffb4cd5094e5f98764db43cfde04edb8f02b988f90ebc1353ac73b8",
+    "binary_sha256": "c66f0f12ed76f6aa455dac97684bbc86756d6a732380bee09122454cfda3f420",
+    "renderer_sha256": "01696dd6d812edd7240b61548777c5023b2620b30e548454fdb30aa041d6c368",
+    "language": "ind",
+    "oem": 1,
+    "render": "PNG full page, no preprocessing"
+  },
+  "cached_original_ocr_seconds": 2.761832399999548,
+  "note": "Raw OCR and rendered image hashes checked; cached result reused, no new OCR needed."
+}

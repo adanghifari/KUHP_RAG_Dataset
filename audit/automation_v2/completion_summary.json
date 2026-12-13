@@ -1,0 +1,159 @@
+{
+  "development": {
+    "baseline": {
+      "units": 72,
+      "classes": {
+        "critical_text": 21,
+        "ordinary_text": 16,
+        "machine_agreement": 31,
+        "missing_or_boundary": 4
+      },
+      "gold_measured": 58,
+      "review_queue": 41
+    },
+    "candidate": {
+      "units": 72,
+      "classes": {
+        "critical_text": 22,
+        "ordinary_text": 18,
+        "machine_agreement": 32
+      },
+      "gold_measured": 58,
+      "review_queue": 40
+    },
+    "review_queue_reduction": 0.024390243902439046,
+    "note": "Development only; direct PyMuPDF primary, independent OCR label boundaries. Not a fresh holdout."
+  },
+  "original_confirmation": {
+    "baseline": {
+      "units": 24,
+      "classes": {
+        "critical_text": 6,
+        "ordinary_text": 9,
+        "missing_or_boundary": 1,
+        "machine_agreement": 8
+      },
+      "measured_against_gold": 23,
+      "review_queue": 16,
+      "false_agreements": [],
+      "missed_error_spans": [],
+      "character_edits": 6,
+      "reference_characters": 6038,
+      "word_edits": 6,
+      "reference_words": 836,
+      "cer": 0.0009937065253395165,
+      "wer": 0.007177033492822967
+    },
+    "candidate": {
+      "units": 24,
+      "classes": {
+        "missing_or_boundary": 2,
+        "ordinary_text": 9,
+        "critical_text": 5,
+        "machine_agreement": 8
+      },
+      "measured_against_gold": 22,
+      "review_queue": 16,
+      "false_agreements": [],
+      "missed_error_spans": [],
+      "character_edits": 6,
+      "reference_characters": 5683,
+      "word_edits": 6,
+      "reference_words": 782,
+      "cer": 0.0010557803976772831,
+      "wer": 0.0076726342710997444
+    },
+    "review_queue_reduction": 0.0,
+    "comparison_frozen_before_gold": true,
+    "fresh_currency_coverage": false,
+    "audit_agreement_30_complete": false,
+    "full_corpus_gate": "NOT_PASSED",
+    "ocr_wall_seconds_this_invocation": 54.56142489999911
+  },
+  "original_confirmation_common_paired_cer_wer": {
+    "baseline": {
+      "units": 22,
+      "character_edits": 6,
+      "reference_characters": 5683,
+      "word_edits": 6,
+      "reference_words": 782,
+      "cer": 0.0010557803976772831,
+      "wer": 0.0076726342710997444
+    },
+    "candidate": {
+      "units": 22,
+      "character_edits": 6,
+      "reference_characters": 5683,
+      "word_edits": 6,
+      "reference_words": 782,
+      "cer": 0.0010557803976772831,
+      "wer": 0.0076726342710997444
+    }
+  },
+  "v3_regression": {
+    "development": {
+      "units": 72,
+      "classes": {
+        "critical_text": 22,
+        "ordinary_text": 18,
+        "machine_agreement": 32
+      },
+      "gold_units": 58,
+      "false_agreements": [],
+      "known_spans_missed": 0
+    },
+    "exposed_confirmation_regression": {
+      "units": 24,
+      "classes": {
+        "critical_text": 7,
+        "ordinary_text": 9,
+        "machine_agreement": 8
+      },
+      "gold_units": 24,
+      "false_agreements": [],
+      "known_spans_missed": 0
+    },
+    "resolution_counts": {
+      "visual_reference_available": 43,
+      "machine_agreement": 40,
+      "unresolved": 13
+    },
+    "evaluation_role": "Regression only; fresh V3 holdout and agreement audit still required",
+    "full_corpus_gate": "NOT_PASSED"
+  },
+  "gold_reference_units": 82,
+  "agreements_with_visual_reference": 39,
+  "primary_different_from_gold_units": 40,
+  "secondary_different_from_gold_units": 16,
+  "unresolved_ids": [
+    "UU-1-2023:pasal-35",
+    "UU-1-2023:pasal-64",
+    "UU-1-2023:pasal-27",
+    "UU-1-2023:pasal-234",
+    "UU-1-2023:pasal-570",
+    "UU-1-2023:pasal-615",
+    "UU-1-2023:pasal-20",
+    "UU-1-2023:pasal-253",
+    "UU-1-2023:pasal-594",
+    "UU-1-2026:pasal-vii:item-37",
+    "UU-1-2026:pasal-vii:item-10",
+    "UU-1-2023:penjelasan:pasal-310",
+    "UU-1-2026:penjelasan:pasal-VII:item-43:pasal-466:ayat-1"
+  ],
+  "cost": {
+    "confirmation_ocr_unique_pages": 30,
+    "confirmation_ocr_process_seconds": 87.72384890000103,
+    "initial_confirmation_wall_seconds": 54.56142489999911,
+    "gold_review_seconds": null,
+    "human_time_savings_proven": false
+  },
+  "acceptance": {
+    "v2_unseen_confirmation_passed": false,
+    "v3_fresh_confirmation_passed": false,
+    "new_30_agreement_audit_passed": false,
+    "residual_reduction_25_percent_passed": false,
+    "zero_unresolved_passed": false,
+    "full_corpus_gate": "NOT_PASSED"
+  },
+  "note": "V2 confirmation preserved. V3 repaired its structural failures and replayed exposed sets only. No full corpus run."
+}

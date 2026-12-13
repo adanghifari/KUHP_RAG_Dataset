@@ -1,0 +1,7 @@
+{
+  "comparison_script_sha256": "71d52cc72c968d5a2f819525adfb161bbed2765756cefb15e22b47bbb7f30a40",
+  "primary_script_sha256": "15e17d37a16c884f2ac1e66cdbd3eca8e0b65bc1a8f5e9dacf58653419428e6e",
+  "config_id": "200dpi-psm6",
+  "post_selection_tuning_allowed": false,
+  "note": "Freeze before visual gold and unseen comparison. Development improvement is only 2.44%; efficiency gate still unproven."
+}

@@ -2,7 +2,7 @@
 
 Dokumen ini adalah rencana kerja untuk memeriksa teks hasil ekstraksi dua PDF sumber sebelum dipakai sebagai korpus RAG. Metode yang dipilih: **bandingkan teks dari lapisan PDF dengan OCR independen atas gambar halaman; periksa selisih secara visual, lalu ambil sampel dari hasil yang sama**. Ini mengurangi pemeriksaan manual per pasal, tetapi kesamaan dua mesin bukan bukti bahwa teks pasti benar.
 
-**Status dokumen:** spesifikasi proses. Pipeline Tesseract dan aturan promosi status di bawah **belum diimplementasikan atau dijalankan**. Jangan mengartikan rencana ini sebagai hasil verifikasi baru.
+**Status dokumen:** spesifikasi proses dengan implementasi pilot terbatas pada 13 Desember 2026. OCR `ind` dan pembandingan sudah dijalankan pada 72 unit/73 halaman; seluruh korpus belum. Bukti pilot dan keputusan ada di [laporan pilot](audit/tesseract_ind_pilot/REPORT.md). Tidak ada promosi otomatis atau perubahan status kurasi utama. Holdout terpapar sebelum perbaikan parser; hasilnya deskriptif dan belum meluluskan perluasan korpus.
 
 ## 1. Tujuan dan batas pekerjaan
 
@@ -77,7 +77,7 @@ Memeriksa **hanya** hasil yang berbeda dapat melewatkan kesalahan yang disepakat
 
 ## 6. Status dan aturan promosi
 
-Status baru berikut adalah **rancangan**. Validator dan skrip saat ini belum mendukung `machine_agreement`; jangan menulis status baru ke artefak kurasi sebelum skema, validator, dan pengujinya diperbarui.
+Implementasi pilot memisahkan **`comparison_class`** (termasuk `machine_agreement` dan `format_only`) dari **`review_status`** (`needs_review`, `verified_source`, `quarantined`). `scripts/validate_tesseract_pilot.py` memeriksa pemisahan dan bukti visualnya. `machine_agreement` bukan nilai `review_status` kurasi utama; skema utama tetap berlaku. Tabel berikut menjelaskan makna konseptual hasil pembandingan/review, bukan daftar satu enum status.
 
 | Status teks | Arti | Boleh diklaim |
 | --- | --- | --- |
@@ -96,12 +96,12 @@ Koreksi hanya boleh berasal dari pemeriksaan gambar PDF atau sumber resmi yang j
 | `audit/secondary_ocr_pages.jsonl`, `audit/secondary_ocr_amendment_pages_2026.jsonl` | Sudah ada; OCR Windows en-US untuk diagnosis awal. |
 | `audit/visual_findings.jsonl`, `audit/amendment_text_visual_findings_2026.jsonl` | Sudah ada; keputusan visual yang sudah dilakukan. |
 | `audit/quarantine.jsonl`, `audit/corrections.jsonl`, `audit/amendment_text_corrections_2026.jsonl` | Sudah ada; karantina dan riwayat koreksi. |
-| **OCR Indonesia baru** | Direncanakan: satu rekaman per halaman dengan ID sumber, halaman, hash PDF/gambar, versi Tesseract/model `ind`, dpi, teks, dan status proses. Nama berkas ditetapkan saat implementasi. |
-| **Diff per unit baru** | Direncanakan: ID unit, rentang halaman, kedua teks/rujukan hash, lokasi selisih, kelas risiko, dan status keputusan. Simpan diff mentah serta hasil normalisasi. |
-| **Sampel dan keputusan baru** | Direncanakan: daftar unit terpilih beserta seed/strata, hasil baca visual, dan alasan setiap koreksi/promosi. |
-| **Laporan ringkas baru** | Direncanakan: cakupan, jumlah selisih, false positive, kesalahan yang lolos pada sampel, unit tertahan, versi alat, dan perintah reproduksi. |
+| **OCR Indonesia pilot** | `audit/tesseract_ind_pilot/pages.jsonl`, `extension_pages.jsonl`: halaman/konfigurasi, hash PDF/gambar/model, teks, kata/koordinat, durasi, dan status proses. |
+| **Diff per unit pilot** | `audit/tesseract_ind_pilot/{calibration,holdout,extension}_unit_diffs.jsonl`: kedua teks mentah/ternormalisasi, batas koordinat, diff, kelas risiko, dan status awal. |
+| **Sampel dan keputusan pilot** | `selection.json`, `extension_selection.json`, `agreement_selection.json`, `agreement_sample.jsonl`, `visual_findings.jsonl`, `adjudications.jsonl`, `corrections.jsonl`, `quarantine.jsonl` di folder audit pilot. Ledger terpisah agar baseline kurasi utama tetap beku. |
+| **Laporan pilot** | `audit/tesseract_ind_pilot/REPORT.md`, `metrics.json`, `validation.json`, `reproducibility.json`: hasil aktual dan keterbatasan. |
 
-Skrip baru untuk Tesseract, penyelarasan, dan diff **belum ada**. Jangan menampilkan perintah seolah-olah sudah dapat dijalankan. Skrip yang tersedia saat ini antara lain `scripts/audit_ocr.py`, `scripts/crosscheck_ocr.py`, `scripts/crosscheck_amendment_ocr.py`, `scripts/build_amendments_2026.py`, dan `scripts/validate_curated.py`.
+Skrip pilot tersedia: `scripts/run_tesseract_pilot.py` (persiapan/preflight), `execute_tesseract_pilot.py` (render/OCR), `compare_tesseract_units.py` (alignment/diff), `extend_tesseract_pilot.py` (batch tambahan terbatas), `summarize_tesseract_pilot.py` (metrik/keputusan), dan `validate_tesseract_pilot.py`. Perintah aktual dan prasyarat lokal ada pada laporan pilot. Skrip kurasi utama tetap terpisah.
 
 ## 8. Urutan implementasi dan pemeriksaan
 
@@ -113,7 +113,7 @@ Skrip baru untuk Tesseract, penyelarasan, dan diff **belum ada**. Jangan menampi
 6. Periksa selisih visual menurut prioritas; lakukan sampel hasil sama. Catat semua keputusan dengan bukti dan bangun ulang berkas kurasi secara deterministik.
 7. Jalankan validator dan unit test; audit ulang daftar unit yang naik status. Perbarui `NEXT_TASKS.md`, `README.md`, `DATASET_CARD.md`, dan `audit/QA_REPORT.md` dengan angka aktual, metode, keterbatasan, serta pekerjaan tersisa.
 
-Pemeriksaan yang sudah tersedia setelah perubahan: `python scripts/validate_curated.py` dan `python -m unittest discover -s tests -v` dari root repo. Keduanya memeriksa konsistensi struktur yang sekarang, **bukan** akurasi Tesseract atau bunyi hukum. Validator baru wajib menguji status dan artefak pembanding sebelum hasil metode baru dipakai.
+Pemeriksaan: `python scripts/validate_curated.py`, `python scripts/validate_tesseract_pilot.py`, dan `python -m unittest discover -s tests -v` dari root repo. Validator pilot memeriksa hash, cakupan pembandingan, sampel, dan bukti keputusan; semua pemeriksaan tetap bukan pengesahan status hukum atau jaminan akurasi seluruh korpus.
 
 ## 9. Kriteria selesai untuk tahap verifikasi ekstraksi
 

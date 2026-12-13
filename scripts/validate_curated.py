@@ -104,5 +104,6 @@ def validate():
 
 if __name__=="__main__":
     stats=validate()
-    (ROOT/"audit/curation_validation.json").write_text(json.dumps(stats,ensure_ascii=False,indent=2)+"\n",encoding="utf8")
+    # Keep the frozen audit bytes identical across Windows and Unix reruns.
+    (ROOT/"audit/curation_validation.json").write_bytes((json.dumps(stats,ensure_ascii=False,indent=2)+"\n").encode("utf8"))
     print(json.dumps(stats,ensure_ascii=False,indent=2))

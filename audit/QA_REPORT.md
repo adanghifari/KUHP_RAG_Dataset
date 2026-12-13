@@ -74,3 +74,22 @@ Empat butir penjelasan (4, 39, 42, 43) dicocokkan dengan citra penjelasan UU 202
 - Status hukum efektif, relasi penjelasan, dan indeks RAG aktif belum dibuat. Validasi struktural lulus; hasil ini tidak membuktikan bunyi yang belum dicek visual.
 
 Validasi: hash dua PDF sesuai manifest; 55 nomor, halaman, hash, subunit, dan empat penjelasan lolos pemeriksaan; 5/5 unit test lulus. Perintah: `python scripts/build_amendments_2026.py` dan `python -m unittest discover -s tests -v`.
+
+## Pilot Tesseract ind — 13 Desember 2026
+
+| Pemeriksaan aktual | Hasil |
+| --- | --- |
+| Scope | 72 unit: 46 pasal, 12 butir, 14 penjelasan; 73 halaman |
+| OCR | 208 halaman-konfigurasi unik, tidak ada kegagalan OCR halaman |
+| Pilihan calibration | ind/LSTM, 200 dpi, PSM 6; CER 0,4510%, WER 2,5492% pada 24 gold |
+| Holdout terpapar, deskriptif | CER 0,3073%, WER 1,2472% pada 24 gold |
+| Antrean berpasangan | Windows 47/72, ind 40/72; turun 14,9% sebelum audit agreement |
+| Union dengan 30 ID audit yang sama | Windows 71/72, ind 70/72; bukan penghematan waktu terukur |
+| Audit agreement | 0 false agreement ditemukan pada 30 unit; 20 bukti lama, 10 baru; tanpa lintas halaman |
+| Keputusan pilot | 58 unit mempunyai gold visual; 14 dikarantina (4 alignment, 10 selisih belum diputuskan) |
+| Integritas baseline | Hash PDF, data kurasi dan ledger lama tetap sesuai baseline |
+| Validasi / unit test / rebuild | Validator utama dan pilot PASS; 17/17 test; 9 artefak identik pada rebuild |
+
+Parser TSV diperbaiki menjadi csv.QUOTE_NONE setelah holdout terbuka; token kutip literal sebelumnya menelan baris kata dan membuat Pasal 478 tampak kosong. Raw TXT/TSV utuh, cache diparse ulang tanpa OCR baru. Label risiko juga memperhitungkan konteks kategori/rujukan. Hasil lama diarsipkan; DPI/PSM dan normalisasi tetap. Konfirmasi baru yang belum dilihat diperlukan sebelum perluasan.
+
+Ledger audit/tesseract_ind_pilot/ belum diintegrasikan ke kurasi utama. Jumlah global tetap 36 pasal 2023 terverifikasi, 588 perlu review. Model pengguna sudah bisa menjalankan ind, tetapi commit upstream belum terautentikasi. Durasi review tidak tercatat; total proses OCR 899,60 detik dan wall time pool awal 448,00 detik tidak mengukur waktu manusia. Rincian dan reproduksi: [laporan pilot](tesseract_ind_pilot/REPORT.md).

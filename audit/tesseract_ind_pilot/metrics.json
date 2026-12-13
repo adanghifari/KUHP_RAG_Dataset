@@ -1,0 +1,421 @@
+{
+  "scope": {
+    "unique_units": 72,
+    "initial_units": 48,
+    "extension_units": 24,
+    "kinds": {
+      "article": 46,
+      "amendment_item": 12,
+      "explanation": 14
+    },
+    "visual_gold_initial": 48,
+    "visual_gold_total": 58,
+    "review_status_pilot_only": {
+      "verified_source": 58,
+      "quarantined": 14
+    }
+  },
+  "config_id": "200dpi-psm6",
+  "cohorts": {
+    "all": {
+      "200dpi-psm6": {
+        "units": 72,
+        "classes": {
+          "critical_text": 21,
+          "machine_agreement": 32,
+          "ordinary_text": 15,
+          "missing_or_boundary": 4
+        },
+        "review_queue": 40,
+        "queue_with_shared_agreement_audit": 70
+      },
+      "windows_en_US": {
+        "units": 72,
+        "classes": {
+          "critical_text": 26,
+          "machine_agreement": 25,
+          "ordinary_text": 17,
+          "missing_or_boundary": 4
+        },
+        "review_queue": 47,
+        "queue_with_shared_agreement_audit": 71
+      },
+      "queue_reduction_fraction": 0.14893617021276595
+    },
+    "calibration": {
+      "200dpi-psm6": {
+        "units": 24,
+        "classes": {
+          "machine_agreement": 11,
+          "ordinary_text": 5,
+          "critical_text": 8
+        },
+        "review_queue": 13,
+        "queue_with_shared_agreement_audit": 24
+      },
+      "windows_en_US": {
+        "units": 24,
+        "classes": {
+          "machine_agreement": 10,
+          "ordinary_text": 6,
+          "critical_text": 8
+        },
+        "review_queue": 14,
+        "queue_with_shared_agreement_audit": 24
+      },
+      "queue_reduction_fraction": 0.0714285714285714
+    },
+    "holdout": {
+      "200dpi-psm6": {
+        "units": 24,
+        "classes": {
+          "critical_text": 8,
+          "machine_agreement": 11,
+          "ordinary_text": 5
+        },
+        "review_queue": 13,
+        "queue_with_shared_agreement_audit": 22
+      },
+      "windows_en_US": {
+        "units": 24,
+        "classes": {
+          "critical_text": 11,
+          "machine_agreement": 8,
+          "ordinary_text": 5
+        },
+        "review_queue": 16,
+        "queue_with_shared_agreement_audit": 23
+      },
+      "queue_reduction_fraction": 0.1875
+    },
+    "extension": {
+      "200dpi-psm6": {
+        "units": 24,
+        "classes": {
+          "machine_agreement": 10,
+          "missing_or_boundary": 4,
+          "critical_text": 5,
+          "ordinary_text": 5
+        },
+        "review_queue": 14,
+        "queue_with_shared_agreement_audit": 24
+      },
+      "windows_en_US": {
+        "units": 24,
+        "classes": {
+          "machine_agreement": 7,
+          "missing_or_boundary": 4,
+          "critical_text": 7,
+          "ordinary_text": 6
+        },
+        "review_queue": 17,
+        "queue_with_shared_agreement_audit": 24
+      },
+      "queue_reduction_fraction": 0.17647058823529416
+    }
+  },
+  "legacy_articles": {
+    "article_units": 46,
+    "legacy_windows_differing_units": 35,
+    "same_geometry_windows_review": 32,
+    "same_geometry_ind_review": 26,
+    "note": "Old Windows diagnostic used different layout exclusions. Full original corpus 518/624 is not this pilot denominator."
+  },
+  "calibration_cer_wer": {
+    "windows_en_US": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "ordinary_text": 6,
+        "machine_agreement": 10
+      },
+      "character_edits": 173,
+      "reference_characters": 27939,
+      "word_edits": 98,
+      "reference_words": 3962,
+      "cer": 0.006192061276352053,
+      "wer": 0.024734982332155476
+    },
+    "200dpi-psm3": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 9,
+        "ordinary_text": 5,
+        "machine_agreement": 10
+      },
+      "character_edits": 257,
+      "reference_characters": 27939,
+      "word_edits": 143,
+      "reference_words": 3962,
+      "cer": 0.009198611260245534,
+      "wer": 0.036092882382635035
+    },
+    "200dpi-psm6": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "ordinary_text": 5,
+        "machine_agreement": 11
+      },
+      "character_edits": 126,
+      "reference_characters": 27939,
+      "word_edits": 101,
+      "reference_words": 3962,
+      "cer": 0.004509824975840224,
+      "wer": 0.025492175668854113
+    },
+    "300dpi-psm3": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 9,
+        "ordinary_text": 5,
+        "machine_agreement": 10
+      },
+      "character_edits": 266,
+      "reference_characters": 27939,
+      "word_edits": 148,
+      "reference_words": 3962,
+      "cer": 0.009520741615662694,
+      "wer": 0.03735487127713276
+    },
+    "300dpi-psm6": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "ordinary_text": 5,
+        "machine_agreement": 11
+      },
+      "character_edits": 133,
+      "reference_characters": 27939,
+      "word_edits": 107,
+      "reference_words": 3962,
+      "cer": 0.004760370807831347,
+      "wer": 0.02700656234225139
+    }
+  },
+  "exposed_holdout_cer_wer": {
+    "windows_en_US": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 11,
+        "machine_agreement": 8,
+        "ordinary_text": 5
+      },
+      "character_edits": 63,
+      "reference_characters": 9762,
+      "word_edits": 53,
+      "reference_words": 1363,
+      "cer": 0.00645359557467732,
+      "wer": 0.03888481291269259
+    },
+    "200dpi-psm6": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "machine_agreement": 11,
+        "ordinary_text": 5
+      },
+      "character_edits": 30,
+      "reference_characters": 9762,
+      "word_edits": 17,
+      "reference_words": 1363,
+      "cer": 0.003073140749846343,
+      "wer": 0.012472487160674981
+    }
+  },
+  "known_error_token_overlap": {
+    "200dpi-psm6": {
+      "calibration": {
+        "known_token_error_spans": 161,
+        "detected_token_error_spans": 161,
+        "critical_known_spans": 119,
+        "critical_missed_spans": 0,
+        "token_overlap_recall": 1.0,
+        "missed_spans": []
+      },
+      "holdout": {
+        "known_token_error_spans": 34,
+        "detected_token_error_spans": 34,
+        "critical_known_spans": 25,
+        "critical_missed_spans": 0,
+        "token_overlap_recall": 1.0,
+        "missed_spans": []
+      }
+    },
+    "windows_en_US": {
+      "calibration": {
+        "known_token_error_spans": 161,
+        "detected_token_error_spans": 159,
+        "critical_known_spans": 119,
+        "critical_missed_spans": 2,
+        "token_overlap_recall": 0.9875776397515528,
+        "missed_spans": [
+          {
+            "unit_id": "UU-1-2023:pasal-622",
+            "operation": "replace",
+            "primary_range": [
+              1435,
+              1436
+            ],
+            "secondary_range": [
+              1430,
+              1431
+            ],
+            "before": "I",
+            "after": "l",
+            "context_before": "dimaksud pada ayat (1) huruf I diacu oleh ketentuan Pasal Undang-Undang",
+            "risk": "critical_text"
+          },
+          {
+            "unit_id": "UU-1-2023:pasal-85",
+            "operation": "replace",
+            "primary_range": [
+              163,
+              165
+            ],
+            "secondary_range": [
+              163,
+              164
+            ],
+            "before": "dan/ atau",
+            "after": "dan/atau",
+            "context_before": "terpidana dalam menjalankan mata pencahariannya dan/ atau kegiatan lain yang bermanfaat. (6)",
+            "risk": "critical_text"
+          }
+        ]
+      },
+      "holdout": {
+        "known_token_error_spans": 34,
+        "detected_token_error_spans": 29,
+        "critical_known_spans": 25,
+        "critical_missed_spans": 5,
+        "token_overlap_recall": 0.8529411764705882,
+        "missed_spans": [
+          {
+            "unit_id": "UU-1-2023:pasal-473",
+            "operation": "replace",
+            "primary_range": [
+              84,
+              86
+            ],
+            "secondary_range": [
+              84,
+              85
+            ],
+            "before": "dan/ atau",
+            "after": "dan/atau",
+            "context_before": "persetubuhan dengan penyandang disabilitas mental dan/ atau disabilitas intelektual dengan memberi atau",
+            "risk": "critical_text"
+          },
+          {
+            "unit_id": "UU-1-2026:pasal-vii:item-30",
+            "operation": "replace",
+            "primary_range": [
+              41,
+              43
+            ],
+            "secondary_range": [
+              41,
+              42
+            ],
+            "before": "dan/ atau",
+            "after": "dan/atau",
+            "context_before": "atau cara lain terhadap saksi dan/ atau Korban sehingga tidak dapat memberikan",
+            "risk": "critical_text"
+          },
+          {
+            "unit_id": "UU-1-2026:pasal-vii:item-30",
+            "operation": "replace",
+            "primary_range": [
+              97,
+              99
+            ],
+            "secondary_range": [
+              96,
+              97
+            ],
+            "before": "dan/ atau",
+            "after": "dan/atau",
+            "context_before": "mengakibatkan Luka Berat pada saksi dan/ atau Korban, dipidana dengan pidana penjara",
+            "risk": "critical_text"
+          },
+          {
+            "unit_id": "UU-1-2026:pasal-vii:item-30",
+            "operation": "replace",
+            "primary_range": [
+              130,
+              132
+            ],
+            "secondary_range": [
+              128,
+              129
+            ],
+            "before": "dan/ atau",
+            "after": "dan/atau",
+            "context_before": "huruf a mengakibatkan matinya saksi dan/ atau Korban, dipidana dengan pidana penjara",
+            "risk": "critical_text"
+          },
+          {
+            "unit_id": "UU-1-2026:pasal-vii:item-14",
+            "operation": "replace",
+            "primary_range": [
+              84,
+              86
+            ],
+            "secondary_range": [
+              84,
+              85
+            ],
+            "before": "dan/ atau",
+            "after": "dan/atau",
+            "context_before": "tidak langsung dari Tindak Pidana; dan/ atau f. yang dipergunakan untuk menghalang-halangi",
+            "risk": "critical_text"
+          }
+        ]
+      }
+    }
+  },
+  "difference_causes_gold_only": {
+    "primary_only_error": 14,
+    "both_differ_from_gold": 10,
+    "both_match_visual_gold": 32,
+    "secondary_only_difference": 2
+  },
+  "agreement_audit": {
+    "pool": 32,
+    "sample": 30,
+    "prior_visual_reused": 20,
+    "new_visual_reviews": 10,
+    "false_agreements": 0,
+    "note": "Purposive pilot; reused gold and short explanations. No population error-rate guarantee."
+  },
+  "compute": {
+    "unique_source_pages": 73,
+    "unique_page_configurations": 208,
+    "failed_page_configurations": 0,
+    "sum_ocr_seconds": 899.6007086999998,
+    "sum_recorded_render_seconds": 124.9452379999857,
+    "initial_ocr_pool_wall_seconds": 447.9972637999999,
+    "extension_original_wall_seconds": null,
+    "human_review_seconds": null,
+    "note": "Duration sums are process totals, not wall time or person-hours; initial wall excludes bbox extraction and visual review. Extension wall not recorded."
+  },
+  "corrections_not_applied": 27,
+  "quarantined_units": 14,
+  "decision": "pilot_complete_inconclusive_for_full_corpus",
+  "limitations": [
+    "Holdout exposed before TSV parser/risk-label repair; fresh untouched confirmation required.",
+    "Four shared geometry failures are quarantined and included in both paired review queues.",
+    "No elapsed human review timing: queue reduction is a proxy, not measured time saving.",
+    "User-supplied float ind model hashed; upstream release/commit not independently authenticated.",
+    "Windows 120dpi en-US versus Tesseract 200dpi ind compares pipelines, not language alone.",
+    "No promotion of global curated units, legal snapshot, or active RAG index."
+  ]
+}

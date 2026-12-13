@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "source_manifest.json": "b82966a72bd147e53d2fa531e34621ff0888ad4324ee8405c5e4d3638b606d2b",
+    "data/pages/UU-1-2023.jsonl": "8c2898d87e90d3a11207a02d73239d73e0f0439d9e8bd5c6652c0e09ec10f491",
+    "data/pages/UU-1-2026.jsonl": "7c7080c3808545675a4cb6c904482ad1a7956066676af919deda1c5f739852f2",
+    "data/candidates/kuhp_2023_articles.jsonl": "10bfd78cf23f0fe9a587f667e1f563f63425f2ac897599059aa3b6158e6df840",
+    "data/curated/normative_units.jsonl": "957eed6f703207ec8687e66a13a626fc109beeb0f2504963444f3cad9c6f0965",
+    "data/curated/amendments_2026.jsonl": "7a5ebfc14a2c137bcbe3d153523a70234a1d10352518d443b894e825b40346b3",
+    "data/curated/explanations.jsonl": "32eca5d6359843bab2f86532f63a2c917d257784005e5e3e76d57d19b7e276ea",
+    "audit/visual_findings.jsonl": "58beacbe963b578acf953dca2fba1e2caccc41025520723af6cae46a62658b61",
+    "audit/amendment_text_visual_findings_2026.jsonl": "ca8579d27c87b509f82db8f31cdd1e3b42c870a94c161164b496ff4e19e8a4c2",
+    "audit/secondary_ocr_pages.jsonl": "90984f2d7c1a92934700a0f70e127b7121101755edc682baf56f6145520d44ec",
+    "audit/secondary_ocr_amendment_pages_2026.jsonl": "49c8b387482e92f7832eb8125731f021870715d0cd8c3cee8a4992b5054eb781",
+    "audit/quarantine.jsonl": "91034015fb2a1b96912541cc61f824f32bcd7e4cddf778fa5390b0f857b464c0",
+    "audit/curation_validation.json": "b1721d61196f981fd8c901ed216dac705486a21033c68ddbb84e31023122b94f"
+  },
+  "previous_pilot_metrics_sha256": "4e903a1f27487191daf693f37cef8b65f51043e52163decb678d3d2d72a3c533",
+  "plan_sha256": "4aa6f4337bc9fdc6ce5541c6d26b0a2462a5a749178ab5e3b9bf88a4d77deef6"
+}

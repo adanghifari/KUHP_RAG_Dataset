@@ -1,0 +1,12 @@
+{
+  "result": "PASS preparation only",
+  "artifact_sha256": {
+    "scope_manifest.json": "9ef3147a5fd196f51f6fb958e63daf78422d4027aad33f3804298d5e894d2dc3",
+    "baseline.json": "51387fa4609c308fe86385abf95d8160774f5e491fc006dd9cce1588c06c4ae3",
+    "evaluation_protocol.json": "081e6c6a22c461e8cc6ecafdbf925b8a8db965ea96e9e65a9a9725c6adbbc738",
+    "conflict_diagnoses.jsonl": "b7959b048a6886f460207e9a5d4f0a3b58037f6bbdb30c55a84116da8e90be48",
+    "conflict_patterns.json": "f3e0a047d13aec46b77b9c02b1dc7472eef2df2ddbaac6a2026a7495d23cbe12",
+    "rule_registry.json": "781e25ed9a672f0869b3c114396cf27b34858f0db2a78f79feb918ee7c78a970"
+  },
+  "full_pipeline_reproduced": false
+}

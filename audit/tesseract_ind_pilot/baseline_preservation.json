@@ -1,0 +1,4 @@
+{
+  "result": "PASS",
+  "note": "The main validator formerly wrote platform CRLF on Windows. Its output now uses explicit UTF-8 LF; regenerated report matches the original frozen bytes. Curated contents and baseline hashes unchanged."
+}
