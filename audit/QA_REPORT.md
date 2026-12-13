@@ -25,3 +25,33 @@ Checklist operasional, berkas keluaran, dan kriteria selesai tiap tahap ada di [
 
 Tidak ada fine-tuning atau training yang dijalankan untuk membuat dataset ini.
 
+
+
+## Checkpoint hasil Task 1–2 — 13 Desember 2026
+
+| Pemeriksaan | Hasil aktual |
+| --- | --- |
+| Hash kedua PDF dan seluruh 605 halaman arsip | Lulus |
+| Pasal dengan review status dan jejak sumber | 624/624 |
+| Teks pasal benar-benar dicocokkan visual | 17/624 |
+| Pasal menunggu review visual | 607/624 |
+| Judul yang diabaikan | 72/72 visual: 69 judul asli di halaman berikutnya; 3 rujukan silang |
+| Selisih pilot 487, 494, 495 | Selesai berdasarkan PDF hlm. 170 dan 172 |
+| OCR independen | 365/365 halaman cakupan (UU 2023 seluruhnya, UU 2026 hlm. 52–71) |
+| Catatan crosscheck | 760 (624 pasal + 136 halaman penjelasan) |
+| Pasal memiliki perbedaan antarmesin OCR | 518/624; 506 dicatat dalam karantina setelah mengecualikan pasal terverifikasi |
+| Anchor ayat/huruf kandidat | 597 / 690 |
+| Penjelasan 2023 | 116/116 halaman, 936 unit, 624/624 judul pasal |
+| Penjelasan 2026 | 20/20 halaman, 167 unit, 55/55 nomor Angka Pasal VII |
+| Penjelasan terverifikasi visual | 3/1.103 |
+| Pemetaan 2023 ambigu | 37 unit dikarantina |
+| Catatan koreksi | 81 (69 pemindahan batas pasal, 2 label Angka penjelasan, 10 koreksi teks pasal) |
+| Validator, unit test | PASS, 4/4 tests |
+
+Temuan: ekstraktor awal menerima penanda kelanjutan tidak bertitik hasil OCR sebagai awal 69 pasal. Judul nyata pada halaman berikutnya kemudian dicatat sebagai ignored. Pemeriksaan kedua sisi halaman memastikan batas yang benar; tiga entri sisanya adalah rujukan silang yang harus tetap menjadi isi pasal. Kandidat Pasal 624 sebelumnya mencakup teks pengundangan dan tanda tangan pada hlm. 229; teks terverifikasi berakhir pada hlm. 228. Arsip PDF dan kandidat awal tidak diubah.
+
+OCR sekunder Windows memanfaatkan citra Poppler 120 dpi serta koordinat kata untuk perbandingan spasial. Bahasa en-US dan pembacaan angka, tata letak, dan tanda baca membatasi kualitas. Perbedaan adalah **indikasi**, bukan bukti kesalahan primer; 506 catatan ditahan agar tidak disajikan sebagai teks sah. Pasal lain tanpa selisih mesin tetap perlu review visual. audit/visual_findings.jsonl mencatat hanya pemeriksaan visual yang benar-benar dilakukan; audit/curation_validation.json memvalidasi integritas dan cakupan, bukan validitas hukum.
+
+Pemetaan penjelasan bersifat kandidat. ID parent 2023 yang valid tidak membuktikan bahwa batas/isi ayat akurat; 37 relasi yang tidak memiliki anchor tepat tetap belum dipetakan. Untuk UU 2026, 142 unit ditautkan ke butir Pasal VII tanpa menentukan operasi perubahan. Pasal 599A dipertahankan sebagai target struktural dengan konteks butir 47, bukan dianggap pasal 2023 yang sudah tersedia. Semua materi di luar KUHP dipisahkan.
+
+**Kesimpulan:** pipeline Task 1–2, pembandingan OCR, pemisahan struktur, dan audit judul/pilot telah dieksekusi. Audit visual menyeluruh dan verifikasi relasi belum selesai. Tidak ada promosi ke indeks aktif. Task 3–5 dan fine-tuning belum dikerjakan.

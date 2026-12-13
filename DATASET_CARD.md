@@ -22,7 +22,7 @@
 | `data/rag/candidate_chunks.jsonl` | 815 potongan | `needs_review` |
 | `data/rag/verified_pilot_chunks.jsonl` | 8 pasal | pemeriksaan visual pilot terbatas |
 
-Setiap potongan memuat ID sumber, jenis unit, teks, nomor halaman PDF, hash PDF, URL resmi, dan status pemeriksaan. Halaman penjelasan disimpan sebagai unit halaman; ia belum dihubungkan satu per satu dengan pasal yang dijelaskan. Lampiran UU 2026 tetap diarsipkan dalam `data/pages/` meski tidak menjadi potongan KUHP aktif.
+Setiap potongan memuat ID sumber, jenis unit, teks, nomor halaman PDF, hash PDF, URL resmi, dan status pemeriksaan. Halaman penjelasan awal tetap diarsipkan sebagai unit halaman. Dataset kurasi terpisah telah memecah penjelasan dan menghasilkan relasi kandidat. Lampiran UU 2026 tetap diarsipkan dalam `data/pages/` meski tidak menjadi potongan KUHP aktif.
 
 ## Metode dan pemeriksaan
 
@@ -39,3 +39,12 @@ Teks diambil dari lapisan PDF menggunakan PyMuPDF dengan pengurutan spasial. Nom
 
 OCR PDF diketahui mengandung kesalahan huruf/angka, urutan objek teks dapat berbeda dari urutan baca, dan penanda kelanjutan halaman dapat menyerupai judul pasal. Cakupan 624 judul adalah **cakupan struktur**, bukan bukti semua isi pasal akurat. Butir 2026 masih perlu dipetakan ke versi pasal 2023. Dua PDF saja belum cukup untuk memastikan seluruh pengaruh putusan pengadilan atau perubahan lain pada tanggal penggunaan. Periksa sumber resmi sebelum menaikkan status unit.
 
+
+
+## Kurasi Task 1–2 (13 Desember 2026)
+
+- data/curated/normative_units.jsonl: 1.911 unit (624 pasal, 597 anchor ayat, 690 anchor huruf); 17 teks pasal terverifikasi terhadap sumber dan 607 masih perlu review.
+- data/curated/explanations.jsonl: 1.103 unit penjelasan; 936 dari UU 1/2023 (898 parent kandidat, 37 ambigu, 1 umum) dan 167 dari UU 1/2026 (142 dalam konteks butir KUHP Pasal VII, 24 di luar KUHP, 1 umum). Tiga teks penjelasan telah dicocokkan visual dengan sumber.
+- Seluruh 624 pasal dan 136 halaman penjelasan memiliki crosscheck OCR dari tampilan 365 halaman PDF. Mesin OCR en-US merupakan alat diagnostik; hasil tidak dipromosikan otomatis.
+- 72 judul yang diabaikan dan tiga selisih pilot telah diputuskan secara visual. 81 koreksi terdokumentasi; 506 catatan perbedaan OCR pasal dan 37 relasi penjelasan belum diputuskan berada di karantina.
+- verified_source tidak menyatakan teks berlaku saat ini. Tidak ada snapshot hukum efektif, tidak ada indeks aktif baru, dan tidak ada data fine-tuning.
