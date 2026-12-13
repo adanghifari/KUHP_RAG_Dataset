@@ -33,28 +33,28 @@ Tidak ada fine-tuning atau training yang dijalankan untuk membuat dataset ini.
 | --- | --- |
 | Hash kedua PDF dan seluruh 605 halaman arsip | Lulus |
 | Pasal dengan review status dan jejak sumber | 624/624 |
-| Teks pasal benar-benar dicocokkan visual | 17/624 |
-| Pasal menunggu review visual | 607/624 |
+| Teks pasal benar-benar dicocokkan visual | 36/624 |
+| Pasal menunggu review visual | 588/624 |
 | Judul yang diabaikan | 72/72 visual: 69 judul asli di halaman berikutnya; 3 rujukan silang |
 | Selisih pilot 487, 494, 495 | Selesai berdasarkan PDF hlm. 170 dan 172 |
-| OCR independen | 365/365 halaman cakupan (UU 2023 seluruhnya, UU 2026 hlm. 52–71) |
+| OCR independen | 407 halaman: UU 2023 seluruhnya, UU 2026 hlm. 52–71 dan hlm. 9–50 |
 | Catatan crosscheck | 760 (624 pasal + 136 halaman penjelasan) |
-| Pasal memiliki perbedaan antarmesin OCR | 518/624; 506 dicatat dalam karantina setelah mengecualikan pasal terverifikasi |
+| Pasal memiliki perbedaan antarmesin OCR | 518/624; 494 dicatat dalam karantina setelah mengecualikan pasal terverifikasi |
 | Anchor ayat/huruf kandidat | 597 / 690 |
 | Penjelasan 2023 | 116/116 halaman, 936 unit, 624/624 judul pasal |
 | Penjelasan 2026 | 20/20 halaman, 167 unit, 55/55 nomor Angka Pasal VII |
 | Penjelasan terverifikasi visual | 3/1.103 |
 | Pemetaan 2023 ambigu | 37 unit dikarantina |
-| Catatan koreksi | 81 (69 pemindahan batas pasal, 2 label Angka penjelasan, 10 koreksi teks pasal) |
+| Catatan koreksi | 91 untuk 2023 (69 pemindahan batas pasal, 2 label Angka penjelasan, 20 koreksi teks pasal); 1 terpisah untuk teks butir 2026 |
 | Validator, unit test | PASS, 4/4 tests |
 
 Temuan: ekstraktor awal menerima penanda kelanjutan tidak bertitik hasil OCR sebagai awal 69 pasal. Judul nyata pada halaman berikutnya kemudian dicatat sebagai ignored. Pemeriksaan kedua sisi halaman memastikan batas yang benar; tiga entri sisanya adalah rujukan silang yang harus tetap menjadi isi pasal. Kandidat Pasal 624 sebelumnya mencakup teks pengundangan dan tanda tangan pada hlm. 229; teks terverifikasi berakhir pada hlm. 228. Arsip PDF dan kandidat awal tidak diubah.
 
-OCR sekunder Windows memanfaatkan citra Poppler 120 dpi serta koordinat kata untuk perbandingan spasial. Bahasa en-US dan pembacaan angka, tata letak, dan tanda baca membatasi kualitas. Perbedaan adalah **indikasi**, bukan bukti kesalahan primer; 506 catatan ditahan agar tidak disajikan sebagai teks sah. Pasal lain tanpa selisih mesin tetap perlu review visual. audit/visual_findings.jsonl mencatat hanya pemeriksaan visual yang benar-benar dilakukan; audit/curation_validation.json memvalidasi integritas dan cakupan, bukan validitas hukum.
+OCR sekunder Windows memanfaatkan citra Poppler 120 dpi serta koordinat kata untuk perbandingan spasial. Bahasa en-US dan pembacaan angka, tata letak, dan tanda baca membatasi kualitas. Perbedaan adalah **indikasi**, bukan bukti kesalahan primer; 494 catatan pasal 2023 ditahan agar tidak disajikan sebagai teks sah. Pasal lain tanpa selisih mesin tetap perlu review visual. audit/visual_findings.jsonl mencatat hanya pemeriksaan visual yang benar-benar dilakukan; audit/curation_validation.json memvalidasi integritas dan cakupan, bukan validitas hukum.
 
 Pemetaan penjelasan bersifat kandidat. ID parent 2023 yang valid tidak membuktikan bahwa batas/isi ayat akurat; 37 relasi yang tidak memiliki anchor tepat tetap belum dipetakan. Untuk UU 2026, 142 unit ditautkan ke butir Pasal VII tanpa menentukan operasi perubahan. Pasal 599A dipertahankan sebagai target struktural dengan konteks butir 47, bukan dianggap pasal 2023 yang sudah tersedia. Semua materi di luar KUHP dipisahkan.
 
-**Kesimpulan:** pipeline Task 1–2, pembandingan OCR, pemisahan struktur, dan audit judul/pilot telah dieksekusi. Audit visual menyeluruh dan verifikasi relasi belum selesai. Tidak ada promosi ke indeks aktif. Pada checkpoint Task 1–2, Task 3–5 dan fine-tuning belum dikerjakan.
+**Kesimpulan:** pipeline Task 1–2, pembandingan OCR, pemisahan struktur, dan audit judul/pilot telah dieksekusi. Audit visual menyeluruh dan verifikasi relasi belum selesai. Tidak ada promosi ke indeks aktif. Task 3 telah selesai untuk pemetaan struktural; Task 4–5 dan fine-tuning belum dikerjakan.
 
 ## Audit pemetaan Task 3 — 13 Desember 2026
 
@@ -64,6 +64,13 @@ Batas item 20 (PDF hlm. 20–22), 44 (32–34), dan 55 (39–50) diperiksa di se
 
 Empat butir penjelasan (4, 39, 42, 43) dicocokkan dengan citra penjelasan UU 2023 hlm. 251, 314, 319, 321 dan UU 2026 hlm. 57, 67, 68. Bunyi unit lama/baru yang diperiksa disimpan dalam `data/curated/explanation_changes_2026.jsonl`. Pasal 48 berubah menjadi “Cukup jelas.”; Pasal 433 ayat (3) mengubah redaksi; Pasal 458 ayat (1) dan Pasal 466 ayat (1) menghilangkan paragraf kedua penjelasan lama. Penjelasan sekitar yang dicetak ulang dalam UU 2026 hanya konteks, tidak otomatis dianggap berubah.
 
-**Batas audit:** 55 operasi dan target terverifikasi visual, dan empat unit penjelasan tersebut telah dicocokkan bunyinya. `text_2026_candidate` untuk 51 butir normatif tetap hasil OCR yang belum diperiksa kata demi kata; 54 teks pasal UU 2023 dalam matriks juga masih `needs_review`. Oleh karena itu semua baris matriks mempertahankan `review_status=needs_review`, meskipun `mapping_review_status=verified_source`. Tidak ada snapshot hukum efektif atau indeks RAG aktif. `verified_source` pada pemetaan hanya menyatakan bahwa target/operasi/batas cocok dengan PDF, bukan bahwa pasal berlaku tanpa pengaruh aturan atau putusan lain.
+**Batas audit:** 55 operasi dan target terverifikasi visual, dan empat unit penjelasan tersebut telah dicocokkan bunyinya. Satu dari 51 butir normatif mempunyai `text_2026_verified`; 50 butir lain dan 54 teks pasal UU 2023 dalam matriks masih perlu pemeriksaan. Semua baris matriks mempertahankan `review_status=needs_review`, meskipun `mapping_review_status=verified_source`. Tidak ada snapshot hukum efektif atau indeks RAG aktif. `verified_source` pada pemetaan hanya menyatakan bahwa target/operasi/batas cocok dengan PDF, bukan bahwa pasal berlaku tanpa pengaruh aturan atau putusan lain.
+
+## Lanjutan audit teks Task 1 — 13 Desember 2026
+
+- Pasal 168–186 UU 1/2023 dicocokkan dengan citra PDF halaman 56–58. Jumlah pasal dengan bunyi `verified_source` naik dari 17 menjadi 36; 588 pasal masih `needs_review`. Teks sebelum/sesudah dan halaman sumber tercatat dalam `audit/corrections.jsonl` dan `audit/visual_findings.jsonl`.
+- Bunyi seluruh butir 1 Pasal VII UU 1/2026, termasuk Pasal 3 ayat (1)–(7) yang dicetak ulang, dicocokkan dengan halaman 9–10. Teksnya ada di `text_2026_verified` dan `audit/amendment_text_visual_findings_2026.jsonl`; kandidat OCR tetap disimpan sebagai `text_2026_candidate`. Satu koreksi sebelum/sesudah ada di `audit/amendment_text_corrections_2026.jsonl`.
+- OCR independen untuk halaman 9–50 UU 1/2026 menghasilkan 42/42 catatan halaman dan 55 catatan risiko per butir. Seluruh 42 halaman mempunyai selisih antarmesin, sebanyak 537 selisih halaman (294 kandidat prioritas kritis). Angka ini mencakup judul, kaki halaman, dan butir yang berbagi halaman; **bukan** jumlah kesalahan hukum yang telah dipastikan. Ke-54 teks item lengkap yang belum diperiksa masuk karantina, termasuk 4 item yang hanya mengubah penjelasan; dari sisi norma baru, 50/51 masih perlu audit kata demi kata.
+- Status hukum efektif, relasi penjelasan, dan indeks RAG aktif belum dibuat. Validasi struktural lulus; hasil ini tidak membuktikan bunyi yang belum dicek visual.
 
 Validasi: hash dua PDF sesuai manifest; 55 nomor, halaman, hash, subunit, dan empat penjelasan lolos pemeriksaan; 5/5 unit test lulus. Perintah: `python scripts/build_amendments_2026.py` dan `python -m unittest discover -s tests -v`.

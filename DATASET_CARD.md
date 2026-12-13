@@ -45,12 +45,12 @@ OCR PDF diketahui mengandung kesalahan huruf/angka, urutan objek teks dapat berb
 
 ## Kurasi Task 1–2 (13 Desember 2026)
 
-- data/curated/normative_units.jsonl: 1.911 unit (624 pasal, 597 anchor ayat, 690 anchor huruf); 17 teks pasal terverifikasi terhadap sumber dan 607 masih perlu review.
+- data/curated/normative_units.jsonl: 1.911 unit (624 pasal, 597 anchor ayat, 690 anchor huruf); 36 teks pasal terverifikasi terhadap sumber dan 588 masih perlu review.
 - data/curated/explanations.jsonl: 1.103 unit penjelasan; 936 dari UU 1/2023 (898 parent kandidat, 37 ambigu, 1 umum) dan 167 dari UU 1/2026 (142 dalam konteks butir KUHP Pasal VII, 24 di luar KUHP, 1 umum). Tiga teks penjelasan telah dicocokkan visual dengan sumber.
-- Seluruh 624 pasal dan 136 halaman penjelasan memiliki crosscheck OCR dari tampilan 365 halaman PDF. Mesin OCR en-US merupakan alat diagnostik; hasil tidak dipromosikan otomatis.
-- 72 judul yang diabaikan dan tiga selisih pilot telah diputuskan secara visual. 81 koreksi terdokumentasi; 506 catatan perbedaan OCR pasal dan 37 relasi penjelasan belum diputuskan berada di karantina.
+- Seluruh 624 pasal dan 136 halaman penjelasan memiliki crosscheck OCR dari 365 halaman PDF. Sebanyak 42 halaman perubahan Pasal VII UU 1/2026 juga memiliki OCR pembanding; total cakupan 407 halaman. Mesin OCR en-US merupakan alat diagnostik; hasil tidak dipromosikan otomatis.
+- 72 judul yang diabaikan dan tiga selisih pilot telah diputuskan secara visual. Terdapat 91 koreksi 2023 dan 1 koreksi butir 2026 berbukti; 494 catatan perbedaan OCR pasal, 54 item 2026 dengan teks lengkap belum terverifikasi, dan 37 relasi penjelasan belum diputuskan berada di karantina.
 - verified_source tidak menyatakan teks berlaku saat ini. Tidak ada snapshot hukum efektif, tidak ada indeks aktif baru, dan tidak ada data fine-tuning.
 
 ## Audit Task 3 (13 Desember 2026)
 
-Semua 55 target, operasi, subunit, dan batas butir Pasal VII UU 1/2026 dicocokkan dengan citra PDF halaman 9–50. Catatan per butir ada di `audit/amendment_visual_reviews_2026.jsonl`. Empat bunyi penjelasan yang berubah dibandingkan dengan citra kedua PDF. Pemetaan terverifikasi tidak berarti teks pasal atau keberlakuan hukumnya terverifikasi: 54 pasal lama dan 51 butir normatif baru masih perlu audit teks, lalu Task 4 perlu mengecek status hukum. Tidak ada indeks aktif baru yang dibuat.
+Semua 55 target, operasi, subunit, dan batas butir Pasal VII UU 1/2026 dicocokkan dengan citra PDF halaman 9–50. Catatan per butir ada di `audit/amendment_visual_reviews_2026.jsonl`. Empat bunyi penjelasan yang berubah dibandingkan dengan citra kedua PDF. Teks lengkap butir normatif 1 telah dicocokkan visual pada halaman 9–10; 50 butir normatif lain dan 54 pasal lama dalam matriks masih perlu audit teks. Task 4 masih perlu mengecek status hukum. Tidak ada indeks aktif baru yang dibuat.
