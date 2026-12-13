@@ -9,7 +9,7 @@
 
 - [UU 1/2023, KUHP](https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023): 345 halaman PDF, termasuk batang tubuh dan penjelasan.
 - [UU 1/2026, Penyesuaian Pidana](https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026): 260 halaman PDF; bagian perubahan KUHP dipisahkan dari materi di luar KUHP.
-- SHA-256 dan nama berkas sumber tercatat dalam `source_manifest.json`. PDF tidak disertakan dalam Git.
+- SHA-256 dan nama berkas sumber tercatat dalam `source_manifest.json`. Kedua PDF disertakan dalam `sources/` agar data dapat dibangun ulang.
 
 ## Isi dan format
 

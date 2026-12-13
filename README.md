@@ -12,7 +12,7 @@ Ekstraksi lokal dari [UU No. 1 Tahun 2023 tentang KUHP](https://peraturan.bpk.go
 
 ```text
 source_manifest.json                    identitas, hash, URL dan jumlah halaman PDF
-sources/                                PDF lokal, tidak ikut Git
+sources/                                PDF sumber, termasuk dalam Git
 scripts/build_full_rag_dataset.py       ekstraksi deterministik
 data/pages/                             605 halaman lengkap, teks mentah + provenance
 data/candidates/                        624 pasal 2023 dan 55 butir perubahan 2026
@@ -27,7 +27,7 @@ DATASET_CARD.md                         asal, kegunaan dan batasan dataset
 
 ## Bangun ulang
 
-Gunakan Python 3.12 dan `pip install -r requirements.txt`. Unduh PDF dari tautan resmi di atas ke `sources/` dengan nama yang tercantum dalam manifest. Program menolak berkas bila SHA-256 atau jumlah halaman tidak sesuai. Salinan PDF dari proyek lokal tersedia pada mesin pembuat dataset tetapi sengaja tidak dimasukkan ke Git.
+Gunakan Python 3.12 dan `pip install -r requirements.txt`. Kedua PDF sumber sudah tersedia dalam `sources/`. Program menolak berkas bila SHA-256 atau jumlah halaman tidak sesuai dengan manifest. Jika mengganti PDF dengan salinan dari tautan resmi, periksa hash dan versi dokumennya sebelum membangun ulang dataset.
 
 ```powershell
 python scripts/build_full_rag_dataset.py --manifest source_manifest.json --source-root sources --output . --pilot data/reference/pilot_articles.jsonl

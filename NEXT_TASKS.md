@@ -4,7 +4,7 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 
 ## Kondisi awal yang sudah tersedia
 
-- [x] Dua PDF teridentifikasi dengan SHA-256 dalam `source_manifest.json`; salinan lokal ada di `sources/` dan dikecualikan dari Git.
+- [x] Dua PDF teridentifikasi dengan SHA-256 dalam `source_manifest.json` dan disertakan dalam `sources/`.
 - [x] 345/345 halaman UU 1/2023 dan 260/260 halaman UU 1/2026 tersimpan di `data/pages/`.
 - [x] Kandidat Pasal 1–624 UU 1/2023 tersimpan di `data/candidates/kuhp_2023_articles.jsonl`; audit judul menunjukkan tidak ada nomor yang terlewat.
 - [x] Bagian perubahan KUHP pada Pasal VII UU 1/2026 dipisah menjadi 55 butir kandidat dalam `data/candidates/uu_2026_kuhp_amendment_items.jsonl`.

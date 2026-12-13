@@ -1,4 +1,3 @@
-sources/*.pdf
 .venv/
 __pycache__/
 *.pyc
