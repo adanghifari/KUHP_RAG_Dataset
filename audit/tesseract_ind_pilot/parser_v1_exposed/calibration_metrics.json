@@ -1,0 +1,77 @@
+{
+  "windows_en_US": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 8,
+      "ordinary_text": 6,
+      "machine_agreement": 10
+    },
+    "character_edits": 173,
+    "reference_characters": 27939,
+    "word_edits": 98,
+    "reference_words": 3962,
+    "cer": 0.006192061276352053,
+    "wer": 0.024734982332155476
+  },
+  "200dpi-psm3": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 9,
+      "ordinary_text": 5,
+      "machine_agreement": 10
+    },
+    "character_edits": 257,
+    "reference_characters": 27939,
+    "word_edits": 143,
+    "reference_words": 3962,
+    "cer": 0.009198611260245534,
+    "wer": 0.036092882382635035
+  },
+  "200dpi-psm6": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 8,
+      "ordinary_text": 5,
+      "machine_agreement": 11
+    },
+    "character_edits": 126,
+    "reference_characters": 27939,
+    "word_edits": 101,
+    "reference_words": 3962,
+    "cer": 0.004509824975840224,
+    "wer": 0.025492175668854113
+  },
+  "300dpi-psm3": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 9,
+      "ordinary_text": 5,
+      "machine_agreement": 10
+    },
+    "character_edits": 266,
+    "reference_characters": 27939,
+    "word_edits": 148,
+    "reference_words": 3962,
+    "cer": 0.009520741615662694,
+    "wer": 0.03735487127713276
+  },
+  "300dpi-psm6": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 8,
+      "ordinary_text": 5,
+      "machine_agreement": 11
+    },
+    "character_edits": 133,
+    "reference_characters": 27939,
+    "word_edits": 107,
+    "reference_words": 3962,
+    "cer": 0.004760370807831347,
+    "wer": 0.02700656234225139
+  }
+}

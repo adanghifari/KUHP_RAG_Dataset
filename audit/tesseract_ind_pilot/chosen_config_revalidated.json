@@ -1,0 +1,10 @@
+{
+  "config_id": "200dpi-psm6",
+  "unchanged_from_original_choice": true,
+  "comparison_script_sha256": "0e17f86d5890a70b25efd61313180674641e266b9186941f061553aa333dd6b2",
+  "current_calibration_metrics_sha256": "1a429c60da0ffd2f87b7453c8654d4f1e9bc8a2b6175869a10cef834c450a88c",
+  "original_selection_evidence": "chosen_config.json",
+  "repair_evidence": "parser_repair.json",
+  "holdout_status": "exposed_descriptive_only",
+  "note": "Original holdout was exposed before parser bug fix. Corrected results are descriptive; a fresh untouched holdout is needed for independent confirmation before full-corpus promotion."
+}

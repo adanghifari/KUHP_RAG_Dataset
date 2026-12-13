@@ -1,0 +1,21 @@
+{
+  "workdir": "D:\\college\\akademik\\mata-kuliah\\semester-7\\generative-ai\\task\\tubes-2\\KUHP_RAG_Dataset",
+  "attempts": [
+    {
+      "command": "uv pip install --target plan/tools/python --offline pymupdf",
+      "result": "Failed interpreter cache access; no install"
+    },
+    {
+      "command": "uv pip install --python <active python> --cache-dir plan/tools/uv-cache --target plan/tools/python pymupdf",
+      "result": "Failed to resolve pypi.org (DNS)"
+    },
+    {
+      "command": "python -m pip install --target plan/tools/python pymupdf --disable-pip-version-check --retries 0 --timeout 15",
+      "result": "No matching distribution found; import still unavailable"
+    },
+    {
+      "command": "python -m pip install --target plan/tools/python --index-url https://pypi.org/simple pymupdf --disable-pip-version-check --retries 0 --timeout 10",
+      "result": "No matching distribution found; import still unavailable"
+    }
+  ]
+}

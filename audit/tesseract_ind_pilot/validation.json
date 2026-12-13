@@ -1,0 +1,12 @@
+{
+  "result": "PASS: pilot provenance/structure; no claim of legal validity",
+  "unique_units": 72,
+  "initial_page_configurations": 180,
+  "extension_page_configurations": 30,
+  "agreement_sample": 30,
+  "visual_gold": 58,
+  "quarantined": 14,
+  "baseline_unchanged": true,
+  "holdout_status": "exposed_descriptive_only",
+  "full_corpus_approved": false
+}

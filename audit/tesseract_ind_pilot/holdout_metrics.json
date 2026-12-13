@@ -1,0 +1,32 @@
+{
+  "windows_en_US": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 11,
+      "machine_agreement": 8,
+      "ordinary_text": 5
+    },
+    "character_edits": 63,
+    "reference_characters": 9762,
+    "word_edits": 53,
+    "reference_words": 1363,
+    "cer": 0.00645359557467732,
+    "wer": 0.03888481291269259
+  },
+  "200dpi-psm6": {
+    "units": 24,
+    "gold_units": 24,
+    "classes": {
+      "critical_text": 8,
+      "machine_agreement": 11,
+      "ordinary_text": 5
+    },
+    "character_edits": 30,
+    "reference_characters": 9762,
+    "word_edits": 17,
+    "reference_words": 1363,
+    "cer": 0.003073140749846343,
+    "wer": 0.012472487160674981
+  }
+}

@@ -54,3 +54,11 @@ OCR PDF diketahui mengandung kesalahan huruf/angka, urutan objek teks dapat berb
 ## Audit Task 3 (13 Desember 2026)
 
 Semua 55 target, operasi, subunit, dan batas butir Pasal VII UU 1/2026 dicocokkan dengan citra PDF halaman 9–50. Catatan per butir ada di `audit/amendment_visual_reviews_2026.jsonl`. Empat bunyi penjelasan yang berubah dibandingkan dengan citra kedua PDF. Teks lengkap butir normatif 1 telah dicocokkan visual pada halaman 9–10; 50 butir normatif lain dan 54 pasal lama dalam matriks masih perlu audit teks. Task 4 masih perlu mengecek status hukum. Tidak ada indeks aktif baru yang dibuat.
+
+## Pilot pembanding Indonesia (13 Desember 2026)
+
+Pilot mencakup 72 unit unik dari 73 halaman: 46 pasal 2023, 12 butir 2026 dan 14 penjelasan terpisah. Empat konfigurasi calibration diuji; pilihan 200 dpi/PSM 6, ind/LSTM. Antrean selisih pada ID yang sama turun dari 47 menjadi 40 (14,9%), sebelum biaya audit agreement. Union antrean dan 30 ID audit yang sama mencakup 71 unit pada Windows versus 70 pada ind. Durasi review tidak tercatat; penghematan waktu belum terbukti.
+
+Sampel 30 agreement memakai 20 bukti visual sebelumnya dan 10 review baru; tidak ditemukan false agreement, tetapi tanpa kasus lintas halaman dan bukan sampel representatif seluruh korpus. Ledger pilot memuat 58 unit berbukti visual dan 14 karantina, termasuk 4 kegagalan alignment. Status kurasi utama tidak diubah atau dijumlahkan dengan hasil pilot.
+
+Holdout sudah dibuka sebelum perbaikan parser TSV tanda kutip; hasil yang diperbaiki deskriptif dan memerlukan konfirmasi baru sebelum perluasan. Model float ind diberikan pengguna dan dicatat hash-nya; asal commit upstream belum terautentikasi. Hasil membandingkan pipeline Windows en-US 120 dpi dengan ind 200 dpi, bukan efek bahasa murni. Rincian metode, gold, metrik, batasan dan reproduksi: [laporan pilot](audit/tesseract_ind_pilot/REPORT.md).

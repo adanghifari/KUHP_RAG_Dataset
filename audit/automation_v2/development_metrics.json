@@ -1,0 +1,25 @@
+{
+  "baseline": {
+    "units": 72,
+    "classes": {
+      "critical_text": 21,
+      "ordinary_text": 16,
+      "machine_agreement": 31,
+      "missing_or_boundary": 4
+    },
+    "gold_measured": 58,
+    "review_queue": 41
+  },
+  "candidate": {
+    "units": 72,
+    "classes": {
+      "critical_text": 22,
+      "ordinary_text": 18,
+      "machine_agreement": 32
+    },
+    "gold_measured": 58,
+    "review_queue": 40
+  },
+  "review_queue_reduction": 0.024390243902439046,
+  "note": "Development only; direct PyMuPDF primary, independent OCR label boundaries. Not a fresh holdout."
+}

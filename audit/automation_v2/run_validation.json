@@ -1,0 +1,9 @@
+{
+  "result": "PASS artifact provenance/consistency; full-corpus gate NOT PASSED",
+  "confirmation_units": 24,
+  "confirmation_ocr_pages": 30,
+  "regression_units": 96,
+  "baseline_unchanged": true,
+  "independent_v3_confirmation": false,
+  "full_corpus_approved": false
+}

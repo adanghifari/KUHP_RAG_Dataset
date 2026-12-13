@@ -1,0 +1,11 @@
+{
+  "scripts/run_tesseract_pilot.py": "6c7c06ada646a9834c491904ea06744d4bb18eb0013a7402ffb1fa4efd6b9eb7",
+  "scripts/execute_tesseract_pilot.py": "a00e7ac735edd3d777cd10d965ce59618afdf6ab83d7205d65abfcf506a8ff12",
+  "scripts/compare_tesseract_units.py": "0e17f86d5890a70b25efd61313180674641e266b9186941f061553aa333dd6b2",
+  "scripts/extend_tesseract_pilot.py": "d7a2184e1162f1f80e281c1c43338a9c1ff96ebc4dbbe2c85757393a856fc23b",
+  "scripts/summarize_tesseract_pilot.py": "0522f3c247b81ddc484eee27c41e799051e4fb47a56692614a3a77bd1db7b649",
+  "scripts/validate_tesseract_pilot.py": "c5fc4c1447474a87063e377bae5592fc6b6c422e725847fb8250567e5eaae0c5",
+  "scripts/validate_curated.py": "bce91c939d6fd89e1633bc8c280e18b5af727220142a945e8f3b57f9514ace37",
+  "tests/test_tesseract_comparison.py": "34e8ee574b7ede452d4ed4fd4ca4addedc5d5b9eb2238c5d00c62c3afb533624",
+  "tests/test_tesseract_pilot.py": "c8ac2dcd1b211705c7c670e7626cf2f9542a26920af9138512dcd51ed4fd64de"
+}

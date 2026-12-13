@@ -1,0 +1,9 @@
+{
+  "result": "BLOCKED",
+  "python_executable": "C:\\Users\\ardhi\\AppData\\Local\\hermes\\hermes-agent\\venv\\Scripts\\python.exe",
+  "dependency": "pymupdf",
+  "reason": "PyMuPDF unavailable. Install into plan/tools/python; do not replace primary with another PDF reader.",
+  "cause": "No module named 'pymupdf'",
+  "local_target": "D:\\college\\akademik\\mata-kuliah\\semester-7\\generative-ai\\task\\tubes-2\\KUHP_RAG_Dataset\\plan\\tools\\python",
+  "fallback_reader_used": false
+}

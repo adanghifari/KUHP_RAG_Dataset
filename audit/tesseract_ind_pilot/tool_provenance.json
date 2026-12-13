@@ -1,0 +1,14 @@
+{
+  "pdftotext": {
+    "executable": "C:\\Program Files\\MiKTeX\\miktex\\bin\\x64\\pdftotext.EXE",
+    "binary_sha256": "640b9a93fa31fc093860c635cd410a3e30f7d1e6166cb1130993fb1985f474ff",
+    "stdout": "",
+    "stderr": "\nSorry, but: Windows API error 5: Access is denied.\n\n\n\nMiKTeX could not rename the file 'C:\\Users\\ardhi\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{c5812bb0-91e7-49be-a7e7-cbd0c5d2e91c}\\MiKTeX\\miktex\\data\\le\\62a0f746f185563b5d884a3cde980de6.fndb-5.tmp'.\n\n\nSorry, but: Windows API error 5: Access is denied.\n\n\n\nMiKTeX could not rename the file 'C:\\Users\\ardhi\\AppData\\Local\\Packages\\openai.codex_2p2nqsd0c76g0\\AC\\#!sandbox.{c5812bb0-91e7-49be-a7e7-cbd0c5d2e91c}\\MiKTeX\\miktex\\data\\le\\76c956f7ba329bfbafb171d8479edcc1.fndb-5.tmp'.\n\npdftotext version 24.04.0\nCopyright 2005-2024 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC\n"
+  },
+  "model_info": {
+    "executable": "C:\\Program Files\\Tesseract-OCR\\combine_tessdata.exe",
+    "binary_sha256": "545c92f43d74a4479f5f5056b705ffd96d9553ee22dee428d23f2d68e96242dc",
+    "stdout": "LSTM: network=[1,48,0,1Ct3,3,16Mp3,3Lfys64Lfx96Lrx96Lfx384O1c1], int_mode=0, recoding=1, iteration=876700, sample_iteration=876737, null_char=84, learning_rate=0.001, momentum=0.5, adam_beta=0.999\nLayer Learning Rates: :0(Input)=0.001, :1:0(Convolve)=0.001, :1:1(ConvNL)=0.000353553, :2(Maxpool)=0.001, :3:0(Lfys64)=0.000353553, :4(Lfx96)=0.000353553, :5:0(Lrx96)=0.000353553, :6(Lfx384)=0.000353553, :7(Output)=0.000353553\n",
+    "stderr": ""
+  }
+}

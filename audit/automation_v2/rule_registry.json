@@ -1,0 +1,25 @@
+{
+  "rules": [
+    {
+      "id": "literal_tsv_quotes_v2",
+      "state": "already_implemented_and_tested",
+      "action": "QUOTE_NONE parser; no text substitution"
+    },
+    {
+      "id": "trailing_header_prefix_v1",
+      "state": "unit_tested_pending_pymupdf_integration",
+      "action": "Drop trailing header-only span only with printed page number and next consecutive real heading",
+      "visual_evidence": "boundary_visual_reviews.jsonl"
+    },
+    {
+      "id": "direct_pymupdf_primary_v1",
+      "state": "implemented_dependency_preflight_required",
+      "action": "Extract exact PyMuPDF words/coordinates; no substitution from OCR"
+    },
+    {
+      "id": "substantive_normalization",
+      "state": "forbidden",
+      "action": "No O/0, l/1, numeric, negation, category or punctuation replacement"
+    }
+  ]
+}

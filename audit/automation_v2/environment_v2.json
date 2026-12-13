@@ -1,0 +1,14 @@
+{
+  "pymupdf_version": "2.2",
+  "python": "3.11.15 (main, Jun 23 2026, 15:20:37) [MSC v.1944 64 bit (AMD64)]",
+  "module_sha256": {
+    "plan\\tools\\python\\pymupdf\\__init__.py": "eb5ebdf8802c5ab34c6b49cfc316864674e5ec9c27676054992963ec05e6c3cb",
+    "plan\\tools\\python\\pymupdf\\_extra.pyd": "63c46d8a57c8a91a790005e21f16153355c855805dc827e1a1bba364e4259fa1",
+    "plan\\tools\\python\\pymupdf\\_features.pyd": "898d44f52f53ba506d47fbfdb70cb9122bf1e9c41209d2a7cbe41a2288bb8868",
+    "plan\\tools\\python\\pymupdf\\_mupdf.pyd": "336f9f5d277116e4b253dd55d8006b0c26b75f36b261e4419f52f5d25e29180b",
+    "plan\\tools\\python\\pymupdf\\_tgif.pyd": "2e2c8fc1ddbf5a9adfc4c14c512c03cefb8a86353a6a3ba7a9812988efba70da"
+  },
+  "primary_engine": "PyMuPDF direct words/text",
+  "secondary_environment": "../tesseract_ind_pilot/environment.json",
+  "model_origin": "User-supplied ind model, hash recorded; upstream commit not independently authenticated"
+}

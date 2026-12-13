@@ -1,0 +1,21 @@
+{
+  "stage": "confirmation_failed_then_v3_regression",
+  "scope_inventory_complete": true,
+  "conflicts_diagnosed_or_explicitly_uncertain": 40,
+  "full_corpus_executed": false,
+  "holdout_selected": true,
+  "holdout_evaluated": true,
+  "full_corpus_gate": "NOT_PASSED",
+  "status": "not_passed_acceptance",
+  "blocker": null,
+  "development_integration_complete": true,
+  "dependency_resolved": true,
+  "primary_integration_tested": true,
+  "primary_pages_extracted": 103,
+  "holdout_role": "V2 unseen outcome preserved; now exposed for V3 regression",
+  "v3_fresh_confirmation_complete": false,
+  "agreement_audit_30_complete": false,
+  "tests_passed": 31,
+  "unresolved_selected_units": 13,
+  "next_action": "Resolve remaining pattern causes; freeze V3, obtain fresh confirmation and new agreement audit before proposing full corpus."
+}

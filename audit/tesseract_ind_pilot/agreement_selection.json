@@ -1,0 +1,312 @@
+{
+  "seed": 20261213,
+  "config_id": "200dpi-psm6",
+  "frame_count": 32,
+  "selected_count": 30,
+  "rule": "All novel agreement candidates first (insufficient to reach 30 alone), then seeded round-robin across source, text length >=200, cross-page strata. Selection frozen before novel visual inspection.",
+  "prior_visual_transcriptions_available": 20,
+  "novel_candidates": 10,
+  "frame_sha256": "40ffe9f023829e72c5df33263e22ba8c983aa2b31ae13480442ced19940f3e21",
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-353",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        120
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-31",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        14
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-84",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        31
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-10:pasal-82:ayat-5",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        60
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-g",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        262
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-150",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        53
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-444",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        316
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-44:pasal-473:ayat-8",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        69
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-54",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        38
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-43",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        32
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": false
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-178",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        57
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-168",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        56
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-19:pasal-103:ayat-4",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        62
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-1",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        58
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-623",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        228
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-181",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        58
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-52:pasal-613:ayat-2",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        71
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-23:pasal-136:ayat-1",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        64
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-484",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        170
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-180",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        57
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-4",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        11
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-184",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        58
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-478",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        167
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-39",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        31
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-171",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        56
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-172",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        56
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-179",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        57
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-174",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        57
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-173",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        56
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-476",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        166
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "comparison_class": "machine_agreement",
+      "prior_visual_available": true
+    }
+  ]
+}

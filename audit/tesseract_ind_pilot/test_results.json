@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-v"
+  ],
+  "exit_code": 0,
+  "tests_passed": 17,
+  "result": "PASS",
+  "review_date": "2026-12-13",
+  "output": "test_coverage_provenance_and_no_promotion (test_amendments.AmendmentArtifactTests.test_coverage_provenance_and_no_promotion) ... ok\ntest_599a_uses_amendment_context (test_curation.CurationTests.test_599a_uses_amendment_context) ... ok\ntest_reviewed_heading_boundary (test_curation.CurationTests.test_reviewed_heading_boundary) ... ok\ntest_structural_ocr_labels (test_curation.CurationTests.test_structural_ocr_labels) ... ok\ntest_validate (test_curation.CurationTests.test_validate) ... ok\ntest_agreement_can_still_be_wrong_against_visual_reference (test_tesseract_comparison.TesseractComparisonTests.test_agreement_can_still_be_wrong_against_visual_reference) ... ok\ntest_critical_differences_cannot_be_normalized_away (test_tesseract_comparison.TesseractComparisonTests.test_critical_differences_cannot_be_normalized_away) ... ok\ntest_exact_distance_matches_small_reference_implementation (test_tesseract_comparison.TesseractComparisonTests.test_exact_distance_matches_small_reference_implementation) ... ok\ntest_geometry_scaling_does_not_include_neighbor_unit (test_tesseract_comparison.TesseractComparisonTests.test_geometry_scaling_does_not_include_neighbor_unit) ... ok\ntest_literal_quotes_do_not_swallow_following_tsv_rows (test_tesseract_comparison.TesseractComparisonTests.test_literal_quotes_do_not_swallow_following_tsv_rows) ... ok\ntest_render_failure_is_checkpointed_and_can_be_retried (test_tesseract_comparison.TesseractComparisonTests.test_render_failure_is_checkpointed_and_can_be_retried) ... ok\ntest_validator_keeps_boundary_failures_quarantined_and_checks_provenance (test_tesseract_comparison.TesseractComparisonTests.test_validator_keeps_boundary_failures_quarantined_and_checks_provenance) ... ok\ntest_validator_rejects_false_agreement_and_automatic_promotion (test_tesseract_comparison.TesseractComparisonTests.test_validator_rejects_false_agreement_and_automatic_promotion) ... ok\ntest_existing_executable_without_ind_is_blocked (test_tesseract_pilot.TesseractPilotPreparationTests.test_existing_executable_without_ind_is_blocked) ... ok\ntest_frozen_baseline_rejects_overwrite (test_tesseract_pilot.TesseractPilotPreparationTests.test_frozen_baseline_rejects_overwrite) ... ok\ntest_missing_tool_cannot_be_reported_as_ocr_success (test_tesseract_pilot.TesseractPilotPreparationTests.test_missing_tool_cannot_be_reported_as_ocr_success) ... ok\ntest_selection_has_disjoint_prespecified_groups (test_tesseract_pilot.TesseractPilotPreparationTests.test_selection_has_disjoint_prespecified_groups) ... ok\n\n----------------------------------------------------------------------\nRan 17 tests in 0.946s\n\nOK\n"
+}

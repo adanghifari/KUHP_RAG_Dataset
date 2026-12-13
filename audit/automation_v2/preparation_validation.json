@@ -1,0 +1,11 @@
+{
+  "result": "PASS preparation structure/provenance only",
+  "target_units": 1758,
+  "conflict_records": 40,
+  "boundary_repairs_reproduced": 4,
+  "baseline_unchanged": true,
+  "primary_integration_tested": false,
+  "holdout_evaluated": false,
+  "full_corpus_gate": "NOT_PASSED",
+  "blocker": "PyMuPDF unavailable; installation failed"
+}

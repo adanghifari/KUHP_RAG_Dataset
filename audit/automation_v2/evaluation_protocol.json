@@ -1,0 +1,23 @@
+{
+  "seed": 20261214,
+  "development_units": 72,
+  "holdout_units": 24,
+  "holdout_composition": {
+    "article": 12,
+    "amendment_item": 6,
+    "explanation": 6
+  },
+  "holdout_minimum_cross_page": 6,
+  "agreement_audit_minimum": 30,
+  "agreement_pool_maximum": 72,
+  "audit_minimum_cross_page": 6,
+  "audit_maximum_cukup_jelas": 6,
+  "maximum_new_units": 96,
+  "split_policy": "Disjoint source-page/overlapping-content groups, exclude development and reused gold",
+  "gold_policy": "Full visual gold before unseen comparisons; never majority-vote gold",
+  "critical_misses_allowed": 0,
+  "false_agreements_allowed": 0,
+  "residual_reduction_minimum": 0.25,
+  "normalization": "NFC + line endings + inter-token whitespace; substantive characters retained",
+  "full_corpus_requires_explicit_user_approval": true
+}

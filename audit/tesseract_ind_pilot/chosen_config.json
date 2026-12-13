@@ -1,0 +1,96 @@
+{
+  "config_id": "200dpi-psm6",
+  "selection_rule": "calibration critical missed token spans, then CER, then WER; no holdout inspected",
+  "calibration_metrics_sha256": "1a429c60da0ffd2f87b7453c8654d4f1e9bc8a2b6175869a10cef834c450a88c",
+  "comparison_script_sha256": "1af59390eb9a46c9f5841ecb06e10962111f9bb420ec6bd50be5e687e05e511d",
+  "normalization": "NFC + whitespace; join explicit newline following an existing word-hyphen, preserving hyphen",
+  "calibration_units": 24,
+  "gold_units": 24,
+  "calibration_metrics_with_coverage": {
+    "windows_en_US": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "ordinary_text": 6,
+        "machine_agreement": 10
+      },
+      "character_edits": 173,
+      "reference_characters": 27939,
+      "word_edits": 98,
+      "reference_words": 3962,
+      "cer": 0.006192061276352053,
+      "wer": 0.024734982332155476,
+      "critical_missed_spans": 1,
+      "all_missed_spans": 2
+    },
+    "200dpi-psm3": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 9,
+        "ordinary_text": 5,
+        "machine_agreement": 10
+      },
+      "character_edits": 257,
+      "reference_characters": 27939,
+      "word_edits": 143,
+      "reference_words": 3962,
+      "cer": 0.009198611260245534,
+      "wer": 0.036092882382635035,
+      "critical_missed_spans": 0,
+      "all_missed_spans": 0
+    },
+    "200dpi-psm6": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "ordinary_text": 5,
+        "machine_agreement": 11
+      },
+      "character_edits": 126,
+      "reference_characters": 27939,
+      "word_edits": 101,
+      "reference_words": 3962,
+      "cer": 0.004509824975840224,
+      "wer": 0.025492175668854113,
+      "critical_missed_spans": 0,
+      "all_missed_spans": 0
+    },
+    "300dpi-psm3": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 9,
+        "ordinary_text": 5,
+        "machine_agreement": 10
+      },
+      "character_edits": 266,
+      "reference_characters": 27939,
+      "word_edits": 148,
+      "reference_words": 3962,
+      "cer": 0.009520741615662694,
+      "wer": 0.03735487127713276,
+      "critical_missed_spans": 0,
+      "all_missed_spans": 0
+    },
+    "300dpi-psm6": {
+      "units": 24,
+      "gold_units": 24,
+      "classes": {
+        "critical_text": 8,
+        "ordinary_text": 5,
+        "machine_agreement": 11
+      },
+      "character_edits": 133,
+      "reference_characters": 27939,
+      "word_edits": 107,
+      "reference_words": 3962,
+      "cer": 0.004760370807831347,
+      "wer": 0.02700656234225139,
+      "critical_missed_spans": 0,
+      "all_missed_spans": 0
+    }
+  }
+}
