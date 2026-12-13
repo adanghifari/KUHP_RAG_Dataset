@@ -6,6 +6,8 @@ Ekstraksi lokal dari [UU No. 1 Tahun 2023 tentang KUHP](https://peraturan.bpk.go
 
 **Ekstraksi dan pemisahan struktur selesai; audit visual teks penuh dan konsolidasi hukum belum selesai.** Arsip mencakup 345/345 halaman UU 2023 dan 260/260 halaman UU 2026. Kandidat Pasal 1–624 UU 2023 terdeteksi tanpa nomor terlewat. Bagian perubahan KUHP dalam Pasal VII UU 2026 dipecah menjadi 55 butir. Berkas kandidat awal masih berstatus `needs_review` karena lapisan teks PDF mengandung salah baca OCR. Lihat [laporan audit](audit/QA_REPORT.md).
 
+Rencana metode verifikasi ekstraksi berikutnya, menggunakan OCR gambar independen dan pemeriksaan selisih, ada di [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md). Metode baru ini belum dijalankan.
+
 `data/rag/verified_pilot_chunks.jsonl` memuat delapan pasal yang sebelumnya dibandingkan dengan tampilan PDF; hanya berkas pilot ini yang layak digunakan untuk demo jawaban terbatas dengan catatan cakupannya. `data/rag/candidate_chunks.jsonl` menyediakan 815 unit untuk kurasi dan uji retrieval, **belum layak menjadi sumber jawaban hukum tanpa review**. Unit kandidat terdiri dari 624 pasal 2023, 55 butir perubahan 2026, dan 136 halaman penjelasan dari kedua UU. Lampiran UU 2026 di luar KUHP tetap tersedia dalam arsip halaman.
 
 ## Struktur
@@ -47,16 +49,17 @@ Langkah berikutnya adalah memeriksa OCR, menyambungkan penjelasan ke pasal, meme
 
 | Keluaran | Jumlah/status |
 | --- | --- |
-| Pasal 2023 dengan catatan review | 624 (17 verified_source, 607 needs_review) |
+| Pasal 2023 dengan catatan review | 624 (36 verified_source, 588 needs_review) |
 | Anchor normatif turunan | 597 ayat, 690 huruf; kandidat, bukan chunk aktif |
 | Judul diabaikan | 72/72 diperiksa visual: 69 batas pasal dipindahkan, 3 rujukan |
 | Selisih pilot | 487, 494, 495 selesai dicocokkan dengan PDF |
-| OCR independen | 365 halaman dirender, 624 pasal dan 136 halaman penjelasan dibandingkan |
+| OCR independen | 407 halaman: 365 halaman audit sebelumnya dan 42 halaman perubahan Pasal VII UU 2026 |
 | Penjelasan 2023 | 936 unit (898 parent kandidat, 37 belum terpetakan tepat, 1 umum) |
 | Penjelasan 2026 | 167 unit (142 konteks butir Pasal VII, 24 di luar KUHP, 1 umum) |
 | Verifikasi teks penjelasan | 3 verified_source, 1.100 needs_review |
-| Karantina | 506 unit dengan perbedaan OCR belum diputuskan, 37 pemetaan ambigu |
-| Koreksi | 81 catatan berbukti (termasuk koreksi batas/judul) |
+| Karantina | 494 pasal 2023 dengan perbedaan OCR belum diputuskan, 54 item 2026 dengan teks lengkap belum diverifikasi, 37 pemetaan penjelasan ambigu |
+| Koreksi | 91 catatan 2023 dan 1 catatan teks perubahan 2026, semuanya dengan teks sebelum/sesudah |
+| Teks butir normatif UU 2026 | 1/51 terverifikasi visual; 50/51 menunggu audit kata demi kata |
 
 **data/curated/normative_units.jsonl** dan **data/curated/explanations.jsonl** bukan indeks aktif. verified_source hanya berarti teks telah dicocokkan dengan PDF versi sumber, bukan status hukum efektif. Anchor ayat/huruf masih kandidat dan menggunakan rentang sumber pasal induk. candidate_mapped berarti ID parent ada, tetapi hubungan belum disahkan secara visual. amendment_context_only berarti parent adalah butir perubahan 2026; target pasal/ayat yang tercetak belum dikonsolidasikan. Karena OCR pembanding berbahasa Inggris (en-US), kesamaan dan selisih bersifat diagnostik; tidak membuktikan kebenaran salah satu OCR.
 
@@ -70,6 +73,10 @@ Langkah berikutnya adalah memeriksa OCR, menyambungkan penjelasan ke pasal, meme
 | audit/quarantine.jsonl | Item berisiko yang ditahan sampai adjudikasi |
 | audit/secondary_ocr_pages.jsonl | OCR independen dari citra PDF; termasuk koordinat kata |
 | audit/ocr_crosscheck.jsonl | Selisih OCR per pasal dan per halaman penjelasan |
+| audit/secondary_ocr_amendment_pages_2026.jsonl | OCR independen 42 halaman Pasal VII UU 2026 |
+| audit/amendment_ocr_crosscheck_2026.jsonl | Selisih OCR per halaman dan risiko per butir perubahan |
+| audit/amendment_text_visual_findings_2026.jsonl | Bunyi butir 2026 yang dicocokkan visual |
+| audit/amendment_text_corrections_2026.jsonl | Teks kandidat dan teks terverifikasi sebelum/sesudah koreksi |
 | audit/curation_validation.json | Ringkasan statistik dan hasil validator |
 
 ### Bangun ulang kurasi
@@ -79,6 +86,8 @@ Dari root repository, dengan arsip halaman dan audit/secondary_ocr_pages.jsonl y
     python scripts/audit_ocr.py
     python scripts/build_explanations.py
     python scripts/crosscheck_ocr.py
+    python scripts/build_amendments_2026.py
+    python scripts/crosscheck_amendment_ocr.py
     python scripts/validate_curated.py
     python -m unittest discover -s tests -v
 
@@ -89,4 +98,20 @@ Script kurasi hanya menggunakan pustaka standar Python dan tidak mengubah PDF, e
     pdftoppm -f 52 -l 71 -r 120 -png "sources/UU Nomor 1 Tahun 2026.pdf" "plan/rendered/all2026"
     powershell.exe -NoProfile -File scripts/secondary_ocr.ps1
 
-Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan prioritas review; tidak diterapkan sebagai koreksi otomatis. Lanjutkan review visual dengan menambah bukti ke audit/visual_findings.jsonl, lalu jalankan ulang seluruh pipeline. Task 3–5 dan fine-tuning belum dikerjakan.
+Untuk membangun ulang OCR pembanding 42 halaman Pasal VII UU 2026, gunakan direktori render terpisah agar tidak mencampur halaman dengan keluaran sebelumnya:
+
+    New-Item -ItemType Directory -Force plan/rendered-amendments | Out-Null
+    pdftoppm -f 9 -l 50 -r 120 -png "sources/UU Nomor 1 Tahun 2026.pdf" "plan/rendered-amendments/all2026"
+    powershell.exe -NoProfile -File scripts/secondary_ocr.ps1 -InputDir plan/rendered-amendments -Output audit/secondary_ocr_amendment_pages_2026.jsonl
+    python scripts/crosscheck_amendment_ocr.py
+
+Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan prioritas review; tidak diterapkan sebagai koreksi otomatis. Lanjutkan review visual dengan menambah bukti ke audit/visual_findings.jsonl atau audit/amendment_text_visual_findings_2026.jsonl, lalu jalankan ulang seluruh pipeline. Task 1, 2, 4, dan 5 belum selesai; pemetaan struktural Task 3 telah selesai. Fine-tuning belum dikerjakan.
+
+## Audit pemetaan Task 3 (13 Desember 2026)
+
+`data/curated/amendments_2026.jsonl` memuat 55/55 butir Pasal VII dengan target, operasi dan subunit yang telah dicocokkan visual pada PDF. `audit/amendment_visual_reviews_2026.jsonl` menyimpan jejak halaman 9–50 per butir. Empat bunyi penjelasan yang berubah tersedia di `data/curated/explanation_changes_2026.jsonl` setelah perbandingan kedua PDF. Bangun ulang matriks dari root repository:
+
+    python scripts/build_amendments_2026.py
+    python -m unittest discover -s tests -v
+
+`mapping_review_status=verified_source` hanya berlaku untuk target, operasi, subunit, dan batas butir. Satu butir normatif mempunyai `text_2026_verified` setelah audit visual; 50 butir normatif lain masih menunggu. Ke-55 baris tetap `review_status=needs_review` karena bunyi lama, seluruh item, atau status hukum efektif belum selesai diperiksa. Pasal 599A adalah sisipan, tanpa teks lama pada 2023. Jangan memuat matriks sebagai snapshot KUHP efektif atau indeks RAG aktif. Sisa audit teks ada pada Task 1; pemeriksaan status hukum dan konsolidasi versi ada pada Task 4.

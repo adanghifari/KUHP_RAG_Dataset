@@ -1,0 +1,24 @@
+{
+  "law_id": "UU-1-2026",
+  "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+  "ocr_pages": 42,
+  "ocr_page_range": [
+    9,
+    50
+  ],
+  "amendment_items": 55,
+  "normative_items": 51,
+  "explanation_only_items": 4,
+  "pages_with_ocr_differences": 42,
+  "total_page_differences": 537,
+  "total_page_critical_candidates": 294,
+  "item_review_statuses": {
+    "needs_review": 55
+  },
+  "text_2026_review_statuses": {
+    "verified_source": 1,
+    "needs_review": 54
+  },
+  "unverified_item_quarantine_records": 54,
+  "scope": "OCR diagnostic only; the one verified text has separate visual evidence, and OCR never promotes a text status"
+}
