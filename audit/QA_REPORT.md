@@ -15,6 +15,8 @@ Rasio kemiripan di atas **bukan** pengesahan bunyi hukum. Tiga selisih harus dip
 
 ## Pekerjaan yang masih diperlukan untuk korpus aktif lengkap
 
+Checklist operasional, berkas keluaran, dan kriteria selesai tiap tahap ada di [NEXT_TASKS.md](../NEXT_TASKS.md).
+
 1. Audit visual pasal yang mengandung angka pidana, rupiah, rujukan silang, dan anomali OCR; simpan koreksi dengan bukti halaman.
 2. Hubungkan penjelasan pasal ke pasal batang tubuh dan pisahkan teks norma dari tafsir resmi.
 3. Petakan 55 butir perubahan 2026 ke pasal 2023; bedakan perubahan ayat, penjelasan, penghapusan, dan rujukan.

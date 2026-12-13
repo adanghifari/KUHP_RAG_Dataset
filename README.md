@@ -21,6 +21,7 @@ data/rag/candidate_chunks.jsonl         kandidat RAG, seluruhnya needs_review
 data/rag/verified_pilot_chunks.jsonl    indeks kecil yang sudah dicek visual
 audit/extraction_report.json            cakupan halaman/pasal, anomali, perbandingan pilot
 audit/QA_REPORT.md                      ringkasan kualitas dan pekerjaan tersisa
+NEXT_TASKS.md                           daftar tugas dan kriteria selesai untuk korpus aktif
 DATASET_CARD.md                         asal, kegunaan dan batasan dataset
 ```
 
@@ -38,5 +39,5 @@ Program memakai lapisan teks PDF PyMuPDF dan pengurutan posisi. Ia **tidak** men
 
 Untuk aplikasi hukum saat ini, muat hanya `verified_pilot_chunks.jsonl` dan tampilkan tautan serta halaman sumber. Jika memakai `candidate_chunks.jsonl` untuk eksperimen pencarian, tampilkan status `needs_review` dan jangan menyajikan isi tersebut sebagai kutipan hukum yang telah diverifikasi. UU 1/2026 juga mengatur hal di luar KUHP, sehingga arsip lengkapnya tidak otomatis menjadi korpus KUHP aktif.
 
-Langkah berikutnya adalah memeriksa OCR, menyambungkan penjelasan ke pasal, memetakan setiap operasi perubahan 2026 ke pasal 2023, dan mengecek status resmi terkait sebelum membuat snapshot KUHP aktif yang lebih luas. Daftar pekerjaan yang masih terbuka ada dalam [laporan audit](audit/QA_REPORT.md).
+Langkah berikutnya adalah memeriksa OCR, menyambungkan penjelasan ke pasal, memetakan setiap operasi perubahan 2026 ke pasal 2023, dan mengecek status resmi terkait sebelum membuat snapshot KUHP aktif yang lebih luas. Urutan kerja dan kriteria selesainya ada di [NEXT_TASKS.md](NEXT_TASKS.md); temuan awal ada di [laporan audit](audit/QA_REPORT.md).
 
