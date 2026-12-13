@@ -1,7 +1,7 @@
 {
   "article_review_status": {
-    "verified_source": 17,
-    "needs_review": 607
+    "verified_source": 36,
+    "needs_review": 588
   },
   "normative_unit_types": {
     "pasal": 624,
@@ -29,13 +29,14 @@
     "needs_review": 1100,
     "verified_source": 3
   },
-  "corrections": 81,
+  "corrections": 91,
   "quarantine": {
     "explanation_mapping": 37,
-    "ocr_crosscheck": 506
+    "ocr_crosscheck": 494,
+    "amendment_text_ocr_crosscheck": 54
   },
   "crosscheck_records": 760,
   "article_differences": 518,
-  "source_verified": 17,
+  "source_verified": 36,
   "result": "PASS: structural validation only; not active legal corpus"
 }

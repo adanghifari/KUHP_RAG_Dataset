@@ -101,6 +101,9 @@ def main():
     normative = {str(x["article"]): x for x in rows("data/curated/normative_units.jsonl")}
     explanation = rows("data/curated/explanations.jsonl")
     visual_reviews = {x["item_number"]: x for x in rows("audit/amendment_visual_reviews_2026.jsonl")}
+    text_findings = rows("audit/amendment_text_visual_findings_2026.jsonl")
+    assert len({x["item_number"] for x in text_findings}) == len(text_findings), "Duplicate amendment text finding"
+    text_reviews = {x["item_number"]: x for x in text_findings}
     replacements = {x["item_number"]: x for x in rows("data/curated/explanation_changes_2026.jsonl")}
     assert [x["item_number"] for x in items] == list(range(1, 56)), "55 numbered items required"
     assert set(visual_reviews) == set(range(1, 56)), "Visual mapping audit must cover all 55 items"
@@ -117,6 +120,12 @@ def main():
         assert visual["visual_pdf_pages"] and visual["visual_pdf_pages"][-1] <= 50
         assert set(visual["visual_pdf_pages"]).issubset(item["pdf_pages"])
         assert visual["instruction_detail_verified"] == DETAILS.get(number, ADDED_AYAT.get(number))
+        text_review = text_reviews.get(number)
+        if text_review:
+            assert number not in EXPLANATION_ONLY, "Explanation-only item must use explanation_changes_2026"
+            assert text_review["source_sha256"] == item["source_sha256"]
+            assert text_review["pdf_pages"] == visual["visual_pdf_pages"]
+            assert text_review["text"].strip() and text_review["reviewed_at"] and text_review["reviewer"]
         text_2026 = item["text"]
         # Printed continuation cues on page bottoms belong to the *next*
         # item, while some extracted items begin with that cue repeated before
@@ -187,6 +196,9 @@ def main():
             "source_2026_sha256": item["source_sha256"],
             "source_2026_official_url": item["official_url"],
             "text_2026_candidate": text_2026,
+            "text_2026_verified": text_review["text"] if text_review else None,
+            "text_2026_review_status": "verified_source" if text_review else "needs_review",
+            "text_2026_visual_reason": text_review["reason"] if text_review else None,
             "text_2026_kind": "whole_amendment_item_not_clean_replacement_article",
             "text_2023_affected_explanation_verified": replacement["text_2023_verified"] if replacement else None,
             "text_2026_affected_explanation_verified": replacement["text_2026_verified"] if replacement else None,
@@ -217,6 +229,27 @@ def main():
     with output.open("w", encoding="utf-8", newline="\n") as stream:
         for row in mapped:
             stream.write(json.dumps(row, ensure_ascii=False) + "\n")
+    correction_output = ROOT / "audit/amendment_text_corrections_2026.jsonl"
+    with correction_output.open("w", encoding="utf-8", newline="\n") as stream:
+        for row in mapped:
+            finding = text_reviews.get(row["item_number"])
+            if not finding or row["text_2026_candidate"] == row["text_2026_verified"]:
+                continue
+            correction = {
+                "correction_id": f"correction:amendment-text:{row['item_number']:02}",
+                "correction_type": "amendment_text",
+                "unit_id": row["item_id"],
+                "law_id": "UU-1-2026",
+                "source_sha256": row["source_2026_sha256"],
+                "official_url": row["source_2026_official_url"],
+                "pdf_pages": finding["pdf_pages"],
+                "before": row["text_2026_candidate"],
+                "after": row["text_2026_verified"],
+                "reason": finding["reason"],
+                "reviewed_at": finding["reviewed_at"],
+                "reviewer": finding["reviewer"],
+            }
+            stream.write(json.dumps(correction, ensure_ascii=False) + "\n")
     print(f"Wrote {len(mapped)} candidate mappings to {output}")
 
 
