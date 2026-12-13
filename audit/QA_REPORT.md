@@ -54,4 +54,10 @@ OCR sekunder Windows memanfaatkan citra Poppler 120 dpi serta koordinat kata unt
 
 Pemetaan penjelasan bersifat kandidat. ID parent 2023 yang valid tidak membuktikan bahwa batas/isi ayat akurat; 37 relasi yang tidak memiliki anchor tepat tetap belum dipetakan. Untuk UU 2026, 142 unit ditautkan ke butir Pasal VII tanpa menentukan operasi perubahan. Pasal 599A dipertahankan sebagai target struktural dengan konteks butir 47, bukan dianggap pasal 2023 yang sudah tersedia. Semua materi di luar KUHP dipisahkan.
 
-**Kesimpulan:** pipeline Task 1–2, pembandingan OCR, pemisahan struktur, dan audit judul/pilot telah dieksekusi. Audit visual menyeluruh dan verifikasi relasi belum selesai. Tidak ada promosi ke indeks aktif. Task 3–5 dan fine-tuning belum dikerjakan.
+**Kesimpulan:** pipeline Task 1–2, pembandingan OCR, pemisahan struktur, dan audit judul/pilot telah dieksekusi. Audit visual menyeluruh dan verifikasi relasi belum selesai. Tidak ada promosi ke indeks aktif. Pada checkpoint Task 1–2, Task 3–5 dan fine-tuning belum dikerjakan.
+
+## Checkpoint kandidat Task 3 — 13 Desember 2026
+
+`data/curated/amendments_2026.jsonl` berisi 55/55 nomor butir Pasal VII, masing-masing dengan target, jenis operasi kandidat, teks sumber 2023, teks butir 2026, halaman kedua PDF, hash, dan status review. Kategori kandidat: 41 perubahan pasal/subunit, 4 penambahan ayat, 4 perubahan penjelasan, 2 penghapusan pasal, 1 penghapusan ayat, 2 perubahan campuran dengan penghapusan, dan 1 penyisipan Pasal 599A. Seluruh 55 baris `needs_review`; 54 target 2023 yang sudah ada juga `needs_review`. Ini pemetaan struktural dari hasil ekstraksi, belum verifikasi visual bunyi hukum.
+
+Empat butir penjelasan (4, 39, 42, 43) hanya menghubungkan kandidat penjelasan, belum membuktikan teks penjelasan pengganti. Butir 20 dan 44 melintasi tiga halaman; butir 55 melintasi 13 halaman; akhir butir pada halaman 50 diperiksa visual, lalu judul BAB IV dikeluarkan dari matriks kandidat (berkas kandidat asal tetap utuh). Batas dan isi semua butir perlu dicek pada citra PDF, terutama butir lintas halaman. Tidak ada snapshot efektif atau indeks RAG aktif yang dibuat.

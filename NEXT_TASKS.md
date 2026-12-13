@@ -36,10 +36,12 @@ Dokumen ini adalah daftar kerja untuk repo **KUHP_RAG_Dataset**. Ekstraksi awal 
 
 ## 3. Petakan perubahan UU 1/2026
 
+**Checkpoint kandidat 13 Desember 2026:** 55/55 butir punya target dan operasi kandidat dalam `data/curated/amendments_2026.jsonl`. Seluruhnya `needs_review`; 54 teks target UU 2023 juga `needs_review`, sedangkan Pasal 599A belum ada di 2023. Butir 20, 44, dan 55 melintasi lebih dari dua halaman; butir 55 mencapai 13 halaman; batas akhirnya sebelum BAB IV pada halaman 50 sudah diperiksa visual dan judul BAB IV dipotong dari matriks kandidat. Pemetaan ini belum lolos pembacaan visual seluruh butir atau penetapan bunyi efektif.
+
 - [ ] Baca seluruh 55 butir Pasal VII terhadap PDF; identifikasi pasal UU 1/2023 yang diubah, ditambah, dihapus, atau hanya penjelasannya yang berubah.
-- [ ] Simpan tabel `data/curated/amendments_2026.jsonl`: nomor butir, target pasal/ayat, jenis operasi, teks 2023, teks 2026, halaman kedua PDF, dan status pemeriksaan.
+- [x] Simpan tabel kandidat `data/curated/amendments_2026.jsonl`: nomor butir, target pasal/ayat, jenis operasi, teks 2023, teks 2026, halaman kedua PDF, dan status pemeriksaan.
 - [ ] Periksa bahwa setiap butir 1–55 terpetakan atau masuk karantina dengan alasan. Butir panjang yang berlanjut lintas halaman harus diperiksa batas awal/akhirnya.
-- [ ] Arsipkan bagian UU 1/2026 yang mengatur UU lain dalam `data/pages/`; jangan memasukkannya otomatis sebagai pasal KUHP.
+- [x] Arsipkan bagian UU 1/2026 yang mengatur UU lain dalam `data/pages/`; jangan memasukkannya otomatis sebagai pasal KUHP.
 
 **Selesai bila:** matriks perubahan memiliki satu jejak untuk setiap butir, tanpa menimpa teks awal atau menebak target yang ambigu.
 

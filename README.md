@@ -89,4 +89,12 @@ Script kurasi hanya menggunakan pustaka standar Python dan tidak mengubah PDF, e
     pdftoppm -f 52 -l 71 -r 120 -png "sources/UU Nomor 1 Tahun 2026.pdf" "plan/rendered/all2026"
     powershell.exe -NoProfile -File scripts/secondary_ocr.ps1
 
-Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan prioritas review; tidak diterapkan sebagai koreksi otomatis. Lanjutkan review visual dengan menambah bukti ke audit/visual_findings.jsonl, lalu jalankan ulang seluruh pipeline. Task 3–5 dan fine-tuning belum dikerjakan.
+Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan prioritas review; tidak diterapkan sebagai koreksi otomatis. Lanjutkan review visual dengan menambah bukti ke audit/visual_findings.jsonl, lalu jalankan ulang seluruh pipeline. Pada checkpoint Task 1–2, Task 3–5 dan fine-tuning belum dikerjakan.
+
+## Pemetaan kandidat Task 3 (13 Desember 2026)
+
+`data/curated/amendments_2026.jsonl` memuat 55/55 butir Pasal VII UU 1/2026 dengan target Pasal KUHP, jenis operasi kandidat, teks sumber 2023, teks butir 2026, halaman PDF, dan hash sumber. Bangun ulang dari root repository:
+
+    python scripts/build_amendments_2026.py
+
+Semua pemetaan masih `needs_review`; 54 target lama pada 2023 juga belum lolos verifikasi teks. Butir 47 menyisipkan Pasal 599A sehingga tidak memiliki teks 2023. Empat butir hanya mengubah penjelasan; tautan konteks penjelasannya belum membuktikan teks pengganti. Matriks ini tidak boleh dimuat sebagai snapshot KUHP efektif atau indeks RAG aktif. Lihat `NEXT_TASKS.md` dan `audit/QA_REPORT.md` untuk pekerjaan visual yang tersisa.
