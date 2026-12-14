@@ -1,0 +1,85 @@
+{
+  "audit_id": "full-corpus-agreement-audit-v1",
+  "comparisons_sha256": "b513823b8d88d7ee8cd9471f886274d147aa992f623dd60938672ac763b0ff60",
+  "computed_at_utc": "2026-12-13T19:07:58.269938+00:00",
+  "curation_statuses_changed": false,
+  "limitations": [
+    "Stratified diagnostic sample; the observed rate is not a corpus-wide accuracy estimate.",
+    "Visual reference is a single-pass assistant transcription and is not legal adjudication.",
+    "No status promotion or acceptance-gate override is implied by these results."
+  ],
+  "modes": {
+    "baseline": {
+      "both_engines_exact_matches": 30,
+      "by_stratum": {
+        "amendment_item": {
+          "both_engines_exact_matches": 3,
+          "false_agreements_observed": 0,
+          "n": 3
+        },
+        "article": {
+          "both_engines_exact_matches": 10,
+          "false_agreements_observed": 0,
+          "n": 10
+        },
+        "explanation_short": {
+          "both_engines_exact_matches": 9,
+          "false_agreements_observed": 0,
+          "n": 9
+        },
+        "explanation_substantive": {
+          "both_engines_exact_matches": 8,
+          "false_agreements_observed": 0,
+          "n": 8
+        }
+      },
+      "comparison_classes": {
+        "machine_agreement": 30
+      },
+      "false_agreements_observed": 0,
+      "primary_exact_matches": 30,
+      "secondary_exact_matches": 30,
+      "units": 30
+    },
+    "candidate": {
+      "both_engines_exact_matches": 30,
+      "by_stratum": {
+        "amendment_item": {
+          "both_engines_exact_matches": 3,
+          "false_agreements_observed": 0,
+          "n": 3
+        },
+        "article": {
+          "both_engines_exact_matches": 10,
+          "false_agreements_observed": 0,
+          "n": 10
+        },
+        "explanation_short": {
+          "both_engines_exact_matches": 9,
+          "false_agreements_observed": 0,
+          "n": 9
+        },
+        "explanation_substantive": {
+          "both_engines_exact_matches": 8,
+          "false_agreements_observed": 0,
+          "n": 8
+        }
+      },
+      "comparison_classes": {
+        "machine_agreement": 30
+      },
+      "false_agreements_observed": 0,
+      "primary_exact_matches": 30,
+      "secondary_exact_matches": 30,
+      "units": 30
+    }
+  },
+  "n_units": 30,
+  "promotion_authorized": false,
+  "sampling_basis": "candidate machine_agreement from full_corpus_v1; baseline review_status needs_review; prior visual-gold/holdout unit IDs excluded",
+  "selected_before_visual_review": true,
+  "selection_sha256": "e09ba3bafdcfb0478e8933cd29648cdb5f1c9477018547df93a346634143ebe8",
+  "selection_units": 30,
+  "unique_source_pages": 30,
+  "visual_gold_sha256": "ca913ded5a901f3e10bcb84e54aa7d3310ffdfa13d5b059116bf19c28472250a"
+}

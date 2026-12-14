@@ -1,0 +1,69 @@
+{
+  "batch_id": "full-corpus-v1-pasal394-and-pasal103-explanations-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_pasal394_and_pasal103_explanations_v1.jsonl",
+  "images": [
+    {"pdf_page": 135, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p135-200dpi.png", "image_sha256": "2f005a06bd762e02d19b6bdd0dd5b3a2d4e228215c0d401601b9fc14caff3968"},
+    {"pdf_page": 266, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p266-200dpi.png", "image_sha256": "6cd6bf3e62d4498379e51b0f6d11bd74d137a7b7e1f82efd30832a59a5a8d767"}
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-394",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [135],
+      "expected_before_text_sha256": "f1227d13bddc3a481197618f3b5726e235f17a6a8f46c2a71809526e6672e995",
+      "verified_pdf_pages": [135],
+      "image_pages": [135],
+      "verified_source_spans": [{"pdf_page": 135, "line_start": 10, "line_end": 19}],
+      "verified_text": "Setiap Orang yang meminta untuk dimasukkan keterangan palsu ke dalam suatu akta autentik mengenai suatu hal yang kebenarannya seharusnya dinyatakan oleh akta tersebut, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah keterangan tersebut sesuai dengan yang sebenarnya, jika penggunaan tersebut dapat menimbulkan kerugian, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI.",
+      "finding": "Rendered source p.135 confirms the complete Pasal 394 through kategori VI. The extracted ‘(tqiuh)’ is corrected to ‘(tujuh)’. The next Bagian Ketiga heading is excluded from the article text."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-103:ayat-2:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [266],
+      "expected_before_text_sha256": "573a4b767803f7ebfd8c4b2018265c178f4a11fa8a1d1106785b39e93d42a567",
+      "verified_pdf_pages": [266],
+      "image_pages": [266],
+      "verified_source_spans": [{"pdf_page": 266, "line_start": 30, "line_end": 32}],
+      "verified_text": "Yang dimaksud dengan “seseorang” adalah pihak keluarga yang mampu merawat atau pihak lain yang memiliki kepedulian dan mampu untuk merawat yang bersangkutan.",
+      "finding": "Rendered source p.266 under Ayat (2), Huruf b confirms the complete explanation for Pasal 103. The text-layer ‘adq’lah’ is corrected to ‘adalah’; the source unit and locator refer to the lower Huruf b under Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-103:ayat-2:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [266],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [266],
+      "image_pages": [266],
+      "verified_source_spans": [{"pdf_page": 266, "line_start": 34, "line_end": 34}],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.266 under Ayat (2), Huruf c states ‘Cukup jelas.’ The locator is limited to that label's text."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-103:ayat-2:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [266],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [266],
+      "image_pages": [266],
+      "verified_source_spans": [{"pdf_page": 266, "line_start": 36, "line_end": 36}],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.266 under Ayat (2), Huruf d states ‘Cukup jelas.’ The locator is limited to that label's text."
+    }
+  ]
+}

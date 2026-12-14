@@ -1,0 +1,135 @@
+{
+  "diagnostic_id": "2026-12-14_csv_comparison_diagnostic_v1",
+  "created_date": "2026-12-14",
+  "decision": "DIAGNOSTIC_ONLY_NO_STATUS_CHANGES",
+  "input_files": [
+    {
+      "file": "UU_1_2023_per_pasal.csv",
+      "bytes": 340658,
+      "sha256": "dc2bbd705eaf9ad979a850b02e052ec544c7c167e539d7fa8ec1446b418cece4",
+      "extraction_provenance": "not supplied in CSV"
+    },
+    {
+      "file": "UU_1_2026_per_pasal.csv",
+      "bytes": 74071,
+      "sha256": "54210b380581b5460920f54ff8211a2abde5507392d56ce267d7ba40af54b047",
+      "extraction_provenance": "not supplied in CSV"
+    },
+    {
+      "file": "UU_2023_2026_per_pasal_gabungan.csv",
+      "bytes": 414634,
+      "sha256": "67dbcd5ae857baca9fc0a5d2c70e9d5a0abcda0fdc868fd2141efbc4e38d78b9",
+      "extraction_provenance": "not supplied in CSV"
+    }
+  ],
+  "csv_rows": {
+    "uu_1_2023": 624,
+    "uu_1_2026": 63,
+    "combined": 687
+  },
+  "combined_is_exact_ordered_concatenation_of_individual_csvs": true,
+  "active_scope": {
+    "total_targets": 1758,
+    "current_status_counts": {
+      "verified_source": 412,
+      "needs_review": 1346
+    },
+    "queue_before": 1346,
+    "csv_covered_pending_targets": 613,
+    "uncovered_pending_targets": 733
+  },
+  "uu_1_2023": {
+    "rows_mapped": 624,
+    "status_counts": {
+      "verified_source": 66,
+      "needs_review": 558
+    },
+    "needs_review_rows": 558,
+    "needs_review_exact_after_nfkc_whitespace_only": 288,
+    "needs_review_nonexact": 270,
+    "exact_pending_by_candidate_class": {
+      "machine_agreement": 100,
+      "critical_text": 122,
+      "ordinary_text": 66
+    },
+    "exact_pending_rows_containing_literal_parenthesis_21": 73
+  },
+  "uu_1_2026": {
+    "rows_total": 63,
+    "mapped_to_frozen_pas_vii_items_1_55": 55,
+    "unmapped_labels_not_counted_in_frozen_scope": [
+      "Pasal I",
+      "Pasal II",
+      "Pasal III",
+      "Pasal IV",
+      "Pasal V",
+      "Pasal VI",
+      "Pasal VIII",
+      "Pasal IX"
+    ],
+    "status_counts_for_mapped_items": {
+      "needs_review": 55
+    },
+    "needs_review_rows": 55,
+    "exact_direct_change_clause_plus_body": 6,
+    "exact_after_inserting_target_article_heading_field": 16,
+    "exact_direct_by_candidate_class": {
+      "machine_agreement": 4,
+      "critical_text": 2
+    },
+    "exact_with_heading_by_candidate_class": {
+      "machine_agreement": 3,
+      "critical_text": 12,
+      "ordinary_text": 1
+    },
+    "comparison_caveat": "CSV splits amendment metadata/body; candidate text retains printed headings/page spillover. Exact counts are diagnostic and depend on field alignment."
+  },
+  "comparison_method": {
+    "normalization": "Unicode NFKC and whitespace collapse only; case, digits, punctuation, negation, and OCR-confusable characters preserved.",
+    "not_performed": [
+      "no OCR correction",
+      "no majority voting",
+      "no source-PDF promotion",
+      "no review-status change"
+    ],
+    "provenance": "CSV files provide no extraction library/version/method metadata; previous page inspection showed matching OCR-layer error signatures in CSV and PDF text extraction."
+  },
+  "queue_reduction": {
+    "official_before": 1346,
+    "official_after": 1346,
+    "official_status_changes": 0,
+    "why": "The comparison inputs have unverified provenance and are not demonstrated to be an independent witness of the printed page. The existing acceptance gate and source-verification rules remain in force."
+  },
+  "comparison_rows": 687,
+  "source_layer_spot_checks": {
+    "purpose": "Document visual evidence that the embedded PDF text layer can disagree with the printed page image.",
+    "render_tool": "Poppler pdftoppm, 200 dpi for retained audit images",
+    "extraction_tool": "Poppler pdftotext -layout for text-layer sample; pdfimages -list confirmed a full-page 400 dpi grayscale 1-bit image on each inspected source page.",
+    "spot_checks": [
+      {
+        "law_id": "UU-1-2023",
+        "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+        "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+        "pdf_page_index_1_based": 2,
+        "printed_page_label": "2",
+        "visual_reading": "(2) Dalam",
+        "pdftotext_reading": "(21 Dalarn",
+        "page_image_file": "evidence/UU-1-2023-p002-002.png",
+        "page_image_sha256": "af56ca7dfe3418c1bb3b8838eae60569f6a536a7fcc0769a1dcfdeee930ad8ff",
+        "scope": "one illustrative spot check; not a full-page-corpus audit"
+      },
+      {
+        "law_id": "UU-1-2026",
+        "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+        "source_pdf_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+        "pdf_page_index_1_based": 2,
+        "printed_page_label": "2",
+        "visual_reading": "(1) Dalam",
+        "pdftotext_reading": "(l) Dalam",
+        "page_image_file": "evidence/UU-1-2026-p002-002.png",
+        "page_image_sha256": "80e9eae89efeda3ec0d88e31b387bfa2ed76561a871a82472c33096e6096c1cd",
+        "scope": "one illustrative spot check; not a full-page-corpus audit"
+      }
+    ]
+  }
+}

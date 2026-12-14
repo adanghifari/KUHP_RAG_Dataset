@@ -1,0 +1,335 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p294-295-pasals291-302-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered 200 dpi source PDF pages after inspecting candidate text and locators. The complete visible unit, heading/leaf label, text, and boundary against adjacent headings were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p294-295_pasals291-302_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 294,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p294-200dpi.png",
+      "image_sha256": "f5f2c3d14e879851122025b397e08ea71e401003432137f50caa43699faf6479"
+    },
+    {
+      "pdf_page": 295,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p295-200dpi.png",
+      "image_sha256": "94e37cf635a59cd94e29439f2e0f3291432380b96fd31cbe7c324c3f52aef8ad"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-291",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        294,
+        295
+      ],
+      "expected_before_text_sha256": "e3efedce9887679584346dbda1bab015e8c76c5a2759a9ded0f25f0537cd14e1",
+      "verified_pdf_pages": [
+        294
+      ],
+      "image_pages": [
+        294
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 294,
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.294 shows the complete Pasal 291 entry “Cukup jelas.” before the Pasal 292 continuation cue. Removed OCR spillover from p.295 header/page marker and narrowed the locator to p.294."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-292",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "90f908b550a84171ccfd1d891d8dbfc1d76abe5313319bc1120b182cfe754d60",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 5,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “pelapor” adalah orang yang memberikan laporan, informasi, atau keterangan kepada penegak hukum mengenai Tindak Pidana yang akan, sedang, atau telah terjadi.",
+      "finding": "Rendered p.295 shows the complete Pasal 292 explanation. Corrected the OCR corruption in “pelapor”; the unit ends before Pasal 293."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-293",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.295 shows Pasal 293 followed by “Cukup jelas.”; it ends before Pasal 294."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-294",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "14c5ee7ac19a6b81228ad41b50cfdacda1280bdb1228a6671a626a2cd1972443",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 11,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “saksi” adalah saksi dalam semua lingkungan peradilan dan Mahkamah Konstitusi.",
+      "finding": "Rendered p.295 shows the complete Pasal 294 explanation. Corrected OCR punctuation after “saksi”; it ends before Pasal 295."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-295",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.295 shows Pasal 295 followed by “Cukup jelas.”; it ends before Pasal 296."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-296",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 16,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.295 shows Pasal 296 followed by “Cukup jelas.”; it ends before Pasal 297."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-297",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "e2ec07afa222348f3b97a972d803855c4bbfa2a05a477bdec8484cdc89f4733c",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 18,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “kehilangan pekerjaan” termasuk diberhentikan atau demosi.",
+      "finding": "Rendered p.295 shows the complete Pasal 297 explanation. Corrected OCR “peke{aan” to the visibly printed “pekerjaan”; it ends before Pasal 298."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-298",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.295 shows Pasal 298 followed by “Cukup jelas.”; it ends before Pasal 299."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-299",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.295 shows Pasal 299 followed by “Cukup jelas.”; it ends before Pasal 300."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-300",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "200f06942e3eccb552e7ff9694461ea5a05cabcce62c91106e0e94bc31cffc58",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 25,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Setiap perbuatan atau pernyataan tertulis maupun lisan yang dilakukan secara objektif, terbatas untuk kalangan sendiri, atau bersifat ilmiah mengenai sesuatu agama atau kepercayaan yang disertai dengan usaha untuk menghindari adanya kata atau susunan kalimat yang bersifat permusuhan, pernyataan kebencian atau permusuhan, atau hasutan untuk melakukan permusuhan, Kekerasan, diskriminasi atau penodaan bukan merupakan Tindak Pidana menurut pasal ini.",
+      "finding": "Rendered p.295 shows the complete Pasal 300 explanation, including “melakukan” and the sequence “Kekerasan, diskriminasi atau penodaan”; it ends before Pasal 301."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-301",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.295 shows Pasal 301 followed by “Cukup jelas.”; it ends before Pasal 302."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-302:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        295
+      ],
+      "expected_before_text_sha256": "58ed056076fc551e6d4f9a5ae0d250f0e0615e9f087a3292849f8184f8e94e65",
+      "verified_pdf_pages": [
+        295
+      ],
+      "image_pages": [
+        295
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 36,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Ketentuan ini bukan merupakan pembatasan bagi seseorang untuk berpindah agama atau kepercayaan yang ada di Negara Kesatuan Republik Indonesia.",
+      "finding": "Rendered p.295 shows the complete Ayat (1) explanation under Pasal 302. Corrected OCR “mempakan” and “bagr”; it ends before the Ayat (2) continuation cue."
+    }
+  ]
+}

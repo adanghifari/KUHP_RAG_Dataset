@@ -1,0 +1,625 @@
+{
+  "audit_id": "full-corpus-agreement-audit-v1",
+  "seed": 2026121403,
+  "selected_before_visual_review": true,
+  "sampling_basis": "candidate machine_agreement from full_corpus_v1; baseline review_status needs_review; prior visual-gold/holdout unit IDs excluded",
+  "allocation": {
+    "article_single_page": 10,
+    "amendment_item": 3,
+    "explanation_short_under_60_chars": 9,
+    "explanation_substantive_60_chars_or_more": 8
+  },
+  "pool_sizes_after_exclusions": {
+    "article": 140,
+    "amendment_item": 3,
+    "explanation_short": 586,
+    "explanation_substantive": 49
+  },
+  "selected_units": 30,
+  "unique_source_pages": 30,
+  "source_scope_sha256": "141db225df2e118e8409be8aaaa1ecb34e0218cc29b48f117ef5a3771399edbd",
+  "comparison_artifact_sha256": "b513823b8d88d7ee8cd9471f886274d147aa992f623dd60938672ac763b0ff60",
+  "image_method": "Reuse full-corpus 200dpi source renders; each image hash checked against its OCR record. Visual reviewer must inspect source images before opening candidate text.",
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-401",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        138
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "f54ef77bcfe9ec2d9de0f4598be07d2ef683eb10f49f68256b4f2e4a81872d9b",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 138,
+          "image_sha256": "9b2fd9dc2613a5c2ad9ce6f30a05b15769da2c2e3254fe5386594ca10dd1bef5",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p138-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-165",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        55
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "3d88cb6294510bda139dd22566f966ffad44e41544c1e5baec60de11967285eb",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 55,
+          "image_sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p055-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-318",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        106
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "afed3c25789420b1680416eb15c4635ab1c23896c9af4b1afdd902aaab1135e9",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 106,
+          "image_sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p106-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-211",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        68
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "4334842077b2d16e30c369333249046ae75525b613d537877f807cdb890ce999",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 68,
+          "image_sha256": "a9e698fbfdaf2a467c9854b339b78a7c5de26607c41bbd86e81108ab5cd9f324",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p068-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-497",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        173
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "2c58d03b115da111104c1b7c6638a8562d0ad9259686438439d88d8409947071",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 173,
+          "image_sha256": "9b97cb3c10ca64b5d6494ef56e367bbdd0a044d459e45ead8d0e6f2f8d2a25aa",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p173-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-145",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        52
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "42eb20721ac319f778b86ab903c97bbce0045a324f694a6c6945957dc7c0304f",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 52,
+          "image_sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p052-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-107",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        40
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "f9ce415ba3cbec217532b2ee786ff9c6329e94069b1480e347c24cf9a0b1d782",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 40,
+          "image_sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p040-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-33",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        14
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "f53bc67bc18665024ce948fea9075200232708cae5d609f1d9ba0971600ac0e7",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 14,
+          "image_sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p014-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-124",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        45
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "a447d1433f794cd5d59b60efcf4110e030084ce11f98e46ee0cc388a971093bb",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 45,
+          "image_sha256": "0986855cf66233ede391eee8cb151ecf31e8582bf7011f5e1d4d763f3270e21f",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p045-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-611",
+      "unit_kind": "article",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        214
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "article",
+      "candidate_text_sha256": "454baff768dcc7fbf400745ebaffb83b06538882b105f899d57570c017ea8a3a",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 214,
+          "image_sha256": "e511351e6c3227ebbf612309c6b99bf1adf0fcd23f86abbd4cc7e714219fe1d6",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p214-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-3",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        11
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "stratum": "amendment_item",
+      "candidate_text_sha256": "19d3a1cc337b74b774907ed58ecee4f7f747887c1cd389ff09c4e50d92d06fcb",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 11,
+          "image_sha256": "3cd3541cd3e8b9f18b83807e2d45895c27847de2641a0a98abcd1b11a527e968",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2026/p011-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-27",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        26
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "stratum": "amendment_item",
+      "candidate_text_sha256": "da4bffed4fba198ab79b82d1fee384a454a1405850d5357afbe4fae4785be7fe",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 26,
+          "image_sha256": "62ac28a2701910ad279c31851b343ad3c91a47a6f72cb8446bc92c6038bc0114",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2026/p026-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-32",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        28
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "stratum": "amendment_item",
+      "candidate_text_sha256": "8b6cf35b7022cca047a0e5f5e294c8027cb9cba0a2c61ff905e43523fb861995",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 28,
+          "image_sha256": "9f50ddf7ef7f3837f400ecda13f23a80f25fa84d32fb16abac21d96628a17dff",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2026/p028-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-120",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        269
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 269,
+          "image_sha256": "1e3805745174dc7e2657793ace60af5e846ddb82452fade1990a1d9554977c4b",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p269-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-599:huruf-b",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        342
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 342,
+          "image_sha256": "ebde958a103fbac3fda836dfb052045fdf4da27b756ac9e680c6f27bff8b12b9",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p342-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-203:ayat-1:huruf-a",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        281
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 281,
+          "image_sha256": "4fef738f669445b520747a5ba50031e96204b35efa7fbee63b54718d26d43e00",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p281-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-263",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        290
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 290,
+          "image_sha256": "55fd010bb78288fa4a18916a570b2addd5fd0633508c032df810dcc663db4dfb",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p290-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-151",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        274
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 274,
+          "image_sha256": "f077cce2541fa452ea9a94a9be76796a4636a90093dec5f4da322d9dac88946b",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p274-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-3:pasal-37",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        57
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 57,
+          "image_sha256": "790491ac35c615dc973beb1140dee2fc601605ffe4d4a822b4446a12332f4c47",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2026/p057-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-306",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        296
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 296,
+          "image_sha256": "99903474d49acdec0038d92ee06c92aaaf0225abe5efeded26205c408bd11664",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p296-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-452:ayat-2",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        318
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 318,
+          "image_sha256": "61c33eb388beab2cdeb10bb5f74cc1325806bffd9add411bccaedb74a97168e9",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p318-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-108",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        267
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_short",
+      "candidate_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 267,
+          "image_sha256": "f3892cc09e06adb812d539976adc308ef3c5991dde69be9d4c4ede85c141ffa5",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p267-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-398",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        308
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "52bf334fb6a95c99db0fedc49c354738b2ec5b8e970a93cc8826de20d74e7902",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 308,
+          "image_sha256": "be7ab98446408a9e4a5e4b15527830e8bc1d630efba351c868ee7c4daa3c3edc",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p308-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-499",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        329
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "05bf56569a6a1fa83a796238a40d0952ac245a5b2d6ae5f91334dc535d1128d5",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 329,
+          "image_sha256": "88a431f08a461a064a4285c8daa618ef09b2fd5c5a7592716c3bb87e40754beb",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p329-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-12:pasal-84",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        60
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "02d589759a47144b9ca9aa6f47864f8f6911050e0541720bfa9d69cabd99559a",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 60,
+          "image_sha256": "b01d46ce6d134c709225f81ec0f05b4ae0ca24f58acf8e0d1bda4c5ad4853c4a",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2026/p060-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-589",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        341
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "820a51635890e9d721024c2629ac1823fac7234f9b9f4bf5630350f1a76c126c",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 341,
+          "image_sha256": "b7e4111673f39c24b42d79d8a357a3a562418c6339b2ef352447e10ebe928f74",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p341-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-339",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        300
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "406b8e65705b34b5aa9b4dd5fe3a9b7dd349ffe93c7a695757fbb2c23b734c76",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 300,
+          "image_sha256": "de7b1f93d7277741f8009b6597218993cc081975849989c887f22d22295285d3",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p300-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-528",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        333
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "69278c0f3bd9ff662aaa0795a402dc74bf0cdf838f676770219cd1a9b5e37071",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 333,
+          "image_sha256": "19eb301b00c675c775492721a74c32a1c6e7321025da7e9e0b55ca2a7b594116",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p333-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-65:ayat-2",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        254
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "ea19284fee71ab5e09497365a5e7ed8b4693c251558684d0cb3b05e17155b82b",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 254,
+          "image_sha256": "10eee5844685a2c4d506340f093890357e6e303b9b3ab48dff57118408636b12",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p254-200dpi.png"
+        }
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-373:ayat-1",
+      "unit_kind": "explanation",
+      "law_id": "UU-1-2023",
+      "pdf_pages": [
+        304
+      ],
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "stratum": "explanation_substantive",
+      "candidate_text_sha256": "d1c927d1ee879e41a1afebcccaaddb4838b68b4b6aa536b01153199f6b72e865",
+      "comparison_class": "machine_agreement",
+      "prior_visual_or_holdout_exposure": false,
+      "images": [
+        {
+          "pdf_page": 304,
+          "image_sha256": "b7e7bfa481e103894188b295aa8052b442199ad6741eed00c7822f8e33fddbf9",
+          "image_path": "plan/corpus-run-cache/images/UU-1-2023/p304-200dpi.png"
+        }
+      ]
+    }
+  ]
+}

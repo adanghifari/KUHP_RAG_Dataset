@@ -1,0 +1,31 @@
+{
+  "purpose": "Document visual evidence that the embedded PDF text layer can disagree with the printed page image.",
+  "render_tool": "Poppler pdftoppm, 200 dpi for retained audit images",
+  "extraction_tool": "Poppler pdftotext -layout for text-layer sample; pdfimages -list confirmed a full-page 400 dpi grayscale 1-bit image on each inspected source page.",
+  "spot_checks": [
+    {
+      "law_id": "UU-1-2023",
+      "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+      "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "pdf_page_index_1_based": 2,
+      "printed_page_label": "2",
+      "visual_reading": "(2) Dalam",
+      "pdftotext_reading": "(21 Dalarn",
+      "page_image_file": "evidence/UU-1-2023-p002-002.png",
+      "page_image_sha256": "af56ca7dfe3418c1bb3b8838eae60569f6a536a7fcc0769a1dcfdeee930ad8ff",
+      "scope": "one illustrative spot check; not a full-page-corpus audit"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+      "source_pdf_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "pdf_page_index_1_based": 2,
+      "printed_page_label": "2",
+      "visual_reading": "(1) Dalam",
+      "pdftotext_reading": "(l) Dalam",
+      "page_image_file": "evidence/UU-1-2026-p002-002.png",
+      "page_image_sha256": "80e9eae89efeda3ec0d88e31b387bfa2ed76561a871a82472c33096e6096c1cd",
+      "scope": "one illustrative spot check; not a full-page-corpus audit"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p245-p254-p319-p325-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered 200 dpi source PDF pages with printed labels, complete unit wording, punctuation, and adjacent boundaries checked. This is a single-pass assistant visual review, not a blind independent transcription; no second reviewer participated. OCR raw_text and frozen scope are preserved. This records source text/boundary verification, not legal interpretation or automatic RAG eligibility.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p245_p254_p319_p325_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 245,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p245-200dpi.png",
+      "image_sha256": "12819d9ced2935c5a0304a0811b1d1569f2aec4b045a45e337a9cd2b7974cc90"
+    },
+    {
+      "pdf_page": 254,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p254-200dpi.png",
+      "image_sha256": "10eee5844685a2c4d506340f093890357e6e303b9b3ab48dff57118408636b12"
+    },
+    {
+      "pdf_page": 319,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p319-200dpi.png",
+      "image_sha256": "8de9c9731b30814bb5cbb600ec8674b72de8e82c6bee3c728258e1c10807dadd"
+    },
+    {
+      "pdf_page": 320,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p320-200dpi.png",
+      "image_sha256": "f49b69877843bcf871292e77b5f15861d97b81c24d0d0b1b29c0b4d997465c3a"
+    },
+    {
+      "pdf_page": 325,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p325-200dpi.png",
+      "image_sha256": "4b4f721ef587a5d4107cdc54c2ded2d8e12680c61abd5f3f4e5d04cf68d419f7"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-21:ayat-1:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        245
+      ],
+      "expected_before_text_sha256": "a514b79ba809ff5d7bebc634c4eca19e7bdf083ac0698a2cf67f0e41abcede67",
+      "verified_pdf_pages": [
+        245
+      ],
+      "image_pages": [
+        245
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 245,
+          "line_start": 30,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, memberi bantuan pada waktu Tindak Pidana\n                  dilakukan hampir terdapat kesamaan dengan turut serta melakukan\n                 Tindak Pidana.\n               Dalam turut serta melakukan Tindak Pidana terdapat kerja sama\n                yang erat antarmereka yang turut serta melakukan Tindak Pidana,\n                    tetapi dalam pembantuan melakukan Tindak Pidana, kerja sama\n                   antara pelaku Tindak Pidana dan orang yang membantu tidak seerat\n                 kerja sama dalam turut serta melakukan Tindak Pidana.",
+      "finding": "Rendered p.245 labels this unit Pasal 21 Ayat (1) Huruf b. The complete text from lines 30–37 was checked visually through its final period, immediately before Ayat (2). OCR misreads in “waktu”, “terdapat”, “turut”, and “kerja sama/melakukan” were corrected against the page image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-66:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        254
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        254
+      ],
+      "image_pages": [
+        254
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 254,
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.254 shows Pasal 66 Ayat (2) followed by the complete text “Cukup jelas.” and then the continuation cue for Ayat (3). The source text and boundary are verified; the normative target UU-1-2023:pasal-66:ayat-2 is absent from normative_units.jsonl, so mapping_status remains needs_review and this unit is not RAG eligible."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-458:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        319,
+        320
+      ],
+      "expected_before_text_sha256": "53810cfeca17ad4b31dbbd545eb96d3d485a15a1443e4b25cd405ee5cabb67c2",
+      "verified_pdf_pages": [
+        319,
+        320
+      ],
+      "image_pages": [
+        319,
+        320
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 319,
+          "line_start": 42,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.319 shows Pasal 458 Ayat (3) and its complete text “Cukup jelas.” followed by the Pasal 459 continuation cue; rendered p.320 begins Pasal 459. Footer/page-number artifacts previously included in the curated text are excluded. The verified text span is p.319 line 42; p.320 is retained as boundary evidence."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-479:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        325
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        325
+      ],
+      "image_pages": [
+        325
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 325,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.325 shows Pasal 479 Ayat (2) followed by the complete text “Cukup jelas.” and then Ayat (3). The printed label, wording, punctuation, and boundary are verified."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p240-p270-pasals2-3-127-128-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after inspecting rendered source pages and their OCR line locators. For each unit, the complete wording, printed article/ayat label, punctuation, and boundaries against adjacent labels were checked. This was not a blind independent transcription and no second reviewer participated. Raw extraction metadata is preserved. This records source-text and source-boundary verification only, not legal advice, current legal effect, or automatic RAG eligibility.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p240-p270_pasals2-3-127-128_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 240,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p240-200dpi.png",
+      "image_sha256": "f771144b94334b2302ca0792ddf3a5b4de4d73ae600d5c0ae43201c262c01b44"
+    },
+    {
+      "pdf_page": 270,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p270-200dpi.png",
+      "image_sha256": "134d9516fbfc568e6c6738ae116cc1d3bf9c09a1a55fcef60c250676fde0f73b"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-2:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        240
+      ],
+      "expected_before_text_sha256": "f831e19efb2fd116385615c56cbbad004ba604754948aa06623f168dd57aa692",
+      "verified_pdf_pages": [
+        240
+      ],
+      "image_pages": [
+        240
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 240,
+          "line_start": 25,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini yang dimaksud dengan \"berlaku dalam tempat\n          hukum itu hidup\" adalah berlaku bagi Setiap Orang yang melakukan\n             Tindak Pidana adat di daerah tersebut.\n              Ayat ini mengandung pedoman dalam menetapkan hukum pidana adat\n             yang keberlakuannya diakui oleh Undang-Undang ini.",
+      "finding": "Rendered p.240 (printed page 11) confirms Pasal 2 Ayat (2), its complete two-paragraph text, and the boundary before Ayat (3). The wording and punctuation match the curated text."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-3:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        240
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        240
+      ],
+      "image_pages": [
+        240
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 240,
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.240 confirms Pasal 3 Ayat (2) and its complete “Cukup jelas.” entry between Ayat (1) and Ayat (3); the page then shows the Ayat (4) continuation cue."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-127:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        270
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        270
+      ],
+      "image_pages": [
+        270
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 270,
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.270 (printed page 41) confirms Pasal 127 Ayat (2) and the complete “Cukup jelas.” entry before Pasal 128. The corresponding normative unit UU-1-2023:pasal-127:ayat-2 is absent from normative_units.jsonl; source text and boundary are verified, but RAG target mapping remains unresolved."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-128:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        270
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        270
+      ],
+      "image_pages": [
+        270
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 270,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.270 confirms Pasal 128 Ayat (2) and the complete “Cukup jelas.” entry after Ayat (1) and before Ayat (3). Wording and boundary match the curated target."
+    }
+  ]
+}

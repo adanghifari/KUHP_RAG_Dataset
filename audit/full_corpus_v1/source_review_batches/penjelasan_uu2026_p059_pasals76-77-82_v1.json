@@ -1,0 +1,303 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2026-p059-pasals76-77-82-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+  "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2026_p059_pasals76-77-82_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 59,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p059-200dpi.png",
+      "image_sha256": "e7e5da6f33f1a4569b9f0b61a6500df2da7edd6fb799a2fe7a312122a7ceb36e"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 4,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 3 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "1a97e4c50fe0fcbadaef85ab4c68772a995e4ca320771d6f3db498f36ad79742",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 6,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"terpidana\" adalah klien pemasyarakatan. Yang dimaksud dengan \"menjalani pidana penjara yang lamanya tidak lebih dari ancaman pidana penjara bagi Tindak Pidana itu\" adalah menjalani pidana yang pelaksanaannya dijalankan setelah terpidana selesai menjalani pidana penjara dari Tindak Pidana baru.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 4 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-5",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 5 entry and its boundary. The PDF image reads Ayat (5); the PyMuPDF heading reference records Ayat (s). This OCR locator discrepancy is retained as a finding; the frozen unit ID and context are confirmed against the image."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-6",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 16,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 6 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-7",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 7 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-8",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 8 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-9:pasal-77",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Pasal 77 entry and its boundary. The PDF image reads Pasal 77; the PyMuPDF heading reference records Pasal TT. This OCR locator discrepancy is retained as a finding; the frozen unit ID and context are confirmed against the image."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-10:pasal-82:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "bc289b70444abe002b1e61ce7985b15fd851658804b03fff6f6a9bc6526791c0",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 27,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"tidak memungkinkan\", misalnya, aset yang dimiliki masih dalam penguasaan pihak ketiga yang beriktikad baik.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 1 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-10:pasal-82:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 2 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-10:pasal-82:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 3 entry and its boundary. "
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-10:pasal-82:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59,
+        60
+      ],
+      "expected_before_text_sha256": "697c1a62ffe0f579f1b8e08f671ea3337a51cda53d5ba477ebe825ce2639144d",
+      "verified_pdf_pages": [
+        59
+      ],
+      "image_pages": [
+        59
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.59 confirms the complete Ayat 4 entry and its boundary. The complete unit ends at p.59 line 35. The prior p.60 source span is only the printed page marker; Ayat (5) is a separate unit on p.60."
+    }
+  ]
+}

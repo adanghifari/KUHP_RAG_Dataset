@@ -1,0 +1,183 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2026-p061-063-065-pasals99-243-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after extracted text and locator were inspected; not a blind transcription. Wording, source labels, punctuation, and unit boundaries were checked on each cited rendered PDF page. Curly quotation glyphs are normalized to ASCII double quotes to match extracted text where documented. Single-pass source-text verification only.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+  "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2026_p061-063-065_pasals99-243_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 61,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p061-200dpi.png",
+      "image_sha256": "25a6bb8aaf5e85c5f1ea60b077c2b81cb7859e262e35c6a53fc4e6c5550cfcca"
+    },
+    {
+      "pdf_page": 63,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p063-200dpi.png",
+      "image_sha256": "283fcd17b21e7b91e215d9371257b76d29487f16352ae92feb65efd9a08cd65c"
+    },
+    {
+      "pdf_page": 65,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p065-200dpi.png",
+      "image_sha256": "4a9ec5c2e1f4aea4f9a9ad9e730cad2d631a62c4724f76d0de01bb0f2b48512b"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-16:pasal-99:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        61
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        61
+      ],
+      "image_pages": [
+        61
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.61 confirms the complete frozen unit locator, text, and boundary."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-22:pasal-132:ayat-1:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        63
+      ],
+      "expected_before_text_sha256": "65bcaf674c1bd54648a55dd6c02fbd2feef928e62c4a51463417d8ce34a35e42",
+      "verified_pdf_pages": [
+        63
+      ],
+      "image_pages": [
+        63
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 63,
+          "line_start": 32,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Apabila seorang tersangka atau terdakwa meninggal dunia, tidak dapat dilakukan penuntutan terhadap perkara tersebut. Tidak dilakukannya penuntutan karena kesalahan seseorang tidak dapat dilimpahkan kepada orang lain.",
+      "finding": "Rendered source p.63 confirms the complete frozen unit locator, text, and boundary. The text is the Pasal 132 Ayat (1) Huruf b explanation and ends before Huruf c."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-22:pasal-132:ayat-1:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        63
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        63
+      ],
+      "image_pages": [
+        63
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 63,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.63 confirms the complete frozen unit locator, text, and boundary."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-24:pasal-196:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        65
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        65
+      ],
+      "image_pages": [
+        65
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.65 confirms the complete frozen unit locator, text, and boundary."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-24:pasal-196:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        65
+      ],
+      "expected_before_text_sha256": "bd66610b14e9a305b5e4a527733076255b3df8ba16b8086a85e66d08d32a5915",
+      "verified_pdf_pages": [
+        65
+      ],
+      "image_pages": [
+        65
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 20,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"mempersiapkan\" misalnya, mempersiapkan perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.",
+      "finding": "Rendered source p.65 confirms the complete frozen unit locator, text, and boundary. Curly quotation glyphs are normalized to ASCII double quotes to match the extracted text representation."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-25:pasal-243:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        65
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        65
+      ],
+      "image_pages": [
+        65
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 34,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.65 confirms the complete frozen unit locator, text, and boundary."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "role": "development_only_config_selection",
+  "configs": {
+    "200dpi-psm3": {
+      "baseline": {
+        "units": 50,
+        "classes": {
+          "critical_text": 16,
+          "ordinary_text": 10,
+          "machine_agreement": 23,
+          "missing_or_boundary": 1
+        },
+        "review_queue": 27
+      },
+      "candidate": {
+        "units": 50,
+        "classes": {
+          "critical_text": 16,
+          "ordinary_text": 10,
+          "machine_agreement": 23,
+          "missing_or_boundary": 1
+        },
+        "review_queue": 27
+      },
+      "review_queue_reduction": 0.0
+    },
+    "200dpi-psm6": {
+      "baseline": {
+        "units": 50,
+        "classes": {
+          "critical_text": 16,
+          "ordinary_text": 11,
+          "machine_agreement": 23
+        },
+        "review_queue": 27
+      },
+      "candidate": {
+        "units": 50,
+        "classes": {
+          "critical_text": 16,
+          "ordinary_text": 11,
+          "machine_agreement": 23
+        },
+        "review_queue": 27
+      },
+      "review_queue_reduction": 0.0
+    },
+    "300dpi-psm3": {
+      "baseline": {
+        "units": 50,
+        "classes": {
+          "critical_text": 14,
+          "ordinary_text": 9,
+          "missing_or_boundary": 4,
+          "machine_agreement": 23
+        },
+        "review_queue": 27
+      },
+      "candidate": {
+        "units": 50,
+        "classes": {
+          "critical_text": 15,
+          "ordinary_text": 10,
+          "machine_agreement": 23,
+          "missing_or_boundary": 2
+        },
+        "review_queue": 27
+      },
+      "review_queue_reduction": 0.0
+    },
+    "300dpi-psm6": {
+      "baseline": {
+        "units": 50,
+        "classes": {
+          "critical_text": 15,
+          "ordinary_text": 5,
+          "missing_or_boundary": 13,
+          "machine_agreement": 17
+        },
+        "review_queue": 33
+      },
+      "candidate": {
+        "units": 50,
+        "classes": {
+          "critical_text": 17,
+          "ordinary_text": 9,
+          "machine_agreement": 22,
+          "missing_or_boundary": 2
+        },
+        "review_queue": 28
+      },
+      "review_queue_reduction": 0.1515151515151515
+    }
+  },
+  "note": "Exposed development data only; no confirmation holdout or curated statuses changed."
+}

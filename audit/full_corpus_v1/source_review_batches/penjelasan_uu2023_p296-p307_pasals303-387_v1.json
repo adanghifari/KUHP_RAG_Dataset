@@ -1,0 +1,74 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p296-p307-pasals303-387-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after inspecting rendered source pages and OCR line locators. Complete wording, printed article/ayat labels, punctuation, and adjacent boundaries were checked. This was not a blind independent transcription and no second reviewer participated. Raw extraction metadata is preserved. This records source-text and source-boundary verification only, not legal advice, current legal effect, or automatic RAG eligibility.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p296-p307_pasals303-387_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 296,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p296-200dpi.png",
+      "image_sha256": "99903474d49acdec0038d92ee06c92aaaf0225abe5efeded26205c408bd11664"
+    },
+    {
+      "pdf_page": 307,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p307-200dpi.png",
+      "image_sha256": "2f0f30ab2aa0e2711e0b0bc0dcd08ec42df4a035e30f13038d8f302b807825b5"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-303:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        296
+      ],
+      "expected_before_text_sha256": "77d87de62efe11ae3f06465b776b4b269d44bab27c60e6026481b9eeb55edfa8",
+      "verified_pdf_pages": [
+        296
+      ],
+      "image_pages": [
+        296
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 296,
+          "line_start": 11,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “pertemuan keagamaan” adalah kegiatan yang\n             berhubungan dengan agama atau kepercayaan.",
+      "finding": "Rendered p.296 confirms Pasal 303 Ayat (2), including the complete definition of “pertemuan keagamaan” and the boundary before Ayat (3)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-387:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        307
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        307
+      ],
+      "image_pages": [
+        307
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 307,
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.307 confirms Pasal 387 Ayat (2) and its complete “Cukup jelas.” entry after Huruf b and before Pasal 388."
+    }
+  ]
+}

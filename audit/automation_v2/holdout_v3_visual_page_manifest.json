@@ -1,0 +1,194 @@
+{
+  "selection_sha256": "d066f7646176d1f87ffce6e0846221393db7bc1aa241cf75354cd6e6d5ada722",
+  "source_hashes": {
+    "UU-1-2023": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "UU-1-2026": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389"
+  },
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "renderer_sha256": "3d44bd645be0d7198cbcab992a55e24c7e5956ec135f8c39f3570b4c61f300d4",
+  "dpi": 200,
+  "pages": [
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 25,
+      "render_file": "UU-1-2023-p025.png",
+      "sha256": "44ceae7442a3e05bd8f66f112f060694ddcc70b05dafae736d6666ccafe51e26"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 26,
+      "render_file": "UU-1-2023-p026.png",
+      "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 41,
+      "render_file": "UU-1-2023-p041.png",
+      "sha256": "cfecbcf9d9a47b6440a04f280238c6da7c28f166b0f83105d4be9897f408fa21"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 42,
+      "render_file": "UU-1-2023-p042.png",
+      "sha256": "dc9605939cbe96c9298bfc97d86a190f724e5c265e0af043f2f82d17157f3c63"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 43,
+      "render_file": "UU-1-2023-p043.png",
+      "sha256": "a96ec2c80cc28b9fe0d5c53b4a81a8c32c8ef7a4382dd9b598491b44ef6a48c1"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 48,
+      "render_file": "UU-1-2023-p048.png",
+      "sha256": "b64f09820896d7c1d7f49cc6232ada962f20d529f54b2ca581a23dbfed381808"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 49,
+      "render_file": "UU-1-2023-p049.png",
+      "sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 70,
+      "render_file": "UU-1-2023-p070.png",
+      "sha256": "0ed734cd4b5cf5ea8662ecabc9a80db707f589d1d2947e7af201e09d093d421f"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 84,
+      "render_file": "UU-1-2023-p084.png",
+      "sha256": "36ee5c3dddb8f7dc5983361367a6077e8ff70320518de208d8b4dfdfdc79dde9"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 85,
+      "render_file": "UU-1-2023-p085.png",
+      "sha256": "ce60904ab531067cd294095a1c3cc21c32af1b4f5275722729082d32e0d190f1"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 92,
+      "render_file": "UU-1-2023-p092.png",
+      "sha256": "547563023487f2cd66a0c9ffc97b8ed83739c557254f3760dd8958664c44f768"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 93,
+      "render_file": "UU-1-2023-p093.png",
+      "sha256": "2ace7e8641ba1056863ebd50841be60be7fefdaeeedcdf56d326227f838231e2"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 105,
+      "render_file": "UU-1-2023-p105.png",
+      "sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 131,
+      "render_file": "UU-1-2023-p131.png",
+      "sha256": "3670c0243d0cad0f60b58ca0e1a16a1f7d2be30063cb62e62c1f519d31594e08"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 132,
+      "render_file": "UU-1-2023-p132.png",
+      "sha256": "77ab883f6f09a20278a1a2fb5006e2381f7723ffabefe2b2985ec39c2b25b8b2"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 144,
+      "render_file": "UU-1-2023-p144.png",
+      "sha256": "ddb2695bffac8c448d90bd80d7ddf9b5799abd893f33cd6ce711cc1fc94b0257"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 151,
+      "render_file": "UU-1-2023-p151.png",
+      "sha256": "9140d7580d5146ad8b1d1da15e957777af544d1561f4222a31022c1bf9c74cfb"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 184,
+      "render_file": "UU-1-2023-p184.png",
+      "sha256": "988af49e9ed753974875d50e1f0164bd24184111d143540c15d23d4e1de95264"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 285,
+      "render_file": "UU-1-2023-p285.png",
+      "sha256": "6b6f73b02ac83df3a496f1d383cc5965460b68b692f5ab881f3a81335abc7465"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 300,
+      "render_file": "UU-1-2023-p300.png",
+      "sha256": "de7b1f93d7277741f8009b6597218993cc081975849989c887f22d22295285d3"
+    },
+    {
+      "law_id": "UU-1-2023",
+      "pdf_page": 337,
+      "render_file": "UU-1-2023-p337.png",
+      "sha256": "eefff6dc582a760a726479b8be940484099df9f40ad8ab33b85be0c18e449819"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 18,
+      "render_file": "UU-1-2026-p018.png",
+      "sha256": "09e801391cd46e275d6a674066cc8880a87113a5a5352670c2072322c6dc52ac"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 22,
+      "render_file": "UU-1-2026-p022.png",
+      "sha256": "11f29e1bc3263967342970251e0a5003e4138ac0aa59faa4f2b424dcc8d1d104"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 23,
+      "render_file": "UU-1-2026-p023.png",
+      "sha256": "2699aa1ecf622ea206c090a061436797d28d8d5aa1cf308fb149d110f02483f5"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 29,
+      "render_file": "UU-1-2026-p029.png",
+      "sha256": "28c96cf3061d6d032bbca0d27fb6f60929b19ba856ec94ae8fcadcd4138f07a1"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 34,
+      "render_file": "UU-1-2026-p034.png",
+      "sha256": "031d4bbf17d3a573b53d01e4911b259ea0adc844c9d3bcdfcef0cdd48b783d36"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 36,
+      "render_file": "UU-1-2026-p036.png",
+      "sha256": "c57d19c33f50854593b80b8685f492c364560da8cc6fc98c8ff592955888cd32"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 59,
+      "render_file": "UU-1-2026-p059.png",
+      "sha256": "e7e5da6f33f1a4569b9f0b61a6500df2da7edd6fb799a2fe7a312122a7ceb36e"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 67,
+      "render_file": "UU-1-2026-p067.png",
+      "sha256": "84d14b7c6fdc9d2a8e6c7a087b4bed527005adb661f8929019328f14433e4010"
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_page": 70,
+      "render_file": "UU-1-2026-p070.png",
+      "sha256": "15c500fb005b9a10499c27827b24a8cedf5e955027329e825c81f793bf317d13"
+    }
+  ],
+  "visual_gold_status": "not_transcribed_yet",
+  "ocr_run_status": "not_run"
+}

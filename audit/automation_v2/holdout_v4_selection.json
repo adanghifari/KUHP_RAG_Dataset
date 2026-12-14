@@ -1,0 +1,1911 @@
+{
+  "seed": 2026121402,
+  "selection_method": "Seeded, page-disjoint stratified sample; all prior OCR, development, visual-gold and V3 pages excluded.",
+  "protocol_amendment": {
+    "reason": "After all prior exposures were excluded, only 3 eligible amendment units remained; strict original composition of 6 was infeasible.",
+    "original_composition": {
+      "article": 12,
+      "amendment_item": 6,
+      "explanation": 6
+    },
+    "amended_composition": {
+      "article": 12,
+      "amendment_item": 3,
+      "explanation": 9
+    },
+    "unchanged_acceptance_thresholds": {
+      "false_agreements_allowed": 0,
+      "critical_misses_allowed": 0,
+      "residual_reduction_minimum": 0.25
+    },
+    "note": "All 3 remaining amendment candidates are represented. Item 55 contributes only its first complete source-page segment (p.39); the full 12-page item is not scored by this holdout. The 3 otherwise-eligible UU-1-2026 explanation units share PDF p.61, so only one can be sampled under page-disjoint rules; the other 8 explanations are from UU-1-2023."
+  },
+  "composition": {
+    "explanation": 9,
+    "amendment_item": 3,
+    "article": 12
+  },
+  "cross_page_articles": 6,
+  "selected_source_pages": 31,
+  "excluded_prior_exposure_pages": [
+    [
+      "UU-1-2023",
+      2
+    ],
+    [
+      "UU-1-2023",
+      3
+    ],
+    [
+      "UU-1-2023",
+      4
+    ],
+    [
+      "UU-1-2023",
+      7
+    ],
+    [
+      "UU-1-2023",
+      8
+    ],
+    [
+      "UU-1-2023",
+      9
+    ],
+    [
+      "UU-1-2023",
+      10
+    ],
+    [
+      "UU-1-2023",
+      11
+    ],
+    [
+      "UU-1-2023",
+      12
+    ],
+    [
+      "UU-1-2023",
+      13
+    ],
+    [
+      "UU-1-2023",
+      14
+    ],
+    [
+      "UU-1-2023",
+      15
+    ],
+    [
+      "UU-1-2023",
+      16
+    ],
+    [
+      "UU-1-2023",
+      18
+    ],
+    [
+      "UU-1-2023",
+      19
+    ],
+    [
+      "UU-1-2023",
+      22
+    ],
+    [
+      "UU-1-2023",
+      23
+    ],
+    [
+      "UU-1-2023",
+      24
+    ],
+    [
+      "UU-1-2023",
+      25
+    ],
+    [
+      "UU-1-2023",
+      26
+    ],
+    [
+      "UU-1-2023",
+      27
+    ],
+    [
+      "UU-1-2023",
+      28
+    ],
+    [
+      "UU-1-2023",
+      29
+    ],
+    [
+      "UU-1-2023",
+      31
+    ],
+    [
+      "UU-1-2023",
+      32
+    ],
+    [
+      "UU-1-2023",
+      33
+    ],
+    [
+      "UU-1-2023",
+      35
+    ],
+    [
+      "UU-1-2023",
+      36
+    ],
+    [
+      "UU-1-2023",
+      37
+    ],
+    [
+      "UU-1-2023",
+      38
+    ],
+    [
+      "UU-1-2023",
+      39
+    ],
+    [
+      "UU-1-2023",
+      40
+    ],
+    [
+      "UU-1-2023",
+      41
+    ],
+    [
+      "UU-1-2023",
+      42
+    ],
+    [
+      "UU-1-2023",
+      43
+    ],
+    [
+      "UU-1-2023",
+      45
+    ],
+    [
+      "UU-1-2023",
+      46
+    ],
+    [
+      "UU-1-2023",
+      47
+    ],
+    [
+      "UU-1-2023",
+      48
+    ],
+    [
+      "UU-1-2023",
+      49
+    ],
+    [
+      "UU-1-2023",
+      51
+    ],
+    [
+      "UU-1-2023",
+      52
+    ],
+    [
+      "UU-1-2023",
+      53
+    ],
+    [
+      "UU-1-2023",
+      54
+    ],
+    [
+      "UU-1-2023",
+      55
+    ],
+    [
+      "UU-1-2023",
+      56
+    ],
+    [
+      "UU-1-2023",
+      57
+    ],
+    [
+      "UU-1-2023",
+      58
+    ],
+    [
+      "UU-1-2023",
+      61
+    ],
+    [
+      "UU-1-2023",
+      62
+    ],
+    [
+      "UU-1-2023",
+      63
+    ],
+    [
+      "UU-1-2023",
+      64
+    ],
+    [
+      "UU-1-2023",
+      65
+    ],
+    [
+      "UU-1-2023",
+      66
+    ],
+    [
+      "UU-1-2023",
+      67
+    ],
+    [
+      "UU-1-2023",
+      70
+    ],
+    [
+      "UU-1-2023",
+      71
+    ],
+    [
+      "UU-1-2023",
+      72
+    ],
+    [
+      "UU-1-2023",
+      73
+    ],
+    [
+      "UU-1-2023",
+      74
+    ],
+    [
+      "UU-1-2023",
+      75
+    ],
+    [
+      "UU-1-2023",
+      76
+    ],
+    [
+      "UU-1-2023",
+      77
+    ],
+    [
+      "UU-1-2023",
+      79
+    ],
+    [
+      "UU-1-2023",
+      80
+    ],
+    [
+      "UU-1-2023",
+      81
+    ],
+    [
+      "UU-1-2023",
+      82
+    ],
+    [
+      "UU-1-2023",
+      84
+    ],
+    [
+      "UU-1-2023",
+      85
+    ],
+    [
+      "UU-1-2023",
+      88
+    ],
+    [
+      "UU-1-2023",
+      92
+    ],
+    [
+      "UU-1-2023",
+      93
+    ],
+    [
+      "UU-1-2023",
+      94
+    ],
+    [
+      "UU-1-2023",
+      95
+    ],
+    [
+      "UU-1-2023",
+      96
+    ],
+    [
+      "UU-1-2023",
+      98
+    ],
+    [
+      "UU-1-2023",
+      99
+    ],
+    [
+      "UU-1-2023",
+      100
+    ],
+    [
+      "UU-1-2023",
+      101
+    ],
+    [
+      "UU-1-2023",
+      102
+    ],
+    [
+      "UU-1-2023",
+      103
+    ],
+    [
+      "UU-1-2023",
+      104
+    ],
+    [
+      "UU-1-2023",
+      105
+    ],
+    [
+      "UU-1-2023",
+      107
+    ],
+    [
+      "UU-1-2023",
+      108
+    ],
+    [
+      "UU-1-2023",
+      110
+    ],
+    [
+      "UU-1-2023",
+      111
+    ],
+    [
+      "UU-1-2023",
+      113
+    ],
+    [
+      "UU-1-2023",
+      114
+    ],
+    [
+      "UU-1-2023",
+      118
+    ],
+    [
+      "UU-1-2023",
+      119
+    ],
+    [
+      "UU-1-2023",
+      120
+    ],
+    [
+      "UU-1-2023",
+      121
+    ],
+    [
+      "UU-1-2023",
+      122
+    ],
+    [
+      "UU-1-2023",
+      123
+    ],
+    [
+      "UU-1-2023",
+      124
+    ],
+    [
+      "UU-1-2023",
+      127
+    ],
+    [
+      "UU-1-2023",
+      128
+    ],
+    [
+      "UU-1-2023",
+      131
+    ],
+    [
+      "UU-1-2023",
+      132
+    ],
+    [
+      "UU-1-2023",
+      135
+    ],
+    [
+      "UU-1-2023",
+      136
+    ],
+    [
+      "UU-1-2023",
+      138
+    ],
+    [
+      "UU-1-2023",
+      139
+    ],
+    [
+      "UU-1-2023",
+      141
+    ],
+    [
+      "UU-1-2023",
+      142
+    ],
+    [
+      "UU-1-2023",
+      143
+    ],
+    [
+      "UU-1-2023",
+      144
+    ],
+    [
+      "UU-1-2023",
+      147
+    ],
+    [
+      "UU-1-2023",
+      148
+    ],
+    [
+      "UU-1-2023",
+      151
+    ],
+    [
+      "UU-1-2023",
+      153
+    ],
+    [
+      "UU-1-2023",
+      154
+    ],
+    [
+      "UU-1-2023",
+      155
+    ],
+    [
+      "UU-1-2023",
+      156
+    ],
+    [
+      "UU-1-2023",
+      159
+    ],
+    [
+      "UU-1-2023",
+      160
+    ],
+    [
+      "UU-1-2023",
+      161
+    ],
+    [
+      "UU-1-2023",
+      162
+    ],
+    [
+      "UU-1-2023",
+      163
+    ],
+    [
+      "UU-1-2023",
+      164
+    ],
+    [
+      "UU-1-2023",
+      165
+    ],
+    [
+      "UU-1-2023",
+      166
+    ],
+    [
+      "UU-1-2023",
+      167
+    ],
+    [
+      "UU-1-2023",
+      170
+    ],
+    [
+      "UU-1-2023",
+      171
+    ],
+    [
+      "UU-1-2023",
+      172
+    ],
+    [
+      "UU-1-2023",
+      173
+    ],
+    [
+      "UU-1-2023",
+      175
+    ],
+    [
+      "UU-1-2023",
+      176
+    ],
+    [
+      "UU-1-2023",
+      178
+    ],
+    [
+      "UU-1-2023",
+      180
+    ],
+    [
+      "UU-1-2023",
+      181
+    ],
+    [
+      "UU-1-2023",
+      182
+    ],
+    [
+      "UU-1-2023",
+      183
+    ],
+    [
+      "UU-1-2023",
+      184
+    ],
+    [
+      "UU-1-2023",
+      185
+    ],
+    [
+      "UU-1-2023",
+      186
+    ],
+    [
+      "UU-1-2023",
+      187
+    ],
+    [
+      "UU-1-2023",
+      188
+    ],
+    [
+      "UU-1-2023",
+      189
+    ],
+    [
+      "UU-1-2023",
+      190
+    ],
+    [
+      "UU-1-2023",
+      191
+    ],
+    [
+      "UU-1-2023",
+      192
+    ],
+    [
+      "UU-1-2023",
+      193
+    ],
+    [
+      "UU-1-2023",
+      194
+    ],
+    [
+      "UU-1-2023",
+      195
+    ],
+    [
+      "UU-1-2023",
+      196
+    ],
+    [
+      "UU-1-2023",
+      198
+    ],
+    [
+      "UU-1-2023",
+      199
+    ],
+    [
+      "UU-1-2023",
+      201
+    ],
+    [
+      "UU-1-2023",
+      202
+    ],
+    [
+      "UU-1-2023",
+      204
+    ],
+    [
+      "UU-1-2023",
+      205
+    ],
+    [
+      "UU-1-2023",
+      207
+    ],
+    [
+      "UU-1-2023",
+      208
+    ],
+    [
+      "UU-1-2023",
+      209
+    ],
+    [
+      "UU-1-2023",
+      212
+    ],
+    [
+      "UU-1-2023",
+      213
+    ],
+    [
+      "UU-1-2023",
+      214
+    ],
+    [
+      "UU-1-2023",
+      215
+    ],
+    [
+      "UU-1-2023",
+      216
+    ],
+    [
+      "UU-1-2023",
+      217
+    ],
+    [
+      "UU-1-2023",
+      218
+    ],
+    [
+      "UU-1-2023",
+      219
+    ],
+    [
+      "UU-1-2023",
+      220
+    ],
+    [
+      "UU-1-2023",
+      221
+    ],
+    [
+      "UU-1-2023",
+      222
+    ],
+    [
+      "UU-1-2023",
+      223
+    ],
+    [
+      "UU-1-2023",
+      224
+    ],
+    [
+      "UU-1-2023",
+      225
+    ],
+    [
+      "UU-1-2023",
+      226
+    ],
+    [
+      "UU-1-2023",
+      227
+    ],
+    [
+      "UU-1-2023",
+      228
+    ],
+    [
+      "UU-1-2023",
+      248
+    ],
+    [
+      "UU-1-2023",
+      262
+    ],
+    [
+      "UU-1-2023",
+      263
+    ],
+    [
+      "UU-1-2023",
+      285
+    ],
+    [
+      "UU-1-2023",
+      288
+    ],
+    [
+      "UU-1-2023",
+      297
+    ],
+    [
+      "UU-1-2023",
+      300
+    ],
+    [
+      "UU-1-2023",
+      301
+    ],
+    [
+      "UU-1-2023",
+      307
+    ],
+    [
+      "UU-1-2023",
+      312
+    ],
+    [
+      "UU-1-2023",
+      316
+    ],
+    [
+      "UU-1-2023",
+      322
+    ],
+    [
+      "UU-1-2023",
+      337
+    ],
+    [
+      "UU-1-2023",
+      345
+    ],
+    [
+      "UU-1-2026",
+      9
+    ],
+    [
+      "UU-1-2026",
+      10
+    ],
+    [
+      "UU-1-2026",
+      11
+    ],
+    [
+      "UU-1-2026",
+      13
+    ],
+    [
+      "UU-1-2026",
+      14
+    ],
+    [
+      "UU-1-2026",
+      15
+    ],
+    [
+      "UU-1-2026",
+      16
+    ],
+    [
+      "UU-1-2026",
+      17
+    ],
+    [
+      "UU-1-2026",
+      18
+    ],
+    [
+      "UU-1-2026",
+      19
+    ],
+    [
+      "UU-1-2026",
+      22
+    ],
+    [
+      "UU-1-2026",
+      23
+    ],
+    [
+      "UU-1-2026",
+      25
+    ],
+    [
+      "UU-1-2026",
+      26
+    ],
+    [
+      "UU-1-2026",
+      27
+    ],
+    [
+      "UU-1-2026",
+      28
+    ],
+    [
+      "UU-1-2026",
+      29
+    ],
+    [
+      "UU-1-2026",
+      30
+    ],
+    [
+      "UU-1-2026",
+      31
+    ],
+    [
+      "UU-1-2026",
+      32
+    ],
+    [
+      "UU-1-2026",
+      34
+    ],
+    [
+      "UU-1-2026",
+      35
+    ],
+    [
+      "UU-1-2026",
+      36
+    ],
+    [
+      "UU-1-2026",
+      38
+    ],
+    [
+      "UU-1-2026",
+      57
+    ],
+    [
+      "UU-1-2026",
+      58
+    ],
+    [
+      "UU-1-2026",
+      59
+    ],
+    [
+      "UU-1-2026",
+      60
+    ],
+    [
+      "UU-1-2026",
+      62
+    ],
+    [
+      "UU-1-2026",
+      63
+    ],
+    [
+      "UU-1-2026",
+      64
+    ],
+    [
+      "UU-1-2026",
+      65
+    ],
+    [
+      "UU-1-2026",
+      66
+    ],
+    [
+      "UU-1-2026",
+      67
+    ],
+    [
+      "UU-1-2026",
+      68
+    ],
+    [
+      "UU-1-2026",
+      69
+    ],
+    [
+      "UU-1-2026",
+      70
+    ],
+    [
+      "UU-1-2026",
+      71
+    ]
+  ],
+  "confirmation_role": "Fresh V4 confirmation; complete independent source-image gold must be frozen before OCR.",
+  "selection_script_sha256": "9fb64fb52f609e0be2468876ff0fa01d7f6f6ed9de4ba6e45b442faed0635ae0",
+  "units": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-19:pasal-103:ayat-1:huruf-a",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2026",
+      "source_version": "UU-1-2026",
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "official_url": "https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026",
+      "pdf_pages": [
+        61
+      ],
+      "parent_id": "UU-1-2026:pasal-vii:item-19",
+      "candidate_target_id": "UU-1-2023:pasal-103:ayat-1:huruf-a",
+      "target_ref": "UU-1-2023:pasal-103:ayat-1:huruf-a",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "roman": "VII",
+        "item": 19,
+        "article": "103",
+        "paragraph": 1,
+        "letter": "a"
+      },
+      "heading_refs": {
+        "roman": {
+          "raw": "Pasal VII",
+          "pdf_page": 56,
+          "line": 16
+        },
+        "item": {
+          "raw": "Angka 19",
+          "pdf_page": 61,
+          "line": 30
+        },
+        "article": {
+          "raw": "Pasal 103",
+          "pdf_page": 61,
+          "line": 31
+        },
+        "paragraph": {
+          "raw": "Ayat (1)",
+          "pdf_page": 61,
+          "line": 32
+        },
+        "letter": {
+          "raw": "Huruf a",
+          "pdf_page": 61,
+          "line": 33
+        }
+      },
+      "text": "Yang dimaksud dengan \"konseling\" adalah proses\n                         pemberian bimbingan atau bantuan dalam rangka\n                           mengatasi masalah dan mengubah perilaku menjadi\n                                     positif dan konstruktif.",
+      "source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 34,
+          "line_end": 37
+        }
+      ],
+      "mapping_status": "amendment_context_only",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"konseling\" adalah proses\n                         pemberian bimbingan atau bantuan dalam rangka\n                           mengatasi masalah dan mengubah perilaku menjadi\n                                     positif dan konstruktif."
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-6",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        12
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "6. Ketentuan Pasal 66 ditambahkan 1 (satu) ayat, yakni\n                            ayat (6), sehingga Pasal 66 berbunyi sebagai berikut:\n\n                                        Pasal 66\n                                (1) Pidana tambahan sebagaimana dimaksud dalam\n                                Pasal 64 huruf b terdiri atas:\n                                a. pencabutan hak tertentu;\n                                b. perampasan Barang tertentu dan/atau tagihan;\n                                c. pengumuman putusan hakim;\n                                d. pembayaran ganti rugi;\n                                e. pencabutan izin tertentu; dan\n                                       f. pemenuhan kewajiban adat setempat.\n                               (2) Pidana tambahan sebagaimana dimaksud pada\n                          ayat (1) dapat dikenakan dalam hal penjatuhan\n                          pidana pokok saja tidak cukup untuk mencapai\n                              tujuan pemidanaan.\n                                 (3) Pidana tambahan sebagaimana dimaksud pada\n                                ayat (1) dapat dijatuhkan I (satu) jenis atau lebih.\n                                 (4) Pidana tambahan untuk percobaan dan pembantuan\n                    sama dengan pidana tambahan untuk Tindak\n                               Pidananya.\n                               (5) Pidana tambahan bagi anggota Tentara Nasional\n                             Indonesia yang melakukan Tindak Pidana dalam\n                        perkara koneksitas dikenakan sesuai dengan\n                          ketentuan peraturan perundang-undangan bagi\n                              Tentara Nasional Indonesia.\n                               (6) Pidana tambahan sebagaimana dimaksud pada\n                           ayat (1) huruf f merupakan pidana pokok untuk\n                              Tindak Pidana berdasarkan hukum yang hidup dalam\n                             masyarakat yang diatur dalam Peraturan Daerah.",
+      "operation": "ayat_ditambahkan",
+      "target_article": "66"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-23",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        24
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "23. Ketentuan Pasal 136 diubah sehingga berbunyi sebagai\n                               berikut:\n\n\n                                      Pasal 136\n                               (1) Kewenangan penuntutan dinyatakan gugur karena\n                             kedaluwarsa apabila:\n                          a.  setelah melampaui waktu 3 (tiga) tahun untuk\n                               Tindak Pidana yang diancam dengan pidana\n                                 penjara paling lama 1 (satu) tahun dan/atau\n                               hanya denda paling banyak kategori III;\n                          b.  setelah melampaui waktu 6 (enam) tahun untuk\n                              Tindak Pidana yang diancam dengan pidana\n                                   penjara di atas I (satu) tahun dan paling lama\n                              3 (tiga) tahun;\n                            c.   setelah melampaui waktu 12 (dua belas) tahun\n                            untuk Tindak Pidana yang diancam dengan\n                                  pidana penjara di atas 3 (tiga) tahun dan paling\n                                lama 7 (tujuh) tahun;\n                          d.  setelah melampaui waktu 18 (delapan belas)\n                            tahun untuk Tindak Pidana yang diancam\n                               dengan pidana penjara di atas 7 (tqjuh) tahun\n                               dan paling lama 15 (lima belas) tahun; dan\n                          e.  setelah melampaui waktu 20 (dua puluh) tahun\n                            untuk Tindak Pidana yang diancam dengan\n                               pidana penjara paling lama 20 (dua puluh)\n                              tahun, pidana penjara seumur hidup, atau\n                                  pidana mati.\n                               (2) Dalam hal Tindak Pidana dilakukan oleh Anak,\n                            tenggang waktu gugurnya kewenangan Penuntutan\n                          karena kedaluwarsa sebagaimana dimalsud pada\n                               ayat (1) dikurangi menjadi l/3 (satu per tiga).\n                              (3) Ketentuan mengenai gugurnya kewenangan\n                      Penuntutan bagi  Korporasi memperhatikan\n                            ketentuan sebagaimana dimaksud dalam Pasal 121\n                          dan Pasal 132 ayat (ll.",
+      "operation": "pasal_atau_subunit_diubah",
+      "target_article": "136"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-55",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        39
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "55. Ketentuan huruf v ayat (1) dan ayat (14) dihapus dan\n                          huruf b, huruf r, huruf w, huruf y, huruf z, dan huruf aa\n                             ayat (l), ayat (6), dan ayat (18) Pasal 622 di:ubah, sehingga\n                            Pasal 622 berbunyi sebagai berikut:\n\n                                       Pasal 622\n                                (1) Pada saat Undang-Undang ini mulai berlaku,\n                             ketentuan dalam:\n                          a. Undang-Undang Nomor 1 Tahun 1946 tentang\n                             Peraturan Hukum Pidana (Berita Negara\n                                   Republik Indonesia II Nomor 9);\n                          b. Pasal 5 ayat (3) huruf b dan huruf c\n                            Undang-Undang Darurat Republik Indonesia\n                       Nomor 1 Tahun 1951 tentang Tindakan-\n                              Tindakan Sementara untuk Menyelenggarakan\n                            Kesatuan Susunan Kekuasaan dan Acara\n                                  Pengadilan-Pengadilan Sipil (Lembaran Negara\n                              Republik Indonesia Nomor 9 Tahun 1951,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 81);\n                            c. Pasal I dan Pasal 2 Undang-Undang Darurat\n                       Nomor 12 Tahun l95l  tentang Mengubah\n                                                                        \" Ordonnantie   Tijdelijke    Bgzondere\n                                      Strafbepalingen\" (Stbl. 1948 No. 17) dan Undang-\n                        Undang R.I. Dahulu NR 8 Tahun l94A\n                                (Lembaran Negara Republik Indonesia Nomor 78\n                           Tahun 1951);\n                          d. Undang-Undang Nomor 73 Tahun 1958 tentang\n                              Menyatakan Berlakunya Undang-Undang No. 1\n                     Tahun 1946 Republik Indonesia tentang\n                             Peraturan Hukum Pidana Untuk Seluruh\n                                 Wilayah Republik Indonesia dan Mengubah Kitab\n                           Undang-Undang Hukum Pidana (Lembaran\n                               Negara Republik Indonesia Tahun 1958 Nomor\n                            127, Tambahan lembaran Negara Republik\n                                   Indonesia Nomor 1660);\n                          e. Undang-Undang Nomor I Tahun 1960 tentang\n                          Perubahan Kitab Undang-Undang Hukum\n                                    Pidana;\n\n                                                                                                     f. Undang-Undang  . .  .\n\n\n                        K INDONESIA\n                                       f.  Undang-Undang Nomor 16 Prp. Tahun 1960\n                              tentang Beberapa Perubahan Dalam Kitab\n                           Undang-Undang Hukum Pidana (Lembaran\n                             Negara Tahun 1960 Nomor 50, Tambahan\n                              Lembaran Negara Nomor 1976);\n                          g. Undang-Undang Nomor 18 Prp. Tahun 1960\n                                tentang Perubahan Jumlah Hukuman Denda\n                               dalam Kitab Undang-Undang Hukum Pidana dan\n                      dalam Ketentuan Pidana l,ainnya yang\n                                Dikeluarkan Sebelum Tanggal 17 Agustus 1945\n                             (Lembaran Negara Tahun 1960 Nomor 52,\n                            Tambahan l,embaran Negara Nomor 1978);\n                          h.  Pasal 4 Penetapan Presiden Nomor l Tahun 1965\n                                 tentang Pencegahan Penyalahgunaan dan/atau\n                             Penodaan Agama (Lembaran Negara Republik\n                                Indonesia Tahun 1965 Nomor 3, Tambahan\n                      Lembaran Negara Republik Indonesia\n                             Nomor 27261;\n                                           i.  Undang-Undang Nomor 7 Tahun 1974 ter,tarrg\n                            Penertiban Perjudian (Lembaran Negara\n                              Republik Indonesia Tahun 1974 Nomor 54,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 3040);\n                                           j.  Undang-Undang Nomor 4 Tahun 1976 tentang\n                                 Perubahan dan Fenambahan Beberapa Pasal dalam\n                                 Kitab Undang-Undang Hukum Pidana Bertalian\n                                  dengan Perluasan Berlakunya Ketentuan Perundang-\n                        undangan Pidana, Kejahatan Penerbangan,\n                      dan Kejahatan terhadap Sarana/ Prasarana\n                                 Penerbangan (kmbaran Negara Republik Indonesia\n                             Tahun 1976 Nomor 26, Tambahan Lembaran Negara\n                              Nomor 308O);\n                            k. Undang-Undang Nomor 27 Ta}:.un 1999 tentang\n                          Perubahan Kitab Undang-Undang Hukum\n                           Pidana yang Berkaitan dengan Kejahatan\n                              Terhadap Keamanan Negara (lembaran Negara\n                              Republik Indonesia Tahun 1999 Nomor 74,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 385O);\n\n                                                                                                                          l. Pasal 2...\n\n\n                                        ErllFIEtrN\n                                -4t-\n                                                            I   Pasal 2 ayat (1), Pasal 3, Pasal 5, Pasal 11, dan\n                                 Pasal 13 Undang-Undang Nomor 3l Tahun 1999\n                                  tentang Pemberantasan Tindak Pidana Korupsi\n                        (Lembaran Negara Republik Indonesia\n                          Tahun 1999 Nomor 14O, Tambahan Lembaran\n                          Negara Republik Indonesia Nomor 387 4l\n                              sebagaimana telah diubah dengan Undang-\n                       Undang Nomor 20 Tahun 2OOl tentang\n                            Perubahan atas Undang-Undang Nomor 3l\n                        Tahun 1999 tentang Pemberantasan Tindak\n                            Pidana Korupsi (Lembaran Negara Republik\n                           Indonesia Tahun 2OOl Nomor  134,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 4150);\n                    m. Pasal 8, Pasal 9, dan Pasal 36 sampai dengan\n                                    Pasal 40 Undang-Undang Nomor 26 Tahun 200O\n                           tentang Pengadilan Hak Asasi Manusia\n                         (Lembaran Negara Republik Indonesia\n                           Tahun 20O0 Nomor 2O8, Tambahan Lembaran\n                                 Negara Republik Indonesia Nomor 4026);\n                          n   Pasal 8l ayat (1) dan Pasal 82 Undang-Undang\n                          Nomor 23 Tahun 2002 tentang Perlindungan\n                        Anak (Lembaran Negara Republik Indonesia\n                           Tahun 2002 Nomor 109, Tambahan Lembaran\n                          Negara Republik Indonesia Nomor 4235l'\n                                sebagaimana telah beberapa kali diubah terakhir\n                              dengan Undang-Undang Nomor 17 Tahun 2016\n                           tentang Penetapan Peraturan Pemerintah\n                                   Pengganti Undang-Undang Nomor I Tahun 2016\n                                  tentang Perubahan Kedua atas Undang-Undang\n                          Nomor 23 Tahun 2OO2 tentang Perlindungan\n                     Anak Menjadi Undang-Undang (Lembaran\n                         Negara Republik Indonesia Tahun 2016\n                       Nomor 237, Tambahan Lembaran Negara\n                                  Republik Indonesia Nomor 5946);\n\n                                                                                 o. Pasal 6...\n\n\n                                           *[T.{faI{Il\n                              o   Pasal 6 dan Pasal 7 Undang-Undang Nomor 15\n                      Tahun 2OO3 tentang Penetapan Peraturan\n                                 Pemerintah Pengganti Undang-Undang Nomor I\n                         Tahun 2OO2 tentang Pemberantasan Tindak\n                          Pidana Terorisme, Menjadi Undang-Undang\n                             (kmbaran Negara Republik Indonesia Tahun 2003\n                             Nomor 45, Tambahan Lembaran Negara Republik\n                                    Indonesia Nomor 4284) sebagaimana telah diubah\n                             dengan Undang-Undang Nomor 5 Tahun 2018\n                          tentang Perubahan atas  Undang-Undang\n                       Nomor 15 Tahun 2003 tentang Penetapan\n                                  Peraturan Pemerintah Pengganti Undang-Undang\n                         Nomor 1 Tahun 2002 tentang Pemberantasan\n                                 Tindak Pidana Terorisme Menjadi Undang-Undang\n                             (kmbaran Negara Republik Indonesia Tahun 2018\n                             Nomor 92, Tambahan Lembaran Negara Republik\n                                    Indonesia Nomor 6216);\n                            p   Pasal 69 Undang-Undang Nomor 20 Tahun 2003\n                                tentang Sistem Pendidikan Nasional (l,embaran\n                                  Negara Republik Indonesia Tahun 2003 Nomor 78,\n                            Tambahan kmbaran Negara Republik Indonesia\n                             Nomor 43O1);\n                            q   Pasal 2 Undang-Undang Nomor 2I Ta}:r;rr 2OO7\n                         tentang Pemberantasan Tindak  Pidana\n                                Perdagangan Orang (kmbaran Negara Republik\n                          Indonesia Tahun 2OO7 Nomor  58,\n                            Tambahan kmbaran Negara Republik Indonesia\n                             Nomor 4720);\n                                    r   Pasal 27 ayat (l), Pasal 27 ayat (3), Pasal 28\n                                  ayat (21, Pasal 3O, Pasal 31 ayat (1), Pasal 31\n                                  ayat (21, Pasal 36, Pasal 45 ayat (1), Pasal 45\n                                     ayat (3), Pasal 45A ayat(21, Pasal 46, Pasal 47, dan\n                               Pasal 51 ayat (21 Undang-Undang Nomor 11\n                         Tahun 2008 tentang Informasi dan Transaksi\n                                     Elektronik (Lembaran Negara Republik Indonesia\n                         Tahun 2OO8 Nomor 58, Tambahan l.embaran\n                          Negara Republik Indonesia Nomor 48431\n                                sebagaimana telah beberapa kali diubah terakhir\n                             dengan Undang-Undang Nomor I Tahurr 2024\n                                  tentang Perubahan Kedua atas Undang-Undang\n                          Nomor 11 Tahun 2008 tentang Informasi dan\n                                   Transaksi Elektronik (lembaran Negara Republik\n                                Indonesia Tahtln 2024 Nomor 1, Tambahan\n                      kmbaran  Negara Republik Indonesia\n                             Nomor 69o5);\n                                                                                                                                                                                                                                                .                                                                                      s. Pasar rs.  .\n\nSK No274279A\n                                FRESIDEN\n                       REPUEUK INDONESIA\n                                  s   Pasal 15 dan Pasal 17 Undang-Undang Nomor 4O\n                            Tahun 2008 tentang Penghapusan Diskriminasi\n                        Ras dan Etnis (kmbaran Negara Republik\n                           Indonesia Tahun 2OO8 Nomor  l7O,\n                            Tambahan lrmbaran Negara Republik Indonesia\n                             Nomor 4919);\n                                             t   Pasal 29 Undang-Undang Nomor 44 Tahun 2008\n                                 tentang Pornografi (Lembaran Negara Republik\n                           Indonesia Tahun 2008 Nomor  181,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 4928);\n                        u  Pasal 66 sampai dengan Pasal 71 Undang-\n                             Undang Nomor 24 Tahun 2009 tentang Bendera,\n                            Bahasa, dan Lambang Negara, serta Lagu\n                         Kebangsaan (Lembaran Negara Republik\n                          Indonesia Tahun 2OO9 Nomor  109,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 5035);\n                                  Dihapus;\n                     w  Pasal 112, Pasal ll3, Pasal 117, Pasal 118,\n                                 Pasal 122, Pasal 123 Undang-Undang Nomor 35\n                       Tahun 2OO9 tentang Narkotika  (t embaran\n                         Negara Republik Indonesia Tahun 2OO9\n                      Nomor 143, Tambahan Lembaran Negara\n                                Republik Indonesia Tahun 2O09 Nomor 5062)\n                                sebagaimana telah beberapa kali diubah terakhir\n                             dengan Undang-Undang Nomor 6 Tahun 2023\n                           tentang Penetapan Peraturan Pemerintah\n                                   Pengganti Undang-Undang Nomor 2 Ta}:un 2022\n                               tentang Cipta Kerja Menjadi Undang-Undang\n                        (Lembaran Negara Republik Indonesia\n                          Tahun 2023 Nomor 41, Tambahan Lembaran\n                                 Negara Republik Indonesia Nomor 6856);\n                                       x.  Pasal 2 ayat (1), Pasal 3, Pasal 4, dan\n                                 Pasal 5 Undang-Undang Nomor 8 Tahun 2010\n                                  tentang Pencegahan dan Pemberantasan Tindak\n                           Pidana Pencucian Uang (Lembaran Negara\n                               Republik Indonesia Tahun 2010 Nomor 122,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 5164);\n\n\n                                                                              y. Pasal l2O . .  .\n\n\n                                           TI:EFITII=N\n                        K INDONESIA\n                            y. Pasal 120 ayat (f) dan Pasal 126 huruf e\n                             Undang-Undang Nomor 6 Tahun 2011 tentang\n                             Keimigrasian (Lembaran Negara Republik\n                                Indonesia Tahun 2O11 Nomor 52, Tambahan\n                      Lembaran Negara Republik Indonesia\n                           Nomor 5216) sebagaimana telah beberapa kali\n                        diubah terakhir dengan Undang-Undang\n                             Nomor 63 Tahun 2024 tentang Perubahan Ketiga\n                             atas Undang-Undang Nomor 6 Tahun 20ll\n                         tentang Keimigrasian ([rmbaran Negara\n                               Republik Indonesia Tahun 2024 Nomor 227,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 6996);\n                            z. Pasal 36 ayat (1), ayat (21, ayat (3), dan\n                                 ayat (4) Undang-Undang Nomor 7 Tahun 2011\n                                  tentang Mata Uang (Lembaran Negara Republik\n                                Indonesia Tahun 2Ol1 Nomor 64, Tambahan\n                         l,embaran Negara Republik Indonesia\n                            Nomor 5223) sebagaimana telah diubah dengan\n                             Undang-Undang Nomor 4 Tahun 2023 tentang\n                              Pengembangan dan Penguatan Sektor Keuangan\n                        (Lembaran Negara Republik Indonesia\n                          Tahun 2O23 Nomor 4, Tambahan Lembaran\n                                 Negara Republik Indonesia Nomor 6845);\n                              aa. Pasal 136 Undang-Undang Nomor 18\n                           Tahun 2Ol2 tentang Pangan (kmbaran Negara\n                               Republik Indonesia Tahun 2Ol2 Nomor 227,\n                            Tambahan Lembaran Negara Republik Indonesia\n                           Nomor 536O) sebagaimana telah beberapa kali\n                        diubah terakhir dengan Undang-Undang\n                       Nomor 6 Tahun 2023 tentang Penetapan\n                            Peraturan Pemerintah Pengganti Undang-\n                              Undang Nomor 2 Tahun 2O22 tentangCipta Kerja\n                            Menjadi Undang-Undang (Lembaran Negara\n                              Republik Indonesia Tahun 2023 Nomor 41,\n                            Tambahan Lembaran Negara Republik Indonesia\n                             Nomor 6856);\n                              bb. Pasal 4   Undang-Undang Nomor  9\n                     Tahun 2013 tentang Pencegahan dan\n                            Pemberantasan Tindak Pidana Pendanaan\n                                 Terorisme (Lembaran Negara Republik Indonesia\n                          Tahun 2013 Nomor 50, Tambahan Lembaran\n                                 Negara Republik Indonesia Nomor 54O6); dan\n\n                                                                             cc. Pasal 37 . .  .\n\nSK No273879A\n                                _45_\n                             cc. Pasal 37, Pasal 38, Pasal 39, dan Pasal 41\n                             Undang-Undang Nomor 13 Tahun 2O06 tentang\n                         Perlindungan Saksi  dan    Korban\n                         (lrmbaran Negara Republik Indonesia\n                          Tahun 20O6 Nomor 64, Tambahan lembaran\n                          Negara Republik Indonesia Nomor 4635)\n                             sebagaimana telah diubah dengan Undang-\n                        Undang Nomor 31 Tahun 2Ol4 tentang\n                           Perubahan atas Undang-Undang Nomor 13\n                         Tahun 2006 tentang Perlindungan Saksi dan\n                             Korban (Lembaran Negara Republik Indonesia\n                           Tahun 2Ol4 Nomor 293, Tambahan Lembaran\n                                 Negara Republik Indonesia Nomor 5602),\n                               dicabut dan dinyatakan tidak berlaku.\n                               (2) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                            tentang senjata api, amunisi, bahan peledak, dan\n                             senjata lain sebagaimana dimaksud pada ayat (1)\n                             huruf c diacu oleh ketentuan pasal Undang-Undang\n                        yang bersangkutan, pengacuannya diganti dengan\n                             pasal dalam Undang-Undang ini dengan ketentuan\n                                sebagai berikut:\n                         a.  Pasal 1 pengacuannya diganti dengan Pasal 306; dan\n                         b.  Pasal 2 pengacuannya diganti dengan Pasal 307.\n                                (3) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                          terhadap agama dan kepercayaan sebagaimana\n                         dimaksud pada ayat (1) huruf h mengacu Pasal 4\n                          Undang-Undang yang bersangkutan, pengacuannya\n                               diganti dengan Pasal 30O dan Pasal 302 ayat (1)\n                          Undang-Undang ini.\n                               (4) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                               korupsi sebagaimana dimaksud pada ayat (1) huruf I\n                          diacu oleh ketentuan pasal Undang-Undang yang\n                             bersangkutan, pengacuannya diganti dengan pasal\n                           dalam Undang-Undang ini dengan ketentuan sebagai\n                                  berikut:\n                         a. Pasal 2 ayat (1) pengacuannya diganti dengan\n                                    Pasal 603;\n                         b.  Pasal 3 pengacuannya diganti dengan Pasal 6O4;\n                           c.  Pasal 5 pengacuannya diganti dengan Pasal 6O5;\n                         d.  Pasal 1l pengacuannya diganti dengan Pasal 606\n                                   ayat (2); dan\n                         e.  Pasal 13 pengacuannya diganti dengan Pasal 606\n                                   ayat  ( I ).\n                                                                                       (5) Dalam  . .  .\n\nSK No274336A\n                                      INDONESIA\n                                   46-\n                                 (5) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                            berat terhadap hak asasi manusia sebagaimana\n                            dimaksud pada ayat (1) huruf m diacu oleh ketentuan\n                       pasal Undang-Undang yang  bersangkutan,\n                           pengacuannya diganti dengan pasal dalam Undang-\n                          Undang ini dengan ketentuan sebagai berikut:\n                          a. Pasal 8 dan Pasal 36 pengacuannya diganti\n                               dengan Pasal 598; dan\n                          b. Pasal 9 dan Pasal 37 sampai dengan Pasal 40\n                                pengacuannya diganti dengan Pasal 599.\n                                (6) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                         persetubuhan atau pencabulan dengan Anak\n                            sebagaimana dimaksud pada ayat (1) huruf n diacu\n                       oleh ketentuan pasal Undang-Undang yang\n                             bersangkutan, pengacuannya diganti dengan pasal\n                           dalam Undang-Undang ini dengan ketentuan sebagai\n                                   berikut:\n                          a. Pasal 81 ayat (1) pengacuannya diganti dengan\n                                    Pasal 473 ayat (4); dan\n                          b. Pasal 82 pengacuannya diganti dengan Pasal 415\n                                 atau Pasal 417.\n                               (7) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                             terorisme sebagaimana dimaksud pada ayat (1)\n                             huruf o diacu oleh ketentuan pasal Undang-Undang\n                         yang bersangkutan, pengacuannya diganti dengan\n                              pasal dalam Undang-Undang ini dengan ketentuan\n                                sebagai berikut:\n                          a. Pasal 6  pengacuannya diganti dengan\n                                     Pasal 6O0; dan\n                          b. Pasal 7  pengacuannya diganti dengan\n                                     Pasal 601.\n                               (8) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                        penggunaan ijazale atau gelar akademik palsu\n                          sebagaimana dimaksud pada ayat (1) huruf p\n                   mengacu Pasal 69  Undang-Undang yang\n                         bersangkutan, pengacuannya diganti dengan\n                               Pasal 272 ayat (21 Undang-Undang ini.\n                               (9) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                           perdagangan orang sebagaimana dimaksud pada\n                            ayat (l) huruf q mengacu Pasal 2 Undang-Undang\n                        yang bersangkutan, pengacuannya diganti dengan\n                                Pasal 455 Undang-Undang ini.\n\n                                                                              (10) Dalam  . .  .\n\n                           (10) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                            terhadap informatika dan elektronika sebagaimana\n                           dimaksud pada ayat (l) huruf r diacu oleh ketentuan\n                      pasal Undang-Undang yang  bersangkutan,\n                           pengacuannya diganti dengan pasal dalam Undang-\n                         Undang ini dengan ketentuan sebagai berikut:\n                          a. Pasal 27 ayat (1) dan Pasal 45 ayat (1)\n                                pengacuannya diganti dengan Pasal 407;\n                          b. Pasal 27 ayat (3) dan Pasal 45 ayat (3)\n                                pengacuannya diganti dengan Pasal 441;\n                            c.  Pasal 28 ayat (21 dan Pasal 45A ayat (21\n                               pengacuannya diganti dengan Pasal 243;\n                          d.  Pasal 3O dan Pasal 46 pengacuannya diganti\n                                dengan Pasal 332; dan\n                          e.  Pasal 31 ayat (l), Pasal 31 ayat (21, dan Pasal 47\n                                  pengacuannya diganti dengan Pasal 258 ayat (2).\n                              (11) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                             atas dasar diskriminasi ras dan etnis sebagaimana\n                           dimaksud pada ayat (1) huruf s diacu oleh ketentuan\n                      pasal Undang-Undang yang  bersangkutan,\n                           pengacuannya diganti dengan pasal dalam Undang-\n                         Undang ini dengan ketentuan sebagai berikut:\n                          a. Pasal 15 pengacuannya diganti dengan\n                                     Pasal 244; dan\n                          b. Pasal 17 pengacuannya diganti dengan\n                                   Pasal 245.\n                              (12) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                              Pornografi sebagaimana dimaksud pada ayat (l)\n                          huruf t mengacu Pasal 29 Undang-Undang yang\n                         bersangkutan, pengacuannya diganti dengan\n                                Pasal 407 ayat (1) Undang-Undang ini.\n                              (13) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                           penodaan terhadap bendera negara, Iambang negara,\n                        dan lagu kebangsaan sebagaimana dimaksud pada\n                              ayat (1) huruf u diacu oleh ketentuan pasal Undang-\n                        Undang yang bersangkutan, pengacuannya diganti\n                         dengan pasal dalam Undang-Undang ini dengan\n                             ketentuan sebagai berikut:\n                         a. Pasal 66  pengacuannya diganti dengan\n                                  Pasal 2341'\n\n                                                                             b. Pasal 67 . .  .\n\n\n                                    FITESIDEN\n                             ITEPUBLIK INDONESIA\n                          b. Pasal 67  pengacuannya diganti dengan\n                                    Pasal 235;\n                            c. Pasal 68  pengacuannya diganti dengan\n                                    Pasal 236;\n                          d. Pasal 69  pengacuannya diganti dengan\n                                   Pasal2371'\n                          e. Pasal 70  pengacuannya diganti dengan\n                                    Pasal 238; dan\n                                      f.  Pasal 7l  pengacuannya diganti dengan\n                                    Pasal 239.\n                              (14) Dihapus.\n                              (15) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                            narkotika sebagaimana dimaksud pada ayat (l)\n                             huruf w diacu oleh ketentuan pasal Undang-Undang\n                        yang bersangkutan, pengacuannya diganti dengan\n                              pasal dalam Undang-Undang ini dengan ketentuan\n                                sebagai berikut:\n                          a. Pasal 112 ayat (1) pengacuannya diganti dengan\n                                    Pasal 609 ayat (1) huruf a;\n                          b. Pasal ll2 ayat (2) pengacuannya diganti dengan\n                                    Pasal 609 ayat(21 hurufa;\n                            c. Pasal 113 ayat (1) pengacuannya diganti dengan\n                                    Pasal 61O ayat (1) huruf a;\n                          d. Pasal 113 ayat (2) pengacuannya diganti dengan\n                                    Pasal 61O ayat(21 hurufa;\n                          e. Pasal I 17 ayat (1) pengacuannya diganti dengan\n                                    Pasal 609 ayat (1) huruf b;\n                                       f.  Pasal lL7 ayal (2) pengacuannya diganti dengan\n                                    Pasal 609 ayal(21 hunrfb;\n                       C. Pasal 118 ayat (1) pengacuannya diganti dengan\n                                    Pasal 610 ayat (1) hurufb;\n                          h. Pasal 118 ayat (2) pengacuannya diganti dengan\n                                    Pasal 61O ayat(21 hurufb;\n                                           i.  Pasal 122 ayat (1) pengacuannya diganti dengan\n                                    Pasal 609 ayat (1) hurufc;\n                                           j.  Pasal 122 ayat (2) pengacuannya diganti dengan\n                                    Pasal 609 ayat(21 hurufc;\n                            k. Pasal 123 ayat (1) pengacuannya diganti dengan\n                                    Pasal 61O ayat  ( 1) huruf c; dan\n                          1. Pasal 123 ayat (2) pengacuannya diganti dengan\n                                    Pasal 61O ayat l2l huruf c.\n\n                                                                               (16) Dalam . .  .\n\n                       REFUBUK INDONESIA\n                              (16) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                             pencucian uang sebagaimana dimaksud pada ayat (1)\n                             huruf x diacu oleh ketentuan pasal Undang-Undang\n                        yang bersangkutan, pengacuannya diganti dengan\n                              pasal dalam Undang-Undang ini dengan ketentuan\n                                sebagai berikut:\n                                a. Pasal 2 ayal (l) pengacuannya diganti dengan\n                                   Pasal 6O7 ayat(21;\n                                 b. Pasal 3  pengacuannya diganti dengan\n                                   Pasal 6O7 ayat (1) huruf a;\n                                 c. Pasal 4  pengacuannya diganti dengan\n                                   Pasal 6O7 ayat (1) hurufb;\n                                d. Pasal 5 ayat (1) pengacuannya diganti dengan\n                                   Pasal 607 ayat (l) huruf c; dan\n                                e. Pasal 5 ayat (2) pengacuannya diganti dengan\n                                   Pasal 608.\n                              (17) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                          penyelundupan manusia atau pemalsuan paspor,\n                            Surat perjalanan laksana paspor, atau Surat yang\n                          diberikan menurut ketentuan Undang-Undang\n                             tentang keimigrasian sebagaimana dimaksud pada\n                              ayat (l) huruf y diacu oleh ketentuan pasal Undang-\n                        Undang yang bersangkutan, pengacuannya diganti\n                        dengan pasal dalam Undang-Undang ini dengan\n                             ketentuan sebagai berikut:\n                                   a. Pasal L2O ayat (l) pengacuannya diganti dengan\n                                   Pasal 457; dan\n                                   b. Pasal 126 huruf e pengacuannya diganti dengan\n                                  Pasal 398 ayat (l ).\n                              (18) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                           pemalsuan mata uang atau uang kertas sebagaimana\n                           dimaksud pada ayat (l) huruf z diacu oleh ketentuan\n                      pasal Undang-Undang yang  bersangkutan,\n                           pengacuannya diganti dengan pasal dalam Undang-\n                         Undang ini dengan ketentuan sebagai berikut:\n                                a. Pasal 36 ayat (1) pengacuannya diganti dengan\n                                   Pasal 374;\n                                b. Pasal 36 ayat (2) pengacuannya diganti dengan\n                                   Pasal 375 ayat (1);\n                                c. Pasal 36 ayat (3) pengacuannya diganti dengan\n                                   Pasal 375 ayat (2); dan\n                                d. Pasal 36 ayat (4) pengacuannya diganti dengan\n                                   Pasal 375 ayat (3).\n                                                                              (19) Dalam . .  .\n\nSK No273884A\n                       REPUEUK INDONESIA\n                          (19) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                           di bidang pangan sebagaimana dimaksud pada\n                                ayat (1) huruf aa mengacu Pasal 136 Undang-Undang\n                        yang bersangkutan, pengacuannya diganti dengan\n                               Pasal 504 dalam Undang-Undang ini.\n                          (20) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                         pendanaan terorisme sebagaimana dimaksud pada\n                             ayat (1) huruf bb mengacu Pasal 4 Undang-Undang\n                        yang bersangkutan, pengacuannya diganti dengan\n                                Pasal 602 dalam Undang-Undang ini.\n                          (21) Dalam hal ketentuan pasal mengenai Tindak Pidana\n                             terhadap saksi dan korban sebagaimana dimaksud\n                         pada ayat (1) huruf cc diacu oleh ketentuan pasal\n                          Undang-Undang yang bersangkutan, pengacuannya\n                             diganti dengan pasal dalam Undang-Undang  ini\n                           dengan ketentuan sebagai berikut:\n                                a. Pasal 37  pengacuannya diganti dengan\n                                   Pasal 295;\n                               b. Pasal 38  pengacuannya diganti dengan\n                                   Pasal 296;\n                                c. Pasal 39  pengacuannya diganti dengan\n                                   Pasal 297; dan\n                                d. Pasal 4l   pengacuannya diganti dengan\n                               Pasal299.",
+      "operation": "campuran_diubah_dihapus",
+      "target_article": "622",
+      "audit_scope": "first complete source-page segment only; full amendment item remains outside this holdout score"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-276",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 276,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        90,
+        91
+      ],
+      "heading_raw": "Pasal 276",
+      "raw_text": "                    Setiap Orang yang tanpa izin memberi kepada atau\n                   menerima dari narapidana suatu Barang, dipidana dengan\n                    pidana penjara paling lama 6 (enam) Bulan atau pidana\n                    denda paling banyak kategori II.\n                                                    BagianKetqluh...\n\n\nSK No 161090A\n                                                  |:I^IIIEIEtrN\n                      REFUEUK INDONESIA\n\n                                 -91 -\n\n                                Bagran Ketqjuh\n          Gangguan terhadap Tanah, Benih, Tanaman, dan Pekarangan\n",
+      "text": "Setiap Orang yang tanpa izin memberi kepada atau\n                   menerima dari narapidana suatu Barang, dipidana dengan\n                    pidana penjara paling lama 6 (enam) Bulan atau pidana\n                    denda paling banyak kategori II.\n\n\n\n\n                                Bagran Ketqjuh\n          Gangguan terhadap Tanah, Benih, Tanaman, dan Pekarangan",
+      "raw_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 37,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 91,
+          "line_start": 1,
+          "line_end": 8
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 37,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 91,
+          "line_start": 1,
+          "line_end": 8
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "negation",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang yang tanpa izin memberi kepada atau\n                   menerima dari narapidana suatu Barang, dipidana dengan\n                    pidana penjara paling lama 6 (enam) Bulan atau pidana\n                    denda paling banyak kategori II.\n\n\n\n\n                                Bagran Ketqjuh\n          Gangguan terhadap Tanah, Benih, Tanaman, dan Pekarangan"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-456",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 456,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        157,
+        158
+      ],
+      "heading_raw": "Pasal 456",
+      "raw_text": "                      Setiap Orang yang melakukan salah satu Tindak Pidana\n                   sebagaimana dimaksud dalam Pasal 446 dan Pasal 450\n                    sampai dengan Pasal 455 dapat dijatuhi pidana tambahan\n                  berupa pencabutan hak sebagaimana dimaksud dalam\n                       Pasal 86 huruf a, huruf b, huruf c, dan/ atau huruf d.\n                                               BABXX. .  .\n\nSK No 16ll57A\n                       NEPUBUK INDONESIA\n\n                                               - 158-\n\n                            BAB XX\n                TINDAK PIDANA PEI'{YELUNDUPAN MANUSIA\n",
+      "text": "Setiap Orang yang melakukan salah satu Tindak Pidana\n                   sebagaimana dimaksud dalam Pasal 446 dan Pasal 450\n                    sampai dengan Pasal 455 dapat dijatuhi pidana tambahan\n                  berupa pencabutan hak sebagaimana dimaksud dalam\n                       Pasal 86 huruf a, huruf b, huruf c, dan/ atau huruf d.\n\n\n\n                            BAB XX\n                TINDAK PIDANA PEI'{YELUNDUPAN MANUSIA",
+      "raw_source_spans": [
+        {
+          "pdf_page": 157,
+          "line_start": 38,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 158,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 157,
+          "line_start": 38,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 158,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "cross_reference",
+        "possible_layout",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang yang melakukan salah satu Tindak Pidana\n                   sebagaimana dimaksud dalam Pasal 446 dan Pasal 450\n                    sampai dengan Pasal 455 dapat dijatuhi pidana tambahan\n                  berupa pencabutan hak sebagaimana dimaksud dalam\n                       Pasal 86 huruf a, huruf b, huruf c, dan/ atau huruf d.\n\n\n\n                            BAB XX\n                TINDAK PIDANA PEI'{YELUNDUPAN MANUSIA"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-341",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 341,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        116,
+        117
+      ],
+      "heading_raw": "Pasal 341",
+      "raw_text": "                     Setiap Orang yang diwajibkan menjaga anak, membiarkan\n                     tanpa pengawasan, atau meninggalkan anak tersebut tanpa\n                    dijaga sehingga dapat menimbulkan bahaya bagi anak\n                      tersebut atau orang lain, dipidana dengan pidana penjara\n                       paling lama 6 (enam) Bulan atau pidana denda paling banyak\n                       kategori II.\n                                                    BagianKedelapan...\n\n\nSK No 16ll16A\n                                             EIIIIEIIItrN\n                         REPUELIK INDONESIA\n                                  -tt7-\n                              Bagian Kedelapan\n              Perbuatan yang Membahayakan Nyawa atau Kesehatan\n",
+      "text": "Setiap Orang yang diwajibkan menjaga anak, membiarkan\n                     tanpa pengawasan, atau meninggalkan anak tersebut tanpa\n                    dijaga sehingga dapat menimbulkan bahaya bagi anak\n                      tersebut atau orang lain, dipidana dengan pidana penjara\n                       paling lama 6 (enam) Bulan atau pidana denda paling banyak\n                       kategori II.\n\n\n                              Bagian Kedelapan\n              Perbuatan yang Membahayakan Nyawa atau Kesehatan",
+      "raw_source_spans": [
+        {
+          "pdf_page": 116,
+          "line_start": 36,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 117,
+          "line_start": 1,
+          "line_end": 6
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 116,
+          "line_start": 36,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 117,
+          "line_start": 1,
+          "line_end": 6
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "negation",
+        "possible_layout",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang yang diwajibkan menjaga anak, membiarkan\n                     tanpa pengawasan, atau meninggalkan anak tersebut tanpa\n                    dijaga sehingga dapat menimbulkan bahaya bagi anak\n                      tersebut atau orang lain, dipidana dengan pidana penjara\n                       paling lama 6 (enam) Bulan atau pidana denda paling banyak\n                       kategori II.\n\n\n                              Bagian Kedelapan\n              Perbuatan yang Membahayakan Nyawa atau Kesehatan"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-7",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 7,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        5,
+        6
+      ],
+      "heading_raw": "Pasal 7",
+      "raw_text": "                   Ketentuan pidana dalam Undang-Undang berlaku bagi\n                       Setiap Orang yang melakukan Tindak Pidana di luar wilayah\n                   Negara Kesatuan Republik Indonesia yang penuntutannya\n                     diambil alih oleh Pemerintah Indonesia atas dasar suatu\n                     perjanjian internasional yang memberikan kewenangan\n                    kepada Pemerintah Indonesia untuk melakukan penuntutan\n                      pidana.\n                                                            Paragraf4...\n\n\nSK No 161005 A\n                               PEESIDEN\n                       NEPUEUK INDONESIA\n                               -6-\n\n                                      Paragraf 4\n                             Asas Nasional Aktif\n",
+      "text": "Ketentuan pidana dalam Undang-Undang berlaku bagi\n                       Setiap Orang yang melakukan Tindak Pidana di luar wilayah\n                   Negara Kesatuan Republik Indonesia yang penuntutannya\n                     diambil alih oleh Pemerintah Indonesia atas dasar suatu\n                     perjanjian internasional yang memberikan kewenangan\n                    kepada Pemerintah Indonesia untuk melakukan penuntutan\n                      pidana.\n\n\n\n                                      Paragraf 4\n                             Asas Nasional Aktif",
+      "raw_source_spans": [
+        {
+          "pdf_page": 5,
+          "line_start": 35,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 6,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 5,
+          "line_start": 35,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 6,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "possible_layout",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi\n                       Setiap Orang yang melakukan Tindak Pidana di luar wilayah\n                   Negara Kesatuan Republik Indonesia yang penuntutannya\n                     diambil alih oleh Pemerintah Indonesia atas dasar suatu\n                     perjanjian internasional yang memberikan kewenangan\n                    kepada Pemerintah Indonesia untuk melakukan penuntutan\n                      pidana.\n\n\n\n                                      Paragraf 4\n                             Asas Nasional Aktif"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-425",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 425,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        145,
+        146
+      ],
+      "heading_raw": "Pasal 425",
+      "raw_text": "                   (1) Setiap Orang yang memberikan atau menyerahkan\n                   kepada orang lain anak yang ada di  bawah\n                        kekuasaannya yang sah dan belum berumur 12 (dua\n                            belas) tahun, padahal diketahui bahwa anak tersebut\n                  akan dimanfaatkan untuk melakukan perbuatan\n                      meminta minta atau untuk melakukan pekerjaan yang\n                    berbahaya atau yang dapat membahayakan\n                         kesehatannya, dipidana dengan pidana penjara paling\n                       lama 4 (empat) tahun atau pidana denda paling banyak\n                            kategori IV.\n                            Setiap Orang yang menerima anak untuk dimanfaatkan                       l2l\n                        sebagaimana dimaksud pada ayat (1), dipidana dengan\n                         pidana yang sama.\n                                                     Bagian Kedelapan  . .  .\n\n\nSK No 16ll45A\n                              PRESIDEN\n                         NEPUBLIK INDONESIA\n                                -t46-\n\n                              Bagran Kedelapan\n                                      Perjudian\n",
+      "text": "(1) Setiap Orang yang memberikan atau menyerahkan\n                   kepada orang lain anak yang ada di  bawah\n                        kekuasaannya yang sah dan belum berumur 12 (dua\n                            belas) tahun, padahal diketahui bahwa anak tersebut\n                  akan dimanfaatkan untuk melakukan perbuatan\n                      meminta minta atau untuk melakukan pekerjaan yang\n                    berbahaya atau yang dapat membahayakan\n                         kesehatannya, dipidana dengan pidana penjara paling\n                       lama 4 (empat) tahun atau pidana denda paling banyak\n                            kategori IV.\n                            Setiap Orang yang menerima anak untuk dimanfaatkan                       l2l\n                        sebagaimana dimaksud pada ayat (1), dipidana dengan\n                         pidana yang sama.\n\n\n\n                              Bagran Kedelapan\n                                      Perjudian",
+      "raw_source_spans": [
+        {
+          "pdf_page": 145,
+          "line_start": 30,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 146,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 145,
+          "line_start": 30,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 146,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "cross_reference",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Setiap Orang yang memberikan atau menyerahkan\n                   kepada orang lain anak yang ada di  bawah\n                        kekuasaannya yang sah dan belum berumur 12 (dua\n                            belas) tahun, padahal diketahui bahwa anak tersebut\n                  akan dimanfaatkan untuk melakukan perbuatan\n                      meminta minta atau untuk melakukan pekerjaan yang\n                    berbahaya atau yang dapat membahayakan\n                         kesehatannya, dipidana dengan pidana penjara paling\n                       lama 4 (empat) tahun atau pidana denda paling banyak\n                            kategori IV.\n                            Setiap Orang yang menerima anak untuk dimanfaatkan                       l2l\n                        sebagaimana dimaksud pada ayat (1), dipidana dengan\n                         pidana yang sama.\n\n\n\n                              Bagran Kedelapan\n                                      Perjudian"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-391",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 391,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        133,
+        134
+      ],
+      "heading_raw": "Pasal 391",
+      "raw_text": "                   (1) Setiap Orang yang membuat secara tidak benar atau\n                     memalsu Surat yang dapat menimbulkan suatu hak,\n                      perikatan atau pembebasan utang, atau yang\n                        diperuntukkan sebagai bukti dari suatu hal, dengan\n                     maksud untuk menggunakan atau meminta orang lain\n                      menggunakan seolah-olah isinya benar dan tidak palsu,\n                         jika penggunaan Surat tersebut dapat menimbutkan\n                          kerugian, dipidana karena pemalsuan Surat, dengan\n                         pidana penjara paling lama 6 (enam) tahun atau pidana\n                         denda paling banyak kategori M.\n                                                                                   (2) Setiap. .  .\n\nSK No 16ll33 A\n                              PRESIDEN\n                          REPUBIJK INDONESIA\n                                -t34-\n                  (21 Setiap Orang yang menggunakan Surat yang isinya\n                            tidak benar atau yang dipalsu, seolah-olah benar atau\n                          tidak dipalsu, jika penggunaan Surat tersebut dapat\n                      menimbulkan kerugian dipidana dengan pidana yang\n                     sama dengan ayat (1).\n",
+      "text": "(1) Setiap Orang yang membuat secara tidak benar atau\n                     memalsu Surat yang dapat menimbulkan suatu hak,\n                      perikatan atau pembebasan utang, atau yang\n                        diperuntukkan sebagai bukti dari suatu hal, dengan\n                     maksud untuk menggunakan atau meminta orang lain\n                      menggunakan seolah-olah isinya benar dan tidak palsu,\n                         jika penggunaan Surat tersebut dapat menimbutkan\n                          kerugian, dipidana karena pemalsuan Surat, dengan\n                         pidana penjara paling lama 6 (enam) tahun atau pidana\n                         denda paling banyak kategori M.\n\n                  (21 Setiap Orang yang menggunakan Surat yang isinya\n                            tidak benar atau yang dipalsu, seolah-olah benar atau\n                          tidak dipalsu, jika penggunaan Surat tersebut dapat\n                      menimbulkan kerugian dipidana dengan pidana yang\n                     sama dengan ayat (1).",
+      "raw_source_spans": [
+        {
+          "pdf_page": 133,
+          "line_start": 35,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 134,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 133,
+          "line_start": 35,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 134,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "negation",
+        "cross_reference",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Setiap Orang yang membuat secara tidak benar atau\n                     memalsu Surat yang dapat menimbulkan suatu hak,\n                      perikatan atau pembebasan utang, atau yang\n                        diperuntukkan sebagai bukti dari suatu hal, dengan\n                     maksud untuk menggunakan atau meminta orang lain\n                      menggunakan seolah-olah isinya benar dan tidak palsu,\n                         jika penggunaan Surat tersebut dapat menimbutkan\n                          kerugian, dipidana karena pemalsuan Surat, dengan\n                         pidana penjara paling lama 6 (enam) tahun atau pidana\n                         denda paling banyak kategori M.\n\n                  (21 Setiap Orang yang menggunakan Surat yang isinya\n                            tidak benar atau yang dipalsu, seolah-olah benar atau\n                          tidak dipalsu, jika penggunaan Surat tersebut dapat\n                      menimbulkan kerugian dipidana dengan pidana yang\n                     sama dengan ayat (1)."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-480",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 480,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        168
+      ],
+      "heading_raw": "Pasal 48O",
+      "raw_text": "                    Setiap Orang sebagaimana dimaksud dalam Pasal 476\n                    sampai dengan Pasal 479 dapat dijatuhi pidana tambahan\n                  berupa pencabutan hak sebagaimana dimaksud dalam\n                       Pasal 86 huruf a, huruf b, huruf c, dan/ atau huruf d.\n",
+      "text": "Setiap Orang sebagaimana dimaksud dalam Pasal 476\n                    sampai dengan Pasal 479 dapat dijatuhi pidana tambahan\n                  berupa pencabutan hak sebagaimana dimaksud dalam\n                       Pasal 86 huruf a, huruf b, huruf c, dan/ atau huruf d.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 168,
+          "line_start": 31,
+          "line_end": 36
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 168,
+          "line_start": 31,
+          "line_end": 36
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "cross_reference"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang sebagaimana dimaksud dalam Pasal 476\n                    sampai dengan Pasal 479 dapat dijatuhi pidana tambahan\n                  berupa pencabutan hak sebagaimana dimaksud dalam\n                       Pasal 86 huruf a, huruf b, huruf c, dan/ atau huruf d."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-59",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 59,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        21
+      ],
+      "heading_raw": "Pasal 59",
+      "raw_text": "                   Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat\n                    ditambah paling banyak 1/3 (satu per tiga) dari maksimum\n                  ancaman pidana.\n\n                                      Paragraf 5\n                       Ketentuan Lain tentang Pemidanaan\n",
+      "text": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat\n                    ditambah paling banyak 1/3 (satu per tiga) dari maksimum\n                  ancaman pidana.\n\n                                      Paragraf 5\n                       Ketentuan Lain tentang Pemidanaan",
+      "raw_source_spans": [
+        {
+          "pdf_page": 21,
+          "line_start": 31,
+          "line_end": 38
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 21,
+          "line_start": 31,
+          "line_end": 38
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "cross_reference",
+        "possible_layout"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat\n                    ditambah paling banyak 1/3 (satu per tiga) dari maksimum\n                  ancaman pidana.\n\n                                      Paragraf 5\n                       Ketentuan Lain tentang Pemidanaan"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-581",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 581,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        200
+      ],
+      "heading_raw": "Pasal 581",
+      "raw_text": "                   Setiap Orang yang secara melawan hukum merusak,\n                    menghancurkan, atau membuat tidak dapat dipakai Pesawat\n                 Udara yang sebagian atau seluruhnya milik orang lain,\n                     dipidana dengan pidana penjara paling lama 9 (sembilan)\n                      tahun.\n",
+      "text": "Setiap Orang yang secara melawan hukum merusak,\n                    menghancurkan, atau membuat tidak dapat dipakai Pesawat\n                 Udara yang sebagian atau seluruhnya milik orang lain,\n                     dipidana dengan pidana penjara paling lama 9 (sembilan)\n                      tahun.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 200,
+          "line_start": 28,
+          "line_end": 34
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 200,
+          "line_start": 28,
+          "line_end": 34
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "negation"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang yang secara melawan hukum merusak,\n                    menghancurkan, atau membuat tidak dapat dipakai Pesawat\n                 Udara yang sebagian atau seluruhnya milik orang lain,\n                     dipidana dengan pidana penjara paling lama 9 (sembilan)\n                      tahun."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-408",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 408,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        140
+      ],
+      "heading_raw": "Pasal 4O8",
+      "raw_text": "                Setiap  Orang  yang  secara  terang-terangan\n                    mempertunjukkan, menawarkan, menyiarkan tulisan, atau\n                  menunjukkan untuk dapat memperoleh alat pencegah\n                   kehamilan kepada Anak, dipidana dengan pidana denda\n                        paling banyak kategori I.\n",
+      "text": "Setiap  Orang  yang  secara  terang-terangan\n                    mempertunjukkan, menawarkan, menyiarkan tulisan, atau\n                  menunjukkan untuk dapat memperoleh alat pencegah\n                   kehamilan kepada Anak, dipidana dengan pidana denda\n                        paling banyak kategori I.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 140,
+          "line_start": 8,
+          "line_end": 14
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 140,
+          "line_start": 8,
+          "line_end": 14
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap  Orang  yang  secara  terang-terangan\n                    mempertunjukkan, menawarkan, menyiarkan tulisan, atau\n                  menunjukkan untuk dapat memperoleh alat pencegah\n                   kehamilan kepada Anak, dipidana dengan pidana denda\n                        paling banyak kategori I."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-501",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 501,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        174
+      ],
+      "heading_raw": "Pasal 501",
+      "raw_text": "                   Pemegang konosemen yang membebani salinan konosemen\n                  dengan perjanjian timbal balik dengan beberapa orang\n                  penerima Barang yang bersangkutan, dipidana dengan\n                     pidana penjara paling lama 3 (tiga) tahun atau pidana denda\n                        paling banyak kategori IV.",
+      "text": "Pemegang konosemen yang membebani salinan konosemen\n                  dengan perjanjian timbal balik dengan beberapa orang\n                  penerima Barang yang bersangkutan, dipidana dengan\n                     pidana penjara paling lama 3 (tiga) tahun atau pidana denda\n                        paling banyak kategori IV.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 174,
+          "line_start": 21,
+          "line_end": 26
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 174,
+          "line_start": 21,
+          "line_end": 26
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Pemegang konosemen yang membebani salinan konosemen\n                  dengan perjanjian timbal balik dengan beberapa orang\n                  penerima Barang yang bersangkutan, dipidana dengan\n                     pidana penjara paling lama 3 (tiga) tahun atau pidana denda\n                        paling banyak kategori IV."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-47",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 47,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        17
+      ],
+      "heading_raw": "Pasal 47",
+      "raw_text": "                      Selain ketentuan sebagaimana dimaksud dalam Pasal 46,\n                    Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi\n                       perintah, pemegang kendali, atau pemilik manfaat Korporasi\n                yang berada di luar struktur organisasi, tetapi dapat\n                    mengendalikan Korporasi.\n",
+      "text": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46,\n                    Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi\n                       perintah, pemegang kendali, atau pemilik manfaat Korporasi\n                yang berada di luar struktur organisasi, tetapi dapat\n                    mengendalikan Korporasi.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 17,
+          "line_start": 29,
+          "line_end": 35
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 17,
+          "line_start": 29,
+          "line_end": 35
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "cross_reference"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46,\n                    Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi\n                       perintah, pemegang kendali, atau pemilik manfaat Korporasi\n                yang berada di luar struktur organisasi, tetapi dapat\n                    mengendalikan Korporasi."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-225",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        284
+      ],
+      "parent_id": "UU-1-2023:pasal-225",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-225",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "225"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal225",
+          "pdf_page": 284,
+          "line": 12
+        }
+      },
+      "text": "Yang dimaksud dengan \"menyerang diri\" misalnya, menampar atau\n         melempar sepatu.",
+      "source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 13,
+          "line_end": 14
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"menyerang diri\" misalnya, menampar atau\n         melempar sepatu."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-110:ayat-1",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        267
+      ],
+      "parent_id": "UU-1-2023:pasal-110:ayat-1",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-110:ayat-1",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "110",
+        "paragraph": 1
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 110",
+          "pdf_page": 267,
+          "line": 30
+        },
+        "paragraph": {
+          "raw": "Ayat (1)",
+          "pdf_page": 267,
+          "line": 31
+        }
+      },
+      "text": "Rumah sakit jiwa dalam ketentuan ini adalah rumah sakit milik\n               pemerintah.",
+      "source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 32,
+          "line_end": 33
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Rumah sakit jiwa dalam ketentuan ini adalah rumah sakit milik\n               pemerintah."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-413",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        311
+      ],
+      "parent_id": "UU-1-2023:pasal-413",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-413",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "413"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 413",
+          "pdf_page": 311,
+          "line": 24
+        }
+      },
+      "text": "Yang dimaksud dengan \"keluarga batih\" terdiri atas ayah, ibu, dan anak\n          kandung.",
+      "source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 25,
+          "line_end": 26
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"keluarga batih\" terdiri atas ayah, ibu, dan anak\n          kandung."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-297",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        295
+      ],
+      "parent_id": "UU-1-2023:pasal-297",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-297",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "297"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasa1297",
+          "pdf_page": 295,
+          "line": 17
+        }
+      },
+      "text": "Yang dimaksud dengan \"kehilangan peke{aan\" termasuk diberhentikan\n           atau demosi.",
+      "source_spans": [
+        {
+          "pdf_page": 295,
+          "line_start": 18,
+          "line_end": 19
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"kehilangan peke{aan\" termasuk diberhentikan\n           atau demosi."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-331",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        299
+      ],
+      "parent_id": "UU-1-2023:pasal-331",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-331",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "331"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 331",
+          "pdf_page": 299,
+          "line": 13
+        }
+      },
+      "text": "Yang dima}sud dengan \"kenakalan\" misalnya, mencoret-coret tembok di\n            jalan umum.",
+      "source_spans": [
+        {
+          "pdf_page": 299,
+          "line_start": 14,
+          "line_end": 15
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dima}sud dengan \"kenakalan\" misalnya, mencoret-coret tembok di\n            jalan umum."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-611",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        343
+      ],
+      "parent_id": "UU-1-2023:pasal-611",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-611",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "611"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 611",
+          "pdf_page": 343,
+          "line": 32
+        }
+      },
+      "text": "Cukup jelas.\n                                                                      Pasal 612,..",
+      "source_spans": [
+        {
+          "pdf_page": 343,
+          "line_start": 33,
+          "line_end": 34
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Cukup jelas.\n                                                                      Pasal 612,.."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-508",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        330,
+        331
+      ],
+      "parent_id": "UU-1-2023:pasal-508",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-508",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "508"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 5O8",
+          "pdf_page": 330,
+          "line": 40
+        }
+      },
+      "text": "Cukup jelas.\n                            E[trtrLIIIEEf,trEIn\n                               -to2-",
+      "source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 41,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 331,
+          "line_start": 1,
+          "line_end": 2
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Cukup jelas.\n                            E[trtrLIIIEEf,trEIn\n                               -to2-"
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-203:ayat-1:huruf-b",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        281
+      ],
+      "parent_id": "UU-1-2023:pasal-203:ayat-1:huruf-b",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-203:ayat-1:huruf-b",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "203",
+        "paragraph": 1,
+        "letter": "b"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 203",
+          "pdf_page": 281,
+          "line": 21
+        },
+        "paragraph": {
+          "raw": "Ayat (1)",
+          "pdf_page": 281,
+          "line": 22
+        },
+        "letter": {
+          "raw": "Hurufb",
+          "pdf_page": 281,
+          "line": 25
+        }
+      },
+      "text": "Yang dimaksud dengan  umemperkuaf,  misalrrya  melakukan\n                  provokasi atau hasutan.",
+      "source_spans": [
+        {
+          "pdf_page": 281,
+          "line_start": 26,
+          "line_end": 27
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan  umemperkuaf,  misalrrya  melakukan\n                  provokasi atau hasutan."
+    }
+  ]
+}

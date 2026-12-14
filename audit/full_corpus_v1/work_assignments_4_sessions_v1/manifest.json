@@ -1,0 +1,137 @@
+{
+  "assignment_set_id": "review_work_split_v1_2026-12-14",
+  "created_date": "2026-12-14",
+  "purpose": "Immutable, non-overlapping four-session assignment of the active needs_review queue; assignment only, no corpus status changes.",
+  "source_queue_path": "audit/full_corpus_v1/review_queue.jsonl",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_queue_rows": 1346,
+  "unique_unit_ids": 1346,
+  "source_queue_review_status": "needs_review for every assigned unit",
+  "sort_order": [
+    "UU-1-2023 before UU-1-2026",
+    "primary_pdf_page=min(pdf_pages), ascending",
+    "unit_id natural numeric order"
+  ],
+  "no_split_rule": "All units sharing the same law_id and primary_pdf_page stay in one session.",
+  "target_cumulative_cut_sizes": [
+    337,
+    674,
+    1010
+  ],
+  "actual_session_sizes": [
+    339,
+    337,
+    334,
+    336
+  ],
+  "coverage_check": {
+    "assigned_rows": 1346,
+    "unique_assigned_ids": 1346,
+    "missing_ids": 0,
+    "duplicate_ids": 0
+  },
+  "sessions": [
+    {
+      "session_id": "session_01",
+      "file": "session_01.jsonl",
+      "unit_count": 339,
+      "sha256": "a190f8c93a45ec81fbf63ebac0a49525b6d4f653cb1d822ae2bf77353640bf22",
+      "first_unit_id": "UU-1-2023:pasal-5",
+      "last_unit_id": "UU-1-2023:pasal-391",
+      "law_counts": {
+        "UU-1-2023": 339
+      },
+      "candidate_class_counts": {
+        "critical_text": 174,
+        "machine_agreement": 100,
+        "ordinary_text": 65
+      },
+      "primary_page_bounds_by_law": {
+        "UU-1-2023": {
+          "primary_pdf_page_min": 4,
+          "primary_pdf_page_max": 133,
+          "unit_count": 339
+        }
+      }
+    },
+    {
+      "session_id": "session_02",
+      "file": "session_02.jsonl",
+      "unit_count": 337,
+      "sha256": "c6b881e47b3f44c342a00b28e5eb9d7732fdde976d638d48cfbae64d10979508",
+      "first_unit_id": "UU-1-2023:pasal-392",
+      "last_unit_id": "UU-1-2023:penjelasan:pasal-72:ayat-1",
+      "law_counts": {
+        "UU-1-2023": 337
+      },
+      "candidate_class_counts": {
+        "critical_text": 118,
+        "ordinary_text": 89,
+        "machine_agreement": 129,
+        "missing_or_boundary": 1
+      },
+      "primary_page_bounds_by_law": {
+        "UU-1-2023": {
+          "primary_pdf_page_min": 134,
+          "primary_pdf_page_max": 256,
+          "unit_count": 337
+        }
+      }
+    },
+    {
+      "session_id": "session_03",
+      "file": "session_03.jsonl",
+      "unit_count": 334,
+      "sha256": "92b199c18f4906c0038b4a0db8b87ce5f604149023ef521d8234e3fc5303c78e",
+      "first_unit_id": "UU-1-2023:penjelasan:pasal-72:ayat-5",
+      "last_unit_id": "UU-1-2023:penjelasan:pasal-406:huruf-b",
+      "law_counts": {
+        "UU-1-2023": 334
+      },
+      "candidate_class_counts": {
+        "machine_agreement": 199,
+        "ordinary_text": 103,
+        "missing_or_boundary": 7,
+        "critical_text": 25
+      },
+      "primary_page_bounds_by_law": {
+        "UU-1-2023": {
+          "primary_pdf_page_min": 257,
+          "primary_pdf_page_max": 309,
+          "unit_count": 334
+        }
+      }
+    },
+    {
+      "session_id": "session_04",
+      "file": "session_04.jsonl",
+      "unit_count": 336,
+      "sha256": "ee6e8b7ee599084254b2ccef478358ce081fbcf7ab91b55ff114ce9f3902babe",
+      "first_unit_id": "UU-1-2023:penjelasan:pasal-407",
+      "last_unit_id": "UU-1-2026:penjelasan:pasal-VII:item-55:pasal-622",
+      "law_counts": {
+        "UU-1-2023": 171,
+        "UU-1-2026": 165
+      },
+      "candidate_class_counts": {
+        "critical_text": 66,
+        "ordinary_text": 77,
+        "machine_agreement": 186,
+        "missing_or_boundary": 7
+      },
+      "primary_page_bounds_by_law": {
+        "UU-1-2023": {
+          "primary_pdf_page_min": 310,
+          "primary_pdf_page_max": 337,
+          "unit_count": 171
+        },
+        "UU-1-2026": {
+          "primary_pdf_page_min": 9,
+          "primary_pdf_page_max": 71,
+          "unit_count": 165
+        }
+      }
+    }
+  ],
+  "interpretation": "Primary page bounds determine assignment. A unit may cite continuation pages in pdf_pages; its full cited page list stays with the assigned session. Worklist IDs, not regenerated queue line positions, are authoritative after review begins."
+}

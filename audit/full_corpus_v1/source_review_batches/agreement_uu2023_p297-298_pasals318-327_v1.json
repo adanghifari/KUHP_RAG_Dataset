@@ -1,0 +1,335 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p297-298-pasals318-327-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered 200 dpi source PDF pages after inspecting candidate text and locators. The complete visible unit, heading/leaf label, text, and boundary against adjacent headings were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p297-298_pasals318-327_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 297,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p297-200dpi.png",
+      "image_sha256": "e1bc052cf4ae569c9971c462feab02911035934c00804397c591fa1cfd71aab8"
+    },
+    {
+      "pdf_page": 298,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p298-200dpi.png",
+      "image_sha256": "1c1123a06b73aba79aa72df58eca1e93660d1dc930b826408e9dc7a3f8d8926f"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-318",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        297,
+        298
+      ],
+      "expected_before_text_sha256": "e92086a442d512417a116484f6124283afd0ab4e879f581b9f86daffd09175fe",
+      "verified_pdf_pages": [
+        297
+      ],
+      "image_pages": [
+        297
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 297,
+          "line_start": 41,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “penggalak” adalah mesiu pada persumbuan senjata api untuk meledakkan peluru.",
+      "finding": "Rendered p.297 shows the complete Pasal 318 explanation, ending before the Pasal 319 continuation cue. Corrected OCR corruption in “penggalak” and removed the p.298 header/page-marker spillover; the unit is entirely on p.297."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-319",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 319 followed by “Cukup jelas.”; it ends before Pasal 320."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-320",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 320 followed by “Cukup jelas.”; it ends before Pasal 321."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-321",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 321 followed by “Cukup jelas.”; it ends before Pasal 322."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-322",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 322 followed by “Cukup jelas.”; it ends before Pasal 323."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-323:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "6fb091cb8c671d540837f0128dcf0e701df446418da681e78871ced9e432e312",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 17,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “bahaya” adalah bahaya bagi lalu lintas umum kereta api. Oleh karena itu, kereta api yang khusus untuk mengangkut tebu ke pabrik kepunyaan suatu perusahaan perkebunan tidak termasuk dalam ketentuan pasal ini. Perbuatan yang dinilai membahayakan bagi lalu lintas umum kereta api dapat berupa memasang rintangan atau melepaskan paku-paku pada bantalan rel sehingga membahayakan bagi kereta yang melewatinya.",
+      "finding": "Rendered p.298 shows the complete Pasal 323 Ayat (1) explanation beginning with the quoted term “bahaya”. Corrected OCR label/body interleaving and “dapa.t”; it ends before Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-323:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Ayat (2) under Pasal 323 followed by “Cukup jelas.”; it ends before Ayat (3)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-323:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Ayat (3) under Pasal 323 followed by “Cukup jelas.”; it ends before Pasal 324."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-324",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 324 followed by “Cukup jelas.”; it ends before Pasal 325."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-325",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "c1db7fa58aa497920eda203bbe99c734974a10076888dfa7714e0f1bc90d53fe",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 33,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “rambu yang dipasang untuk keselamatan pelayaran” misalnya, mercusuar, lentera laut, atau pelampung.",
+      "finding": "Rendered p.298 shows the complete Pasal 325 explanation. Corrected OCR “mencusuar” to the visibly printed “mercusuar”; it ends before Pasal 326."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-326",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 326 followed by “Cukup jelas.”; it ends before Pasal 327."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-327",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        298
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        298
+      ],
+      "image_pages": [
+        298
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 298,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.298 shows Pasal 327 followed by “Cukup jelas.”; it ends before the Pasal 328 continuation cue."
+    }
+  ]
+}

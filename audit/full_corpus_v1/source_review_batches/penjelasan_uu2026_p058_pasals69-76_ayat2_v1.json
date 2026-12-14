@@ -1,0 +1,69 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2026-p058-pasal69-76-ayat2-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered source p.58 after the extracted text and locator were inspected; this was not a blind transcription. Complete wording, labels, punctuation, and unit boundaries were checked against the image. Single-pass source-text verification only.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+  "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2026_p058_pasals69-76_ayat2_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 58,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p058-200dpi.png",
+      "image_sha256": "82b343a8290d2989ceb3bc67107cb4e66239bc71712e102daa80a7e48a44e0b5"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-7:pasal-69:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        58
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        58
+      ],
+      "image_pages": [
+        58
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 58,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.58 confirms Ayat 2 followed by “Cukup jelas.” The PDF image shows Ayat (2); the extracted heading is noisy (“Ayat l2l” / “Ayat (21”), while the frozen unit ID and context match."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-8:pasal-76:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        58
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        58
+      ],
+      "image_pages": [
+        58
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 58,
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.58 confirms Ayat 2 followed by “Cukup jelas.” The PDF image shows Ayat (2); the extracted heading is noisy (“Ayat l2l” / “Ayat (21”), while the frozen unit ID and context match."
+    }
+  ]
+}

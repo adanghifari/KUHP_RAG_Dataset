@@ -1,0 +1,294 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-p310-312-pasals412-417-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_p310-312_pasals412-417_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 310,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p310-200dpi.png",
+      "image_sha256": "43dc444daaef46188a259c323ba53cae1850e17491cc03b18e17ad040ca7136c"
+    },
+    {
+      "pdf_page": 311,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p311-200dpi.png",
+      "image_sha256": "2542191ddb1e5a1699e81ee4dbf190b5d50e74e02ec3b4dfa8439d232b879797"
+    },
+    {
+      "pdf_page": 312,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p312-200dpi.png",
+      "image_sha256": "adf84f6015b82faea5f787247e866dce9d9454da3a92ec02eea50b5bdefb56e2"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-412",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "1a2e7599bc7696d64aaab11f84195fa0af08b209c8ecda666db42bc7e65b22e8",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 9,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Ketentuan mengenai hidup bersama sebagai suami istri di luar perkawinan dikenal dengan istilah kohabitasi. Ketentuan ini sekaligus mengesampingkan peraturan perundang-undangan di bawah Undang-Undang yang mengatur mengenai hidup bersama sebagai suami istri di luar perkawinan, sepanjang tidak diatur dalam peraturan perundang-undangan yang bersifat khusus atau istimewa.",
+      "finding": "Rendered source p.311 confirms the complete two-paragraph explanation under Pasal 412, ending with “bersifat khusus atau istimewa.”; Ayat (1) begins as a separate following unit."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-412:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 16,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.311 labels Ayat (1) and states “Cukup jelas.”; the next label is Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-412:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "2c2c5aeb0dad9fed7234b1bfda0f4ed02fc54815c647b7f1fc4a30431b7d881c",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Lihat penjelasan Pasal 411 ayat (2).",
+      "finding": "Rendered source p.311 confirms the cross-reference “Lihat penjelasan Pasal 411 ayat (2).”; OCR substitutions in “411” and the closing parenthesis are corrected from the image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-412:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.311 labels Ayat (3) and states “Cukup jelas.”; the next label is Ayat (4)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-412:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.311 labels Ayat (4) and states “Cukup jelas.”; the next heading is Pasal 413."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-413",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "4539465c548e3893ff72fb7835320de80c77ead8016647a058ad7bb0cea14289",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 25,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “keluarga batih” terdiri atas ayah, ibu, dan anak kandung.",
+      "finding": "Rendered source p.311 confirms the complete Pasal 413 definition, including the term “keluarga batih”; the next heading is Pasal 414."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-414",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.311 shows Pasal 414 followed by “Cukup jelas.”; the next heading is Pasal 415."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-415",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "32061247bb6772b58daef6b190a226613b189bf54a1cf225c71ede923680b7df",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 32,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “perbuatan cabul” adalah kontak seksual yang berkaitan dengan nafsu birahi, kecuali perkosaan.",
+      "finding": "Rendered source p.311 confirms the full definition under Pasal 415, including “kecuali perkosaan.”; the next heading is Pasal 416."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-416",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        311
+      ],
+      "image_pages": [
+        311
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.311 shows Pasal 416 followed by “Cukup jelas.”; the next heading is Pasal 417."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-417",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        311,
+        312
+      ],
+      "expected_before_text_sha256": "685ff1ca03fe39328969fed7807ce48379545ad99977e16ee26f4094157f0101",
+      "verified_pdf_pages": [
+        311,
+        312
+      ],
+      "image_pages": [
+        311,
+        312
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 311,
+          "line_start": 38,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 312,
+          "line_start": 4,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Tindak Pidana dalam ketentuan ini adalah perbuatan menggerakkan seseorang yang belum dewasa, belum kawin, dan berkelakuan baik untuk melakukan perbuatan cabul atau persetubuhan dengannya atau membiarkan terhadap dirinya dilakukan perbuatan cabul. Cara untuk menggerakkan seseorang tersebut adalah dengan memberi hadiah atau berjanji akan memberi hadiah, dan dengan cara tersebut pelaku Tindak Pidana menyalahgunakan wibawa yang timbul dari hubungan keadaan atau menyesatkan orang tersebut.",
+      "finding": "Rendered source pp.311–312 confirm the complete Pasal 417 explanation. The page-break continuation begins with “berjanji akan memberi hadiah”; the final phrase ends at “menyesatkan orang tersebut.” before Pasal 418."
+    }
+  ]
+}

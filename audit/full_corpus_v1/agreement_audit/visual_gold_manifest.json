@@ -1,0 +1,20 @@
+{
+  "audit_id": "full-corpus-agreement-audit-v1",
+  "curation_statuses_changed": false,
+  "frozen_at_utc": "2026-12-13T19:04:54.809176+00:00",
+  "image_hashes_verified": 30,
+  "limitations": [
+    "Assistant visual transcription is a single-pass audit reference, not legal adjudication.",
+    "Visual records are frozen before candidate OCR text comparison.",
+    "This artifact does not promote any curated record or establish corpus-wide accuracy."
+  ],
+  "promotion_authorized": false,
+  "review_status": "provisional_single_pass",
+  "selected_units": 30,
+  "selection_sha256": "e09ba3bafdcfb0478e8933cd29648cdb5f1c9477018547df93a346634143ebe8",
+  "staging_sha256": "f8208c051deca90cc77d1b61435866c1123172dce4e673cc25ec34bb87b7dafc",
+  "transcribed_units": 30,
+  "unique_source_pages": 30,
+  "visual_gold_content_sha256": "059e3ef600558a618eb2553b96c1265911f58a41218614906ec1efb7325fa8f7",
+  "visual_gold_sha256": "ca913ded5a901f3e10bcb84e54aa7d3310ffdfa13d5b059116bf19c28472250a"
+}

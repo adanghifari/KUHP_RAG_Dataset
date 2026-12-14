@@ -1,0 +1,381 @@
+{
+  "batch_id": "full-corpus-v1-agreement-p274-pasals148-161-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after candidate text and locator were inspected; not a blind independent transcription. The rendered p.274 source image was checked as a full page cluster. All fourteen Pasal labels 148–161, each complete ‘Cukup jelas.’ text, punctuation, and boundaries to the next heading were verified. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_p274_pasals148-161_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 274,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p274-200dpi.png",
+      "image_sha256": "f077cce2541fa452ea9a94a9be76796a4636a90093dec5f4da322d9dac88946b"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-148",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 148 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 149 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-149",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 149 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 150 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-150",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 150 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 151 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-151",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 151 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 152 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-152",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 152 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 153 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-153",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 153 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 154 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-154",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 154 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 155 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-155",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 155 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 156 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-156",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 156 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 157 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-157",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 157 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 158 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-158",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 158 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 159 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-159",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 159 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 160 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-160",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 160 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 161 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-161",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        274
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        274
+      ],
+      "image_pages": [
+        274
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 274,
+          "line_start": 44,
+          "line_end": 44
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.274 shows Pasal 161 followed by exactly ‘Cukup jelas.’ The entry ends before the distinct Pasal 162 heading. The text, printed label, punctuation, and boundary were checked on the source image."
+    }
+  ]
+}

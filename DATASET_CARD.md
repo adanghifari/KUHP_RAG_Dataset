@@ -3,7 +3,13 @@
 **Nama:** Dataset RAG KUHP Indonesia, ekstraksi dua UU  
 **Tanggal snapshot sumber:** 13 Desember 2026  
 **Bahasa:** Indonesia  
-**Status:** kandidat ekstraksi; belum seluruhnya diverifikasi secara visual atau dikonsolidasikan secara hukum.
+**Status saat ini (14 Desember 2026):** belum siap menjadi korpus RAG aktif. Gate `machine_agreement` tetap `NOT_PASSED`; teks seluruh scope, pemetaan target, dan keberlakuan hukum belum selesai diperiksa.
+
+Checkpoint terbaru: 412 `verified_source`, 0 `machine_agreement`, dan 1.346 `needs_review` dari 1.758 target. Source-review ledger berisi 373 review single-pass (30 pasal, 343 penjelasan); belum ada second reviewer.
+
+Antrean: 614 kandidat agreement, 383 selisih kritis, 334 selisih biasa, dan 15 boundary.
+
+Validator full-corpus lulus 93 pemeriksaan konsistensi tetapi melaporkan `rag_acceptance: NOT_PASSED`. Validator curated hanya menguji struktur dan span. Rincian, batch, citra, errata locator, hash, serta langkah berikutnya ada di `audit/full_corpus_v1/` dan `NEXT_TASKS.md`.
 
 ## Asal dan cakupan
 
@@ -34,7 +40,7 @@ Teks diambil dari lapisan PDF menggunakan PyMuPDF dengan pengurutan spasial. Nom
 
 - Arsip halaman dan kandidat: kurasi, audit, penelitian retrieval, dan pembuatan snapshot hukum berikutnya.
 - Delapan pasal pilot: demo RAG terbatas sesuai cakupan pemeriksaan sebelumnya.
-- Jangan gunakan 815 kandidat sebagai sumber jawaban hukum final sebelum pemeriksaan teks, pemetaan perubahan, serta status hukumnya selesai.
+- Jangan gunakan 815 potongan kandidat sebagai sumber jawaban hukum final sebelum setiap unit cakupan berstatus `machine_agreement` atau `verified_source`, pemetaan perubahan selesai, serta status hukum snapshot diperiksa.
 - Dataset ini bukan dataset Q&A untuk fine-tuning dan tidak memuat data perkara pribadi.
 
 ## Batasan penting

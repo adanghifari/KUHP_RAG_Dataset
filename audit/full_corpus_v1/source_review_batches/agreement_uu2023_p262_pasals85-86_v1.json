@@ -1,0 +1,303 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p262-pasals85-86-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against the rendered 200 dpi source PDF page after inspecting the candidate text and locator. The complete visible unit, heading/leaf label, text, and boundary against adjacent headings were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p262_pasals85-86_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 262,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p262-200dpi.png",
+      "image_sha256": "d112d8df8718925cbacb4c5d85bac0ebff99a95931250c748264fee1b81bb16d"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-85:ayat-7",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Ayat (7) followed by “Cukup jelas.”; it ends before Ayat (8)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-85:ayat-8",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "1c3bade50396820fa75e8d6434c9a58d0aca30e0074081d97e069b8f66bf94c5",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 7,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Dalam melakukan pembimbingan, pembimbing kemasyarakatan dapat bekerja sama dengan lembaga pemerintah yang membidangi pekerjaan sosial.",
+      "finding": "Rendered p.262 shows the complete Ayat (8) explanation; corrected OCR “dapa.t” and “peke{aan” to the visibly printed “dapat” and “pekerjaan”. It ends before Ayat (9)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-85:ayat-9",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Ayat (9) followed by “Cukup jelas.”; it ends before the distinct Pasal 86 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "07a12e9f6864861abf916d8c4525132b6a5b28b88f7f1b946196846c1a794a52",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 14,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Hak terpidana yang dapat dicabut dengan putusan hakim ditentukan secara limitatif, yaitu terbatas pada yang tercantum dalam pasal ini. Dalam penjatuhan pidana tambahan yang perlu mendapat perhatian adalah pencabutan hak tersebut jangan sampai mengakibatkan kematian perdata bagi seseorang, artinya, yang bersangkutan kehilangan sama sekali haknya sebagai warga negara yang harus dapat hidup secara wajar dan manusiawi.\n\nHak yang dapat dicabut selalu dikaitkan dengan Tindak Pidana yang dilakukan oleh terpidana. Hal ini dimaksudkan untuk mencapai salah satu dari tujuan pemidanaan, khususnya demi pengayoman atau pelindungan masyarakat.",
+      "finding": "Rendered p.262 shows both paragraphs of the Pasal 86 explanation in full, ending before Huruf a. Corrected OCR “haJmya” to the visibly printed “haknya”."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Huruf a under Pasal 86 followed by “Cukup jelas.”; it ends before Huruf b."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Huruf b under Pasal 86 followed by “Cukup jelas.”; it ends before Huruf c."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Huruf c under Pasal 86 followed by “Cukup jelas.”; it ends before Huruf d."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Huruf d under Pasal 86 followed by “Cukup jelas.”; it ends before Huruf e."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-e",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Huruf e under Pasal 86 followed by “Cukup jelas.”; it ends before Huruf f."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-f",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "34c1e20574be1087b317df0dc43c9ba9865736b9d387be299c71a64523810946",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 35,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “profesi” adalah pekerjaan yang memerlukan keahlian tertentu serta yang memiliki kode etik tertentu pula.",
+      "finding": "Rendered p.262 shows the complete Huruf f explanation. Corrected OCR “pekedaan” to the visibly printed “pekerjaan”; the entry ends before Huruf g."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-86:huruf-g",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        262
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        262
+      ],
+      "image_pages": [
+        262
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 262,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.262 shows Huruf g under Pasal 86 followed by “Cukup jelas.”; it ends before the Pasal 87 continuation cue."
+    }
+  ]
+}

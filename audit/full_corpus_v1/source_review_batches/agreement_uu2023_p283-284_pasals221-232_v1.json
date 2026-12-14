@@ -1,0 +1,335 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p283-284-pasals221-232-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered 200 dpi source PDF pages after inspecting candidate text and locators. The complete visible unit, heading, text, and boundary against adjacent headings were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p283-284_pasals221-232_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 283,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p283-200dpi.png",
+      "image_sha256": "7487b9655c3ee77a7cd3b619c73121355ecba8be8f34d410f838c5077fa16f0d"
+    },
+    {
+      "pdf_page": 284,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p284-200dpi.png",
+      "image_sha256": "70a28e8a5bfe3a5c018aa0772fb504ce25e41bf814875c1e486278fc092723fe"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-221",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        283,
+        284
+      ],
+      "expected_before_text_sha256": "09decbb128111e5297da8658fc238469d23b2de426aca62e9bcb5c00f674d56b",
+      "verified_pdf_pages": [
+        283
+      ],
+      "image_pages": [
+        283
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 283,
+          "line_start": 38,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “negara sahabat” adalah negara asing yang tidak bertikai dengan negara Indonesia atau negara asing yang mempunyai hubungan diplomatik dengan negara Indonesia atau negara asing yang mengadakan perjanjian dengan Indonesia.",
+      "finding": "Rendered p.283 shows the complete Pasal 221 explanation ending with “Indonesia.” before the Pasal 222 continuation cue. Removed the page-marker spillover previously appended from p.284; the unit is entirely on p.283."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-222",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.284 shows Pasal 222 followed by “Cukup jelas.”; it ends before Pasal 223."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-223",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "383006b0d97f187b9911f26bfa10788cc1cf88ddb806a43c200ee9dfe04555bf",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.284 shows Pasal 223 followed by “Cukup jelas.”; corrected OCR “je1as” to the visibly printed “jelas”; it ends before Pasal 224."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-224",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "a36b25375981226d62f3d3d72dd7d2fb6fac66176deb43b8aa61f085a5f859a7",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 10,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, untuk dapat dipidana, pelaku Tindak Pidana harus mengetahui bahwa Korban adalah kepala negara sahabat.",
+      "finding": "Rendered p.284 shows the complete Pasal 224 explanation, ending before Pasal 225."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-225",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "595833f81527bf20073a862bc41f06937a6659329ecaefbe2107052922ebe029",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 14,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “menyerang diri” misalnya, menampar atau melempar sepatu.",
+      "finding": "Rendered p.284 shows the complete Pasal 225 explanation, ending before Pasal 226."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-226",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "f08b3a95184a4f4615ec0030098ff3c4ddcc145f055e9b9d8f48478cf1e8e80e",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Lihat penjelasan Pasal 218 ayat (1).",
+      "finding": "Rendered p.284 shows the Pasal 226 cross-reference exactly as transcribed; it ends before Pasal 227."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-227",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "2c6ee585f52a7282ac8a10908ee2e1444c101f4be886c77979cf06410dc6f63a",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 21,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “wakil dari negara sahabat”, antara lain, menteri atau yang setingkat dengan menteri atau pejabat yang ditunjuk yang mewakili negaranya.",
+      "finding": "Rendered p.284 shows the complete Pasal 227 explanation, including its quotation and final word “negaranya.”; it ends before Pasal 228."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-228",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.284 shows Pasal 228 followed by “Cukup jelas.”; it ends before Pasal 229."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-229",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.284 shows Pasal 229 followed by “Cukup jelas.”; it ends before Pasal 230."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-230",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.284 shows Pasal 230 followed by “Cukup jelas.”; it ends before Pasal 231."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-231",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "5a44396993a65b57542f4e73d00dd216f7cf852dd0ffa6d256d9393542d853e7",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 34,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “menodai” adalah perbuatan dalam bentuk apa pun yang dilakukan dengan maksud untuk menghina.",
+      "finding": "Rendered p.284 shows the complete Pasal 231 explanation, including “apa pun”; it ends before Pasal 232."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-232",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        284
+      ],
+      "expected_before_text_sha256": "8d3861b4aaf4a7b21c46d79a4eb6c006b9ee4bdb04aca022e50b752e72657995",
+      "verified_pdf_pages": [
+        284
+      ],
+      "image_pages": [
+        284
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 284,
+          "line_start": 37,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “Kekerasan atau Ancaman Kekerasan” tidak hanya mengancam terhadap orang, tetapi juga terhadap Barang, misalnya, dengan cara membakar gedung tempat rapat.",
+      "finding": "Rendered p.284 shows the complete Pasal 232 explanation. Corrected OCR “terapi” to “tetapi” and “misat:ya” to “misalnya”; the entry ends before the Pasal 233 continuation cue."
+    }
+  ]
+}

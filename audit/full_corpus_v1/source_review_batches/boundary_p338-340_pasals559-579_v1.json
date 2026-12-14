@@ -1,0 +1,651 @@
+{
+  "batch_id": "full-corpus-v1-boundary-p338-340-pasals559-579-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual transcription from rendered source PDF pp.338–340. Complete queued units were checked at page-cluster level. Cross-page Pasal 567 was narrowed to p.338 after p.339 boundary check; Pasal 577 was verified across pp.339–340; Pasal 579 Ayat (2) was narrowed to p.340 after p.341 boundary check. Single-pass; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_boundary_p338-340_pasals559-579_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 338,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p338-200dpi.png",
+      "image_sha256": "28e0ae8984674aa00fcb9279d18a327254ed2922862a5f197d904bd383d5400c"
+    },
+    {
+      "pdf_page": 339,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p339-200dpi.png",
+      "image_sha256": "e46e3039d41f8945fa5d313a5511d010c6a5a044fcab30fa1cbee1c1f1312487"
+    },
+    {
+      "pdf_page": 340,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p340-200dpi.png",
+      "image_sha256": "d020740396060bb19128265345492aeea8e23be3fb75e3bb29debca69611ad2e"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-559",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.338 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-559."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-560",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.338 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-560."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-561",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "57dd0d26f951639f98a109ed3112f76429eca19823f8d8b1032201941e21322e",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 10,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini yang dimaksud dengan “mengubah haluan Kapal” adalah mengubah tujuan perjalanan atau menyinggahi pelabuhan yang tidak termasuk rencana pelayaran semula, atau tidak langsung menuju pelabuhan yang telah ditentukan sebelumnya sebagai pelabuhan tujuan.",
+      "finding": "Citra p.338 menunjukkan Pasal 561 lengkap; OCR salah membaca “Kapal” sebagai “Ikpal”. Teks, kutip, dan batas sebelum Pasal 562 diperiksa."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-562",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "16878129c03ddd54b671889933fd754851387bf753b344836e6e2c8359089cbf",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 15,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, Kapal atau Barang dapat ditarik, dihentikan, atau ditahan oleh Pejabat yang berwenang setempat, apabila melanggar ketentuan blokade, peraturan karantina, atau membawa Barang terlarang (penyelundupan).",
+      "finding": "Citra p.338 menunjukkan Pasal 562 lengkap; OCR salah membaca beberapa bentuk “Kapal” dan “apabila”. Teks dan batas sebelum Pasal 563 diperiksa."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-563",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "9c68acca4ae410f08f44145691e08b7622d0ddae16cca4d6b92804d4e9a65df4",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 21,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “tidak memberi sesuatu yang wajib diberikan” misalnya, memberikan makanan atau ransum.",
+      "finding": "Citra p.338 menunjukkan Pasal 563 lengkap; tanda kutip sumber dan frasa “tidak memberi sesuatu yang wajib diberikan” dicocokkan, lalu batas sebelum Pasal 564 diperiksa."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-564",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "3252a538ec1a71e382447d4a534b5134f0f4754e3a6081a7c3a899c0bad49069",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 24,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “keadaan terpaksa” adalah sesuatu keadaan yang sedemikian rupa sehingga Nakhoda atau pemimpin Kapal terpaksa melakukan suatu tindakan untuk menjaga keselamatan pelayaran, misalnya karena kelebihan muatan yaitu untuk menjaga jangan sampai Kapal tenggelam atau karena penyakit menular.",
+      "finding": "Citra p.338 menunjukkan Pasal 564 lengkap; OCR salah membaca “Kapal”. Ejaan, isi, tanda kutip, dan batas sebelum Pasal 565 dicocokkan."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-565",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "c188914f8e0ef673dd386a6310a821d6effb9903ba76c4b60b58c58a1a88affc",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 30,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Ketentuan ini dimaksudkan sebagai usaha untuk mencegah penyalahgunaan bendera Indonesia.",
+      "finding": "Citra p.338 menunjukkan Pasal 565 lengkap; teks OCR rusak pada “dimaksudkan sebagai” dikoreksi dari citra. Batas sebelum Pasal 566 diperiksa."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-566",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338
+      ],
+      "expected_before_text_sha256": "c4b889f6e56f573abc552538b91db550a91e3f770f13f2f5b5ae366df35dcbb5",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 33,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “Kapal pemerintah selain Kapal perang yang bertugas di bidang keamanan dan ketertiban di laut” antara lain, Kapal polisi perairan dan Kapal bea dan cukai.",
+      "finding": "Citra p.338 menunjukkan Pasal 566 lengkap; beberapa kata “Kapal” salah terbaca OCR. Frasa kutipan dan batas sebelum Pasal 567 dicocokkan."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-567",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        338,
+        339
+      ],
+      "expected_before_text_sha256": "0491290d15644f355f21a51d5677056b5c10ffe9cc7b8537fb47f61c3f6bff7d",
+      "verified_pdf_pages": [
+        338
+      ],
+      "image_pages": [
+        338
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 338,
+          "line_start": 37,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "Ketentuan ini berkaitan dengan adanya suatu kewajiban untuk melakukan pencatatan setiap kelahiran atau kematian. Hal ini untuk kepentingan administrasi kependudukan. Apabila kelahiran atau kematian terjadi di laut kewajiban melakukan pencatatan dibebankan kepada Nakhoda Kapal.",
+      "finding": "Citra p.338 menunjukkan seluruh teks Pasal 567 berakhir dengan “Nakhoda Kapal.”; citra p.339 dimulai dengan Pasal 568. Artefak nomor halaman -110- yang tercampur pada teks lama dibuang dan locator dipersempit ke p.338.",
+      "boundary_context_pdf_pages": [
+        339
+      ]
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-568",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "ce7759694adfce292a54289a6dbc3d0d42d7e491a53bf7afd78988dabeec31b7",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 5,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Perbuatan yang dimaksud dalam ketentuan ini merupakan perbuatan yang menghambat penegakan hukum.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-568."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-569",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-569."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-570",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-570."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-571",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-571."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-572",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "2c9f94c59a8158f069465f061ea49663168465314aac00b220e074f76147296d",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 14,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “tanda pengenal” misalnya, tanda palang merah. Maksud pemakaian tanda tersebut untuk melindungi Kapal atau sekoci rumah sakit dari serangan.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-572."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-573",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-573."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-574",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-574."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-575",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "6dedcc975544f3c12e0c9cbd9e4159435853f1464e5f55b7fff407b16958e602",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 22,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “bangunan untuk pengamanan lalu lintas udara” adalah fasilitas atau instalasi penerbangan yang digunakan untuk keamanan dan pengaturan lalu lintas udara, seperti terminal, bangunan, menara, dan landasan. Tindak Pidana penerbangan dalam Bab ini hanya dapat menjadi Tindak Pidana terorisme jika terdapat tujuan untuk melakukan Tindak Pidana terorisme sebagaimana diatur dalam peraturan perundang-undangan mengenai terorisme.",
+      "finding": "Citra p.339 menunjukkan dua kalimat Pasal 575 lengkap. OCR salah membaca “perundang-undangan”; teks dan batas sebelum Pasal 576 dicocokkan."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-576",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        339
+      ],
+      "image_pages": [
+        339
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.339 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-576."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-577",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        339,
+        340
+      ],
+      "expected_before_text_sha256": "39bf2e0fe09a3a52bb3a0933841cd298bbe8b129196dbeb3df5d3791719b3a76",
+      "verified_pdf_pages": [
+        339,
+        340
+      ],
+      "image_pages": [
+        339,
+        340
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 339,
+          "line_start": 33,
+          "line_end": 39
+        },
+        {
+          "pdf_page": 339,
+          "line_start": 41,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 340,
+          "line_start": 4,
+          "line_end": 4
+        },
+        {
+          "pdf_page": 340,
+          "line_start": 6,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “tanda atau alat untuk pengamanan penerbangan” adalah fasilitas penerbangan yang digunakan oleh atau bagi pesawat agar dapat mendarat atau tinggal landas secara aman, seperti tanda atau alat landasan termasuk garis di tengah landasan, tanda penunjuk atau koordinat landasan, tanda ujung landasan dan tanda adanya rintangan landasan termasuk lampu tanda pemancar radio, lampu tanda gedung lalu lintas udara, dan lampu tanda gedung stasiun udara, dan lain sebagainya. Pengertian “memasang tanda atau alat yang keliru” dapat juga berarti secara sengaja dan melawan hukum memasang secara keliru alat atau tanda yang benar. Yang dimaksud dengan “Pesawat Udara” adalah pesawat udara yang berada di darat, yaitu tidak Dalam Penerbangan atau masih dalam persiapan oleh awak darat atau oleh awak pesawat untuk penerbangan tertentu.",
+      "finding": "Teks lengkap Pasal 577 diverifikasi lintas citra pp.339–340: definisi tanda/alat pengamanan penerbangan, penjelasan “memasang tanda atau alat yang keliru”, dan definisi “Pesawat Udara”. Batas unit berakhir sebelum Pasal 578. Kesalahan karakter OCR dan artefak pemisah halaman dihapus sesuai sumber."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-578",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        340
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        340
+      ],
+      "image_pages": [
+        340
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 340,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber p.340 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-578."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-579",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        340
+      ],
+      "expected_before_text_sha256": "a031e140336f209ac06125eee47994010a25e00dc8ea9b903a5ce2b45da01a17",
+      "verified_pdf_pages": [
+        340
+      ],
+      "image_pages": [
+        340
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 340,
+          "line_start": 15,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Tindak Pidana dalam ketentuan ini juga merupakan pembajakan udara sebagaimana diatur dalam Konvensi The Hague 1970 tentang “The Suppression of Unlawful Seizure of Aircraft” (Pemberantasan Penguasaan Pesawat Udara Secara Melawan Hukum), yang diadakan di Den Haag-Belanda tahun 1970. Indonesia telah meratifikasi konvensi tersebut dengan Undang-Undang Nomor 2 Tahun 1976 tentang Pengesahan Konvensi Tokyo 1963, Konvensi The Hague 1970, dan Konvensi Montreal 1971, sehingga sebagai negara peserta harus memenuhi kewajiban yang diatur dalam Pasal 2 Konvensi, yaitu bahwa setiap negara peserta konvensi wajib memidana perbuatan pembajakan udara dengan pidana yang berat. Tindak Pidana tersebut merupakan Tindak Pidana internasional yang berarti bahwa setiap negara (peserta konvensi) mempunyai yurisdiksi terhadap setiap pembajak udara, dengan tidak memandang nasionalitas pelaku maupun Pesawat Udara serta tempat (negara) terjadinya pembajakan. Ini berarti bahwa apabila pelaku pembajakan udara tersebut ditemukan di Indonesia maka Indonesia berwenang menuntutnya. Oleh karena itu, Indonesia juga wajib membuat ketentuan pidana untuk Tindak Pidana ini.",
+      "finding": "Citra sumber p.340 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-579."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-579:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        340
+      ],
+      "expected_before_text_sha256": "38b31505d3ffeb70b1c65f3582875ccc478f77af30e4c98f33e939e80a8f990b",
+      "verified_pdf_pages": [
+        340
+      ],
+      "image_pages": [
+        340
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 340,
+          "line_start": 34,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Tindak Pidana dalam ketentuan ini lazim dikenal dengan pembajakan udara. Dalam ketentuan ini perbuatan merampas atau perampasan tersebut dilakukan dengan jalan melawan hukum, misalnya menipu atau menyuap, sehingga pilot dengan sukarela menyerahkan kemudi Pesawat Udara yang sedang Dalam Penerbangan.",
+      "finding": "Citra sumber p.340 diperiksa untuk label, bunyi lengkap, tanda baca, dan batas unit UU-1-2023:penjelasan:pasal-579:ayat-1."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-579:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        340,
+        341
+      ],
+      "expected_before_text_sha256": "5934fe9487b7e4699e9cde68467a43c03a6de2600d383bb9925976d346970e9f",
+      "verified_pdf_pages": [
+        340
+      ],
+      "image_pages": [
+        340
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 340,
+          "line_start": 41,
+          "line_end": 45
+        }
+      ],
+      "verified_text": "Berbeda dengan pembajakan udara yang diatur pada ayat (1), perbuatan merampas atau mempertahankan perampasan pada ayat ini dilakukan dengan Kekerasan atau Ancaman Kekerasan dalam bentuk apa pun, sehingga pilot berada dalam keadaan daya paksa dan tak bisa berbuat lain kecuali menyerahkan kemudi Pesawat Udara.",
+      "finding": "Citra p.340 menunjukkan teks Pasal 579 Ayat (2) lengkap dan berakhir sebelum cue Pasal 580. Artefak nomor halaman -112- dari p.341 dibuang; locator dipersempit ke p.340.",
+      "boundary_context_pdf_pages": [
+        341
+      ]
+    }
+  ]
+}

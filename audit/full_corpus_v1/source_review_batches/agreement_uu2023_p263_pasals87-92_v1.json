@@ -1,0 +1,329 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p263-pasals87-92-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against the rendered 200 dpi source PDF page after inspecting the candidate text and locator. The complete visible unit, heading/leaf label, text, and boundary against the next heading were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p263_pasals87-92_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 263,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p263-200dpi.png",
+      "image_sha256": "07c24f7272250d99d3d20e7548eaec2263db6dc15e631aa6dbbe0bd57b3f5e5a"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-87",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Pasal 87 followed by “Cukup jelas.”; the entry ends before the distinct Pasal 88 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-88",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Pasal 88 followed by “Cukup jelas.”; the entry ends before the distinct Pasal 89 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-89",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Pasal 89 followed by “Cukup jelas.”; the entry ends before the distinct Pasal 90 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-90",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 15,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Pasal 90 followed by “Cukup jelas.”; the entry ends before the distinct Pasal 91 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-91:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Huruf a under Pasal 91 followed by “Cukup jelas.”; the entry ends before Huruf b."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-91:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Huruf b under Pasal 91 followed by “Cukup jelas.”; the entry ends before Huruf c."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-91:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Huruf c under Pasal 91 followed by “Cukup jelas.”; the entry ends before Huruf d."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-91:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Huruf d under Pasal 91 followed by “Cukup jelas.”; the entry ends before Huruf e."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-91:huruf-e",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "4110cd9e54233a781e0f5ad75c6441b7e3eaa9b581635c7b31af159d8b4a3e70",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 27,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Termasuk di dalamnya Harta Kekayaan yang diperoleh dari Tindak Pidana.",
+      "finding": "Rendered p.263 shows the full Huruf e explanation. Corrected OCR “Harla” to the visibly printed “Harta”; the entry ends before Huruf f."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-91:huruf-f",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Huruf f under Pasal 91 followed by “Cukup jelas.”; the entry ends before the distinct Pasal 92 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-92:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 34,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Ayat (1) under Pasal 92 followed by “Cukup jelas.”; the entry ends before Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-92:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        263
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        263
+      ],
+      "image_pages": [
+        263
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 263,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.263 shows Ayat (2) under Pasal 92 followed by “Cukup jelas.”; the entry ends before Ayat (3)."
+    }
+  ]
+}

@@ -1,0 +1,277 @@
+{
+  "batch_id": "full-corpus-v1-agreement-p344-pasals612-621-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual review of all ten queued explanation units on rendered source PDF p.344. Full text, references, punctuation, labels, and boundaries were checked. Single-pass; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_p344_pasals612-621_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 344,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p344-200dpi.png",
+      "image_sha256": "660665b35e12ea67f6c3f24a2a46a99d7ad406435bf12c0e6e0e7a319b9227d5"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-612",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-612 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-613",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "d7a69d04247928e2f46d43769fc01ab3627f2e2e432a992d9fd78d8a80f07b12",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 13,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, penyesuaian ketentuan pidana tidak termasuk bagi ancaman pidana denda yang diatur dalam Undang-Undang pidana administratif. Lihat penjelasan Pasal 187.",
+      "finding": "Citra p.344 menunjukkan Pasal 613: ancaman pidana denda dalam ketentuan ini tidak termasuk penyesuaian pidana administratif, disusul rujukan “Lihat penjelasan Pasal 187.”. OCR `ancarnan` dikoreksi menjadi “ancaman”; batas ke Pasal 614 diperiksa."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-614",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-614 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-615",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-615 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-616",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-616 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-617",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 24,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-617 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-618",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-618 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-619",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-619 dengan tanda baca serta batas sebelum heading selanjutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-620",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "b1b20840d10be63b4069bd4710aae1ea25f7b0f04377fe297fa6bbb05f294be5",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 31,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “lembaga penegak hukum” misalnya, lembaga yang menyelenggarakan pemberantasan Tindak Pidana narkotika, selain menangani Tindak Pidana narkotika yang diatur dalam Undang-Undang mengenai narkotika, juga menangani Tindak Pidana narkotika yang diatur dalam Undang-Undang ini. Demikian juga lembaga yang menyelenggarakan pemberantasan Tindak Pidana korupsi, selain menangani Tindak Pidana korupsi yang diatur dalam Undang-Undang mengenai pemberantasan Tindak Pidana korupsi, juga menangani Tindak Pidana korupsi yang diatur dalam Undang-Undang ini.",
+      "finding": "Citra p.344 menunjukkan dua paragraf Pasal 620 lengkap mengenai lembaga penegak hukum di bidang narkotika dan korupsi. OCR punctuation/ejaan pada “juga menangani” dan “Undang-Undang” dikoreksi sesuai sumber; batas sebelum Pasal 621 diperiksa."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-621",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        344
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        344
+      ],
+      "image_pages": [
+        344
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 344,
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.344 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-621 dengan tanda baca serta batas sebelum heading selanjutnya."
+    }
+  ]
+}

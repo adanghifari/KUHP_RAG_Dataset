@@ -1,4 +1,5 @@
 """Validate Task 1–2 structural invariants, not effective legal status."""
+import hashlib
 import json
 from collections import Counter
 from curation_common import *
@@ -18,6 +19,20 @@ def validate():
     quarantine=read_jsonl("audit/quarantine.jsonl")
     findings=read_jsonl("audit/visual_findings.jsonl")
     crosschecks=read_jsonl("audit/ocr_crosscheck.jsonl")
+    source_review_path=ROOT/"audit/full_corpus_v1/source_reviews.jsonl"
+    source_reviews=read_jsonl("audit/full_corpus_v1/source_reviews.jsonl") if source_review_path.exists() else []
+    source_reviews_by_unit={r["unit_id"]:r for r in source_reviews if r.get("unit_kind")=="explanation"}
+    require(len(source_reviews_by_unit)==sum(r.get("unit_kind")=="explanation" for r in source_reviews),"Duplicate explanation source-review record")
+    locator_addenda_path=ROOT/"audit/full_corpus_v1/source_review_locator_addenda.jsonl"
+    locator_addenda=read_jsonl("audit/full_corpus_v1/source_review_locator_addenda.jsonl") if locator_addenda_path.exists() else []
+    locator_addenda_by_unit={a["unit_id"]:a for a in locator_addenda}
+    require(len(locator_addenda_by_unit)==len(locator_addenda),"Duplicate source-review locator addendum unit")
+    for uid,addendum in locator_addenda_by_unit.items():
+        review=source_reviews_by_unit.get(uid)
+        require(review is not None,"Locator addendum references missing explanation source review")
+        require(addendum.get("previous_source_spans")==review.get("verified_source_spans"),"Locator addendum previous span mismatch")
+        require(addendum.get("status_or_source_text_changed") is False,"Locator addendum may not change text/status")
+        require(bool(addendum.get("reason")) and bool(addendum.get("corrected_source_spans")),"Incomplete locator addendum")
     all_units=normative+explanation+amendments
     by_id={u["unit_id"]:u for u in all_units}
     require(len(by_id)==len(all_units),"Duplicate unit ID")
@@ -60,6 +75,7 @@ def validate():
     ep_expected={("UU-1-2023",p) for p in range(230,346)}|{("UU-1-2026",p) for p in range(52,72)}
     require(len(ep)==136 and {(r["law_id"],r["pdf_pages"][0]) for r in ep}==ep_expected,"Explanation page coverage")
     occupied=set()
+    extraction_accounting=set()
     for e in explanation:
         require(e["unit_type"]=="penjelasan","Normative/explanation mixing")
         if e["review_status"]=="verified_source":
@@ -76,11 +92,51 @@ def validate():
                 key=(e["law_id"],p,i)
                 require(key not in occupied,f"Explanation lines duplicated: {key}")
                 occupied.add(key);source_lines.append(raw[i-1])
-        require("\n".join(source_lines).strip()==e["text"],f"Explanation text does not reproduce source spans: {e['unit_id']}")
+        raw_span_text="\n".join(source_lines).strip()
+        source_review=source_reviews_by_unit.get(e["unit_id"])
+        if source_review:
+            # Visual corrections may differ from the PDF text layer. Require an
+            # immutable source-review record that ties the correction to both
+            # the exact prior extraction and the verified image-backed text.
+            require(e["review_status"]=="verified_source",f"Source-review record without verified status: {e['unit_id']}")
+            require(source_review.get("review_status")=="verified_source",f"Invalid source-review status: {e['unit_id']}")
+            require(source_review.get("law_id")==e["law_id"] and source_review.get("source_sha256")==e["source_sha256"],f"Source-review provenance mismatch: {e['unit_id']}")
+            require(source_review.get("pdf_pages")==e["pdf_pages"],f"Source-review page mismatch: {e['unit_id']}")
+            locator_addendum=locator_addenda_by_unit.get(e["unit_id"])
+            effective_source_spans=(locator_addendum.get("corrected_source_spans") if locator_addendum else source_review.get("verified_source_spans"))
+            require(effective_source_spans==e["source_spans"],f"Verified source spans mismatch: {e['unit_id']}")
+            require(source_review.get("verified_text")==e["text"],f"Verified source text mismatch: {e['unit_id']}")
+            require(source_review.get("verified_text_sha256")==hashlib.sha256(e["text"].encode("utf-8")).hexdigest(),f"Verified source text hash mismatch: {e['unit_id']}")
+            before_spans=source_review.get("before_source_spans",[])
+            before_lines=[]
+            for span in before_spans:
+                prior_scope_pages=source_review.get("scope_pdf_pages",e["pdf_pages"])
+                require(span["pdf_page"] in prior_scope_pages,f"Prior source span outside original scope pages: {e['unit_id']}")
+                source_page=pages[e["law_id"],span["pdf_page"]]["raw_text"].splitlines()
+                require(1<=span["line_start"]<=span["line_end"]<=len(source_page),f"Invalid prior source span: {e['unit_id']}")
+                before_lines.extend(source_page[span["line_start"]-1:span["line_end"]])
+            previous_text="\n".join(before_lines).strip()
+            require(previous_text==source_review.get("previous_text"),f"Prior extracted text does not reproduce source spans: {e['unit_id']}")
+            require(source_review.get("before_text_sha256")==hashlib.sha256(previous_text.encode("utf-8")).hexdigest(),f"Prior extracted text hash mismatch: {e['unit_id']}")
+            accounting_spans=before_spans
+        else:
+            # Rows without a correction record must remain exact reproductions
+            # of their cited PyMuPDF page spans.
+            require(raw_span_text==e["text"],f"Explanation text does not reproduce source spans: {e['unit_id']}")
+            accounting_spans=e["source_spans"]
+        # Page accounting describes the original extraction. Keep it separate
+        # from the verified locator so a visually narrowed boundary does not
+        # make the source-page line inventory appear incomplete.
+        for span in accounting_spans:
+            raw=pages[e["law_id"],span["pdf_page"]]["raw_text"].splitlines()
+            for i in range(span["line_start"],span["line_end"]+1):
+                key=(e["law_id"],span["pdf_page"],i)
+                require(key not in extraction_accounting,f"Original explanation lines duplicated: {key}")
+                extraction_accounting.add(key)
     for row in ep:
         law=row["law_id"];p=row["pdf_pages"][0]
         require(sum(row["line_dispositions"].values())==row["nonempty_lines"],"Explanation accounting mismatch")
-        require(sum(k[0]==law and k[1]==p for k in occupied)==row["line_dispositions"].get("content",0),"Unassigned explanation content")
+        require(sum(k[0]==law and k[1]==p for k in extraction_accounting)==row["line_dispositions"].get("content",0),"Unassigned explanation content")
     require({e["context"].get("article") for e in explanation if e["law_id"]=="UU-1-2023" and e["context"].get("article")}==set(map(str,range(1,625))),"Explanation article coverage")
     require({e["context"].get("item") for e in explanation if e["law_id"]=="UU-1-2026" and e["context"].get("roman")=="VII"}==set(range(1,56)),"Explanation amendment item coverage")
     require(len(crosschecks)==760 and len({r["review_id"] for r in crosschecks})==760,"Independent OCR comparison coverage")
@@ -94,7 +150,7 @@ def validate():
         "normative_unit_types":dict(Counter(u["unit_type"] for u in normative)),
         "heading_dispositions":dict(Counter(r["disposition"] for r in heading)),
         "explanations":{law:dict(Counter(e["mapping_status"] for e in explanation if e["law_id"]==law)) for law in sources},
-        "explanation_units":len(explanation),"explanation_review_status":dict(Counter(e["review_status"] for e in explanation)), "corrections":len(corrections),
+        "explanation_units":len(explanation),"explanation_review_status":dict(Counter(e["review_status"] for e in explanation)), "explanation_source_reviews":len(source_reviews_by_unit), "corrections":len(corrections),
         "quarantine":dict(Counter(r["review_type"] for r in quarantine)),
         "crosscheck_records":len(crosschecks),
         "article_differences":sum(r.get("difference_count",0)>0 for r in crosschecks[:624]),

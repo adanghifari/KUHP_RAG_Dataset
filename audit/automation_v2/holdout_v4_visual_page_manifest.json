@@ -1,0 +1,281 @@
+[
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 5,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p005.png",
+    "image_sha256": "ddd3d397af255cbb48e1a2a9b6c4c1ebccf3ad8c137ed32a2380479cd34a676a",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 6,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p006.png",
+    "image_sha256": "1ec0a5e5ec3677c271df6893823d9c0f9ac95ee09a81dfca98730b99ab8398f1",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 17,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p017.png",
+    "image_sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 21,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p021.png",
+    "image_sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 90,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p090.png",
+    "image_sha256": "c01ed251be808345a2461a73ce30477bb8e6709ca6dfc5f3761a7b6a4e5186fe",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 91,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p091.png",
+    "image_sha256": "0db195c4d1fafaf7a3e447714edb011a1398741f0630828213fa09e6712e9f32",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 116,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p116.png",
+    "image_sha256": "24a4d5e0f832969ac7f986833efc4d4e0a7621dd61ac21f57d4849285044f640",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 117,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p117.png",
+    "image_sha256": "3bc0259ebb227a4c3734fd2d1e072c410396ddcb182eecf827eeaab8531221f3",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 133,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p133.png",
+    "image_sha256": "0b1e426dbaf40ac6c90e1b63c6684888002947215f2b51b4b20425b7076c6125",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 134,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p134.png",
+    "image_sha256": "e3a1374e5c2f1384916c841d40585e049e27cf3b27db2f3f4e864289c75a7409",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 140,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p140.png",
+    "image_sha256": "7c0b159341d3e0f143f16ab2a14ea7f06031c9f3513601e251c39595cf9cf4e2",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 145,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p145.png",
+    "image_sha256": "d6f9830a57b32051d32da7184dccd21b83681153909c0316d31919f044f687b1",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 146,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p146.png",
+    "image_sha256": "3e853bb02cc97a73f5be503bcf48a8a7ab0b31036f2974a757b44cb118cf5b20",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 157,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p157.png",
+    "image_sha256": "f8bf1a9ea0742354a6f419dbf95088ec8276d21141abc65838effcfcc4e489f4",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 158,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p158.png",
+    "image_sha256": "543cd0adf5ddfc8ab8565395665add827f0f9ec4ad58d7c7b807b5246bcd60c7",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 168,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p168.png",
+    "image_sha256": "e22ccf1ce4641cba4ce8b7f4d9fc329632f839c867ea40377b3e8ed3c2c306f3",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 174,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p174.png",
+    "image_sha256": "c3104fd9621e57b8c1b666fc20cf1705f9f3461ef5bdc83ce59b63996c58729d",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 200,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p200.png",
+    "image_sha256": "de4323892144b88576900c0acbb369904264c6f0fdff07195a6106aeee028021",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 267,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p267.png",
+    "image_sha256": "f3892cc09e06adb812d539976adc308ef3c5991dde69be9d4c4ede85c141ffa5",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 281,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p281.png",
+    "image_sha256": "4fef738f669445b520747a5ba50031e96204b35efa7fbee63b54718d26d43e00",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 284,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p284.png",
+    "image_sha256": "70a28e8a5bfe3a5c018aa0772fb504ce25e41bf814875c1e486278fc092723fe",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 295,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p295.png",
+    "image_sha256": "94e37cf635a59cd94e29439f2e0f3291432380b96fd31cbe7c324c3f52aef8ad",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 299,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p299.png",
+    "image_sha256": "4ae22864b735bb7ed657154830bb4802771ffc1b56e0e8ded346408f5f722bd0",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 311,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p311.png",
+    "image_sha256": "2542191ddb1e5a1699e81ee4dbf190b5d50e74e02ec3b4dfa8439d232b879797",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 330,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p330.png",
+    "image_sha256": "e32b723329d0f5405c0923d1e2aa58b8676b7c7ba9a9fb09e3a7c79c329da725",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 331,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p331.png",
+    "image_sha256": "9dd8c26c16923e681bc879039ef234ced7846a8cfb537b54fb6800e5db2cba49",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2023",
+    "pdf_page": 343,
+    "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2023-p343.png",
+    "image_sha256": "63a5c901c22aef9b1b06689ff01f71335b7373061b84eeb8a4d697bc4959c5a2",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2026",
+    "pdf_page": 12,
+    "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2026-p012.png",
+    "image_sha256": "bfa52391259db044e33e3f83e13ac97cc9fef93115e768d2d30964ccc24d3d70",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2026",
+    "pdf_page": 24,
+    "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2026-p024.png",
+    "image_sha256": "3f0fbaab76939d2fe874b393369d17f7c194b337cb73a7c016aca39e65a641d6",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2026",
+    "pdf_page": 39,
+    "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2026-p039.png",
+    "image_sha256": "aed4910ee9fa49bdc7c6e0860475d86ef9d2f074e31fdd61282f4851293c9495",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  },
+  {
+    "law_id": "UU-1-2026",
+    "pdf_page": 61,
+    "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+    "source_image": "plan/confirmation-v4-gold-images/UU-1-2026-p061.png",
+    "image_sha256": "25a6bb8aaf5e85c5f1ea60b077c2b81cb7859e262e35c6a53fc4e6c5550cfcca",
+    "dpi": 200,
+    "rendered_without_ocr": true
+  }
+]

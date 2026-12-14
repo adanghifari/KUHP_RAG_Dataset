@@ -1,0 +1,596 @@
+{
+  "batch_id": "full-corpus-v1-agreement-p330-331-pasals502-518-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered source PDF p.330–331. Page clusters were checked for complete labels, wording, punctuation, and unit boundaries. Pasal 508 was narrowed to p.330 after checking the p.331 continuation/header boundary. Single-pass; no second reviewer. Pasal 501 is excluded from this batch because its complete unit begins on p.329 and remains in the review queue.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_p330-331_pasals502-518_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 330,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p330-200dpi.png",
+      "image_sha256": "e32b723329d0f5405c0923d1e2aa58b8676b7c7ba9a9fb09e3a7c79c329da725"
+    },
+    {
+      "pdf_page": 331,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p331-200dpi.png",
+      "image_sha256": "9dd8c26c16923e681bc879039ef234ced7846a8cfb537b54fb6800e5db2cba49"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-502",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.330 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-502 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-503:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "6fe163159d24494f87ecfb837f2893ec55b2a0416f968ccfe15b9be64e106ac7",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 14,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini yang dimaksud dengan makanan, minuman, atau obat dipalsu, jika nilai atau manfaatnya menjadi berkurang akibat dicampur dengan bahan lain.",
+      "finding": "Citra p.330 menunjukkan Pasal 503 Ayat (1): Dalam ketentuan ini yang dimaksud dengan makanan, minuman, atau obat dipalsu, jika nilai atau manfaatnya menjadi berkurang akibat dicampur dengan bahan lain. Teks lengkap dan batas sebelum Ayat (2) cocok."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-503:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.330 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-503:ayat-2 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-503:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.330 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-503:ayat-3 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-504",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.330 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-504 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-505",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "5ce7784a2a5a97f34ccb04d19d208771da593589472dc87245585273b83c1beb",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 26,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “batas pekarangan” adalah setiap tanda yang dipergunakan untuk menunjukkan batas suatu pekarangan, seperti tembok, pagar, patok, tumpukan batu, tumbuh-tumbuhan, saluran air, sungai, atau pematang sawah dengan tujuan memisahkan suatu bidang tanah milik seseorang dari bidang tanah milik orang lain yang berdampingan.",
+      "finding": "Citra p.330 menunjukkan teks Pasal 505 lengkap. Hasil kurasi yang memuat karakter korup pada kata “seseorang” dikoreksi; susunan kata, tanda baca, dan batas sebelum Pasal 506 dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-506",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "c4813aff8c1bf552506dfe4a87ee6d963c9ebd3076221752048a48af7988823b",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 33,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “kabar bohong” adalah tidak hanya pemberitahuan palsu tentang suatu fakta tetapi juga pemberitahuan palsu tentang suatu keuntungan yang dapat diharapkan.",
+      "finding": "Citra p.330 menunjukkan teks Pasal 506 lengkap mengenai “kabar bohong”; teks, tanda kutip, dan batas sebelum Pasal 507 dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-507",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.330 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-507 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-508",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        330,
+        331
+      ],
+      "expected_before_text_sha256": "5acf7fdff63f814e6f7ac714bfbf2138973128510f8eab0e2f072b2384318eae",
+      "verified_pdf_pages": [
+        330
+      ],
+      "image_pages": [
+        330
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 330,
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.330 menunjukkan Pasal 508 diikuti “Cukup jelas.”; citra konteks p.331 dimulai dengan Pasal 509, sehingga header/nomor halaman p.331 yang tercampur pada ekstraksi awal dikeluarkan dan locator dipersempit ke p.330."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-509",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-509 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-510",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-510 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-511",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-511 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-512:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "5e1611bf524103746a0ce93c24369e75681e518af9d486b8a8b937a358e88b06",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 15,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “menarik Barang dari harta benda milik perusahaan” adalah setiap perbuatan untuk menempatkan Barang di luar jangkauan kurator sebelum atau pada waktu dijatuhkannya kepailitan, termasuk mendiamkan piutang perusahaan.",
+      "finding": "Citra p.331 menunjukkan Pasal 512 Huruf a lengkap. Bentuk “pada waktu dijatuhkannya” dan ejaan “kepailitan” dicocokkan dengan sumber; batas ke Huruf b juga cocok."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-512:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-512:huruf-b sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-512:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-512:huruf-c sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-512:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 24,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-512:huruf-d sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-513",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-513 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-514",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-514 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-515",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-515 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-516",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-516 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-517",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-517 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-518",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        331,
+        332
+      ],
+      "expected_before_text_sha256": "c5214cafcda2dc28563c21164aab54db12b155cc1765a99d0f403580a1f99071",
+      "verified_pdf_pages": [
+        331
+      ],
+      "image_pages": [
+        331
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 331,
+          "line_start": 42,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.331 menunjukkan label dan teks lengkap unit UU-1-2023:penjelasan:pasal-518 sesuai hasil transkripsi ini; tanda baca serta batas terhadap heading sekitar diperiksa visual."
+    }
+  ]
+}

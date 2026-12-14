@@ -1,0 +1,69 @@
+{
+  "batch_id": "full-corpus-v1-pasals-369-372-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_pasals369_370_371_372_v1.jsonl",
+  "images": [
+    {"pdf_page": 124, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p124-200dpi.png", "image_sha256": "226a7f2211bec0fbc2a2f02687809d7306b8d7774e419efd2383b70497429f83"},
+    {"pdf_page": 125, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p125-200dpi.png", "image_sha256": "bb09a91f911912e89523ab91f4c82f01eaf288d73b66f0b4303d6de490852be2"}
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-369",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [124, 125],
+      "expected_before_text_sha256": "5e5752d70e17be4f81939fd74b20a0467fff5e1d9365bf85104c2bc7114783c9",
+      "verified_pdf_pages": [124],
+      "image_pages": [124],
+      "verified_source_spans": [{"pdf_page": 124, "line_start": 34, "line_end": 43}],
+      "verified_text": "Setiap Orang yang dalam masa damai, dengan salah satu cara sebagaimana dimaksud dalam Pasal 20 huruf b menganjurkan supaya terjadi huru-hara atau pemberontakan di kalangan Tentara Nasional Indonesia, atau dengan salah satu cara sebagaimana dimaksud dalam Pasal 21 ayat (1) memudahkan huru-hara atau pemberontakan, dipidana dengan pidana penjara paling lama 6 (enam) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori V.",
+      "finding": "Rendered source p.124 confirms the complete Pasal 369 through kategori V and the cross-reference ‘Pasal 21 ayat (1)’. The bottom-of-page ‘Bagian Ketiga ...’ is a continuation cue for the next page's section heading, not part of the article; the actual article text is only on p.124. The text-layer ‘2l’ is corrected to ‘21’."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-370",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [125],
+      "expected_before_text_sha256": "3966a6cfffbbb373b8fe24d5d27121220ed59c8108904ec4e8c9584a13ddc757",
+      "verified_pdf_pages": [125],
+      "image_pages": [125],
+      "verified_source_spans": [{"pdf_page": 125, "line_start": 9, "line_end": 13}],
+      "verified_text": "Setiap Orang yang dalam pengangkutan Ternak diwajibkan memakai Surat jalan dengan memakai Surat jalan yang diberikan untuk Ternak lain, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Rendered source p.125 confirms the complete Pasal 370 and final kategori II. ‘Bagian Keempat / Tindak Pidana Irigasi’ is the next heading and is excluded from the article text."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-371",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [125],
+      "expected_before_text_sha256": "fc5b581941f96bcdbe3c5748e92ddd32b5e219565ba80ec9a86cd8ffae2cc28d",
+      "verified_pdf_pages": [125],
+      "image_pages": [125],
+      "verified_source_spans": [{"pdf_page": 125, "line_start": 18, "line_end": 23}],
+      "verified_text": "Setiap Orang yang melanggar peraturan yang ditetapkan oleh Pejabat yang berwenang dan yang telah diumumkan tentang pemakaian dan pembagian air dari bangunan pengairan atau bangunan irigasi bagi kepentingan umum, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Rendered source p.125 confirms the complete Pasal 371 through kategori II. ‘Bagian Kelima / Penggandaan Surat Resmi Negara Tanpa Izin’ is the next heading and is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-372",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [125, 126],
+      "expected_before_text_sha256": "6e2eab6d75f5f8a526980a6c13dbada0a11a2d7f7274d7773548ea3bea8431bd",
+      "verified_pdf_pages": [125],
+      "image_pages": [125],
+      "verified_source_spans": [{"pdf_page": 125, "line_start": 28, "line_end": 43}],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang tanpa izin Pejabat yang berwenang:\na. membuat salinan atau mengambil petikan dari Surat resmi negara atau badan pemerintah, yang seharusnya dirahasiakan;\nb. mengumumkan seluruh atau sebagian Surat sebagaimana dimaksud dalam huruf a; atau\nc. mengumumkan keterangan yang tercantum dalam Surat sebagaimana dimaksud dalam huruf a, padahal diketahui atau patut diduga keterangan tersebut harus dirahasiakan.\n(2) Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dapat dipidana, jika perintah untuk merahasiakan diberikan karena alasan lain yang bukan kepentingan dinas atau kepentingan umum.",
+      "finding": "Rendered source p.125 confirms both ayat and the full list in Pasal 372. A zoomed crop confirms the text-layer omission after huruf b is ‘mengumumkan’. The article ends before the ‘BAB X ...’ continuation cue; p.126 begins BAB X/Pasal 373, so the actual article locator is narrowed to p.125. The text-layer numbering/corruption in ayat (2) is corrected to the visible source wording."
+    }
+  ]
+}

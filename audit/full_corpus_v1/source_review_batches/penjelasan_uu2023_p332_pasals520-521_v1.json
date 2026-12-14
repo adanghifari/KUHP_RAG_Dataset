@@ -1,0 +1,95 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p332-pasals520-521-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after inspecting the rendered source page and its OCR line locators. The complete unit text, printed article/ayat/huruf labels, punctuation, and boundaries against adjacent labels were checked. This was not a blind independent transcription and no second reviewer participated. Raw extraction metadata is preserved. This records source-text and source-boundary verification only, not legal advice, current legal effect, or automatic RAG eligibility.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p332_pasals520-521_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 332,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p332-200dpi.png",
+      "image_sha256": "c3bc0bb95ea842e1eefd90e5cbfe4ff1862620c24a17b090dc9d51281d662dc5"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-520:ayat-1:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        332
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        332
+      ],
+      "image_pages": [
+        332
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 332,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.332 confirms Pasal 520 Ayat (1), Huruf c, and its complete “Cukup jelas.” entry. It is bounded between Huruf b and Huruf d."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-521:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        332
+      ],
+      "expected_before_text_sha256": "f0b8aa178d944810699c69748f53e338f2e36cceb5df44c07e2c63e7519a7449",
+      "verified_pdf_pages": [
+        332
+      ],
+      "image_pages": [
+        332
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 332,
+          "line_start": 29,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “merusak” adalah membuat tidak dapat dipakai\n            untuk sementara waktu, artinya apabila Barang itu diperbaiki maka\n              dapat dipakai lagi.\n            Yang dimaksud dengan “menghancurkan” adalah membinasakan atau\n              merusakkan sama sekali sehingga tidak dapat dipakai lagi.",
+      "finding": "Rendered p.332 confirms the complete Pasal 521 Ayat (1) definition. Source review corrects OCR “merusalC” to “merusak”, “dipalai” to “dipakai”, “walrtu” to “waktu”, and “merusald(an” to “merusakkan”. Both definition paragraphs end before the printed Ayat (2) label."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-521:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        332
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        332
+      ],
+      "image_pages": [
+        332
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 332,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.332 confirms Pasal 521 Ayat (2) and the complete “Cukup jelas.” entry before Pasal 522."
+    }
+  ]
+}

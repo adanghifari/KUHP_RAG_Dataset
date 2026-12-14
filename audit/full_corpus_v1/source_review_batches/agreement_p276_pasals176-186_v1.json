@@ -1,0 +1,303 @@
+{
+  "batch_id": "full-corpus-v1-agreement-p276-pasals176-186-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against the rendered source PDF p.276. Pasal labels 176–186, full wording, punctuation, and boundaries were checked as a page cluster. Single-pass source-text review; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_p276_pasals176-186_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 276,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p276-200dpi.png",
+      "image_sha256": "7f8ae22f6c5fc0753eefe6e08f3ee379832063918d1265cecbc2bb7cdea2abd2"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-176",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 176 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-177",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 177 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-178",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 178 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-179",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 179 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-180",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "383006b0d97f187b9911f26bfa10788cc1cf88ddb806a43c200ee9dfe04555bf",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 180 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual. Ekstraksi curated sebelumnya bertuliskan “Cukup je1as.”; citra jelas menunjukkan “Cukup jelas.”, sehingga salah baca OCR diperbaiki."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-181",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 181 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-182",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 182 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-183",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 183 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-184",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 184 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-185",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 185 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-186",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        276
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        276
+      ],
+      "image_pages": [
+        276
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 276,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.276 menunjukkan Pasal 186 diikuti tepat oleh “Cukup jelas.” dengan tanda titik, lalu heading Pasal berikutnya terpisah. Label, keseluruhan teks, tanda baca, dan batas unit dicocokkan visual."
+    }
+  ]
+}

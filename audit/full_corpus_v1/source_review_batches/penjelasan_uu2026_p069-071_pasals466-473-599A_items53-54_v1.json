@@ -1,0 +1,209 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2026-p069-071-pasals466-473-599A-items53-54-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after extracted text and locator were inspected; not a blind independent transcription. For each unit, the complete source unit, printed label, visible text, and boundary against adjacent headings were checked on the cited rendered PDF page. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+  "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2026_p069-071_pasals466-473-599A_items53-54_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 69,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p069-200dpi.png",
+      "image_sha256": "31897eb497eb00f2a26721b99c06cd7851867da8c7e4a708c250bfa33f69440a"
+    },
+    {
+      "pdf_page": 70,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p070-200dpi.png",
+      "image_sha256": "15c500fb005b9a10499c27827b24a8cedf5e955027329e825c81f793bf317d13"
+    },
+    {
+      "pdf_page": 71,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p071-200dpi.png",
+      "image_sha256": "8554113aace8f79cef68fe5bd8a8865733728f4ea640a33a561800a0b25c7bf8"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-43:pasal-466:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        69
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        69
+      ],
+      "image_pages": [
+        69
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 69,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.69 shows the continuation label Ayat (4), followed by Cukup jelas.; the entry ends before the distinct Ayat (5) entry."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-43:pasal-466:ayat-5:fragment-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        69
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        69
+      ],
+      "image_pages": [
+        69
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 69,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.69 shows Ayat (5) followed by Cukup jelas.; the entry ends before Angka 44. This is the Ayat (5) continuation from the Pasal 466 heading on p.68."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-44:pasal-473:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        69
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        69
+      ],
+      "image_pages": [
+        69
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 69,
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.69 shows Angka 44, Pasal 473, its preceding explanation, then Ayat (4) followed by Cukup jelas.; the boundary ends before Ayat (5)."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-44:pasal-473:ayat-5",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        69
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        69
+      ],
+      "image_pages": [
+        69
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 69,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.69 shows Ayat (5) followed by Cukup jelas.; the boundary ends before Ayat (6)."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-47:pasal-599A",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        70
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        70
+      ],
+      "image_pages": [
+        70
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 70,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.70 shows Angka 47, Pasal 599A, and Cukup jelas. The item heading in raw OCR remains Angka4T and is preserved as extraction evidence; the visible source confirms item 47."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-53",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        71
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        71
+      ],
+      "image_pages": [
+        71
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 71,
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.71 shows Angka 53 immediately followed by Cukup jelas.; the span is complete before Angka 54."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-54",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        71
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        71
+      ],
+      "image_pages": [
+        71
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 71,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.71 shows Angka 54 immediately followed by Cukup jelas.; the span is complete before Angka 55."
+    }
+  ]
+}

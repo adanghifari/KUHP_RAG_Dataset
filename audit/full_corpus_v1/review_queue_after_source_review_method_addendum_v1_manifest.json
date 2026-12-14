@@ -1,0 +1,42 @@
+{
+  "run_id": "2026-12-14_full-corpus-diagnostic-v1",
+  "purpose": "Actionable queue only; diagnostic classes do not promote review statuses.",
+  "scope_manifest_sha256": "9ef3147a5fd196f51f6fb958e63daf78422d4027aad33f3804298d5e894d2dc3",
+  "comparisons_sha256": "b513823b8d88d7ee8cd9471f886274d147aa992f623dd60938672ac763b0ff60",
+  "source_reviews_sha256": "027a700264b02fdd9d9e67134eb59c54fd75b0dbf2ee9eef22ad4ee8ad12ed66",
+  "source_review_records": 65,
+  "review_queue_sha256": "c6eaa98fcd82ddc73aff35da4af2537f8b11834ea4a88e63cc1355d6b4085a0a",
+  "review_queue_rows": 1654,
+  "unique_unit_ids": 1654,
+  "status_counts": {
+    "verified_source": 104,
+    "needs_review": 1654
+  },
+  "candidate_class_counts_for_needs_review": {
+    "missing_or_boundary": 66,
+    "critical_text": 398,
+    "ordinary_text": 382,
+    "machine_agreement": 808
+  },
+  "unit_kind_and_candidate_class_counts": {
+    "amendment_item/critical_text": 41,
+    "amendment_item/machine_agreement": 9,
+    "amendment_item/missing_or_boundary": 1,
+    "amendment_item/ordinary_text": 4,
+    "article/critical_text": 282,
+    "article/machine_agreement": 162,
+    "article/ordinary_text": 114,
+    "explanation/critical_text": 75,
+    "explanation/machine_agreement": 637,
+    "explanation/missing_or_boundary": 65,
+    "explanation/ordinary_text": 264
+  },
+  "priority_order": [
+    "P0_boundary",
+    "P1_critical_diff",
+    "P2_text_diff",
+    "P3_agreement_gate"
+  ],
+  "status_promotion_performed": false,
+  "generated_at_asia_jakarta": "2026-12-14T04:54:29+07:00"
+}

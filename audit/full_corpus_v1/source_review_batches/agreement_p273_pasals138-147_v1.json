@@ -1,0 +1,355 @@
+{
+  "batch_id": "full-corpus-v1-agreement-p273-pasals138-147-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered source PDF p.273. All queued page-cluster units were checked for printed Pasal/Ayat/Huruf label, complete wording, punctuation, and boundaries. Single-pass; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_p273_pasals138-147_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 273,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p273-200dpi.png",
+      "image_sha256": "da2c7540c338cb95afed59e6da3cdfc99bd1bcbb8fa9aa8f0cb3dc4b428b9c43"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-138",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 138 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-139",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "5bc77027c616c03b67b22aa55cf6f335ec41ca71faab57a0e9e7becf65c452a1",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 8,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “sengketa hukum” adalah perbedaan pendapat mengenai persoalan hukum yang harus diputus terlebih dahulu oleh pengadilan lain sebelum perkara pokok diputuskan.",
+      "finding": "Citra p.273 menunjukkan Pasal 139 dengan teks lengkap: Yang dimaksud dengan “sengketa hukum” adalah perbedaan pendapat mengenai persoalan hukum yang harus diputus terlebih dahulu oleh pengadilan lain sebelum perkara pokok diputuskan. Kutip sumber dan batas sebelum Pasal 140 cocok."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-140:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 14,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 140 huruf-a diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-140:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "468bb29fa9ed3cf7b3697ca0511e4760d7738887fd880c2ccf58db6bdfba6262",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 16,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “kedaluwarsa” adalah kedaluwarsa dalam melaksanakan putusan pengadilan.",
+      "finding": "Citra p.273 menunjukkan Pasal 140 Huruf b dengan teks lengkap: Yang dimaksud dengan “kedaluwarsa” adalah kedaluwarsa dalam melaksanakan putusan pengadilan. Kutip sumber dan batas antara Huruf a dan Huruf c cocok."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-140:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 140 huruf-c diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-140:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 140 huruf-d diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-141",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 24,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 141 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-142",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 142 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-143",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 143 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-144",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 33,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 144 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-145",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 145 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-146",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 39,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 146 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-147",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        273
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        273
+      ],
+      "image_pages": [
+        273
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 273,
+          "line_start": 42,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.273 menunjukkan unit 147 diikuti teks “Cukup jelas.” dengan tanda titik. Label, isi lengkap, dan batas ke heading berikutnya diperiksa visual."
+    }
+  ]
+}

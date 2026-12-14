@@ -1,0 +1,1701 @@
+{
+  "seed": 2026121401,
+  "selection_method": "Seeded, source-page-disjoint stratified selection; no V3 OCR comparison inspected.",
+  "composition": {
+    "article": 12,
+    "amendment_item": 6,
+    "explanation": 6
+  },
+  "cross_page_articles": 6,
+  "selected_source_pages": 30,
+  "excluded_prior_exposure_pages": [
+    [
+      "UU-1-2023",
+      2
+    ],
+    [
+      "UU-1-2023",
+      3
+    ],
+    [
+      "UU-1-2023",
+      4
+    ],
+    [
+      "UU-1-2023",
+      7
+    ],
+    [
+      "UU-1-2023",
+      8
+    ],
+    [
+      "UU-1-2023",
+      9
+    ],
+    [
+      "UU-1-2023",
+      10
+    ],
+    [
+      "UU-1-2023",
+      11
+    ],
+    [
+      "UU-1-2023",
+      12
+    ],
+    [
+      "UU-1-2023",
+      13
+    ],
+    [
+      "UU-1-2023",
+      14
+    ],
+    [
+      "UU-1-2023",
+      15
+    ],
+    [
+      "UU-1-2023",
+      16
+    ],
+    [
+      "UU-1-2023",
+      18
+    ],
+    [
+      "UU-1-2023",
+      19
+    ],
+    [
+      "UU-1-2023",
+      22
+    ],
+    [
+      "UU-1-2023",
+      23
+    ],
+    [
+      "UU-1-2023",
+      24
+    ],
+    [
+      "UU-1-2023",
+      27
+    ],
+    [
+      "UU-1-2023",
+      28
+    ],
+    [
+      "UU-1-2023",
+      29
+    ],
+    [
+      "UU-1-2023",
+      31
+    ],
+    [
+      "UU-1-2023",
+      32
+    ],
+    [
+      "UU-1-2023",
+      33
+    ],
+    [
+      "UU-1-2023",
+      35
+    ],
+    [
+      "UU-1-2023",
+      36
+    ],
+    [
+      "UU-1-2023",
+      37
+    ],
+    [
+      "UU-1-2023",
+      38
+    ],
+    [
+      "UU-1-2023",
+      39
+    ],
+    [
+      "UU-1-2023",
+      40
+    ],
+    [
+      "UU-1-2023",
+      45
+    ],
+    [
+      "UU-1-2023",
+      46
+    ],
+    [
+      "UU-1-2023",
+      47
+    ],
+    [
+      "UU-1-2023",
+      51
+    ],
+    [
+      "UU-1-2023",
+      52
+    ],
+    [
+      "UU-1-2023",
+      53
+    ],
+    [
+      "UU-1-2023",
+      54
+    ],
+    [
+      "UU-1-2023",
+      55
+    ],
+    [
+      "UU-1-2023",
+      56
+    ],
+    [
+      "UU-1-2023",
+      57
+    ],
+    [
+      "UU-1-2023",
+      58
+    ],
+    [
+      "UU-1-2023",
+      61
+    ],
+    [
+      "UU-1-2023",
+      62
+    ],
+    [
+      "UU-1-2023",
+      63
+    ],
+    [
+      "UU-1-2023",
+      64
+    ],
+    [
+      "UU-1-2023",
+      65
+    ],
+    [
+      "UU-1-2023",
+      66
+    ],
+    [
+      "UU-1-2023",
+      67
+    ],
+    [
+      "UU-1-2023",
+      71
+    ],
+    [
+      "UU-1-2023",
+      72
+    ],
+    [
+      "UU-1-2023",
+      73
+    ],
+    [
+      "UU-1-2023",
+      74
+    ],
+    [
+      "UU-1-2023",
+      75
+    ],
+    [
+      "UU-1-2023",
+      76
+    ],
+    [
+      "UU-1-2023",
+      77
+    ],
+    [
+      "UU-1-2023",
+      79
+    ],
+    [
+      "UU-1-2023",
+      80
+    ],
+    [
+      "UU-1-2023",
+      81
+    ],
+    [
+      "UU-1-2023",
+      82
+    ],
+    [
+      "UU-1-2023",
+      88
+    ],
+    [
+      "UU-1-2023",
+      94
+    ],
+    [
+      "UU-1-2023",
+      95
+    ],
+    [
+      "UU-1-2023",
+      96
+    ],
+    [
+      "UU-1-2023",
+      98
+    ],
+    [
+      "UU-1-2023",
+      99
+    ],
+    [
+      "UU-1-2023",
+      100
+    ],
+    [
+      "UU-1-2023",
+      101
+    ],
+    [
+      "UU-1-2023",
+      102
+    ],
+    [
+      "UU-1-2023",
+      103
+    ],
+    [
+      "UU-1-2023",
+      104
+    ],
+    [
+      "UU-1-2023",
+      107
+    ],
+    [
+      "UU-1-2023",
+      108
+    ],
+    [
+      "UU-1-2023",
+      110
+    ],
+    [
+      "UU-1-2023",
+      111
+    ],
+    [
+      "UU-1-2023",
+      113
+    ],
+    [
+      "UU-1-2023",
+      114
+    ],
+    [
+      "UU-1-2023",
+      118
+    ],
+    [
+      "UU-1-2023",
+      119
+    ],
+    [
+      "UU-1-2023",
+      120
+    ],
+    [
+      "UU-1-2023",
+      121
+    ],
+    [
+      "UU-1-2023",
+      122
+    ],
+    [
+      "UU-1-2023",
+      123
+    ],
+    [
+      "UU-1-2023",
+      124
+    ],
+    [
+      "UU-1-2023",
+      127
+    ],
+    [
+      "UU-1-2023",
+      128
+    ],
+    [
+      "UU-1-2023",
+      135
+    ],
+    [
+      "UU-1-2023",
+      136
+    ],
+    [
+      "UU-1-2023",
+      138
+    ],
+    [
+      "UU-1-2023",
+      139
+    ],
+    [
+      "UU-1-2023",
+      141
+    ],
+    [
+      "UU-1-2023",
+      142
+    ],
+    [
+      "UU-1-2023",
+      143
+    ],
+    [
+      "UU-1-2023",
+      147
+    ],
+    [
+      "UU-1-2023",
+      148
+    ],
+    [
+      "UU-1-2023",
+      153
+    ],
+    [
+      "UU-1-2023",
+      154
+    ],
+    [
+      "UU-1-2023",
+      155
+    ],
+    [
+      "UU-1-2023",
+      156
+    ],
+    [
+      "UU-1-2023",
+      159
+    ],
+    [
+      "UU-1-2023",
+      160
+    ],
+    [
+      "UU-1-2023",
+      161
+    ],
+    [
+      "UU-1-2023",
+      162
+    ],
+    [
+      "UU-1-2023",
+      163
+    ],
+    [
+      "UU-1-2023",
+      164
+    ],
+    [
+      "UU-1-2023",
+      165
+    ],
+    [
+      "UU-1-2023",
+      166
+    ],
+    [
+      "UU-1-2023",
+      167
+    ],
+    [
+      "UU-1-2023",
+      170
+    ],
+    [
+      "UU-1-2023",
+      171
+    ],
+    [
+      "UU-1-2023",
+      172
+    ],
+    [
+      "UU-1-2023",
+      173
+    ],
+    [
+      "UU-1-2023",
+      175
+    ],
+    [
+      "UU-1-2023",
+      176
+    ],
+    [
+      "UU-1-2023",
+      178
+    ],
+    [
+      "UU-1-2023",
+      180
+    ],
+    [
+      "UU-1-2023",
+      181
+    ],
+    [
+      "UU-1-2023",
+      182
+    ],
+    [
+      "UU-1-2023",
+      183
+    ],
+    [
+      "UU-1-2023",
+      185
+    ],
+    [
+      "UU-1-2023",
+      186
+    ],
+    [
+      "UU-1-2023",
+      187
+    ],
+    [
+      "UU-1-2023",
+      188
+    ],
+    [
+      "UU-1-2023",
+      189
+    ],
+    [
+      "UU-1-2023",
+      190
+    ],
+    [
+      "UU-1-2023",
+      191
+    ],
+    [
+      "UU-1-2023",
+      192
+    ],
+    [
+      "UU-1-2023",
+      193
+    ],
+    [
+      "UU-1-2023",
+      194
+    ],
+    [
+      "UU-1-2023",
+      195
+    ],
+    [
+      "UU-1-2023",
+      196
+    ],
+    [
+      "UU-1-2023",
+      198
+    ],
+    [
+      "UU-1-2023",
+      199
+    ],
+    [
+      "UU-1-2023",
+      201
+    ],
+    [
+      "UU-1-2023",
+      202
+    ],
+    [
+      "UU-1-2023",
+      204
+    ],
+    [
+      "UU-1-2023",
+      205
+    ],
+    [
+      "UU-1-2023",
+      207
+    ],
+    [
+      "UU-1-2023",
+      208
+    ],
+    [
+      "UU-1-2023",
+      209
+    ],
+    [
+      "UU-1-2023",
+      212
+    ],
+    [
+      "UU-1-2023",
+      213
+    ],
+    [
+      "UU-1-2023",
+      214
+    ],
+    [
+      "UU-1-2023",
+      215
+    ],
+    [
+      "UU-1-2023",
+      216
+    ],
+    [
+      "UU-1-2023",
+      217
+    ],
+    [
+      "UU-1-2023",
+      218
+    ],
+    [
+      "UU-1-2023",
+      219
+    ],
+    [
+      "UU-1-2023",
+      220
+    ],
+    [
+      "UU-1-2023",
+      221
+    ],
+    [
+      "UU-1-2023",
+      222
+    ],
+    [
+      "UU-1-2023",
+      223
+    ],
+    [
+      "UU-1-2023",
+      224
+    ],
+    [
+      "UU-1-2023",
+      225
+    ],
+    [
+      "UU-1-2023",
+      226
+    ],
+    [
+      "UU-1-2023",
+      227
+    ],
+    [
+      "UU-1-2023",
+      228
+    ],
+    [
+      "UU-1-2023",
+      248
+    ],
+    [
+      "UU-1-2023",
+      262
+    ],
+    [
+      "UU-1-2023",
+      263
+    ],
+    [
+      "UU-1-2023",
+      288
+    ],
+    [
+      "UU-1-2023",
+      297
+    ],
+    [
+      "UU-1-2023",
+      301
+    ],
+    [
+      "UU-1-2023",
+      307
+    ],
+    [
+      "UU-1-2023",
+      312
+    ],
+    [
+      "UU-1-2023",
+      316
+    ],
+    [
+      "UU-1-2023",
+      322
+    ],
+    [
+      "UU-1-2023",
+      345
+    ],
+    [
+      "UU-1-2026",
+      9
+    ],
+    [
+      "UU-1-2026",
+      10
+    ],
+    [
+      "UU-1-2026",
+      11
+    ],
+    [
+      "UU-1-2026",
+      13
+    ],
+    [
+      "UU-1-2026",
+      14
+    ],
+    [
+      "UU-1-2026",
+      15
+    ],
+    [
+      "UU-1-2026",
+      16
+    ],
+    [
+      "UU-1-2026",
+      17
+    ],
+    [
+      "UU-1-2026",
+      19
+    ],
+    [
+      "UU-1-2026",
+      25
+    ],
+    [
+      "UU-1-2026",
+      26
+    ],
+    [
+      "UU-1-2026",
+      27
+    ],
+    [
+      "UU-1-2026",
+      28
+    ],
+    [
+      "UU-1-2026",
+      30
+    ],
+    [
+      "UU-1-2026",
+      31
+    ],
+    [
+      "UU-1-2026",
+      32
+    ],
+    [
+      "UU-1-2026",
+      35
+    ],
+    [
+      "UU-1-2026",
+      38
+    ],
+    [
+      "UU-1-2026",
+      57
+    ],
+    [
+      "UU-1-2026",
+      58
+    ],
+    [
+      "UU-1-2026",
+      60
+    ],
+    [
+      "UU-1-2026",
+      62
+    ],
+    [
+      "UU-1-2026",
+      63
+    ],
+    [
+      "UU-1-2026",
+      64
+    ],
+    [
+      "UU-1-2026",
+      65
+    ],
+    [
+      "UU-1-2026",
+      66
+    ],
+    [
+      "UU-1-2026",
+      68
+    ],
+    [
+      "UU-1-2026",
+      69
+    ],
+    [
+      "UU-1-2026",
+      71
+    ]
+  ],
+  "confirmation_role": "Fresh V3 confirmation; exact visual gold must be completed before OCR comparison.",
+  "approval_context": "User instructed continuation through dataset readiness on 2026-12-14 Asia/Jakarta.",
+  "selection_script_sha256": "abea095fcfb4d0a778758207dec02fc9f23c2c0abff6862e2fb78fe40705bd3b",
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-113",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 113,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        41,
+        42
+      ],
+      "heading_raw": "Pasal 113",
+      "raw_text": "                   (1) Setiap Anak dapat dikenai tindakan berupa:\n                      a. pengembalian kepada Orang Tua/wali;\n                      b. penyerahan kepada seseorang;\n                       c. perawatan di rumah sakit jiwa;\n                      d. perawatan di lembaga;\n                      e. kewajiban mengikuti pendidikan formal dan/ atau\n                            pelatihan yang diadakan oleh pemerintah atau\n                          badan swasta;\n                                 f.  pencabutan Surat izin mengemudi; dan/ atau\n                      g. perbaikan akibat Tindak Pidana.\n                  (21 Tindakan sebagaimana dimaksud pada ayat (1)\n                         huruf d, huruf e, dan huruf f dikenakan paling lama 1\n                               (satu) tahun.\n                                                                                         (3) Anak. .  .\n\nSK No 16104l A\n                               FRESIDEN\n                          REFTIEUK INDONESIA\n                               -42-\n                   (3) Anak di bawah umur 14 (empat belas) tahun tidak dapat\n                              dijatuhi pidana dan hanya dapat dikenai tindakan.\n\n                                      Paragraf 3\n                                     Pidana\n",
+      "text": "(1) Setiap Anak dapat dikenai tindakan berupa:\n                      a. pengembalian kepada Orang Tua/wali;\n                      b. penyerahan kepada seseorang;\n                       c. perawatan di rumah sakit jiwa;\n                      d. perawatan di lembaga;\n                      e. kewajiban mengikuti pendidikan formal dan/ atau\n                            pelatihan yang diadakan oleh pemerintah atau\n                          badan swasta;\n                                 f.  pencabutan Surat izin mengemudi; dan/ atau\n                      g. perbaikan akibat Tindak Pidana.\n                  (21 Tindakan sebagaimana dimaksud pada ayat (1)\n                         huruf d, huruf e, dan huruf f dikenakan paling lama 1\n                               (satu) tahun.\n\n                   (3) Anak di bawah umur 14 (empat belas) tahun tidak dapat\n                              dijatuhi pidana dan hanya dapat dikenai tindakan.\n\n                                      Paragraf 3\n                                     Pidana",
+      "raw_source_spans": [
+        {
+          "pdf_page": 41,
+          "line_start": 30,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 42,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 41,
+          "line_start": 30,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 42,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "negation",
+        "cross_reference",
+        "possible_layout",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Setiap Anak dapat dikenai tindakan berupa:\n                      a. pengembalian kepada Orang Tua/wali;\n                      b. penyerahan kepada seseorang;\n                       c. perawatan di rumah sakit jiwa;\n                      d. perawatan di lembaga;\n                      e. kewajiban mengikuti pendidikan formal dan/ atau\n                            pelatihan yang diadakan oleh pemerintah atau\n                          badan swasta;\n                                 f.  pencabutan Surat izin mengemudi; dan/ atau\n                      g. perbaikan akibat Tindak Pidana.\n                  (21 Tindakan sebagaimana dimaksud pada ayat (1)\n                         huruf d, huruf e, dan huruf f dikenakan paling lama 1\n                               (satu) tahun.\n\n                   (3) Anak di bawah umur 14 (empat belas) tahun tidak dapat\n                              dijatuhi pidana dan hanya dapat dikenai tindakan.\n\n                                      Paragraf 3\n                                     Pidana"
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-387",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 387,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        131,
+        132
+      ],
+      "heading_raw": "Pasal 387",
+      "raw_text": "                   (1) Dipidana dengan pidana penjara paling lama 3 (tiga)\n                      tahun atau pidana denda paling banyak kategori IV,\n                            Setiap Orang yang:\n                      a. menghilangkan tanda batal pada Barang yang\n                                ditera, dengan maksud hendak memakai Barang\n                               tersebut seolah-olah masih dapat dipakai; atau\n\n                                                                         b. memakai . .  .\n\n\nSK No 16ll3l A\n                                                                                                                                                                                   | ;J:l rFITil !N\n                                  tJrlTl:TIIXNI-LNT,FII.]\n\n                               -132-\n                      b. memakai, menjual, menawarkan, menyerahkan\n                         atau mempunyai persediaan untuk d[iual, suatu\n                          Barang yang dihilangkan tanda batal seolah-olah\n                           Barang tersebut masih dapat dipakai.\n                  (21 Setiap Orang sebagaimana dimaksud pada ayat (1)\n                        dapat dijatuhi pidana tambahan berupa pengumuman\n                        putusan hakim sebagaimana dimaksud dalam Pasal 66\n                           ayat (1) huruf c.\n",
+      "text": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga)\n                      tahun atau pidana denda paling banyak kategori IV,\n                            Setiap Orang yang:\n                      a. menghilangkan tanda batal pada Barang yang\n                                ditera, dengan maksud hendak memakai Barang\n                               tersebut seolah-olah masih dapat dipakai; atau\n\n\n\n                                                                                                                                                                                   | ;J:l rFITil !N\n                                  tJrlTl:TIIXNI-LNT,FII.]\n\n                               -132-\n                      b. memakai, menjual, menawarkan, menyerahkan\n                         atau mempunyai persediaan untuk d[iual, suatu\n                          Barang yang dihilangkan tanda batal seolah-olah\n                           Barang tersebut masih dapat dipakai.\n                  (21 Setiap Orang sebagaimana dimaksud pada ayat (1)\n                        dapat dijatuhi pidana tambahan berupa pengumuman\n                        putusan hakim sebagaimana dimaksud dalam Pasal 66\n                           ayat (1) huruf c.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 131,
+          "line_start": 37,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 132,
+          "line_start": 1,
+          "line_end": 13
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 131,
+          "line_start": 37,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 132,
+          "line_start": 1,
+          "line_end": 13
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "cross_reference",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga)\n                      tahun atau pidana denda paling banyak kategori IV,\n                            Setiap Orang yang:\n                      a. menghilangkan tanda batal pada Barang yang\n                                ditera, dengan maksud hendak memakai Barang\n                               tersebut seolah-olah masih dapat dipakai; atau\n\n\n\n                                                                                                                                                                                   | ;J:l rFITil !N\n                                  tJrlTl:TIIXNI-LNT,FII.]\n\n                               -132-\n                      b. memakai, menjual, menawarkan, menyerahkan\n                         atau mempunyai persediaan untuk d[iual, suatu\n                          Barang yang dihilangkan tanda batal seolah-olah\n                           Barang tersebut masih dapat dipakai.\n                  (21 Setiap Orang sebagaimana dimaksud pada ayat (1)\n                        dapat dijatuhi pidana tambahan berupa pengumuman\n                        putusan hakim sebagaimana dimaksud dalam Pasal 66\n                           ayat (1) huruf c."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-280",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 280,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        92,
+        93
+      ],
+      "heading_raw": "Pasal 280",
+      "raw_text": "                   (1) Dipidana dengan pidana denda paling banyak kategori\n                                 II, Setiap Orang yang pada saat sidang pengadilan\n                          berlangsung:\n                      a. tidak mematuhi perintah pengadilan yang\n                              dikeluarkan untuk kepentingan proses peradilan;\n                                                                           b. bersikap  . .  .\n\nSK No 161092A\n                               EdIItrtrf,INEEtrtrEIN\n                               -93-\n                      b. bersikap tidak hormat terhadap aparat penegak\n                     hukum, petugas pengadilan, atau persidangan\n                            padahal telah diperingatkan oleh hakim;\n                        c. menyerang integritas aparat penegak hukum,\n                             petugas pengadilan, atau persidangan dalam sidang\n                               pengadilan; atau\n                      d. tanpa izin pengadilan memublikasikan proses\n                             persidangan secara langsung.\n                  (21 Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                          huruf b atau huruf c hanya dapat dituntut berdasarkan\n                         aduan.\n                   (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat\n                          dilakukan secara tertulis oleh hakim.\n",
+      "text": "(1) Dipidana dengan pidana denda paling banyak kategori\n                                 II, Setiap Orang yang pada saat sidang pengadilan\n                          berlangsung:\n                      a. tidak mematuhi perintah pengadilan yang\n                              dikeluarkan untuk kepentingan proses peradilan;\n\n                               EdIItrtrf,INEEtrtrEIN\n                               -93-\n                      b. bersikap tidak hormat terhadap aparat penegak\n                     hukum, petugas pengadilan, atau persidangan\n                            padahal telah diperingatkan oleh hakim;\n                        c. menyerang integritas aparat penegak hukum,\n                             petugas pengadilan, atau persidangan dalam sidang\n                               pengadilan; atau\n                      d. tanpa izin pengadilan memublikasikan proses\n                             persidangan secara langsung.\n                  (21 Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                          huruf b atau huruf c hanya dapat dituntut berdasarkan\n                         aduan.\n                   (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat\n                          dilakukan secara tertulis oleh hakim.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 92,
+          "line_start": 39,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 93,
+          "line_start": 1,
+          "line_end": 16
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 92,
+          "line_start": 39,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 93,
+          "line_start": 1,
+          "line_end": 16
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "negation",
+        "cross_reference",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Dipidana dengan pidana denda paling banyak kategori\n                                 II, Setiap Orang yang pada saat sidang pengadilan\n                          berlangsung:\n                      a. tidak mematuhi perintah pengadilan yang\n                              dikeluarkan untuk kepentingan proses peradilan;\n\n                               EdIItrtrf,INEEtrtrEIN\n                               -93-\n                      b. bersikap tidak hormat terhadap aparat penegak\n                     hukum, petugas pengadilan, atau persidangan\n                            padahal telah diperingatkan oleh hakim;\n                        c. menyerang integritas aparat penegak hukum,\n                             petugas pengadilan, atau persidangan dalam sidang\n                               pengadilan; atau\n                      d. tanpa izin pengadilan memublikasikan proses\n                             persidangan secara langsung.\n                  (21 Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                          huruf b atau huruf c hanya dapat dituntut berdasarkan\n                         aduan.\n                   (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat\n                          dilakukan secara tertulis oleh hakim."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-258",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 258,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        84,
+        85
+      ],
+      "heading_raw": "Pasal 258",
+      "raw_text": "                   (1) Setiap Orang yang secara melawan hukum\n                       mendengarkan, merekam, membelokkan, mengubah,\n                      menghambat, dan/ atau mencatat transmisi Informasi\n                           Elektronik dan/atau Dokumen Elektronik yang tidak\n                           bersifat publik, baik menggunakan jaringan kabel\n                     komunikasi maupun jaringan nirkabel, dipidana\n                       dengan pidana penjara paling lama l0 (sepuluh) tahun\n                         atau pidana denda paling banyak kategori M.\n                                                                                     (2) Setiap. .  .\n\nSK No 161084A\n                                       lJK\n                               -85-\n                  (21 Setiap Orang yang menyiarkan atau menyebarluaskan\n                       hasil pembicaraan atau perekaman sebagaimana\n                    dimaksud pada ayat (1), dipidana dengan pidana\n                         penjara paling lama l0 (sepuluh) tahun atau pidana\n                        denda paling banyak kategori M.\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                     berlaku bagr Setiap Orang yang melaksanakan\n                    ketentuan peraturan perundang-undangan atau\n                        melaksanakan perintah jabatan sebagaimana dimaksud\n                       dalam Pasal 31 dan Pasal 32.\n",
+      "text": "(1) Setiap Orang yang secara melawan hukum\n                       mendengarkan, merekam, membelokkan, mengubah,\n                      menghambat, dan/ atau mencatat transmisi Informasi\n                           Elektronik dan/atau Dokumen Elektronik yang tidak\n                           bersifat publik, baik menggunakan jaringan kabel\n                     komunikasi maupun jaringan nirkabel, dipidana\n                       dengan pidana penjara paling lama l0 (sepuluh) tahun\n                         atau pidana denda paling banyak kategori M.\n\n                                       lJK\n                               -85-\n                  (21 Setiap Orang yang menyiarkan atau menyebarluaskan\n                       hasil pembicaraan atau perekaman sebagaimana\n                    dimaksud pada ayat (1), dipidana dengan pidana\n                         penjara paling lama l0 (sepuluh) tahun atau pidana\n                        denda paling banyak kategori M.\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                     berlaku bagr Setiap Orang yang melaksanakan\n                    ketentuan peraturan perundang-undangan atau\n                        melaksanakan perintah jabatan sebagaimana dimaksud\n                       dalam Pasal 31 dan Pasal 32.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 84,
+          "line_start": 37,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 85,
+          "line_start": 1,
+          "line_end": 13
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 84,
+          "line_start": 37,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 85,
+          "line_start": 1,
+          "line_end": 13
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "negation",
+        "cross_reference",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Setiap Orang yang secara melawan hukum\n                       mendengarkan, merekam, membelokkan, mengubah,\n                      menghambat, dan/ atau mencatat transmisi Informasi\n                           Elektronik dan/atau Dokumen Elektronik yang tidak\n                           bersifat publik, baik menggunakan jaringan kabel\n                     komunikasi maupun jaringan nirkabel, dipidana\n                       dengan pidana penjara paling lama l0 (sepuluh) tahun\n                         atau pidana denda paling banyak kategori M.\n\n                                       lJK\n                               -85-\n                  (21 Setiap Orang yang menyiarkan atau menyebarluaskan\n                       hasil pembicaraan atau perekaman sebagaimana\n                    dimaksud pada ayat (1), dipidana dengan pidana\n                         penjara paling lama l0 (sepuluh) tahun atau pidana\n                        denda paling banyak kategori M.\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                     berlaku bagr Setiap Orang yang melaksanakan\n                    ketentuan peraturan perundang-undangan atau\n                        melaksanakan perintah jabatan sebagaimana dimaksud\n                       dalam Pasal 31 dan Pasal 32."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-133",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 133,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        48,
+        49
+      ],
+      "heading_raw": "Pasal 133",
+      "raw_text": "                   (1) Pidana denda sebagaimana dimaksud dalam Pasal 132\n                        ayat (1) huruf d dan huruf e serta biaya yang telah\n                          dikeluarkan jika penuntutan telah dimulai, dibayarkan\n                      kepada Pejabat yang berwenang dalam jangka waktu\n                       yang telah ditetapkan.\n                  (21 Jika diancamkan pula pidana tambahan berupa\n                      perampasan Barang atau tagihan, Barang dan/ atau\n                         tagihan yang dirampas harus diserahkan atau harus\n                     dibayar menurut taksiran Pejabat sebagaimana\n                      dimaksud pada ayat (1) dalam hal Barang dan/ atau\n                          tagihan tersebut sudah tidak berada dalam kekuasaan\n                             terpidana.\n                                                                      (3)Jika  . .  .\n\nSK No 161048A\n                                                                                                                                ,(\n\n\n\n                                  EEtrIEtrN\n                                          rfrlTl:Tf fXTItlI.TJt{f nl\n                               -49-\n                   (3) Jika  pidana diperberat ka-rena pengulangan,\n                    pemberatan tersebut tetap berlaku sekalipun\n                      kewenangan menuntut pidana terhadap Tindak Pidana\n                   yang dilakukan lebih dahulu gugur berdasarkan\n                       ketentuan sebagaimana dimaksud dalam Pasal 132\n                           ayat (1) huruf d dan huruf e.\n",
+      "text": "(1) Pidana denda sebagaimana dimaksud dalam Pasal 132\n                        ayat (1) huruf d dan huruf e serta biaya yang telah\n                          dikeluarkan jika penuntutan telah dimulai, dibayarkan\n                      kepada Pejabat yang berwenang dalam jangka waktu\n                       yang telah ditetapkan.\n                  (21 Jika diancamkan pula pidana tambahan berupa\n                      perampasan Barang atau tagihan, Barang dan/ atau\n                         tagihan yang dirampas harus diserahkan atau harus\n                     dibayar menurut taksiran Pejabat sebagaimana\n                      dimaksud pada ayat (1) dalam hal Barang dan/ atau\n                          tagihan tersebut sudah tidak berada dalam kekuasaan\n                             terpidana.\n\n                                                                                                                                ,(\n\n\n\n                                  EEtrIEtrN\n                                          rfrlTl:Tf fXTItlI.TJt{f nl\n                               -49-\n                   (3) Jika  pidana diperberat ka-rena pengulangan,\n                    pemberatan tersebut tetap berlaku sekalipun\n                      kewenangan menuntut pidana terhadap Tindak Pidana\n                   yang dilakukan lebih dahulu gugur berdasarkan\n                       ketentuan sebagaimana dimaksud dalam Pasal 132\n                           ayat (1) huruf d dan huruf e.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 48,
+          "line_start": 30,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 49,
+          "line_start": 1,
+          "line_end": 14
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 48,
+          "line_start": 30,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 49,
+          "line_start": 1,
+          "line_end": 14
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "negation",
+        "cross_reference",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Pidana denda sebagaimana dimaksud dalam Pasal 132\n                        ayat (1) huruf d dan huruf e serta biaya yang telah\n                          dikeluarkan jika penuntutan telah dimulai, dibayarkan\n                      kepada Pejabat yang berwenang dalam jangka waktu\n                       yang telah ditetapkan.\n                  (21 Jika diancamkan pula pidana tambahan berupa\n                      perampasan Barang atau tagihan, Barang dan/ atau\n                         tagihan yang dirampas harus diserahkan atau harus\n                     dibayar menurut taksiran Pejabat sebagaimana\n                      dimaksud pada ayat (1) dalam hal Barang dan/ atau\n                          tagihan tersebut sudah tidak berada dalam kekuasaan\n                             terpidana.\n\n                                                                                                                                ,(\n\n\n\n                                  EEtrIEtrN\n                                          rfrlTl:Tf fXTItlI.TJt{f nl\n                               -49-\n                   (3) Jika  pidana diperberat ka-rena pengulangan,\n                    pemberatan tersebut tetap berlaku sekalipun\n                      kewenangan menuntut pidana terhadap Tindak Pidana\n                   yang dilakukan lebih dahulu gugur berdasarkan\n                       ketentuan sebagaimana dimaksud dalam Pasal 132\n                           ayat (1) huruf d dan huruf e."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-71",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 71,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        25,
+        26
+      ],
+      "heading_raw": "Pasal 71",
+      "raw_text": "                   (1) Jika seseorang melakukan Tindak Pidana yang hanya\n                      diancam dengan pidana penjara di bawah 5 (lima)\n                      tahun, sedangkan hakim berpendapat tidak perlu\n                  menjatuhkan  pidana   penjara     setelah\n                      mempertimbangkan tujuan pemidanaan dan pedoman\n                      pemidanaan sebagai62na dimaksud dalam Pasal 51\n                        sampai dengan Pasal 54, orang tersebut dapat dijatuhi\n                          pidana denda.\n                                                                                    (2) Pidana . .  .\n\nSK No 161025 A\n                                                                                        1\n\n\n\n\n                                T{!TTilTTTIT'T']ITSrJ\n                               -26-\n                  (21 Pidana denda sebagaimana dimaksud pada ayat (1)\n                       hanya dapat dijatuhkan jika:\n                      a. tanpa Korban;\n                      b. Korban tidak mempermasalahkan; atau\n                       c. bukan pengulangan Tindak Pidana.\n                   (3) Pidana denda yang dapat dijatuhkan berdasarkan\n                         ketentuan sebagaimana dimaksud pada ayat (1) adalah\n                       pidana denda paling banyak kategori V dan pidana\n                        denda paling sedikit kategori III.\n                  (41 Ketentuan sebagaimana dimaksud pada ayat (21\n                         huruf c tidak berlaku bagi orang yang pernah dijatuhi\n                       pidana penjara untuk Tindak Pidana yang dilakukan\n                        sebelum berumur 18 (delapan belas) tahun.\n",
+      "text": "(1) Jika seseorang melakukan Tindak Pidana yang hanya\n                      diancam dengan pidana penjara di bawah 5 (lima)\n                      tahun, sedangkan hakim berpendapat tidak perlu\n                  menjatuhkan  pidana   penjara     setelah\n                      mempertimbangkan tujuan pemidanaan dan pedoman\n                      pemidanaan sebagai62na dimaksud dalam Pasal 51\n                        sampai dengan Pasal 54, orang tersebut dapat dijatuhi\n                          pidana denda.\n\n                                                                                        1\n\n\n\n\n                                T{!TTilTTTIT'T']ITSrJ\n                               -26-\n                  (21 Pidana denda sebagaimana dimaksud pada ayat (1)\n                       hanya dapat dijatuhkan jika:\n                      a. tanpa Korban;\n                      b. Korban tidak mempermasalahkan; atau\n                       c. bukan pengulangan Tindak Pidana.\n                   (3) Pidana denda yang dapat dijatuhkan berdasarkan\n                         ketentuan sebagaimana dimaksud pada ayat (1) adalah\n                       pidana denda paling banyak kategori V dan pidana\n                        denda paling sedikit kategori III.\n                  (41 Ketentuan sebagaimana dimaksud pada ayat (21\n                         huruf c tidak berlaku bagi orang yang pernah dijatuhi\n                       pidana penjara untuk Tindak Pidana yang dilakukan\n                        sebelum berumur 18 (delapan belas) tahun.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 25,
+          "line_start": 36,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 26,
+          "line_start": 1,
+          "line_end": 21
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 25,
+          "line_start": 36,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 26,
+          "line_start": 1,
+          "line_end": 21
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "negation",
+        "cross_reference",
+        "definition",
+        "cross_page"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "(1) Jika seseorang melakukan Tindak Pidana yang hanya\n                      diancam dengan pidana penjara di bawah 5 (lima)\n                      tahun, sedangkan hakim berpendapat tidak perlu\n                  menjatuhkan  pidana   penjara     setelah\n                      mempertimbangkan tujuan pemidanaan dan pedoman\n                      pemidanaan sebagai62na dimaksud dalam Pasal 51\n                        sampai dengan Pasal 54, orang tersebut dapat dijatuhi\n                          pidana denda.\n\n                                                                                        1\n\n\n\n\n                                T{!TTilTTTIT'T']ITSrJ\n                               -26-\n                  (21 Pidana denda sebagaimana dimaksud pada ayat (1)\n                       hanya dapat dijatuhkan jika:\n                      a. tanpa Korban;\n                      b. Korban tidak mempermasalahkan; atau\n                       c. bukan pengulangan Tindak Pidana.\n                   (3) Pidana denda yang dapat dijatuhkan berdasarkan\n                         ketentuan sebagaimana dimaksud pada ayat (1) adalah\n                       pidana denda paling banyak kategori V dan pidana\n                        denda paling sedikit kategori III.\n                  (41 Ketentuan sebagaimana dimaksud pada ayat (21\n                         huruf c tidak berlaku bagi orang yang pernah dijatuhi\n                       pidana penjara untuk Tindak Pidana yang dilakukan\n                        sebelum berumur 18 (delapan belas) tahun."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-119",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 119,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        43
+      ],
+      "heading_raw": "Pasal 119",
+      "raw_text": "                   Pidana pokok sebagaimana dimaksud dalam Pasal 118\n                     huruf a adalah pidana denda.\n",
+      "text": "Pidana pokok sebagaimana dimaksud dalam Pasal 118\n                     huruf a adalah pidana denda.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 43,
+          "line_start": 16,
+          "line_end": 19
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 43,
+          "line_start": 16,
+          "line_end": 19
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "cross_reference",
+        "definition"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Pidana pokok sebagaimana dimaksud dalam Pasal 118\n                     huruf a adalah pidana denda."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-420",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 420,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        144
+      ],
+      "heading_raw": "Pasal 420",
+      "raw_text": "                    Setiap Orang yang menghubungkan atau memudahkan\n                   orang lain melakukan perbuatan cabul, dipidana dengan\n                     pidana penjara paling lama 2 (dua) tahun.",
+      "text": "Setiap Orang yang menghubungkan atau memudahkan\n                   orang lain melakukan perbuatan cabul, dipidana dengan\n                     pidana penjara paling lama 2 (dua) tahun.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 9,
+          "line_end": 12
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 9,
+          "line_end": 12
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang yang menghubungkan atau memudahkan\n                   orang lain melakukan perbuatan cabul, dipidana dengan\n                     pidana penjara paling lama 2 (dua) tahun."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-529",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 529,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        184
+      ],
+      "heading_raw": "Pasal 529",
+      "raw_text": "                    Pejabat yang dalam perkara pidana memaksa seseorang\n                   untuk mengaku atau memberi keterangan, dipidana dengan\n                     pidana penjara paling lama 4 (empat) tahun.\n",
+      "text": "Pejabat yang dalam perkara pidana memaksa seseorang\n                   untuk mengaku atau memberi keterangan, dipidana dengan\n                     pidana penjara paling lama 4 (empat) tahun.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 184,
+          "line_start": 14,
+          "line_end": 18
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 184,
+          "line_start": 14,
+          "line_end": 18
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Pejabat yang dalam perkara pidana memaksa seseorang\n                   untuk mengaku atau memberi keterangan, dipidana dengan\n                     pidana penjara paling lama 4 (empat) tahun."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-314",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 314,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        105
+      ],
+      "heading_raw": "Pasal 314",
+      "raw_text": "                    Setiap Orang yang tanpa izin Pejabat yang berwenang\n                 membakar benda milik sendiri yang dapat mengakibatkan\n                    bahaya umum, dipidana dengan pidana denda paling banyak\n                       kategori II.\n",
+      "text": "Setiap Orang yang tanpa izin Pejabat yang berwenang\n                 membakar benda milik sendiri yang dapat mengakibatkan\n                    bahaya umum, dipidana dengan pidana denda paling banyak\n                       kategori II.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 9,
+          "line_end": 14
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 9,
+          "line_end": 14
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "fine_value",
+        "negation"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Setiap Orang yang tanpa izin Pejabat yang berwenang\n                 membakar benda milik sendiri yang dapat mengakibatkan\n                    bahaya umum, dipidana dengan pidana denda paling banyak\n                       kategori II."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-440",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 440,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        151
+      ],
+      "heading_raw": "Pasal 440",
+      "raw_text": "                   Tindak Pidana sebagairnana dimaksud dalam Pasal 433,\n                     Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak\n                       dituntut, jika tidak ada pengaduan dari Korban Tindak\n                       Pidana.",
+      "text": "Tindak Pidana sebagairnana dimaksud dalam Pasal 433,\n                     Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak\n                       dituntut, jika tidak ada pengaduan dari Korban Tindak\n                       Pidana.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 30,
+          "line_end": 34
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 30,
+          "line_end": 34
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "negation",
+        "cross_reference"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Tindak Pidana sebagairnana dimaksud dalam Pasal 433,\n                     Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak\n                       dituntut, jika tidak ada pengaduan dari Korban Tindak\n                       Pidana."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-215",
+      "unit_type": "pasal",
+      "parent_id": null,
+      "article": 215,
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        70
+      ],
+      "heading_raw": "Pasal 215",
+      "raw_text": "                    Ketentuan pidana sebagaimana dimaksud dalam Pasal 210\n                    sampai dengan Pasal 214 berlaku juga, jika salah satu dari\n                   perbuatan tersebut dilakukan terhadap atau berkaitan\n                    dengan negara sekutu dalam Perang bersama.\n",
+      "text": "Ketentuan pidana sebagaimana dimaksud dalam Pasal 210\n                    sampai dengan Pasal 214 berlaku juga, jika salah satu dari\n                   perbuatan tersebut dilakukan terhadap atau berkaitan\n                    dengan negara sekutu dalam Perang bersama.",
+      "raw_source_spans": [
+        {
+          "pdf_page": 70,
+          "line_start": 27,
+          "line_end": 32
+        }
+      ],
+      "source_spans": [
+        {
+          "pdf_page": 70,
+          "line_start": 27,
+          "line_end": 32
+        }
+      ],
+      "review_status": "needs_review",
+      "source_scope": "normative_source_2023_not_effective_snapshot",
+      "priority_flags": [
+        "penalty",
+        "cross_reference"
+      ],
+      "unit_kind": "article",
+      "candidate_text": "Ketentuan pidana sebagaimana dimaksud dalam Pasal 210\n                    sampai dengan Pasal 214 berlaku juga, jika salah satu dari\n                   perbuatan tersebut dilakukan terhadap atau berkaitan\n                    dengan negara sekutu dalam Perang bersama."
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-49",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        36
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "49. Ketentuan Pasal 606 diubah, sehingga berbunyi sebagai\n                               berikut:\n                                       Pasal 6O6\n                             (1) Setiap Orang yang memberikan hadiah atau janji\n                          kepada Pejabat dengan mengingat kekuasaan atau\n                      wewenang yang melekat pada jabatan atau\n                           kedudukannya, atau oleh pemberi hadiah atau janji\n                           dianggap melekat pada jabatan atau kedudukan\n                               tersebut, dipidana dengan pidana penjara paling\n                          lama 3 (tiga) tahun dan pidana denda paling banyak\n                                 kategori IV.\n                             (2) Pejabat yang menerima hadiah atau  janji\n                          sebagaimana dimaksud pada ayat (1), dipidana\n                           dengan pidana penjara paling lama 4 (empat) tahun\n                           dan pidana denda paling banyak kategori IV.",
+      "operation": "pasal_atau_subunit_diubah",
+      "target_article": "606"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-45",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        34
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "45. Ketentuan ayat (1) Pasal 521 diubah, sehingga\n                           Pasal 521 berbunyi sebagai berikut:\n\n                                       Pasal 521\n                               (1) Setiap Orang yang secara melawan hukum merusak,\n                            menghancurkan, membuat tidak dapat dipakai, atau\n                         menghilangkan Barang yang sebagian atau\n                             seluruhnya milik orang lain, dipidana dengan pidana\n                              penjara paling lama 2 (dua) tahun 6 (enam) Bulan\n                             atau pidana denda paling banyak kategori IV.\n                                (2) Jika Tindak Pidana sebagaimana dimaksud pada\n                              ayat (1) mengakibatkan kerugian yang nilainya tidak\n                              lebih dari Rp500.000,O0 (lima ratus ribu rupiah),\n                         pelaku Tindak Pidana dipidana dengan pidana\n                             penjara paling lama 6 (enam) Bulan atau pidana\n                            denda paling banyak kategori II.",
+      "operation": "pasal_atau_subunit_diubah",
+      "target_article": "521"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-16",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        18
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "16. Ketentuan ayat (1) Pasal 99 diubah, sehingga Pasal 99\n                          berbunyi sebagai berikut:\n\n                                        Pasal 99\n                                (l) Pidana mati hanya dapat dilaksanakan setelah\n                               terpidana tidak menunjukkan sikap dan perbuatan\n                             yang terpuji dalam masa percobaan pidana mati dan\n                          tidak mengajukan permohonan grasi atau\n                           permohonan grasi bagi terpidana ditolak Presiden.\n                                                                                                                   (1)                            l2l Pidana mati sebagaimana dimaksud pada ayat\n                                 tidak dilaksanakan Di Muka Umum.\n                        (3) Pidana mati dilaksanakan dengan menembak\n                             terpidana sampai mati oleh regu tembak atau\n                          dengan cara lain yang ditentukan dalam Undang-\n                             Undang.\n                       (41 Pelaksanaan pidana mati terhadap perempuan\n                                hamil, perempuan yang sedang menyusui bayinya,\n                       atau orang yang sakit jiwa ditunda sampai\n                       perempuan tersebut melahirkan, perempuan\n                               tersebut tidak lagi menyusui bayinya, atau orang\n                            yang sakit jiwa tersebut sembuh.",
+      "operation": "pasal_atau_subunit_diubah",
+      "target_article": "99"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-35",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        29
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "35. Ketentuan Pasal 332 diubah sehingga berbunyi sebagai\n                               berikut:\n                                       Pasal 332\n                                 (l) Setiap Orang yang tanpa hak atau melawan hukum\n                         mengakses Komputer dan/ atau sistem elektronik\n                             milik orang lain dengan cara apa pun, dipidana\n                          dengan pidana penjara paling lama 6 (enam) tahun\n                             atau pidana denda paling banyak kategori V.\n                               (2) Setiap Orang yang tanpa hak atau melawan hukum\n                         mengakses Komputer danlatau sistem elektronik\n                      dengan cara apa pun dengan tujuan untuk\n                            memperoleh Informasi Elektronik dan/ atau dokumen\n                                elektronik, dipidana dengan pidana penjara paling\n                       lama 7 (tujuh) tahun atau pidana denda paling\n                           banyak kategori V.\n                               (3) Setiap Orang yang tanpa hak atau melawan hukum\n                         mengakses Komputer dan/ atau sistem elektronik\n                          dengan cara apa pun dengan melanggar, menerobos,\n                          melampaui, atau menjebol sistem pengamanan,\n                         dipidana dengan pidana penjara paling lama\n                                        , 8 (delapan) tahun atau pidana denda paling banyak\n                                 kategori VI.",
+      "operation": "pasal_atau_subunit_diubah",
+      "target_article": "332"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-21",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        22
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "21. Ketentuan Pasal 121 ditambahkan 1 (satu) ayat yakni\n                            ayat (3), sehingga Pasal 121 berbunyi sebagai berikut:\n\n                                    Pasal 121\n                                  (1) Pidana denda untuk Korporasi dijatuhi paling sedikit\n                               kategori IV, kecuali ditentukan lain oleh Undang-\n                             Undang.\n                                 (2) Dalam hal Tindak Pidana yang dilakukan diancam\n                              dengan:\n                          a. pidana penjara di bawah 7 (tqiuh) tahun, pidana\n                            denda paling banyak untuk Korporasi adalah\n                                     kategori VI;\n                          b. pidana penjara paling lama 7 (tqjuh) sampai\n                               dengan paling lama 15 (lima belas) tahun, pidana\n                            denda paling banyak untuk Korporasi adalah\n                                     kategori VII; atau\n                            c. pidana mati, pidana penjara seumur hidup, atau\n                             pidana penjara paling lama 20 (dua puluh)\n                             tahun, pidana denda paling banyak untuk\n                                   Korporasi adalah kategori VIII.\n                                  (3) Dalam hal Korporasi dijatuhi pidana denda\n                                 kategori VIII dan hakim menilai bahwa pidana denda\n                      yang dijatuhkan belum cukup untuk mencapai\n                         tqiuan pemidanaan, hakim dapat menjatuhkan\n                           pidana denda paling banyak l0% (sepuluh persen)\n                            dari keuntungan tahunan Korporasi pada tahun\n                           keuangan sebelum putusan dijatuhkan.",
+      "operation": "ayat_ditambahkan",
+      "target_article": "121"
+    },
+    {
+      "unit_id": "UU-1-2026:pasal-vii:item-22",
+      "unit_kind": "amendment_item",
+      "law_id": "UU-1-2026",
+      "pdf_pages": [
+        23
+      ],
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "candidate_text": "22. Ketenluan Pasal 132 diubah sehingga berbunyi sebagai\n                               berikut:\n\n                                      Pasal 132\n                                (l) Kewenangan penuntutan dinyatakan gugur jika:\n                          a. ada putusan pengadilan yang telah memperoleh\n                               kekuatan hukum tetap terhadap Setiap Orang\n                                     atas perkara yang sama;\n                          b. tersangka atau terdakwa meninggal dunia;\n                            c. kedaluwarsa;\n                          d. maksimum pidana denda dibayar dengan\n                                    sukarela bagi Tindak Pidana yang hanya diancam\n                               dengan pidana denda paling banyak kategori II;\n                          e. maksimum pidana denda kategori IV dibayar\n                          dengan sukarela bagi Tindak Pidana yang\n                              diancam dengan pidana penjara paling lama 1\n                                      (satu) tahun atau pidana denda paling banyak\n                                      kategori III;\n                                       f.  ditariknya pengaduan bagi Tindak Pidana aduan;\n                    g  telah ada penyelesaian di luar proses peradilan\n                                sebagaimana diatur dalam Undang-Undang; atau\n                          h. diberikannya amnesti atau abolisi.\n                              (2) Kewenangan penuntutan terhadap Korporasi tidak\n                              gugur jika terjadi:\n                          a.  kepailitan;\n                          b. perubahan nama;\n                            c.  penggabungan;\n                          d.  peleburan;\n                          e.  pengambilalihan;\n                                       f.  pemisahan; atau\n                          g. pembubaran.",
+      "operation": "pasal_atau_subunit_diubah",
+      "target_article": "132"
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-233",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        285
+      ],
+      "parent_id": "UU-1-2023:pasal-233",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-233",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "233"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 233",
+          "pdf_page": 285,
+          "line": 5
+        }
+      },
+      "text": "Yang dimaksud dengan \"merintangf adalah mencegah untuk menghadiri\n             rapat.",
+      "source_spans": [
+        {
+          "pdf_page": 285,
+          "line_start": 6,
+          "line_end": 7
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"merintangf adalah mencegah untuk menghadiri\n             rapat."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-557",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        337
+      ],
+      "parent_id": "UU-1-2023:pasal-557",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-557",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "557"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 557",
+          "pdf_page": 337,
+          "line": 40
+        }
+      },
+      "text": "Yang dimaksud dengan \"perwira Kapal\" antara lain, mualim dan dokter\n            Kapal.",
+      "source_spans": [
+        {
+          "pdf_page": 337,
+          "line_start": 41,
+          "line_end": 42
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"perwira Kapal\" antara lain, mualim dan dokter\n            Kapal."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-341",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2023",
+      "source_version": "UU-1-2023",
+      "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "official_url": "https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023",
+      "pdf_pages": [
+        300
+      ],
+      "parent_id": "UU-1-2023:pasal-341",
+      "candidate_target_id": null,
+      "target_ref": "UU-1-2023:pasal-341",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "article": "341"
+      },
+      "heading_refs": {
+        "article": {
+          "raw": "Pasal 341",
+          "pdf_page": 300,
+          "line": 32
+        }
+      },
+      "text": "Yang dimaksud dengan \"analf adalah anak yang belum benrmur 7 (tujuh)\n           tahun.",
+      "source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 33,
+          "line_end": 34
+        }
+      ],
+      "mapping_status": "candidate_mapped",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"analf adalah anak yang belum benrmur 7 (tujuh)\n           tahun."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-10:pasal-82:ayat-1",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2026",
+      "source_version": "UU-1-2026",
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "official_url": "https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026",
+      "pdf_pages": [
+        59
+      ],
+      "parent_id": "UU-1-2026:pasal-vii:item-10",
+      "candidate_target_id": "UU-1-2023:pasal-82:ayat-1",
+      "target_ref": "UU-1-2023:pasal-82:ayat-1",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "roman": "VII",
+        "item": 10,
+        "article": "82",
+        "paragraph": 1
+      },
+      "heading_refs": {
+        "roman": {
+          "raw": "Pasal VII",
+          "pdf_page": 56,
+          "line": 16
+        },
+        "item": {
+          "raw": "Angka 10",
+          "pdf_page": 59,
+          "line": 24
+        },
+        "article": {
+          "raw": "Pasal 82",
+          "pdf_page": 59,
+          "line": 25
+        },
+        "paragraph": {
+          "raw": "Ayat (1)",
+          "pdf_page": 59,
+          "line": 26
+        }
+      },
+      "text": "Yang dimaksud dengan \"tidak memungkinkan\", misalnya,\n                           aset yang dimiliki masih dalam penguasaan pihak ketiga\n                       yang beriktikad baik.",
+      "source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 27,
+          "line_end": 29
+        }
+      ],
+      "mapping_status": "amendment_context_only",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"tidak memungkinkan\", misalnya,\n                           aset yang dimiliki masih dalam penguasaan pihak ketiga\n                       yang beriktikad baik."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-39:pasal-433:ayat-3",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2026",
+      "source_version": "UU-1-2026",
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "official_url": "https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026",
+      "pdf_pages": [
+        67
+      ],
+      "parent_id": "UU-1-2026:pasal-vii:item-39",
+      "candidate_target_id": "UU-1-2023:pasal-433:ayat-3",
+      "target_ref": "UU-1-2023:pasal-433:ayat-3",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "roman": "VII",
+        "item": 39,
+        "article": "433",
+        "paragraph": 3
+      },
+      "heading_refs": {
+        "roman": {
+          "raw": "Pasal VII",
+          "pdf_page": 56,
+          "line": 16
+        },
+        "item": {
+          "raw": "Angka 39",
+          "pdf_page": 67,
+          "line": 11
+        },
+        "article": {
+          "raw": "Pasal 433",
+          "pdf_page": 67,
+          "line": 12
+        },
+        "paragraph": {
+          "raw": "Ayat (3)",
+          "pdf_page": 67,
+          "line": 26
+        }
+      },
+      "text": "Sifat melawan hukum dari perbuatan tersebut ditiadakan\n                       karena perbuatan tersebut dilakukan untuk kepentingan\n                umum atau terpaksa membela diri.",
+      "source_spans": [
+        {
+          "pdf_page": 67,
+          "line_start": 27,
+          "line_end": 29
+        }
+      ],
+      "mapping_status": "amendment_context_only",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Sifat melawan hukum dari perbuatan tersebut ditiadakan\n                       karena perbuatan tersebut dilakukan untuk kepentingan\n                umum atau terpaksa membela diri."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-46:pasal-597:ayat-1",
+      "unit_type": "penjelasan",
+      "explanation_type": "pasal_demi_pasal",
+      "law_id": "UU-1-2026",
+      "source_version": "UU-1-2026",
+      "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "official_url": "https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026",
+      "pdf_pages": [
+        70
+      ],
+      "parent_id": "UU-1-2026:pasal-vii:item-46",
+      "candidate_target_id": "UU-1-2023:pasal-597:ayat-1",
+      "target_ref": "UU-1-2023:pasal-597:ayat-1",
+      "target_status": "existing_candidate",
+      "scope": "kuhp",
+      "context": {
+        "roman": "VII",
+        "item": 46,
+        "article": "597",
+        "paragraph": 1
+      },
+      "heading_refs": {
+        "roman": {
+          "raw": "Pasal VII",
+          "pdf_page": 56,
+          "line": 16
+        },
+        "item": {
+          "raw": "Angka 46",
+          "pdf_page": 70,
+          "line": 15
+        },
+        "article": {
+          "raw": "Pasal 597",
+          "pdf_page": 70,
+          "line": 16
+        },
+        "paragraph": {
+          "raw": "Ayat (1)",
+          "pdf_page": 70,
+          "line": 17
+        }
+      },
+      "text": "Yang dimaksud dengan \"perbuatan yang menurut hukum\n                  yang hidup dalam masyarakat dinyatakan sebagai\n                     perbuatan yang dilarang\" mengacu pada ketentuan\n                          Pasal 2 ayat (1).",
+      "source_spans": [
+        {
+          "pdf_page": 70,
+          "line_start": 18,
+          "line_end": 21
+        }
+      ],
+      "mapping_status": "amendment_context_only",
+      "review_status": "needs_review",
+      "unit_kind": "explanation",
+      "candidate_text": "Yang dimaksud dengan \"perbuatan yang menurut hukum\n                  yang hidup dalam masyarakat dinyatakan sebagai\n                     perbuatan yang dilarang\" mengacu pada ketentuan\n                          Pasal 2 ayat (1)."
+    }
+  ]
+}

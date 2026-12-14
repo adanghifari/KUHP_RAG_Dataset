@@ -1,0 +1,137 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p271-281-pasals133-190-196-199-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after inspecting rendered source pages and OCR line locators. Complete wording, printed article/ayat labels, punctuation, and adjacent boundaries were checked per unit. This was not a blind independent transcription and no second reviewer participated. Raw extraction metadata is preserved. This records source-text and source-boundary verification only, not legal advice, current legal effect, or automatic RAG eligibility.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p271-281_pasals133-190-196-199_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 271,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p271-200dpi.png",
+      "image_sha256": "4647d97cae80d2ae28a441748f01a644877ac53a555a4072b33c54831493047c"
+    },
+    {
+      "pdf_page": 278,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p278-200dpi.png",
+      "image_sha256": "4129c12b94a6f5ae80b8a9d9e5aa34d927a9a0fe9d3891ed9eb88d39f6a25926"
+    },
+    {
+      "pdf_page": 280,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p280-200dpi.png",
+      "image_sha256": "73bdf30b5f73bdfffb99766a12da9320a02ec693f0acddec27c842b723a50cdd"
+    },
+    {
+      "pdf_page": 281,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p281-200dpi.png",
+      "image_sha256": "4fef738f669445b520747a5ba50031e96204b35efa7fbee63b54718d26d43e00"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-133:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        271
+      ],
+      "expected_before_text_sha256": "f512cf5c467fde2c36b1ce9d222d098132c78b552415423ad193c6a0722c847f",
+      "verified_pdf_pages": [
+        271
+      ],
+      "image_pages": [
+        271
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 271,
+          "line_start": 38,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Ketentuan ini hanya berlaku untuk Tindak Pidana yang diancam dengan\n              pidana tambahan berupa perampasan Barang dan/atau tagihan.",
+      "finding": "Rendered p.271 confirms Pasal 133 Ayat (2), its full two-line explanation, and the Ayat (3) continuation cue. The OCR spacing “dan/ atau” was corrected to the source wording “dan/atau”."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-190:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        278
+      ],
+      "expected_before_text_sha256": "37448babb7e32174e615b579af345616e02635e7bc038a2d96f31e7314e0ebb9",
+      "verified_pdf_pages": [
+        278
+      ],
+      "image_pages": [
+        278
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 278,
+          "line_start": 33,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “kerusuhan” adalah suatu kondisi yang\n            menimbulkan Kekerasan terhadap orang atau Barang yang dilakukan\n               oleh sekelompok orang paling sedikit 3 (tiga) orang.",
+      "finding": "Rendered p.278 confirms Pasal 190 Ayat (2) and the complete definition of “kerusuhan”. The source reads “adalah”; the OCR token “adaLah” was corrected. The complete unit ends before Pasal 191."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-196:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        280
+      ],
+      "expected_before_text_sha256": "8e31d59ea2f2883654660ea81adf23b9be28bdc9c3f48374bc921893b4592881",
+      "verified_pdf_pages": [
+        280
+      ],
+      "image_pages": [
+        280
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 280,
+          "line_start": 18,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “mempersiapkan” misalnya, mempersiapkan\n             perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun\n               1945.",
+      "finding": "Rendered p.280 confirms Pasal 196 Ayat (2). It contains the full definition “Yang dimaksud dengan ‘mempersiapkan’ misalnya, mempersiapkan perubahan Undang-Undang Dasar Negara Republik Indonesia Tahun 1945.” The missing OCR phrase and year token “t945” were corrected. The next heading is Pasal 197."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-199:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        280,
+        281
+      ],
+      "expected_before_text_sha256": "94668502ff0828075af26587a60085646899eabc2502e5c8e7c6327358e08fd4",
+      "verified_pdf_pages": [
+        280
+      ],
+      "image_pages": [
+        280
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 280,
+          "line_start": 43,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Cukup jelas.\n                                             -XIIIitrTIT,FTA\n                               -52-",
+      "finding": "Rendered p.280 confirms Pasal 199 Ayat (2) and its complete “Cukup jelas.” entry. The following Pasal 200 cue and footer/page transition are outside the unit; the verified source span is narrowed to p.280 line 43."
+    }
+  ]
+}

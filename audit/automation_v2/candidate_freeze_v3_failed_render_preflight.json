@@ -1,0 +1,37 @@
+{
+  "candidate_id": "automation-v3-fresh-confirmation-preflight-fix-2026-12-14",
+  "frozen_before_visual_gold_and_ocr": false,
+  "frozen_after_visual_gold_before_ocr": true,
+  "preflight_exception": "Candidate logic and selection were frozen before gold; corrected only runner path hashing before any OCR output or metric was opened. Gold remains blind to OCR output.",
+  "configuration": {
+    "dpi": 200,
+    "psm": 6,
+    "language": "ind",
+    "oem": 1,
+    "normalization": "NFC, line endings, inter-token whitespace only"
+  },
+  "selection_sha256": "d066f7646176d1f87ffce6e0846221393db7bc1aa241cf75354cd6e6d5ada722",
+  "environment_sha256": "791dd79169ad2a975ae1180a625d62abe896fac8bba6ee9cc764e405cf8a824a",
+  "implementation_sha256": {
+    "scripts/automation_v2.py": "15e17d37a16c884f2ac1e66cdbd3eca8e0b65bc1a8f5e9dacf58653419428e6e",
+    "scripts/compare_automation_v2.py": "71d52cc72c968d5a2f819525adfb161bbed2765756cefb15e22b47bbb7f30a40",
+    "scripts/compare_tesseract_units.py": "0e17f86d5890a70b25efd61313180674641e266b9186941f061553aa333dd6b2",
+    "scripts/automation_v3_boundaries.py": "36f884147421ff382ed429bf4cf003a44e6a65aa23801500242bacdc9f5818e9",
+    "scripts/select_automation_holdout_v3.py": "abea095fcfb4d0a778758207dec02fc9f23c2c0abff6862e2fb78fe40705bd3b",
+    "scripts/freeze_automation_candidate_v3.py": "90522f769fa013ffacf20e217a300879e64caf5e54a99815e4e2a3dc60fb57f1",
+    "scripts/run_automation_holdout_v3.py": "8316d91877a337d4962b75837b02217857e680d354f4f558db2618ee5a3c6bbf"
+  },
+  "source_pdf_sha256": {
+    "UU-1-2023": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "UU-1-2026": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389"
+  },
+  "user_authorization": "Continue extraction verification through dataset readiness, explicitly requested 2026-12-14 Asia/Jakarta.",
+  "confirmation_policy": {
+    "units": 24,
+    "agreement_audit_minimum": 30,
+    "false_agreements_allowed": 0,
+    "critical_misses_allowed": 0,
+    "minimum_review_queue_reduction": 0.25
+  },
+  "status": "frozen_pending_visual_gold_and_confirmation"
+}

@@ -1,0 +1,303 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-p267-pasals103-111-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_pasal394_and_pasal103_explanations_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 267,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p267-200dpi.png",
+      "image_sha256": "f3892cc09e06adb812d539976adc308ef3c5991dde69be9d4c4ede85c141ffa5"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-103:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Ayat (3) followed by “Cukup jelas.”; the unit boundary ends before Pasal 104."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-104",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 104 followed by “Cukup jelas.”; the next heading is Pasal 105."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-105",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 12,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 105 followed by “Cukup jelas.”; the next heading is Pasal 106."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-106:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 16,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 106 Ayat (1) followed by “Cukup jelas.”; the next label is Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-106:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "f9e0ea00867eebbe53d9e6cddab672e845e16f7f8801dc84a2bad0cd4cc41d3e",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 18,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “pengalaman kerja” termasuk, minat, bakat, atau latihan kerja yang pernah diikuti.",
+      "finding": "Rendered source p.267 confirms the complete text under Pasal 106 Ayat (2), including the phrase “pengalaman kerja”; the following heading is Pasal 107."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-107",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 107 followed by “Cukup jelas.”; the next heading is Pasal 108."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-108",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 108 followed by “Cukup jelas.”; the next heading is Pasal 109."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-109",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 109 followed by “Cukup jelas.”; the next heading is Pasal 110."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-110:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "8be586e02914ac0705670371c93af5a2aec6db41213d24735978cda37088b5fa",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 32,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Rumah sakit jiwa dalam ketentuan ini adalah rumah sakit milik pemerintah.",
+      "finding": "Rendered source p.267 confirms the complete text under Pasal 110 Ayat (1), including “adalah rumah sakit milik pemerintah.”; Ayat (2) follows."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-110:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 110 Ayat (2) followed by “Cukup jelas.”; the next printed label is Ayat (3). The separate curated Ayat (5) target is excluded because its locator conflicts with the source label."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-111",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        267,
+        268
+      ],
+      "expected_before_text_sha256": "b4cb5d10f9bbb495b69fbc3493590a768ad644369359aa72de9792823a0ee572",
+      "verified_pdf_pages": [
+        267
+      ],
+      "image_pages": [
+        267
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 267,
+          "line_start": 40,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.267 shows Pasal 111 followed by “Cukup jelas.” and then the continuation cue “Pasal 112 ...”; the actual text for this unit ends on p.267, so p.268 is excluded from the locator."
+    }
+  ]
+}

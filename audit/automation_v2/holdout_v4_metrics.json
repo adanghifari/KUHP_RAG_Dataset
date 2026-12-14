@@ -1,0 +1,51 @@
+{
+  "split": "fresh_v4_confirmation",
+  "units": 24,
+  "unique_pages": 31,
+  "ocr_failures": 0,
+  "baseline": {
+    "units": 24,
+    "classes": {
+      "ordinary_text": 5,
+      "critical_text": 9,
+      "machine_agreement": 9,
+      "missing_or_boundary": 1
+    },
+    "measured_against_visual_gold": 23,
+    "review_queue": 15,
+    "false_agreements": [],
+    "missed_error_spans": [],
+    "character_edits": 40,
+    "reference_characters": 8124,
+    "word_edits": 21,
+    "reference_words": 1160,
+    "cer": 0.004923682914820286,
+    "wer": 0.01810344827586207
+  },
+  "candidate": {
+    "units": 24,
+    "classes": {
+      "ordinary_text": 5,
+      "critical_text": 9,
+      "machine_agreement": 9,
+      "missing_or_boundary": 1
+    },
+    "measured_against_visual_gold": 23,
+    "review_queue": 15,
+    "false_agreements": [],
+    "missed_error_spans": [],
+    "character_edits": 40,
+    "reference_characters": 8124,
+    "word_edits": 21,
+    "reference_words": 1160,
+    "cer": 0.004923682914820286,
+    "wer": 0.01810344827586207
+  },
+  "review_queue_reduction": 0.0,
+  "minimum_review_queue_reduction": 0.25,
+  "fresh_v4_confirmation_passed": false,
+  "agreement_audit_30_complete": false,
+  "full_corpus_gate": "NOT_PASSED",
+  "ocr_wall_seconds": 28.47938850003993,
+  "decision_note": "No curated text/status is changed by this evaluation."
+}

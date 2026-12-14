@@ -1,0 +1,170 @@
+{
+  "batch_id": "full-corpus-v1-boundary-p323-pasal473-ayat5-8-11-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after candidate text and locator were inspected; not a blind independent transcription. The rendered source images for PDF pp.322–323 were examined together to confirm the Pasal 473 continuation and the transition into Pasal 474. For each listed unit, the printed label, complete visible wording, punctuation, and boundary were checked. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_boundary_p323_pasal473_ayats5-8_11_v1.jsonl",
+  "context_pages": [
+    322
+  ],
+  "images": [
+    {
+      "pdf_page": 322,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p322-200dpi.png",
+      "image_sha256": "525432f31d91ef92d3a01dc19ea5b13881ffbc904868b8088c325579bf16d38d"
+    },
+    {
+      "pdf_page": 323,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p323-200dpi.png",
+      "image_sha256": "4be669da62696f3cc815653d46f58ad55be4b179cdda9ce114eabbe8a9801195"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-5",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        323
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        323
+      ],
+      "image_pages": [
+        323
+      ],
+      "context_pdf_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 323,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.322 identifies the continuing explanation as Pasal 473 and ends with the Ayat (5) continuation cue. On p.323, the corresponding Ayat label and complete text were checked visually. The entry ends before the next Ayat label; for Ayat (11), the next structure is the explicit Pasal 474 heading. The p.323 text-layer candidate used straight quotation marks for ‘Korban’; source image shows curly quotation marks, so the verified transcription preserves the source punctuation."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-6",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        323
+      ],
+      "expected_before_text_sha256": "c8eee070f7ee14fee521143a3be57be7780c717044d6deccb6d90cfb6bfe4beb",
+      "verified_pdf_pages": [
+        323
+      ],
+      "image_pages": [
+        323
+      ],
+      "context_pdf_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 323,
+          "line_start": 7,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “Korban” adalah suami atau istri.",
+      "finding": "Rendered PDF p.322 identifies the continuing explanation as Pasal 473 and ends with the Ayat (5) continuation cue. On p.323, the corresponding Ayat label and complete text were checked visually. The entry ends before the next Ayat label; for Ayat (11), the next structure is the explicit Pasal 474 heading. The p.323 text-layer candidate used straight quotation marks for ‘Korban’; source image shows curly quotation marks, so the verified transcription preserves the source punctuation."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-7",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        323
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        323
+      ],
+      "image_pages": [
+        323
+      ],
+      "context_pdf_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 323,
+          "line_start": 9,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.322 identifies the continuing explanation as Pasal 473 and ends with the Ayat (5) continuation cue. On p.323, the corresponding Ayat label and complete text were checked visually. The entry ends before the next Ayat label; for Ayat (11), the next structure is the explicit Pasal 474 heading. The p.323 text-layer candidate used straight quotation marks for ‘Korban’; source image shows curly quotation marks, so the verified transcription preserves the source punctuation."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-8",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        323
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        323
+      ],
+      "image_pages": [
+        323
+      ],
+      "context_pdf_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 323,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.322 identifies the continuing explanation as Pasal 473 and ends with the Ayat (5) continuation cue. On p.323, the corresponding Ayat label and complete text were checked visually. The entry ends before the next Ayat label; for Ayat (11), the next structure is the explicit Pasal 474 heading. The p.323 text-layer candidate used straight quotation marks for ‘Korban’; source image shows curly quotation marks, so the verified transcription preserves the source punctuation."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-11",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        323
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        323
+      ],
+      "image_pages": [
+        323
+      ],
+      "context_pdf_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 323,
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.322 identifies the continuing explanation as Pasal 473 and ends with the Ayat (5) continuation cue. On p.323, the corresponding Ayat label and complete text were checked visually. The entry ends before the next Ayat label; for Ayat (11), the next structure is the explicit Pasal 474 heading. The p.323 text-layer candidate used straight quotation marks for ‘Korban’; source image shows curly quotation marks, so the verified transcription preserves the source punctuation."
+    }
+  ]
+}

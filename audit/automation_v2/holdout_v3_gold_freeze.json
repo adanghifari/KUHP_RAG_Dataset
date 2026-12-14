@@ -1,0 +1,8 @@
+{
+  "selection_sha256": "d066f7646176d1f87ffce6e0846221393db7bc1aa241cf75354cd6e6d5ada722",
+  "gold_sha256": "868c7de837220bea357b16496e7099564e5cf3e15c76cdc1064659d23d36b2ce",
+  "gold_units": 24,
+  "visual_gold_completed_before_ocr": true,
+  "comparison_outputs_inspected_before_freeze": false,
+  "freeze_date_client": "2026-12-14"
+}

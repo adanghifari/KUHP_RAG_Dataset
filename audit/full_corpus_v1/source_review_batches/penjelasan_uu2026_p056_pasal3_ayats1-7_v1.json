@@ -1,0 +1,200 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2026-p056-pasal3-ayats1-7-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered source p.56 after the extracted text and locator were inspected; this was not a blind transcription. Complete wording, labels, punctuation, and unit boundaries were checked against the image. Curly quotation glyphs are normalized to ASCII double quotes to match the extracted text representation. Single-pass source-text verification only.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2026.pdf",
+  "source_sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2026_p056_pasals3_ayat1-7_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 56,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2026-p056-200dpi.png",
+      "image_sha256": "f1c41842f3e38e0bb57c0624f4207a1c005b03bb311f4563a5623f1b103d2d38"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 20,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 1, its complete text, and separation from the next Ayat/Angka heading."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 2, its complete text, and separation from the next Ayat/Angka heading."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 24,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 3, its complete text, and separation from the next Ayat/Angka heading."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 4, its complete text, and separation from the next Ayat/Angka heading."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-5",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 28,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 5, its complete text, and separation from the next Ayat/Angka heading. The image reads Ayat (5); PyMuPDF extracted the heading as Ayat (s), while the frozen unit ID/context are correct."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-6",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 6, its complete text, and separation from the next Ayat/Angka heading."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-1:pasal-3:ayat-7",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        56,
+        57
+      ],
+      "expected_before_text_sha256": "a2468e6b3c31b27fadfac08e45d8078ccfdff7e560ff5a6850706cff5bff6ca7",
+      "verified_pdf_pages": [
+        56
+      ],
+      "image_pages": [
+        56
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 56,
+          "line_start": 32,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"disesuaikan dengan batas pidana\" adalah hanya untuk putusan pemidanaan yang lebih berat dari ancaman pidana maksimal dalam peraturan perundang-undangan yang baru, termasuk juga penyesuaian jenis ancaman pidana yang berbeda.",
+      "finding": "Rendered source p.56 confirms Pasal 3 Ayat 7, its complete text, and separation from the next Ayat/Angka heading. The full explanation ends on p.56 before the visible \"Angka 2 . . .\" continuation cue. The prior p.57 source span is only the printed page marker and is excluded. Curly quotation marks are represented as ASCII double quotes to match the extracted text representation."
+    }
+  ]
+}

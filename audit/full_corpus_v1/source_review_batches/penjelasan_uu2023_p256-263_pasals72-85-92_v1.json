@@ -1,0 +1,214 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p256-263-pasals72-85-92-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after extracted text and locator were inspected; not a blind independent transcription. For each cited unit, the full source wording, visible ayat label, and boundary against adjacent labels were checked on the rendered PDF page. Raw extraction is retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p256-263_pasals72-85-92_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 256,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p256-200dpi.png",
+      "image_sha256": "c8cad37eb9f8928c0614185988c4a22dd7b967376128ee6db7608c88628edd27"
+    },
+    {
+      "pdf_page": 257,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p257-200dpi.png",
+      "image_sha256": "2e29a84bf3635a33b5bb89d1b2f633565385fd579a490dc244f3e0862d977cb3"
+    },
+    {
+      "pdf_page": 260,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p260-200dpi.png",
+      "image_sha256": "ae0697a9f4302788e421d4e26da6c67c07761e39eb63612f47939c4ef92bfe7b"
+    },
+    {
+      "pdf_page": 261,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p261-200dpi.png",
+      "image_sha256": "5ff055c1e37bc3aedc393b602ebc149e6e1ff4ab8cbfe4da7cd7cd032c3988f3"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-72:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        256
+      ],
+      "expected_before_text_sha256": "09ab3d93dc91a91843341bc501a4df343801951be5b48039b2b71103e3de69a3",
+      "verified_pdf_pages": [
+        256
+      ],
+      "image_pages": [
+        256
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 256,
+          "line_start": 32,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Narapidana yang telah melakukan beberapa Tindak Pidana sehingga harus menjalani beberapa pidana penjara berturut-turut, maka untuk mempertimbangkan kemungkinan pemberian pembebasan bersyarat, pidana tersebut dijumlahkan dan dianggap 1 (satu) pidana.",
+      "finding": "Rendered p.256 confirms Pasal 72 Ayat (2). Corrected the OCR fragment “1 (sah:) pidana” to the visible source wording “1 (satu) pidana”; the unit ends before Ayat (3)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-72:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        256
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        256
+      ],
+      "image_pages": [
+        256
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 256,
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.256 confirms Pasal 72 Ayat (3) and its complete “Cukup jelas.” entry, ending before Ayat (4)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-72:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        256
+      ],
+      "expected_before_text_sha256": "0ebb6643ebc35ed1104a9442b60555f3c6b4e59707db01650ea1b91a46f43826",
+      "verified_pdf_pages": [
+        256
+      ],
+      "image_pages": [
+        256
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 256,
+          "line_start": 39,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Pemberian pembebasan bersyarat disertai dengan masa percobaan yakni sama dengan sisa waktu pidana penjara yang masih belum dijalani ditambah 1 (satu) tahun. Dalam masa percobaan ditentukan pula syarat-syarat yang harus dipenuhi narapidana.",
+      "finding": "Rendered p.256 confirms the full Pasal 72 Ayat (4) wording and boundary before the continuation cue for Ayat (5). Corrected OCR “dllalani” and “harrs” to the visible words “dijalani” and “harus”."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-73:ayat-5:fragment-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        257
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        257
+      ],
+      "image_pages": [
+        257
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 257,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.257 confirms the distinct Pasal 73 Ayat (5) entry at the later occurrence, after Pasal 73 Ayat (4). This source span is not the earlier Ayat (5) continuation printed at the top of the page."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-82:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        260
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        260
+      ],
+      "image_pages": [
+        260
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 260,
+          "line_start": 17,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.260 confirms Pasal 82 Ayat (2) and its complete text, ending before Ayat (3)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-82:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        260
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        260
+      ],
+      "image_pages": [
+        260
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 260,
+          "line_start": 19,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.260 confirms Pasal 82 Ayat (3) and its complete text, ending before Ayat (4)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-85:ayat-5:fragment-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        261
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        261
+      ],
+      "image_pages": [
+        261
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 261,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.261 confirms Pasal 85 Ayat (5) as a separate “Cukup jelas.” unit after Ayat (4), ending before Ayat (6)."
+    }
+  ]
+}

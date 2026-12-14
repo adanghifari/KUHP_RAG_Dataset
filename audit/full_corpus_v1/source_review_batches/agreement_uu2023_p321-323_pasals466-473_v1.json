@@ -1,0 +1,367 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p321-323-pasals466-473-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered 200 dpi source PDF pages after inspecting candidate text and locators. The complete visible unit, heading/leaf label, text, and boundary against adjacent headings and pages were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p321-323_pasals466-473_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 321,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p321-200dpi.png",
+      "image_sha256": "9793921ad439c984616a82a7a707a913225c34302c49e18be1a90244a8d8cd8a"
+    },
+    {
+      "pdf_page": 322,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p322-200dpi.png",
+      "image_sha256": "525432f31d91ef92d3a01dc19ea5b13881ffbc904868b8088c325579bf16d38d"
+    },
+    {
+      "pdf_page": 323,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p323-200dpi.png",
+      "image_sha256": "4be669da62696f3cc815653d46f58ad55be4b179cdda9ce114eabbe8a9801195"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-466:ayat-4",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        321,
+        322
+      ],
+      "expected_before_text_sha256": "0b90c492f61841e9d598e361a7112f02748e8ad057fa12cf85430f826dd6b389",
+      "verified_pdf_pages": [
+        321
+      ],
+      "image_pages": [
+        321
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 321,
+          "line_start": 37,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.321 shows Ayat (4) under Pasal 466 followed by “Cukup jelas.”; the next continuation cue is Ayat (5). Removed p.322 header/page-marker spillover and narrowed the source locator to p.321."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-466:ayat-5",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 4,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows the continuation Ayat (5) under Pasal 466 followed by “Cukup jelas.”; it ends before Pasal 467."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-467",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 6,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Pasal 467 followed by “Cukup jelas.”; it ends before Pasal 468."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-468:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "c7d4d088d1e7e5b74eeffb44ae855163f1914e008470c1e6ede7e341582c11cf",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Tindak Pidana penganiayaan dalam ketentuan ini merupakan jenis penganiayaan berat, di samping penganiayaan dalam arti umum dan penganiayaan ringan. Batas dan ruang lingkup ketiga jenis penganiayaan ini diserahkan kepada pertimbangan hakim.",
+      "finding": "Rendered p.322 shows the complete Pasal 468 Ayat (1) explanation. Removed an OCR dot artifact between “penganiayaan” and “ringan”; it ends before Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-468:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 14,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Ayat (2) under Pasal 468 followed by “Cukup jelas.”; it ends before Pasal 469."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-469",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 16,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Pasal 469 followed by “Cukup jelas.”; it ends before Pasal 470."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-470",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 18,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Pasal 470 followed by “Cukup jelas.”; it ends before Pasal 471."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-471",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 20,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Pasal 471 followed by “Cukup jelas.”; it ends before Pasal 472."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-472",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 22,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Pasal 472 followed by “Cukup jelas.”; it ends before Pasal 473."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "40e207283f312e2bb16b37b083d7418040ef7a68faba4ac88b1e3df28bcc7133",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 24,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Perbuatan dalam Pasal ini dimaksudkan untuk atau sebagai bagian dari kegiatan/kekerasan seksual.",
+      "finding": "Rendered p.322 shows the complete Pasal 473 explanation before Ayat (1); the printed phrase is “kegiatan/kekerasan seksual” without OCR-inserted spacing."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 27,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Ayat (1) under Pasal 473 followed by “Cukup jelas.”; it ends before Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 29,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Ayat (2) under Pasal 473 followed by “Cukup jelas.”; it ends before Ayat (3)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-473:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        322,
+        323
+      ],
+      "expected_before_text_sha256": "429d34651ba6c5469497f068afe1c24deec6a235ee41a641df21c2edbcc15ea6",
+      "verified_pdf_pages": [
+        322
+      ],
+      "image_pages": [
+        322
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 322,
+          "line_start": 31,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.322 shows Ayat (3) under Pasal 473 followed by “Cukup jelas.”, ending before Ayat (4). Checked p.323 continuation: that page begins at Ayat (5), confirming the p.323 span in the candidate was unrelated spillover. Narrowed the verified source page to p.322."
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p289-292-pasals258-278-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after the extracted text and locator were inspected; not a blind independent transcription. The complete source wording, printed ayat label, and boundaries against adjacent labels were checked on each cited rendered page. Raw extraction is preserved. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p289-292_pasals258-278_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 289,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p289-200dpi.png",
+      "image_sha256": "38c12bb8cbcec0e8a10531bdbbe5334e30f682a1e8ef2fcb3907ec7c474f3016"
+    },
+    {
+      "pdf_page": 290,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p290-200dpi.png",
+      "image_sha256": "55fd010bb78288fa4a18916a570b2addd5fd0633508c032df810dcc663db4dfb"
+    },
+    {
+      "pdf_page": 292,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p292-200dpi.png",
+      "image_sha256": "151580096c36efd8ffcc3175e5642d18e630aa180bb898586031dbf615c0430f"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-258:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        289
+      ],
+      "expected_before_text_sha256": "335f019f3be5b49bda347d434580fb61101bac517a979485103db317effe2271",
+      "verified_pdf_pages": [
+        289
+      ],
+      "image_pages": [
+        289
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 289,
+          "line_start": 27,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini termasuk yang dikecualikan adalah mendengarkan atau merekam pembicaraan yang dilakukan untuk keperluan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "finding": "Rendered p.289 confirms Pasal 258 Ayat (2) wording and its boundary before Ayat (3)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-258:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        289
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        289
+      ],
+      "image_pages": [
+        289
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 289,
+          "line_start": 31,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.289 confirms Pasal 258 Ayat (3) and its complete “Cukup jelas.” entry before Pasal 259."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-261:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        290
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        290
+      ],
+      "image_pages": [
+        290
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 290,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.290 confirms Pasal 261 Ayat (2) and its complete “Cukup jelas.” entry before Pasal 262."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-278:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        292
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        292
+      ],
+      "image_pages": [
+        292
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 292,
+          "line_start": 26,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.292 confirms Pasal 278 Ayat (3) and its complete “Cukup jelas.” entry before Pasal 279."
+    }
+  ]
+}

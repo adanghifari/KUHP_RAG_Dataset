@@ -1,0 +1,355 @@
+{
+  "batch_id": "full-corpus-v1-agreement-p268-pasals112-116-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered source PDF p.268. All 13 queued units in the page cluster were checked for heading/leaf label, full text, punctuation, and boundaries. OCR differences in Pasal 113 Ayat (1) Huruf d and Huruf g were transcribed from the source image. Single-pass; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_p268_pasals112-116_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 268,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p268-200dpi.png",
+      "image_sha256": "66652fc4d09689445ee5bd9b00a6f9b8a9c5a7e15fb47bee1bdb16c1f7e533f9"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-112",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 6,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit pasal-112 benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 11,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit huruf-a benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit huruf-b benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 15,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit huruf-c benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "22216b48f7949afc661f61e468f228a58edb482d8e034bb1de5c482b9af5aa8c",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 17,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “lembaga” adalah Lembaga Penyelenggaraan Kesejahteraan Sosial di instansi yang menangani bidang kesejahteraan sosial, baik di tingkat pusat maupun daerah.",
+      "finding": "Citra p.268 menunjukkan Huruf d dengan teks: “Yang dimaksud dengan ‘lembaga’ adalah Lembaga Penyelenggaraan Kesejahteraan Sosial di instansi yang menangani bidang kesejahteraan sosial, baik di tingkat pusat maupun daerah.” OCR awal salah membaca “Lembaga” sebagai “kmbaga” dan tanda petik; teks dikoreksi sesuai citra. Batas Huruf d sebelum Huruf e juga cocok."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-e",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 21,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit huruf-e benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-f",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit huruf-f benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-1:huruf-g",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "e824fb04994ea61d1246f58d3ac37acc184c286c87a709b46b06b6944eac5287",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra p.268 menunjukkan Huruf g diikuti “Cukup jelas.”. OCR awal `Ctrkup jelas.` dikoreksi; tanda baca dan batas ke Ayat (2) cocok."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit ayat-2 benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-113:ayat-3",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 29,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit ayat-3 benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-114",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit pasal-114 benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-115",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 35,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit pasal-115 benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-116",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        268
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        268
+      ],
+      "image_pages": [
+        268
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 268,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Citra sumber PDF p.268 diperiksa visual: label dan batas unit pasal-116 benar, isi lengkap cocok dengan teks hasil verifikasi, dan unit berhenti sebelum heading berikutnya."
+    }
+  ]
+}

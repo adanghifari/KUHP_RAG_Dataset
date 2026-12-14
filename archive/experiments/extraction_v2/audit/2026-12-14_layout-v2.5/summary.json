@@ -1,0 +1,41 @@
+{
+  "run_id": "2026-12-14_layout-v2.5",
+  "status": "diagnostic_complete_no_status_promotion",
+  "source_pages_expected": 605,
+  "source_pages_extracted": 605,
+  "page_count_by_law": {
+    "UU-1-2023": 345,
+    "UU-1-2026": 260
+  },
+  "page_order_anomalies": 447,
+  "article_candidates": 624,
+  "article_root_labels_first_last": [
+    "1",
+    "624"
+  ],
+  "article_root_label_duplicates": {},
+  "article_root_labels_missing_1_to_624": [],
+  "legacy_article_candidates_with_heading_like_lines": 170,
+  "legacy_heading_like_line_count": 226,
+  "document_matter_records": 31,
+  "document_postamble_lines": 25,
+  "centered_heading_context_candidates": 0,
+  "new_pipeline_anomalies": 1009,
+  "anomalies_total": 1235,
+  "source_reviews_registered": 0,
+  "verified_source_promotions": 0,
+  "machine_agreement_promotions": 0,
+  "rag_acceptance": "NOT_PASSED",
+  "notes": [
+    "Page layout is raw PyMuPDF text-layer evidence, not source-verified legal text.",
+    "Legacy heading-like rows are automated candidates; only independently source-checked records may be called verified.",
+    "All V2 article candidates remain needs_review; no old status was inherited."
+  ],
+  "legacy_input_sha256": "895dfefc67ac5b6325b500f137ffeb6c1cf4146a8b341731be701aa21714b84a",
+  "page_layout_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+  "page_layout_artifact": "data/extraction_v2/2026-12-14_layout-v2.4/page_layout.jsonl",
+  "article_candidates_sha256": "cde00a8d78bfb400234ff18c85918349cde02dac3535ae65f0e49c9553bc85df",
+  "legacy_heading_leaks_sha256": "e72024675761a02fa5c659f915e68c112c01111b5d2d19f85a93575876cf077a",
+  "document_matter_sha256": "f6b5e5074e8458c8281353429f15b17aaf9ceaea90f0bb928f8e9907f4285286",
+  "anomaly_queue_sha256": "61e2e0c643e90efbac06a509041074479a3f4e2278c44fa40cfeeddc0cdd98fe"
+}

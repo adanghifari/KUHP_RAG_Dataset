@@ -1,0 +1,45 @@
+{
+  "result": "PREFLIGHT_PASS",
+  "scope_units": 1758,
+  "scope_by_kind": {
+    "article": 624,
+    "amendment_item": 55,
+    "explanation": 1079
+  },
+  "baseline_status_counts": {
+    "verified_source": 39,
+    "needs_review": 1719
+  },
+  "unique_pages": 403,
+  "source_pdf_hashes_verified": 2,
+  "frozen_implementation_mismatches": [],
+  "status_promotion": false,
+  "run_id": "2026-12-14_full-corpus-diagnostic-v1",
+  "created_at_asia_jakarta": "2026-12-14T01:45:25.193047+07:00",
+  "git_commit": "a5aeca2e5232f8724960880562369d09e0244366",
+  "git_branch": "curation/task-3-amendments",
+  "scope_manifest_sha256": "9ef3147a5fd196f51f6fb958e63daf78422d4027aad33f3804298d5e894d2dc3",
+  "source_manifest_sha256": "8a187a622f492cbd0d073528fac90a0d51bcb64c48f42b9f32f473b747de74f1",
+  "source_pdf_sha256": {
+    "UU-1-2023": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+    "UU-1-2026": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389"
+  },
+  "ocr_config": {
+    "dpi": 200,
+    "psm": 6,
+    "oem": 1,
+    "language": "ind"
+  },
+  "gold_available": false,
+  "status": "diagnostic_complete_no_status_promotion",
+  "status_promotion_performed": false,
+  "user_authorization": "User explicitly authorized full dataset verification on 2026-12-14.",
+  "acceptance_gate": "NOT_PASSED: V4 queue reduction was 0%, below the preregistered 25% threshold.",
+  "retry_notes": [
+    "First invocation stopped before extraction because tzdata was unavailable. No OCR ran; timestamp now uses fixed Asia/Jakarta UTC+07 offset."
+  ],
+  "script_sha256": "64bfaffdf9e8c1bde1cad93789998ff13ecd7b110cb7ee0b925e55ca36d78316",
+  "completed_at_asia_jakarta": "2026-12-14T01:52:09.038300+07:00",
+  "ocr_page_failures": 0,
+  "comparison_rows": 3516
+}

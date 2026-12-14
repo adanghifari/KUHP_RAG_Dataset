@@ -2,30 +2,54 @@
 
 Ekstraksi lokal dari [UU No. 1 Tahun 2023 tentang KUHP](https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023) dan [UU No. 1 Tahun 2026 tentang Penyesuaian Pidana](https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026). Repositori ini terpisah dari aplikasi LLM dan belum berisi data fine-tuning.
 
+Panduan navigasi file, status audit, dan tahapan kesiapan RAG: [PROJECT_GUIDE.md](PROJECT_GUIDE.md).
+
 ## Status
 
-**Ekstraksi dan pemisahan struktur selesai; audit visual teks penuh dan konsolidasi hukum belum selesai.** Arsip mencakup 345/345 halaman UU 2023 dan 260/260 halaman UU 2026. Kandidat Pasal 1–624 UU 2023 terdeteksi tanpa nomor terlewat. Bagian perubahan KUHP dalam Pasal VII UU 2026 dipecah menjadi 55 butir. Berkas kandidat awal masih berstatus `needs_review` karena lapisan teks PDF mengandung salah baca OCR. Lihat [laporan audit](audit/QA_REPORT.md).
+**Dataset belum siap untuk menjadi korpus RAG aktif.** Ekstraksi halaman dan inventaris struktur lengkap, tetapi verifikasi bunyi seluruh target dan status keberlakuan hukumnya belum selesai.
 
-Rencana metode verifikasi ekstraksi berikutnya, menggunakan OCR gambar independen dan pemeriksaan selisih, ada di [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md). Metode baru ini belum dijalankan.
+Checkpoint terbaru 14 Desember 2026:
 
-`data/rag/verified_pilot_chunks.jsonl` memuat delapan pasal yang sebelumnya dibandingkan dengan tampilan PDF; hanya berkas pilot ini yang layak digunakan untuk demo jawaban terbatas dengan catatan cakupannya. `data/rag/candidate_chunks.jsonl` menyediakan 815 unit untuk kurasi dan uji retrieval, **belum layak menjadi sumber jawaban hukum tanpa review**. Unit kandidat terdiri dari 624 pasal 2023, 55 butir perubahan 2026, dan 136 halaman penjelasan dari kedua UU. Lampiran UU 2026 di luar KUHP tetap tersedia dalam arsip halaman.
+- Diagnostik full-corpus membandingkan 1.758 unit pada 403 halaman; OCR Tesseract `ind` selesai tanpa kegagalan halaman. Run bersifat diagnostik dan tidak mengubah status kurasi.
+- Gate penerimaan `machine_agreement` tetap `NOT_PASSED`: antrean diagnostik turun hanya 0,86% (927 menjadi 919), di bawah ambang 25% yang dipraregistrasikan. Tidak ada kandidat `machine_agreement` yang dipromosikan.
+- Status scope: 412 `verified_source`, 0 `machine_agreement`, dan 1.346 `needs_review` dari 1.758 unit. Verified mencakup 66 pasal dan 346 penjelasan. Source-review ledger berisi 373 review single-pass (30 pasal, 343 penjelasan); belum ada second reviewer.
+- Antrean terbuka: 614 kandidat kesepakatan mesin, 383 selisih kritis, 334 selisih biasa, dan 15 boundary.
+- Ada 12 target hold dalam 10 isu locator/cakupan. Hold terbaru: Pasal 474 Ayat (5) menunjuk teks yang tercetak di bawah Pasal 474 Ayat (3) pada p.323; status tetap `needs_review` sampai recuration versioned.
+- Sejak checkpoint p.344, 84 unit tambahan diperiksa visual dalam tujuh batch (p.263: 12; p.262: 11; pp.283–284: 12; pp.294–295: 12; pp.297–298: 12; pp.299–301: 12; pp.321–323: 13). Ditemukan salah baca OCR dan locator yang membawa header/label tetangga. Tiga belas locator pada batch terakhir diperbaiki melalui errata append-only; batch dan review asli tetap dipertahankan.
+- `validate_full_corpus_audit.py`: 93 pemeriksaan konsistensi lulus; `rag_acceptance` tetap `NOT_PASSED`. `validate_curated.py` lulus pemeriksaan struktur/span saja. Kedua hasil ini tidak menyatakan teks seluruh korpus atau status hukum telah terverifikasi.
+
+Dataset belum siap menjadi korpus RAG aktif. Sisa bunyi hukum, batas unit, pemetaan penjelasan, rekonsiliasi perubahan 2026, audit independen, dan pemeriksaan keberlakuan hukum masih harus diselesaikan. Rencana berurutan ada di `NEXT_TASKS.md`.
+
+Riwayat antrean 1.686 unit yang sempat tertimpa nama snapshot-nya telah direkonstruksi deterministik dan hash isinya cocok dengan hasil validasi sebelumnya. Snapshot pasca-insiden 1.675 unit dipertahankan dengan nama unik; snapshot aktif terbaru berisi 1.346 unit. Snapshot aktif: `audit/full_corpus_v1/review_queue_after_agreement_uu2023_p321-323_pasals466-473_v1.jsonl`. Insiden dan perbaikannya dicatat di `audit/full_corpus_v1/SNAPSHOT_RECOVERY.md`.
+
+Rincian, antrean per-unit, artefak, hash, dan batasan ada pada [indeks audit](audit/INDEX.md) dan [review queue](audit/full_corpus_v1/review_queue_manifest.json), [laporan full-corpus](audit/full_corpus_v1/README.md), dan [laporan audit agreement](audit/full_corpus_v1/agreement_audit/REPORT.md). Perbandingan diagnostik tidak meluluskan promosi otomatis.
 
 ## Struktur
 
 ```text
-source_manifest.json                    identitas, hash, URL dan jumlah halaman PDF
-sources/                                PDF sumber, termasuk dalam Git
-scripts/build_full_rag_dataset.py       ekstraksi deterministik
-data/pages/                             605 halaman lengkap, teks mentah + provenance
-data/candidates/                        624 pasal 2023 dan 55 butir perubahan 2026
-data/reference/pilot_articles.jsonl     delapan pasal pilot sebagai pembanding
-data/rag/candidate_chunks.jsonl         kandidat RAG, seluruhnya needs_review
-data/rag/verified_pilot_chunks.jsonl    indeks kecil yang sudah dicek visual
-audit/extraction_report.json            cakupan halaman/pasal, anomali, perbandingan pilot
-audit/QA_REPORT.md                      ringkasan kualitas dan pekerjaan tersisa
-NEXT_TASKS.md                           daftar tugas dan kriteria selesai untuk korpus aktif
-DATASET_CARD.md                         asal, kegunaan dan batasan dataset
+README.md, DATASET_CARD.md, NEXT_TASKS.md, EXTRACTION_VERIFICATION.md   status, cakupan, dan alur kerja
+source_manifest.json                                                   identitas/hash sumber
+sources/                                                                dua PDF sumber
+
+data/pages/                                                            arsip teks mentah per halaman
+data/candidates/                                                       kandidat ekstraksi
+data/curated/                                                          unit, status review, dan pemetaan
+data/rag/                                                              kandidat chunk dan pilot terbatas
+data/reference/                                                        referensi pilot
+
+audit/full_corpus_v1/                                                  antrean dan ledger aktif
+audit/full_corpus_v1/source_review_batches/                            bukti review visual append-only
+audit/full_corpus_v1/csv_comparison_diagnostic_v1/                     diagnostik CSV, bukan status terminal
+audit/automation_v2/, audit/tesseract_ind_pilot/                       riwayat diagnostik/pilot yang dipertahankan
+audit/INDEX.md, audit/QA_REPORT.md                                     indeks dan ringkasan audit
+
+archive/experiments/extraction_v2/                                     eksperimen segmentasi yang diarsipkan
+scripts/                                                                ekstraksi, validasi, dan registrasi review
+tests/                                                                  pengujian kode
+requirements.txt                                                       dependensi
 ```
+
+Folder dalam `archive/` adalah bahan eksperimen dan bukan sumber status kurasi aktif.
 
 ## Bangun ulang
 

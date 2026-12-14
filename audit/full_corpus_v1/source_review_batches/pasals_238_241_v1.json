@@ -1,0 +1,73 @@
+{
+  "batch_id": "full-corpus-v1-pasals-238-241-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_pasals238_239_240_241_v1.jsonl",
+  "images": [
+    {"pdf_page": 76, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p076-200dpi.png", "image_sha256": "9f49e3285c7a57a4121da92ba2ad20618048750650c491cb23f35dfe5b688b70"},
+    {"pdf_page": 77, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p077-200dpi.png", "image_sha256": "df24f454fdf9a27c0919583862975d7e25bafe807f1f685b2593c5a3d2c47b72"},
+    {"pdf_page": 78, "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p078-200dpi.png", "image_sha256": "77ac34a4420d72b54b67d79c1c6dd6183015492feb78b43fb1a5eb3da81ef03a"}
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-238",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [76, 77],
+      "expected_before_text_sha256": "f74160cb6437d2033e09eec34bfef229dab34a0341e19a9ad34f162a498515e2",
+      "verified_pdf_pages": [76],
+      "image_pages": [76],
+      "verified_source_spans": [{"pdf_page": 76, "line_start": 38, "line_end": 45}],
+      "verified_text": "Setiap Orang yang menodai atau menghina lagu kebangsaan dengan mengubah lagu kebangsaan dengan nada, irama, kata-kata, dan gubahan lain dengan maksud untuk menghina atau merendahkan kehormatan lagu kebangsaan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Rendered source p.76 confirms the full text of Pasal 238 through kategori IV. The bottom-of-page ‘Pasal 239 ...’ is only a continuation cue; p.77 begins the actual Pasal 239. Curated source pages and spans are narrowed to p.76."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-239",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [77],
+      "expected_before_text_sha256": "8a9bbb6ff40a6b55695085300a6644bbecbde53cabacd071e41120dcd7c37a04",
+      "verified_pdf_pages": [77],
+      "image_pages": [77],
+      "verified_source_spans": [{"pdf_page": 77, "line_start": 4, "line_end": 12}],
+      "verified_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang menodai atau menghina lagu kebangsaan dengan:\na. memperdengarkan, menyanyikan, atau menyebarluaskan hasil ubahan lagu kebangsaan dengan maksud untuk tujuan komersial; atau\nb. menggunakan lagu kebangsaan untuk iklan dengan maksud untuk tujuan komersial.",
+      "finding": "Rendered source p.77 confirms the complete Pasal 239, including list punctuation and ‘tujuan komersial’. The article ends before the Paragraf 2 heading. The extracted ‘tqjuan’ spelling is corrected to the source wording."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-240",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [77],
+      "expected_before_text_sha256": "ddcbc3f9cbde8eac8c0013cc7dbe3003dea6ffaa657acea7a4f3efbb55df69c0",
+      "verified_pdf_pages": [77],
+      "image_pages": [77],
+      "verified_source_spans": [{"pdf_page": 77, "line_start": 17, "line_end": 33}],
+      "verified_text": "(1) Setiap Orang yang Di Muka Umum dengan lisan atau tulisan menghina pemerintah atau lembaga negara, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n(2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) berakibat terjadinya kerusuhan dalam masyarakat, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.\n(3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut berdasarkan aduan pihak yang dihina.\n(4) Aduan sebagaimana dimaksud pada ayat (3) dilakukan secara tertulis oleh pimpinan pemerintah atau lembaga negara.",
+      "finding": "Rendered source p.77 confirms all four ayat in Pasal 240. The extraction has ‘(21’, ‘(l)’, and ‘neSara’; the source shows ‘(2)’, ‘(1)’, and ‘negara’. The article ends before Pasal 241."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-241",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [77, 78],
+      "expected_before_text_sha256": "1962e83c0e60bb03331149a145e47a4da50a609c559291b66c081aa09bdf7854",
+      "verified_pdf_pages": [77, 78],
+      "image_pages": [77, 78],
+      "verified_source_spans": [
+        {"pdf_page": 77, "line_start": 35, "line_end": 44},
+        {"pdf_page": 78, "line_start": 3, "line_end": 13}
+      ],
+      "verified_text": "(1) Setiap Orang yang menyiarkan, mempertunjukkan, atau menempelkan tulisan atau gambar sehingga terlihat oleh umum, memperdengarkan rekaman sehingga terdengar oleh umum, atau menyebarluaskan dengan sarana teknologi informasi yang berisi penghinaan terhadap pemerintah atau lembaga negara, dengan maksud agar isi penghinaan diketahui umum, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.\n(2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) berakibat terjadinya kerusuhan dalam masyarakat, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.\n(3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut berdasarkan aduan pihak yang dihina.\n(4) Aduan sebagaimana dimaksud pada ayat (3) dilakukan secara tertulis oleh pimpinan pemerintah atau lembaga negara.",
+      "finding": "Rendered sources pp.77–78 confirm all four ayat of Pasal 241. The bottom-of-p.77 ‘(2) Dalam . . .’ is a continuation cue, and p.78 begins the actual ayat (2). Extracted OCR errors ‘(21’, ‘(41’, ‘beralibat’, and ‘larr:a’ are corrected to the page wording. The text ends before Paragraf 3/Pasal 242."
+    }
+  ]
+}

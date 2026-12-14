@@ -1,0 +1,511 @@
+{
+  "migration_id": "2026-12-14-extraction-v2-archive-move",
+  "status": "PASS",
+  "purpose": "Consolidate the non-active extraction V2 experiment while retaining its outputs and provenance.",
+  "source_roots": [
+    "pipeline/extraction_v2",
+    "data/extraction_v2",
+    "audit/extraction_v2"
+  ],
+  "destination_root": "archive/experiments/extraction_v2",
+  "source_file_count": 48,
+  "unchanged_file_count": 46,
+  "path_reference_update_file_count": 2,
+  "total_source_bytes": 108771603,
+  "unchanged_files_sha256_match": true,
+  "path_updates": [
+    {
+      "old_path": "pipeline/extraction_v2/README.md",
+      "new_path": "archive/experiments/extraction_v2/pipeline/README.md",
+      "reason": "Update archived layout and command paths."
+    },
+    {
+      "old_path": "pipeline/extraction_v2/scripts/extract_and_audit_v2.py",
+      "new_path": "archive/experiments/extraction_v2/pipeline/scripts/extract_and_audit_v2.py",
+      "reason": "Keep future diagnostic output within the archive."
+    }
+  ],
+  "pre_move_inventory_sha256": "edf3d1d65f758a0f2f69f58993508208a03ccf8d9ccea9da755d24d8db465916",
+  "files": [
+    {
+      "old_path": "pipeline/extraction_v2/PROTOCOL.md",
+      "new_path": "archive/experiments/extraction_v2/pipeline/PROTOCOL.md",
+      "bytes": 7665,
+      "sha256": "31127fc23eda836d28bb1fe801a067c62fb792808be492c1663bd4776df50ac9",
+      "post_migration_path": "archive/experiments/extraction_v2/pipeline/PROTOCOL.md",
+      "post_migration_bytes": 7665,
+      "post_migration_sha256": "31127fc23eda836d28bb1fe801a067c62fb792808be492c1663bd4776df50ac9",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "pipeline/extraction_v2/README.md",
+      "new_path": "archive/experiments/extraction_v2/pipeline/README.md",
+      "bytes": 3384,
+      "sha256": "722e2e2395d26391b87bc5b0284eb955d9de9dad7cd7caaef6216154cd8cd293",
+      "post_migration_path": "archive/experiments/extraction_v2/pipeline/README.md",
+      "post_migration_bytes": 3797,
+      "post_migration_sha256": "28925c5c6e32369ae762de6469a6fe5613bc5cad8cf38f37224ae0210ac2ae39",
+      "migration_status": "path_reference_updated_after_move"
+    },
+    {
+      "old_path": "pipeline/extraction_v2/scripts/__pycache__/extract_and_audit_v2.cpython-314.pyc",
+      "new_path": "archive/experiments/extraction_v2/pipeline/scripts/__pycache__/extract_and_audit_v2.cpython-314.pyc",
+      "bytes": 41067,
+      "sha256": "ef4d978ef356d3a9a32db143148e6a056a76681bbbcd0d92824f185b5b21b23f",
+      "post_migration_path": "archive/experiments/extraction_v2/pipeline/scripts/__pycache__/extract_and_audit_v2.cpython-314.pyc",
+      "post_migration_bytes": 41067,
+      "post_migration_sha256": "ef4d978ef356d3a9a32db143148e6a056a76681bbbcd0d92824f185b5b21b23f",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "pipeline/extraction_v2/scripts/extract_and_audit_v2.py",
+      "new_path": "archive/experiments/extraction_v2/pipeline/scripts/extract_and_audit_v2.py",
+      "bytes": 44883,
+      "sha256": "3bf7370d0596bb5746618d2b5d6ecd281decca23e122e47ec3fe05748184c724",
+      "post_migration_path": "archive/experiments/extraction_v2/pipeline/scripts/extract_and_audit_v2.py",
+      "post_migration_bytes": 45878,
+      "post_migration_sha256": "a8dd0084d6412020dc0dc324867569c3eb2474c1c12941d214e104509b402c94",
+      "migration_status": "path_reference_updated_after_move"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2/article_candidates.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2/article_candidates.jsonl",
+      "bytes": 987325,
+      "sha256": "6f9500d3ee8cdce1025d36e440a64d80dcf47541df24510f5eff24e66b410b16",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2/article_candidates.jsonl",
+      "post_migration_bytes": 987325,
+      "post_migration_sha256": "6f9500d3ee8cdce1025d36e440a64d80dcf47541df24510f5eff24e66b410b16",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2/legacy_heading_leaks.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2/legacy_heading_leaks.jsonl",
+      "bytes": 57438,
+      "sha256": "7cae017320e414b63ee7073925c47e0b50b6c9601a22b9ab13eca087cc3cd6f7",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2/legacy_heading_leaks.jsonl",
+      "post_migration_bytes": 57438,
+      "post_migration_sha256": "7cae017320e414b63ee7073925c47e0b50b6c9601a22b9ab13eca087cc3cd6f7",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2/page_layout.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2/page_layout.jsonl",
+      "bytes": 19787421,
+      "sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2/page_layout.jsonl",
+      "post_migration_bytes": 19787421,
+      "post_migration_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.1/article_candidates.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.1/article_candidates.jsonl",
+      "bytes": 1000314,
+      "sha256": "9ce04fb851934ddb6e5be56111d8bd3c47e7b4054e9366926a007dbeb10a95ab",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.1/article_candidates.jsonl",
+      "post_migration_bytes": 1000314,
+      "post_migration_sha256": "9ce04fb851934ddb6e5be56111d8bd3c47e7b4054e9366926a007dbeb10a95ab",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.1/legacy_heading_leaks.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.1/legacy_heading_leaks.jsonl",
+      "bytes": 57778,
+      "sha256": "0a6a9ac753bdcc110b566a93457517bda51b2c5f0ffb06227b13c976547334c8",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.1/legacy_heading_leaks.jsonl",
+      "post_migration_bytes": 57778,
+      "post_migration_sha256": "0a6a9ac753bdcc110b566a93457517bda51b2c5f0ffb06227b13c976547334c8",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.1/page_layout.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.1/page_layout.jsonl",
+      "bytes": 19787421,
+      "sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.1/page_layout.jsonl",
+      "post_migration_bytes": 19787421,
+      "post_migration_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.2/article_candidates.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.2/article_candidates.jsonl",
+      "bytes": 1130326,
+      "sha256": "506fa701dacaed09b2148a20d5262723bfd0b4a565c08500e10c8e61705cc989",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.2/article_candidates.jsonl",
+      "post_migration_bytes": 1130326,
+      "post_migration_sha256": "506fa701dacaed09b2148a20d5262723bfd0b4a565c08500e10c8e61705cc989",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.2/legacy_heading_leaks.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.2/legacy_heading_leaks.jsonl",
+      "bytes": 57778,
+      "sha256": "033b12d2f416de333e0c08c29337dc6aa1861311538a5357cbd5c075ee348d8f",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.2/legacy_heading_leaks.jsonl",
+      "post_migration_bytes": 57778,
+      "post_migration_sha256": "033b12d2f416de333e0c08c29337dc6aa1861311538a5357cbd5c075ee348d8f",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.2/page_layout.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.2/page_layout.jsonl",
+      "bytes": 19787421,
+      "sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.2/page_layout.jsonl",
+      "post_migration_bytes": 19787421,
+      "post_migration_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.3/article_candidates.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/article_candidates.jsonl",
+      "bytes": 1208547,
+      "sha256": "6d2d63ab4b201aea36722aa140816c270c6c990619e3af160aedc50fc39bc051",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/article_candidates.jsonl",
+      "post_migration_bytes": 1208547,
+      "post_migration_sha256": "6d2d63ab4b201aea36722aa140816c270c6c990619e3af160aedc50fc39bc051",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.3/document_matter.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/document_matter.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/document_matter.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.3/legacy_heading_leaks.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/legacy_heading_leaks.jsonl",
+      "bytes": 57778,
+      "sha256": "537d52906f5c0c018ec1451ed9f8d77d2548ee03725e65c58c1801f7f95914f2",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/legacy_heading_leaks.jsonl",
+      "post_migration_bytes": 57778,
+      "post_migration_sha256": "537d52906f5c0c018ec1451ed9f8d77d2548ee03725e65c58c1801f7f95914f2",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.3/page_layout.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/page_layout.jsonl",
+      "bytes": 19787421,
+      "sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.3/page_layout.jsonl",
+      "post_migration_bytes": 19787421,
+      "post_migration_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.4/article_candidates.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/article_candidates.jsonl",
+      "bytes": 1124885,
+      "sha256": "2a803d9c80fd194ca691634452bbd454533dbb1462ebba311498bca7b2a612ef",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/article_candidates.jsonl",
+      "post_migration_bytes": 1124885,
+      "post_migration_sha256": "2a803d9c80fd194ca691634452bbd454533dbb1462ebba311498bca7b2a612ef",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.4/document_matter.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/document_matter.jsonl",
+      "bytes": 7826,
+      "sha256": "b8ef3f9480ca22c50c7429e4dd93de8bb9f6cef9026576e15635d3069a8157ad",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/document_matter.jsonl",
+      "post_migration_bytes": 7826,
+      "post_migration_sha256": "b8ef3f9480ca22c50c7429e4dd93de8bb9f6cef9026576e15635d3069a8157ad",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.4/legacy_heading_leaks.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/legacy_heading_leaks.jsonl",
+      "bytes": 57778,
+      "sha256": "c479907b5fcd828dcbe45db87a933cd272246a467ebb3cc881350d36cd6b5732",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/legacy_heading_leaks.jsonl",
+      "post_migration_bytes": 57778,
+      "post_migration_sha256": "c479907b5fcd828dcbe45db87a933cd272246a467ebb3cc881350d36cd6b5732",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.4/page_layout.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/page_layout.jsonl",
+      "bytes": 19787421,
+      "sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.4/page_layout.jsonl",
+      "post_migration_bytes": 19787421,
+      "post_migration_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.5/article_candidates.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.5/article_candidates.jsonl",
+      "bytes": 1176123,
+      "sha256": "cde00a8d78bfb400234ff18c85918349cde02dac3535ae65f0e49c9553bc85df",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.5/article_candidates.jsonl",
+      "post_migration_bytes": 1176123,
+      "post_migration_sha256": "cde00a8d78bfb400234ff18c85918349cde02dac3535ae65f0e49c9553bc85df",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.5/document_matter.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.5/document_matter.jsonl",
+      "bytes": 10072,
+      "sha256": "f6b5e5074e8458c8281353429f15b17aaf9ceaea90f0bb928f8e9907f4285286",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.5/document_matter.jsonl",
+      "post_migration_bytes": 10072,
+      "post_migration_sha256": "f6b5e5074e8458c8281353429f15b17aaf9ceaea90f0bb928f8e9907f4285286",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "data/extraction_v2/2026-12-14_layout-v2.5/legacy_heading_leaks.jsonl",
+      "new_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.5/legacy_heading_leaks.jsonl",
+      "bytes": 57778,
+      "sha256": "e72024675761a02fa5c659f915e68c112c01111b5d2d19f85a93575876cf077a",
+      "post_migration_path": "archive/experiments/extraction_v2/data/2026-12-14_layout-v2.5/legacy_heading_leaks.jsonl",
+      "post_migration_bytes": 57778,
+      "post_migration_sha256": "e72024675761a02fa5c659f915e68c112c01111b5d2d19f85a93575876cf077a",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2/anomaly_queue.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/anomaly_queue.jsonl",
+      "bytes": 304905,
+      "sha256": "2912f03d84dbc3397df615051c3d0cae4049d3ff3572db70a7918b444a38bb22",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/anomaly_queue.jsonl",
+      "post_migration_bytes": 304905,
+      "post_migration_sha256": "2912f03d84dbc3397df615051c3d0cae4049d3ff3572db70a7918b444a38bb22",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2/run_manifest.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/run_manifest.json",
+      "bytes": 1653,
+      "sha256": "8659ba0c38d9356dc1d644dac0ac924db544fc26978e97abd08a738802b2ac86",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/run_manifest.json",
+      "post_migration_bytes": 1653,
+      "post_migration_sha256": "8659ba0c38d9356dc1d644dac0ac924db544fc26978e97abd08a738802b2ac86",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2/source_reviews.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/source_reviews.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/source_reviews.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2/summary.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/summary.json",
+      "bytes": 2006,
+      "sha256": "45aaaae657c11cd9c9376bc40b846bfa3d643ba37557f0b5dff3cb40eff45864",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2/summary.json",
+      "post_migration_bytes": 2006,
+      "post_migration_sha256": "45aaaae657c11cd9c9376bc40b846bfa3d643ba37557f0b5dff3cb40eff45864",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.1/anomaly_queue.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/anomaly_queue.jsonl",
+      "bytes": 296527,
+      "sha256": "f9efb4b01de9951da1eb5910577c3c2d6789b785a98e54d72249964766f307f5",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/anomaly_queue.jsonl",
+      "post_migration_bytes": 296527,
+      "post_migration_sha256": "f9efb4b01de9951da1eb5910577c3c2d6789b785a98e54d72249964766f307f5",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.1/run_manifest.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/run_manifest.json",
+      "bytes": 1655,
+      "sha256": "40ce298f98fe189ed22e5cef0dc44f71f7dd35086260d0ab20549be04a2dc318",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/run_manifest.json",
+      "post_migration_bytes": 1655,
+      "post_migration_sha256": "40ce298f98fe189ed22e5cef0dc44f71f7dd35086260d0ab20549be04a2dc318",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.1/source_reviews.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/source_reviews.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/source_reviews.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.1/summary.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/summary.json",
+      "bytes": 1594,
+      "sha256": "29fdea4a45446ce4116fe13916cf204176738d6f2f2ee17de23b1d1d3012eeab",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.1/summary.json",
+      "post_migration_bytes": 1594,
+      "post_migration_sha256": "29fdea4a45446ce4116fe13916cf204176738d6f2f2ee17de23b1d1d3012eeab",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.2/anomaly_queue.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/anomaly_queue.jsonl",
+      "bytes": 382570,
+      "sha256": "73885f331d2160b94d31278740b1ecc5071a6fe1759cb94914d4e975449d48c2",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/anomaly_queue.jsonl",
+      "post_migration_bytes": 382570,
+      "post_migration_sha256": "73885f331d2160b94d31278740b1ecc5071a6fe1759cb94914d4e975449d48c2",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.2/run_manifest.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/run_manifest.json",
+      "bytes": 1655,
+      "sha256": "3b80f761ced08efde58f9239b487eb9614931a7c7f7d032278c9ebaa3721b045",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/run_manifest.json",
+      "post_migration_bytes": 1655,
+      "post_migration_sha256": "3b80f761ced08efde58f9239b487eb9614931a7c7f7d032278c9ebaa3721b045",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.2/source_reviews.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/source_reviews.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/source_reviews.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.2/summary.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/summary.json",
+      "bytes": 1567,
+      "sha256": "52c6a4cdf5d2c98e68da341bc8093c086a59a723474a64062189c811ff4728cd",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.2/summary.json",
+      "post_migration_bytes": 1567,
+      "post_migration_sha256": "52c6a4cdf5d2c98e68da341bc8093c086a59a723474a64062189c811ff4728cd",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.3/anomaly_queue.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/anomaly_queue.jsonl",
+      "bytes": 784681,
+      "sha256": "d653e024870256695a670601f313d8d8886b4541f6a7337d5e9209c8fdbf7ee6",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/anomaly_queue.jsonl",
+      "post_migration_bytes": 784681,
+      "post_migration_sha256": "d653e024870256695a670601f313d8d8886b4541f6a7337d5e9209c8fdbf7ee6",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.3/run_manifest.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/run_manifest.json",
+      "bytes": 1655,
+      "sha256": "708b66a7f7c9e7a93c341a3c02538f5b4509cb456a6d2b4a5a6158219b1939e7",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/run_manifest.json",
+      "post_migration_bytes": 1655,
+      "post_migration_sha256": "708b66a7f7c9e7a93c341a3c02538f5b4509cb456a6d2b4a5a6158219b1939e7",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.3/source_reviews.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/source_reviews.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/source_reviews.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.3/summary.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/summary.json",
+      "bytes": 1747,
+      "sha256": "8813f137f05de964ad34b8b8d2782575a5aa4368fb801f6fe63ad30456cf7cbb",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.3/summary.json",
+      "post_migration_bytes": 1747,
+      "post_migration_sha256": "8813f137f05de964ad34b8b8d2782575a5aa4368fb801f6fe63ad30456cf7cbb",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.4/anomaly_queue.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/anomaly_queue.jsonl",
+      "bytes": 479578,
+      "sha256": "fd8b014b969039f1671db2f0e23ad3827da334384993bfdf74aebbb37f2766b4",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/anomaly_queue.jsonl",
+      "post_migration_bytes": 479578,
+      "post_migration_sha256": "fd8b014b969039f1671db2f0e23ad3827da334384993bfdf74aebbb37f2766b4",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.4/run_manifest.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/run_manifest.json",
+      "bytes": 1655,
+      "sha256": "f2c4f43bab003daea208e7c04d32d6eb5052b0c9e26f2ff7647a025efc0e8938",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/run_manifest.json",
+      "post_migration_bytes": 1655,
+      "post_migration_sha256": "f2c4f43bab003daea208e7c04d32d6eb5052b0c9e26f2ff7647a025efc0e8938",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.4/source_reviews.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/source_reviews.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/source_reviews.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.4/summary.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/summary.json",
+      "bytes": 1746,
+      "sha256": "6ff9ab297f56c236d3b791a42be033e9908d418d824290db07da7db1e9a15f80",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.4/summary.json",
+      "post_migration_bytes": 1746,
+      "post_migration_sha256": "6ff9ab297f56c236d3b791a42be033e9908d418d824290db07da7db1e9a15f80",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.5/anomaly_queue.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/anomaly_queue.jsonl",
+      "bytes": 476881,
+      "sha256": "61e2e0c643e90efbac06a509041074479a3f4e2278c44fa40cfeeddc0cdd98fe",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/anomaly_queue.jsonl",
+      "post_migration_bytes": 476881,
+      "post_migration_sha256": "61e2e0c643e90efbac06a509041074479a3f4e2278c44fa40cfeeddc0cdd98fe",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.5/run_manifest.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/run_manifest.json",
+      "bytes": 1808,
+      "sha256": "736a97c44f114f5fbbb95ac67b65e32328c5934ce8437fbe25755d5e43b73225",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/run_manifest.json",
+      "post_migration_bytes": 1808,
+      "post_migration_sha256": "736a97c44f114f5fbbb95ac67b65e32328c5934ce8437fbe25755d5e43b73225",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.5/source_reviews.jsonl",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/source_reviews.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/source_reviews.jsonl",
+      "post_migration_bytes": 0,
+      "post_migration_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "migration_status": "preserved_hash"
+    },
+    {
+      "old_path": "audit/extraction_v2/2026-12-14_layout-v2.5/summary.json",
+      "new_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/summary.json",
+      "bytes": 1870,
+      "sha256": "e5ecbee44c010a2bf0f93267614f197c3a3ed4ba73616122331346c85c48206c",
+      "post_migration_path": "archive/experiments/extraction_v2/audit/2026-12-14_layout-v2.5/summary.json",
+      "post_migration_bytes": 1870,
+      "post_migration_sha256": "e5ecbee44c010a2bf0f93267614f197c3a3ed4ba73616122331346c85c48206c",
+      "migration_status": "preserved_hash"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "run_id": "2026-12-14_layout-v2",
+  "started_at_utc": "2026-12-14T03:05:14.482097+00:00",
+  "status": "diagnostic_complete_no_status_promotion",
+  "python_version": "3.14.6",
+  "python_executable": "C:\\Users\\adann\\AppData\\Roaming\\uv\\python\\cpython-3.14-windows-x86_64-none\\python.exe",
+  "pymupdf_version": "1.28.2",
+  "script_sha256": "831840ac69df362f3292543548a485f64d00331861f2dd03b54ee2c5bbe88929",
+  "source_manifest_sha256": "8a187a622f492cbd0d073528fac90a0d51bcb64c48f42b9f32f473b747de74f1",
+  "sources": [
+    {
+      "law_id": "UU-1-2023",
+      "pdf_path": "sources/UU Nomor 1 Tahun 2023.pdf",
+      "sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "expected_pages": 345
+    },
+    {
+      "law_id": "UU-1-2026",
+      "pdf_path": "sources/UU Nomor 1 Tahun 2026.pdf",
+      "sha256": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389",
+      "expected_pages": 260
+    }
+  ],
+  "expected_pages": 605,
+  "input_legacy_articles_sha256": "895dfefc67ac5b6325b500f137ffeb6c1cf4146a8b341731be701aa21714b84a",
+  "status_promotion_performed": false,
+  "ocr_performed": false,
+  "llm_used": false,
+  "no_legacy_files_modified": true,
+  "completed_at_utc": "2026-12-14T03:06:27.458494+00:00",
+  "page_count_by_law": {
+    "UU-1-2023": 345,
+    "UU-1-2026": 260
+  },
+  "page_layout_sha256": "c530d3da2c64b8ff09bbce19aad490690888fffb43f0ff81e4f4e5651431e0f1",
+  "article_candidates_sha256": "6f9500d3ee8cdce1025d36e440a64d80dcf47541df24510f5eff24e66b410b16",
+  "anomaly_queue_sha256": "2912f03d84dbc3397df615051c3d0cae4049d3ff3572db70a7918b444a38bb22"
+}

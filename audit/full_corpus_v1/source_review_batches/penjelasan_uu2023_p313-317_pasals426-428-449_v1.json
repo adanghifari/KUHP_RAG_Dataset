@@ -1,0 +1,100 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p313-317-pasals426-428-449-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after inspecting the rendered source page and its OCR line locators. For each unit, the complete wording, printed article/ayat label, punctuation, and boundaries against adjacent labels were checked. This was not a blind independent transcription and no second reviewer participated. Raw extraction metadata is preserved. This records source-text and source-boundary verification only, not legal advice, current legal effect, or automatic RAG eligibility.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_penjelasan_uu2023_p313-317_pasals426-428-449_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 313,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p313-200dpi.png",
+      "image_sha256": "787692c865c2e77dbb96f751c4de892c862218015f2134b49549ba1a5824f3fc"
+    },
+    {
+      "pdf_page": 317,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p317-200dpi.png",
+      "image_sha256": "090e10e68a780abe800db8fd31572645efbecb61b799708e13822dd744e0c742"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-426:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        313
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        313
+      ],
+      "image_pages": [
+        313
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 313,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.313 shows Pasal 426, printed Ayat (2), and the complete entry “Cukup jelas.” between Ayat (1) and Pasal 427. The OCR heading_refs token “Ayat(21” is visibly an OCR error; it is preserved as raw extraction metadata. The explanation source anchor is verified, but the corresponding normative unit UU-1-2023:pasal-426:ayat-2 is absent from normative_units.jsonl, so RAG target mapping remains unresolved and must not be treated as ready."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-428:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        313
+      ],
+      "expected_before_text_sha256": "42b11684db36485e15abff6f1af6efbe48de0e4fdac0e395608f5bf5a6a128e2",
+      "verified_pdf_pages": [
+        313
+      ],
+      "image_pages": [
+        313
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 313,
+          "line_start": 25,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Termasuk dalam Pejabat adalah orang yang diserahi kewajiban untuk\n            merawat atau memelihara orang terlantar dalam suatu organisasi\n             kemasyarakatan yang pendanaannya bersumber dari masyarakat atau\n             bantuan pemerintah.",
+      "finding": "Rendered p.313 confirms Pasal 428 Ayat (2), the complete four-line explanation beginning “Termasuk dalam Pejabat...” and ending “bantuan pemerintah.” before Ayat (3). Wording and punctuation match the curated text."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-449:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        317
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        317
+      ],
+      "image_pages": [
+        317
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 317,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.317 confirms Pasal 449 Ayat (2) and the complete “Cukup jelas.” entry before Pasal 450. The printed heading is Ayat (2); the raw OCR locator “Ayat(2)” is retained."
+    }
+  ]
+}

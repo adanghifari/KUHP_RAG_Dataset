@@ -1,0 +1,341 @@
+{
+  "batch_id": "full-corpus-v1-penjelasan-uu2023-p299-301-pasals336-342-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison against rendered 200 dpi source PDF pages after inspecting candidate text and locators. The complete visible unit, heading/leaf label, text, and boundary against adjacent headings were checked. Raw extraction fields are retained. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_agreement_uu2023_p299-301_pasals336-342_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 299,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p299-200dpi.png",
+      "image_sha256": "4ae22864b735bb7ed657154830bb4802771ffc1b56e0e8ded346408f5f722bd0"
+    },
+    {
+      "pdf_page": 300,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p300-200dpi.png",
+      "image_sha256": "de7b1f93d7277741f8009b6597218993cc081975849989c887f22d22295285d3"
+    },
+    {
+      "pdf_page": 301,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p301-200dpi.png",
+      "image_sha256": "acee32249a652016fd0bcef38fcfa59aba2d9ee9c80fd8a5e6803c111a21f957"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-336:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        299,
+        300
+      ],
+      "expected_before_text_sha256": "8df6e56f548da22f98678fedd4bb3232756f7f1066dcbbe676ddd704ea78e6f7",
+      "verified_pdf_pages": [
+        299
+      ],
+      "image_pages": [
+        299
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 299,
+          "line_start": 42,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.299 shows Huruf d under Pasal 336 followed by “Cukup jelas.” before the p.300 continuation cue. Removed p.300 header/page-marker spillover and narrowed the source locator to p.299."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-336:huruf-e",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 5,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.300 shows the continuation Huruf e under Pasal 336 followed by “Cukup jelas.”; it ends before Pasal 337."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-337",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 8,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.300 shows Pasal 337 followed by “Cukup jelas.”; it ends before Pasal 338."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-338",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "43ebabbe9113176d6bbcce1afa5f0d3049f153f72e3079603adc19a0c32ce414",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 10,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Ketentuan ini tidak dimaksudkan untuk memidana perbuatan yang dilakukan untuk kegiatan budaya/adat istiadat, keagamaan, atau kepercayaan.",
+      "finding": "Rendered p.300 shows the complete Pasal 338 explanation; it ends before Ayat (1)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-338:ayat-1:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "20a66a26376350d110e3e115dfd54db76987cc5c4f1de9d8bdd3045c82024019",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 15,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “kemampuan kodrat” adalah kemampuan hewan yang alamiah.",
+      "finding": "Rendered p.300 shows Huruf a under Pasal 338 Ayat (1), including the quoted term “kemampuan kodrat”; it ends before Huruf b. Corrected OCR corruption of the quoted term and phrase."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-338:ayat-1:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 18,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.300 shows Huruf b under Pasal 338 Ayat (1) followed by “Cukup jelas.”; it ends before Huruf c."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-338:ayat-1:huruf-c",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "6625e0e5a2617acfebd0bb907527343a66a19bacae5bc0177d72d350ba1ab722",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 20,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “tujuan yang tidak patut” antara lain, selain untuk konsumsi, ilmu pengetahuan, penelitian, dan medis.",
+      "finding": "Rendered p.300 shows the complete Huruf c explanation and quoted term “tujuan yang tidak patut”; it ends before Ayat (2). Corrected OCR substitutions and missing quotation marks."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-338:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 23,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.300 shows Ayat (2) under Pasal 338 followed by “Cukup jelas.”; it ends before Pasal 339."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-339",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "ea60dfd28c340d5de22b2d524c3abcd358c512b1f0870f0f187b6ffd7c68d56c",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 26,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Ketentuan ini dimaksudkan untuk mencegah timbulnya bahaya maupun gangguan lainnya bagi lalu lintas umum.",
+      "finding": "Rendered p.300 shows the complete Pasal 339 explanation; it ends before Pasal 340."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-340",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.300 shows Pasal 340 followed by “Cukup jelas.”; it ends before Pasal 341."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-341",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300
+      ],
+      "expected_before_text_sha256": "915aa05e7c126b797d5821130877478738139c02cb1d58df2d5169ef608b11d7",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 33,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “anak” adalah anak yang belum berumur 7 (tujuh) tahun.",
+      "finding": "Rendered p.300 shows the complete Pasal 341 explanation, including “berumur 7 (tujuh) tahun.”; it ends before Pasal 342."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-342:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        300,
+        301
+      ],
+      "expected_before_text_sha256": "de25e031b44b7a1965940522fe7b0577f26bbb7e8a2a391db6fd0958c224e68d",
+      "verified_pdf_pages": [
+        300
+      ],
+      "image_pages": [
+        300
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 300,
+          "line_start": 38,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “bahan” tidak saja bahan makanan, tetapi juga meliputi kosmetika, pembersih rumah tangga, dan lain sebagainya.",
+      "finding": "Rendered p.300 shows the complete Pasal 342 Ayat (1) explanation. Corrected OCR “sqia” to “saja”; the p.301 image begins at Ayat (2), so the unit is entirely on p.300 and the locator was narrowed."
+    }
+  ]
+}

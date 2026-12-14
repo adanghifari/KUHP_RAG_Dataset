@@ -1,8 +1,29 @@
 # Panduan verifikasi hasil ekstraksi PDF KUHP
 
-Dokumen ini adalah rencana kerja untuk memeriksa teks hasil ekstraksi dua PDF sumber sebelum dipakai sebagai korpus RAG. Metode yang dipilih: **bandingkan teks dari lapisan PDF dengan OCR independen atas gambar halaman; periksa selisih secara visual, lalu ambil sampel dari hasil yang sama**. Ini mengurangi pemeriksaan manual per pasal, tetapi kesamaan dua mesin bukan bukti bahwa teks pasti benar.
+Dokumen ini menetapkan alur untuk memeriksa teks dua PDF sumber sebelum dipakai sebagai korpus RAG. Metode utama membandingkan text layer PyMuPDF dengan OCR Tesseract `ind` pada gambar halaman; setiap selisih bermakna dan sampel hasil sama ditelusuri ke citra PDF. Kesamaan mesin bukan bukti bahwa teks pasti benar.
 
-**Status dokumen:** spesifikasi proses dengan implementasi pilot terbatas pada 13 Desember 2026. OCR `ind` dan pembandingan sudah dijalankan pada 72 unit/73 halaman; seluruh korpus belum. Bukti pilot dan keputusan ada di [laporan pilot](audit/tesseract_ind_pilot/REPORT.md). Tidak ada promosi otomatis atau perubahan status kurasi utama. Holdout terpapar sebelum perbaikan parser; hasilnya deskriptif dan belum meluluskan perluasan korpus.
+**Status terbaru 14 Desember 2026:** diagnostik full-corpus mencakup 1.758 unit pada 403 halaman tanpa kegagalan OCR. Perbandingan hanya mengurangi antrean 0,86% (927 menjadi 919), di bawah gate pra-evaluasi 25%; `machine_agreement` tetap kandidat triase dan tidak ada promosi.
+
+Status target: 412 `verified_source`, 0 `machine_agreement`, 1.346 `needs_review`. Source-review ledger berisi 373 review single-pass (30 pasal, 343 penjelasan), tanpa second reviewer. Antrean: 614 kandidat agreement, 383 critical, 334 ordinary, 15 boundary. Terdapat 12 target hold dalam 10 isu locator/cakupan.
+
+Setelah checkpoint p.344, 84 unit tambahan diverifikasi per halaman/klaster sampai pp.321–323. Pemeriksaan mendeteksi salah baca OCR dan spillover; 13 locator di batch pp.321–323 sempat memakai nomor baris OCR, lalu dikoreksi melalui errata locator append-only yang mempertahankan batch asli. Pasal 85 Ayat (6) tetap ditahan karena isi berada di p.261 sedangkan scope beku menunjuk p.262. Hold Pasal 474 Ayat (5) juga masih terbuka untuk recuration.
+
+
+## Checkpoint dan keputusan metode — 14 Desember 2026
+
+Saat ini scope 1.758 target memuat 412 `verified_source`, 0 `machine_agreement`, dan 1.346 `needs_review`. Verifikasi visual langsung berjumlah 373 unit single-pass (30 pasal dan 343 penjelasan). Gate mesin yang dipraregistrasikan gagal: pengurangan antrean hanya 0,86% dibanding syarat 25%; 614 kandidat agreement tetap nonterminal.
+
+Untuk penyelesaian yang hemat biaya, gunakan dua mesin hanya untuk menyiapkan diff/prioritas. Kelompokkan semua unit berdasarkan halaman PDF, buka satu citra per halaman/klaster, dan validasi seluruh heading, teks, angka, tanda baca, serta batas unit sekaligus. Ini menghindari ekstraksi ulang 403 halaman dan pembukaan PDF per unit. OCR baru hanya dijalankan ulang jika berkas gambar atau hasil terdahulu bermasalah. Hasil yang tidak lulus gate tetap harus dilihat terhadap PDF dan diregistrasikan sebagai `verified_source`.
+
+Jangan mengubah gate 25% setelah run terbuka. Jika ingin menggunakan `machine_agreement`, protokol baru harus dibekukan sebelum run dengan gold independen, holdout baru, ambang false-agreement, dan aturan berhenti yang eksplisit. V3/V4/full-corpus dan gold 30 unit yang telah dibuka bukan holdout penerimaan.
+
+Pekerjaan belum berhenti pada bunyi teks: ada 15 boundary, 12 target hold, 37 relasi penjelasan 2023 `needs_review` (tujuh di antaranya teksnya sudah verified), serta status versi hukum yang belum ditetapkan. Kelulusan RAG mensyaratkan semua mapping, cakupan, versi, dan referensi sumber selesai selain status teks terminal. Rincian urutan kerja dan exit criteria ada di `NEXT_TASKS.md`.
+
+
+
+### Errata locator setelah batch diregistrasikan
+
+Batch sumber dan baris `source_reviews.jsonl` tidak diedit setelah registrasi. Bila review teksnya benar tetapi nomor baris locator keliru, buat errata locator append-only di `audit/full_corpus_v1/source_review_addenda/`, daftarkan dengan `scripts/register_source_review_locator_addendum.py`, dan simpan rekonsiliasinya di `source_review_locator_addenda.jsonl`. Errata hanya boleh mengubah `source_spans`; teks dan status harus tetap sama. Jalankan kedua validator setelah registrasi.
 
 ## 1. Tujuan dan batas pekerjaan
 
@@ -86,7 +107,15 @@ Implementasi pilot memisahkan **`comparison_class`** (termasuk `machine_agreemen
 | `verified_source` | Teks dan batas unit dicocokkan dengan tampilan PDF; bukti halaman dan pemeriksa ada | Bunyi cocok dengan PDF sumber tersebut. |
 | `quarantined` | Selisih/batas gagal diputuskan atau bukti kurang | Tidak boleh digunakan sebagai kutipan hukum aktif. |
 
-Koreksi hanya boleh berasal dari pemeriksaan gambar PDF atau sumber resmi yang jelas, bukan dari pilihan mayoritas mesin/LLM. Simpan `before`, `after`, `unit_id`, `law_id`, `pdf_pages`, SHA-256 PDF, alasan, tanggal, pemeriksa, dan hasil diff. Perubahan tidak boleh menghapus teks kandidat/mentah. Artefak `machine_agreement` juga **belum** menyatakan status hukum efektif; aturan indeks aktif harus diputuskan secara eksplisit pada Task 4–5 dan ditampilkan jujur ke pengguna aplikasi.
+Koreksi hanya boleh berasal dari pemeriksaan gambar PDF atau sumber resmi yang jelas, bukan dari pilihan mayoritas mesin/LLM.
+### Status akhir yang diminta untuk dataset rilis
+
+Skema pilot saat ini memisahkan `comparison_class` dari `review_status`; pertahankan kedua jejak itu agar audit lama tetap dapat dibaca. Untuk korpus rilis, simpan juga satu field eksplisit `text_verification_status`:
+
+- `machine_agreement`: teks PyMuPDF dan OCR Tesseract `ind` cocok setelah normalisasi aman, dan batch/kelompok cakupannya telah lulus holdout baru serta audit agreement yang ditetapkan sebelumnya. Status ini menghemat review manual per unit; status ini tidak berarti unit tersebut dibaca visual satu per satu.
+- `verified_source`: selisih, batas unit, atau sampel yang diperiksa telah dicocokkan dengan citra PDF dan teks finalnya memiliki bukti halaman/hash.
+
+Setiap unit dalam cakupan rilis harus berakhir pada salah satu dari dua nilai tersebut. `needs_review` dan `quarantined` hanya status kerja sementara; tidak boleh tersisa di korpus siap pakai. Jika sampel agreement gagal, batch terkait tidak dinaikkan statusnya sampai aturan pembanding diperbaiki dan dievaluasi lagi pada holdout baru. Status teks tetap terpisah dari penentuan keberlakuan hukum. Simpan `before`, `after`, `unit_id`, `law_id`, `pdf_pages`, SHA-256 PDF, alasan, tanggal, pemeriksa, dan hasil diff. Perubahan tidak boleh menghapus teks kandidat/mentah. Artefak `machine_agreement` juga **belum** menyatakan status hukum efektif; aturan indeks aktif harus diputuskan secara eksplisit pada Task 4–5 dan ditampilkan jujur ke pengguna aplikasi.
 
 ## 7. Artefak yang harus ada
 
@@ -117,10 +146,63 @@ Pemeriksaan: `python scripts/validate_curated.py`, `python scripts/validate_tess
 
 ## 9. Kriteria selesai untuk tahap verifikasi ekstraksi
 
-- Semua 624 pasal 2023 dan 55 butir Pasal VII 2026 memiliki rekaman pembandingan/status; bagian penjelasan yang dipakai mempunyai cakupan terpisah. Tidak ada ID atau halaman sumber yang hilang tanpa catatan kegagalan.
+- Semua 624 pasal 2023, 55 butir Pasal VII 2026, dan unit penjelasan dalam cakupan mempunyai rekaman pembandingan. Keluaran rilis memberi setiap unit tepat satu `text_verification_status`: `machine_agreement` (setelah gate kelompok lulus) atau `verified_source`. Tidak ada unit dalam cakupan yang tersisa `needs_review`/`quarantined`, dan tidak ada ID atau halaman sumber hilang tanpa catatan kegagalan.
 - Setiap selisih bermakna sudah diputuskan dari gambar PDF atau dikarantina; setiap koreksi memiliki teks sebelum/sesudah dan bukti halaman/hash. Selisih `format_only` tetap tercatat.
 - Sampel dari hasil yang sama telah dipilih secara dapat direproduksi dan hasilnya dilaporkan. Jika ditemukan kesalahan yang lolos, aturan diperbaiki dan pembandingan diulang sebelum status dinaikkan.
 - `machine_agreement` dan `verified_source` dibedakan dalam data, validator, dokumentasi, dan tampilan aplikasi. Tidak ada promosi otomatis ke `verified_source` hanya karena dua mesin setuju.
 - Tidak ada unit karantina masuk indeks aktif. Pembuatan snapshot hukum efektif tetap menunggu pemeriksaan status/versi pada Task 4.
 
 **Catatan keputusan:** pendekatan ini mengurangi *jumlah unit yang perlu dibaca manual* jika pembanding cukup baik dan selisih format tersaring. Besar penghematan belum dapat dijanjikan dari angka pembanding en-US saat ini; ukur melalui pilot OCR bahasa Indonesia terlebih dahulu.
+
+
+## Checkpoint diagnostik full-corpus v1 — 14 Desember 2026
+
+- Pembandingan diagnostik mencakup 1.758 target (624 pasal, 55 butir perubahan, 1.079 penjelasan) pada 403 halaman. Tidak ada kegagalan OCR. Detail run, konfigurasi, hash sumber, dan tabel kelas ada di `audit/full_corpus_v1/`.
+- Candidate: 839 `machine_agreement`, 397 `ordinary_text`, 423 `critical_text`, 99 `missing_or_boundary`. Antrean 919/1.758 versus baseline 927/1.758; penurunan 0,86%, sehingga gate pra-evaluasi 25% tetap gagal.
+- Sampel agreement dipilih sebelum visual review, 30 unit/30 halaman berstrata. Kedua mesin cocok dengan transkripsi visual single-pass pada 30/30 sampel; false agreement yang teramati 0. Ini diagnostik saja, bukan tingkat kesalahan populasi atau pengesahan hukum.
+- Saat diagnostik full-corpus dijalankan, ledger memiliki 39 `verified_source`, 0 `machine_agreement`, dan 1.719 `needs_review`. Setelah run, 29 pasal diverifikasi langsung ke citra PDF: 100–101 p.38; 103–104 p.39; 105–106 p.39–40; 110 p.40–41; 112–113 p.41–42; 114–116 p.42; 118 p.43; 120 p.43–44; 121 p.44; 123, 125–126 p.45; 127–129 p.46; 238–241 p.76–78; dan 369–372 p.124–125. Status kini 68 `verified_source`, 0 `machine_agreement`, dan 1.690 `needs_review`. Locator batas yang terbukti salah dipersempit agar hanya mencakup teks pasal; `comparison_class` tetap bukan status terminal dan semua review masih single-pass.
+- Holdout V4 dan full-corpus v1 kini sudah terekspos sebagai diagnostik. Setiap acceptance berikutnya harus memakai holdout baru yang dibekukan sebelum OCR.
+- Artefak dan reproduksi: `audit/full_corpus_v1/README.md`, `audit/full_corpus_v1/agreement_audit/REPORT.md`, `scripts/run_full_corpus_diagnostic_v1.py`, `scripts/freeze_visual_gold.py`, dan `scripts/compare_visual_gold.py`.
+
+## Update review sumber — 14 Desember 2026
+
+Pada checkpoint pp.310–312, lima batch pasca-run telah memuat 54 review unit: 30 pasal dan 24 penjelasan. Batch p.267 memeriksa 11 unit pada satu halaman; batch p.310–312 memeriksa 10 unit penjelasan menggunakan tiga halaman. Koreksi mencakup OCR kata, tanda baca/rujukan silang, batas lintas halaman, dan pelepasan teks yang berasal dari unit tetangga. Semua perubahan mempertahankan teks sebelum review, span awal, span final, hash sumber/gambar, dan temuan. Review masih single-pass.
+
+Target `UU-1-2023:penjelasan:pasal-110:ayat-5` ditahan karena PDF menampilkan Ayat (3), bukan Ayat (5). Target `UU-1-2023:penjelasan:pasal-411:ayat-3` juga ditahan: teksnya mencakup Ayat (3) dan Ayat (4), sementara scope beku tidak memiliki target Ayat (4). Detail dua hold ada di `source_review_holds.jsonl`; keduanya tidak diubah statusnya. Pada checkpoint tersebut status scope 93 `verified_source`, 0 `machine_agreement`, 1.665 `needs_review`; antrean berisi 77 boundary, 398 critical, 382 ordinary, dan 808 kandidat agreement.
+
+Validator full-corpus lulus 58/58 pemeriksaan integritas dan validator kurasi lulus struktur/span. Ini belum berarti gate penerimaan lulus: `rag_acceptance` tetap `NOT_PASSED`, tidak ada target berstatus `machine_agreement`, dan semua review sumber masih single-pass. Snapshot 1.686 unit yang sempat tertimpa nama berkas telah direkonstruksi dengan hash yang cocok; pada saat itu snapshot aktif berisi 1.665 unit. Rincian di `audit/full_corpus_v1/SNAPSHOT_RECOVERY.md`.
+
+
+## Checkpoint historis — review sumber pp.69–71 (14 Desember 2026)
+
+Satu batch berisi 7 unit UU 1/2026 diverifikasi terhadap citra sumber pp.69–71: Pasal 466 Ayat (4) dan (5), Pasal 473 Ayat (4) dan (5), Pasal 599A, serta Angka 53 dan 54. Semua status diperbarui melalui registrar setelah hash PDF, citra, teks sebelum review, scope, dan span lolos pemeriksaan. Batch memakai single-pass visual comparison setelah teks kandidat terlihat; bukan transkripsi independen. Pada Pasal 599A, citra menunjukkan `Angka 47`; string OCR mentah `Angka4T` tetap dipertahankan dan temuan ini didokumentasikan.
+
+Pasal 466 Ayat (5) frozen pada p.68 **tidak** dipromosikan: citra 400 dpi menunjukkan `Cukup jelas.` berada setelah Ayat (3), lalu ada cue `Ayat (4) ...`. Target tersebut ditahan `needs_review` sampai recuration merekonsiliasi unit Ayat (3), frozen ID, dan unit lanjutan di p.69.
+
+Setelah batch ini: 126 `verified_source`, 0 `machine_agreement`, 1.632 `needs_review`; 87 review sumber single-pass; 5 target hold; validator full-corpus 65/65 dan validator curated struktural lulus. Acceptance tetap `NOT_PASSED`. Rincian ada di batch `penjelasan_uu2026_p069-071_pasals466-473-599A_items53-54_v1.json`, `source_review_holds.jsonl`, dan snapshot queue yang dirujuk `audit/full_corpus_v1/README.md`.
+
+
+## Checkpoint historis — review sumber pp.256–263 (14 Desember 2026)
+
+Batch tujuh unit diverifikasi pada p.256 (Pasal 72 Ayat (2)–(4)), p.257 (Pasal 73 Ayat (5) fragment-2), p.260 (Pasal 82 Ayat (2)–(3)), dan p.261 (Pasal 85 Ayat (5) fragment-2). Perbaikan bunyi mencakup `1 (satu) pidana`, `dijalani`, dan `harus`; setiap perubahan mempertahankan teks sebelum review, source span, hash PDF/gambar, dan temuan.
+
+Empat frozen target ditahan setelah citra menunjukkan locator berbeda: Pasal 73 Ayat (5) p.257 menunjuk Ayat (3); Pasal 85 Ayat (5) p.261 menunjuk isi Ayat (3); Pasal 85 Ayat (6) p.262 menunjuk teks header halaman, sedangkan sumber p.262 dimulai dengan Ayat (7); dan Pasal 92 Ayat (5) p.263 menunjuk isi Ayat (3). Semua tetap `needs_review`; recuration satu-ke-satu wajib sebelum status terminal.
+
+Checkpoint ini: 133 `verified_source`, 0 `machine_agreement`, 1.625 `needs_review`; 94 source-review record single-pass; 9 target hold pada 7 isu; 39 boundary, 398 critical, 382 ordinary, dan 806 kandidat agreement. Validator full-corpus 65/65 dan curated structural/span `PASS`; gate RAG `NOT_PASSED`. Detail ada pada batch `penjelasan_uu2023_p256-263_pasals72-85-92_v1.json`, `SOURCE_REVIEW_HOLDS.md`, dan snapshot aktif terbaru.
+
+
+## Update review sumber pp.289–292 — 14 Desember 2026
+
+Batch empat unit diverifikasi pada p.289 (Pasal 258 Ayat (2)–(3)), p.290 (Pasal 261 Ayat (2)), dan p.292 (Pasal 278 Ayat (3)). Citra menegaskan bunyi, label ayat, dan batas sebelum unit berikutnya.
+
+Frozen target Pasal 257 Ayat (5) p.289 ditahan karena baris sumber yang ditunjuk berlabel Ayat (2), lalu diikuti Ayat (3) dan Ayat (4); statusnya tetap `needs_review` sampai recuration menentukan hubungan dengan halaman sebelumnya dan manifest beku.
+
+Checkpoint setelah batch p289–292: 137 `verified_source`, 0 `machine_agreement`, 1.621 `needs_review`; 98 source-review record single-pass; 10 target hold pada 8 isu; 35 boundary, 398 critical, 382 ordinary, dan 806 kandidat agreement. Validator full-corpus 65/65 dan curated structural/span `PASS`; gate RAG `NOT_PASSED`. Batch: `penjelasan_uu2023_p289-292_pasals258-278_v1.json`.
+
+## Checkpoint historis — review sumber pp.313 dan 317 (14 Desember 2026)
+
+Tiga unit diverifikasi: Pasal 426 Ayat (2) dan Pasal 428 Ayat (2) pada p.313, serta Pasal 449 Ayat (2) pada p.317. Bukti berupa citra 200 dpi, SHA-256 PDF/gambar/teks, span sumber, teks sebelum/sesudah, temuan, dan snapshot antrean dicatat pada `audit/full_corpus_v1/source_review_batches/penjelasan_uu2023_p313-317_pasals426-428-449_v1.json` dan ledger terkait. Review ini single-pass.
+
+Citra p.313 jelas menunjukkan label Ayat (2) dan teks Pasal 426 “Cukup jelas.” Namun unit normatif `UU-1-2023:pasal-426:ayat-2` belum ada di `normative_units.jsonl`; teks penjelasan telah berstatus `verified_source`, tetapi `mapping_status` tetap `needs_review` dan unit ini belum boleh masuk indeks RAG.
+
+Checkpoint kini: 140 `verified_source`, 0 `machine_agreement`, 1.618 `needs_review`; 101 source-review record single-pass; 10 target hold pada 8 isu; 32 boundary, 398 critical, 382 ordinary, dan 806 kandidat agreement. Validator full-corpus lulus 65 pemeriksaan dan curated structural/span `PASS`; gate RAG tetap `NOT_PASSED`. Snapshot terbaru tercatat di `audit/full_corpus_v1/README.md`.

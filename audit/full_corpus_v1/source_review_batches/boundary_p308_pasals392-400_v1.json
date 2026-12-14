@@ -1,0 +1,289 @@
+{
+  "batch_id": "full-corpus-v1-boundary-p308-pasals392-400-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after candidate text and locators were inspected; not a blind independent transcription. Rendered source p.308 was checked as a page cluster for each listed heading, complete text, punctuation, and adjacent boundary. p.309 was also checked as context for Pasal 400. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_boundary_p308_pasals392-400_v1.jsonl",
+  "context_pages": [
+    309
+  ],
+  "images": [
+    {
+      "pdf_page": 308,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p308-200dpi.png",
+      "image_sha256": "be7ab98446408a9e4a5e4b15527830e8bc1d630efba351c868ee7c4daa3c3edc"
+    },
+    {
+      "pdf_page": 309,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p309-200dpi.png",
+      "image_sha256": "60d585223648ffbfa74c2f2f68aded6637b454b6b5cdece25add0ec30295ef12"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-392",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "d45f89087f3533a6839fb35960082e9c7b7eecab9915e93a03c9f19c64232649",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 6,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Surat dalam ketentuan ini sifatnya lebih penting daripada Surat pada umumnya, oleh karena itu ancaman pidananya lebih berat daripada ancaman pidana pada perbuatan yang diatur dalam Pasal 389.",
+      "finding": "Rendered p.308 shows the Pasal 392 heading and text. The source reads ‘umumnya’ and ‘Pasal 389’; those correct two OCR errors in the candidate. The text ends before the separate Pasal 393 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-393",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 10,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 393 followed by ‘Cukup jelas.’, ending before Pasal 394."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-394",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 13,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 394 followed by ‘Cukup jelas.’, ending before Pasal 395."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-395:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "db09fa4d222243c05ee30b25c849e9d05710c89e9a97cc85686af30b288a6227",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 17,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan “Surat keterangan tentang keadaan kesehatan” termasuk kesehatan fisik dan kesehatan jiwa.\nYang dimaksud dengan “Surat keterangan tentang kematian” termasuk keterangan kematian seseorang atau sebab kematian (visum et repertum).",
+      "finding": "Rendered p.308 shows Pasal 395 Ayat (1), with both explanatory paragraphs. The source uses curly quotation marks and spells the Latin term ‘visum et repertum’; these replace straight quotes and the garbled OCR ending. The unit ends before Ayat (2)."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-395:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 22,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 395 Ayat (2) followed by ‘Cukup jelas.’, ending before the distinct Ayat (3). The separate frozen Ayat (5) hold was not changed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-396",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 27,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 396 followed by ‘Cukup jelas.’, ending before Pasal 397."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-397",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 30,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 397 followed by ‘Cukup jelas.’, ending before Pasal 398."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-398",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "d0e9b91daa742e6a2d32f376e9e29e01cca5252b36ce643463c215b9dae8ce7f",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 33,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Perbuatan yang dilarang dalam ketentuan ini melanggar ketentuan peraturan perundang-undangan di bidang keimigrasian.",
+      "finding": "Rendered p.308 shows Pasal 398 followed by ‘Perbuatan yang dilarang dalam ketentuan ini melanggar ketentuan peraturan perundang-undangan di bidang keimigrasian.’ The text ends before Pasal 399."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-399",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 36,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 399 followed by ‘Cukup jelas.’, ending before Pasal 400."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-400",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        308,
+        309
+      ],
+      "expected_before_text_sha256": "a5e8aed3b333e7a6857eafa1265a91d7eb341c5048f675a3ec8935a465b0e821",
+      "verified_pdf_pages": [
+        308
+      ],
+      "image_pages": [
+        308
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 308,
+          "line_start": 38,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered p.308 shows Pasal 400 followed by ‘Cukup jelas.’ and then a Pasal 401 continuation cue. Context image p.309 begins Pasal 401; the candidate’s p.309 footer/page-marker lines are outside Pasal 400 and were removed from the verified span.",
+      "context_pdf_pages": [
+        309
+      ]
+    }
+  ]
+}

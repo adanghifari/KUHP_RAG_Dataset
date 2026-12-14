@@ -1,0 +1,43 @@
+{
+  "batch_id": "full-corpus-v1-boundary-p323-pasal474-ayat2-source-review-2026-12-14",
+  "reviewed_at": "2026-12-14",
+  "review_method": "Manual visual comparison after candidate text and locator were inspected; not a blind independent transcription. On rendered PDF p.323, the complete Ayat (2) label, wording, punctuation, and boundary against the neighboring Ayat (1), Ayat (3), and Pasal 475 cue were checked. Single-pass source-text verification only; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_boundary_p323_pasal474_ayat2_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 323,
+      "image_path": "audit/full_corpus_v1/source_review_images/UU-1-2023-p323-200dpi.png",
+      "image_sha256": "4be669da62696f3cc815653d46f58ad55be4b179cdda9ce114eabbe8a9801195"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-474:ayat-2",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        323
+      ],
+      "expected_before_text_sha256": "229d3256027302c828a1bf3144263c435046f35465a9f6aa565de2b849901d59",
+      "verified_pdf_pages": [
+        323
+      ],
+      "image_pages": [
+        323
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 323,
+          "line_start": 32,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Cukup jelas.",
+      "finding": "Rendered PDF p.323 shows the Pasal 474 heading, then Ayat (1), Ayat (2), and Ayat (3). The Ayat (2) label is followed by exactly ‘Cukup jelas.’ and ends before the distinct Ayat (3) label. The later Pasal 475 cue is outside this unit. This verifies only Pasal 474 Ayat (2); the separate held Pasal 474 Ayat (5) locator conflict remains unresolved."
+    }
+  ]
+}

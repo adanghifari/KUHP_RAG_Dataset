@@ -1,0 +1,14 @@
+{
+  "selection_sha256": "8cfe20ccde5a6f599158be700a5a7148bac853dda624c42f2f3a33ee793d2b2e",
+  "gold_sha256": "7c3657342afe36bbcc6fae05379460a96d3b46bced66b240e62b99120c5d8d3e",
+  "gold_units": 24,
+  "visual_gold_completed_before_ocr": true,
+  "comparison_outputs_inspected_before_freeze": false,
+  "freeze_date_client": "2026-12-14",
+  "notes": [
+    "Gold transcribed from rendered source PDF page images before V4 OCR run.",
+    "UU-1-2026 item 55 is only the visible p.39 segment and is not full-item verification.",
+    "Explanations use only text under their exact selected heading; adjacent page furniture and next-unit headings are excluded.",
+    "V4 visual recheck corrected earlier mapping notes: selected UU-1-2023 Pasal 110 is Ayat (1); Pasal 413 text is the family-batih sentence."
+  ]
+}

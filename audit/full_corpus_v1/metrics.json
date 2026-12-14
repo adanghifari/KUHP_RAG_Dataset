@@ -1,0 +1,32 @@
+{
+  "run_id": "2026-12-14_full-corpus-diagnostic-v1",
+  "status": "diagnostic_complete_no_status_promotion",
+  "units": 1758,
+  "unique_pages": 403,
+  "ocr_page_failures": 0,
+  "baseline": {
+    "units": 1758,
+    "classes": {
+      "critical_text": 418,
+      "ordinary_text": 393,
+      "machine_agreement": 831,
+      "missing_or_boundary": 116
+    },
+    "review_queue": 927
+  },
+  "candidate": {
+    "units": 1758,
+    "classes": {
+      "critical_text": 423,
+      "ordinary_text": 397,
+      "machine_agreement": 839,
+      "missing_or_boundary": 99
+    },
+    "review_queue": 919
+  },
+  "review_queue_reduction": 0.008629989212513456,
+  "duration_seconds": 401.0849308000179,
+  "visual_gold_or_adjudication": false,
+  "curation_statuses_changed": false,
+  "interpretation": "Comparison classes route follow-up work only; no corpus unit is promoted by this run."
+}
