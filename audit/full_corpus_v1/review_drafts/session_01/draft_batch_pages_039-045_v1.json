@@ -1,0 +1,467 @@
+{
+  "draft_id": "session_01_pages_039-045_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "context_only_pdf_pages": [],
+  "rendered_images": [
+    {
+      "pdf_page": 39,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p039-200dpi.png",
+      "dpi": 200,
+      "sha256": "a8ba9edb893480a2a7da5afa3b2b8d03e05098d03c5c4064edbbf53023bb2700",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 40,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p040-200dpi.png",
+      "dpi": 200,
+      "sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 41,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p041-200dpi.png",
+      "dpi": 200,
+      "sha256": "cfecbcf9d9a47b6440a04f280238c6da7c28f166b0f83105d4be9897f408fa21",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 42,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p042-200dpi.png",
+      "dpi": 200,
+      "sha256": "dc9605939cbe96c9298bfc97d86a190f724e5c265e0af043f2f82d17157f3c63",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 43,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p043-200dpi.png",
+      "dpi": 200,
+      "sha256": "a96ec2c80cc28b9fe0d5c53b4a81a8c32c8ef7a4382dd9b598491b44ef6a48c1",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 44,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p044-200dpi.png",
+      "dpi": 200,
+      "sha256": "baadf4f9cf14df2803e1bc4ff95fc30e6f290a4db980551bcceea0daf4884ccf",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 45,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p045-200dpi.png",
+      "dpi": 200,
+      "sha256": "0986855cf66233ede391eee8cb151ecf31e8582bf7011f5e1d4d763f3270e21f",
+      "use": "reviewed_page"
+    }
+  ],
+  "units_in_draft": 9,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only worklist ordinals 96-104 are reviewed in this draft; no adjacent unit is included.",
+    "Citations and body text were checked against the rendered PDF, while page 41-45 boundary context was used only to exclude headings following assigned articles.",
+    "Proposed page scope was narrowed for Pasal 117 and Pasal 122 after visual confirmation that the assigned article ended on the preceding page.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status, queue, ledger, curated record, or registration mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 96,
+      "unit_id": "UU-1-2023:pasal-102",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c29f20ad29fb932d86c48c66a99935ec3c046498befcdad53aa80bac0276d41e",
+      "before_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan\n                     pidana mati diatur dengan Undang-Undang.\n\n                                      Paragraf 2\n                                  Tindakan",
+      "proposed_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana mati diatur dengan Undang-Undang.",
+      "original_pdf_pages": [
+        39
+      ],
+      "proposed_pdf_pages": [
+        39
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 39,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p039-200dpi.png",
+          "dpi": 200,
+          "sha256": "a8ba9edb893480a2a7da5afa3b2b8d03e05098d03c5c4064edbbf53023bb2700",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.39 mengonfirmasi bunyi Pasal 102. Kandidat memasukkan heading ‘Paragraf 2 Tindakan’ setelah kalimat Pasal 102; heading tersebut berada di luar unit Pasal 102 dan dihapus dari proposed text."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 39,
+          "line_start": 5,
+          "line_end": 7
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 97,
+      "unit_id": "UU-1-2023:pasal-107",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d0ab437aac3fedc86035138e69b76af437847fe03c26870861b5b0fa316aab3c",
+      "before_text": "Tindakan perawatan di lembaga dikenakan berdasarkan\n                   keadaan pribadi terdakwa serta demi kepentingan terdakwa\n                   dan masyarakat.",
+      "proposed_text": "Tindakan perawatan di lembaga dikenakan berdasarkan keadaan pribadi terdakwa serta demi kepentingan terdakwa dan masyarakat.",
+      "original_pdf_pages": [
+        40
+      ],
+      "proposed_pdf_pages": [
+        40
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 40,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p040-200dpi.png",
+          "dpi": 200,
+          "sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.40 mengonfirmasi bunyi Pasal 107 lengkap. Spasi tata letak dinormalisasi; tidak ada heading lain yang dimasukkan ke proposed text."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 21,
+          "line_end": 24
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 98,
+      "unit_id": "UU-1-2023:pasal-108",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9a9b992bc2523413f5fbe04c47d49fff8cc0082c3e8944f5669f1bdf0f041f9c",
+      "before_text": "Tindakan perbaikan akibat Tindak Pidana adalah upaya\n                  memulihkan atau memperbaiki kerusakan akibat Tindak\n                     Pidana menjadi seperti semula.",
+      "proposed_text": "Tindakan perbaikan akibat Tindak Pidana adalah upaya memulihkan atau memperbaiki kerusakan akibat Tindak Pidana menjadi seperti semula.",
+      "original_pdf_pages": [
+        40
+      ],
+      "proposed_pdf_pages": [
+        40
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 40,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p040-200dpi.png",
+          "dpi": 200,
+          "sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.40 mengonfirmasi bunyi Pasal 108 lengkap. Pemenggalan baris tata letak dinormalisasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 26,
+          "line_end": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 99,
+      "unit_id": "UU-1-2023:pasal-109",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "f88d32a806fd6cb2c7ef9a8abe96948533f5ee435138027920a16842f84af8a7",
+      "before_text": "Tindakan penyerahan terdakwa kepada pemerintah atau\n                   seseorang dikenakan demi kepentingan terdakwa dan\n                     masyarakat.",
+      "proposed_text": "Tindakan penyerahan terdakwa kepada pemerintah atau seseorang dikenakan demi kepentingan terdakwa dan masyarakat.",
+      "original_pdf_pages": [
+        40
+      ],
+      "proposed_pdf_pages": [
+        40
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 40,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p040-200dpi.png",
+          "dpi": 200,
+          "sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.40 mengonfirmasi bunyi Pasal 109 lengkap. Pemenggalan baris tata letak dinormalisasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 31,
+          "line_end": 34
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 100,
+      "unit_id": "UU-1-2023:pasal-111",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7a5c44e091ea86a886d78308a112f07e5e56529514d952c355a4caf5c8abb3f0",
+      "before_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan\n                 pidana dan tindakan sebagaimana dimaksud dalam\n                      Pasal 68 sampai dengan Pasal 110 diatur dengan Peraturan\n                      Pemerintah.\n\n                                Bagian Ketiga\n                         Diversi, Tindakan, dan Pidana bagi Anak\n\n                                     Paragraf 1\n                                          Diversi",
+      "proposed_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana dan tindakan sebagaimana dimaksud dalam Pasal 68 sampai dengan Pasal 110 diatur dengan Peraturan Pemerintah.",
+      "original_pdf_pages": [
+        41
+      ],
+      "proposed_pdf_pages": [
+        41
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 41,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p041-200dpi.png",
+          "dpi": 200,
+          "sha256": "cfecbcf9d9a47b6440a04f280238c6da7c28f166b0f83105d4be9897f408fa21",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.41 mengonfirmasi bunyi Pasal 111 lengkap. Kandidat juga memasukkan heading ‘Bagian Ketiga’, ‘Diversi, Tindakan, dan Pidana bagi Anak’, serta ‘Paragraf 1 Diversi’; seluruhnya berada setelah akhir Pasal 111 dan dikeluarkan dari proposed text."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 41,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 101,
+      "unit_id": "UU-1-2023:pasal-117",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d34f86d49e45ea233cd8a67b3060f332ee2dae620dec550f595575e32938f7ab",
+      "before_text": "Ketentuan mengenai diversi, tindakan, dan pidana\n                   sebagaimana dimaksud dalam Pasal 112 sampai dengan\n                     Pasal 116 dilaksanakan sesuai dengan ketentuan peraturan\n                    perundang-undangan.\n\n\n\n\n                               Bagian Keempat\n                       Pidana dan Tindakan bagi Korporasi\n\n                                     Paragraf 1\n                                     Pidana",
+      "proposed_text": "Ketentuan mengenai diversi, tindakan, dan pidana sebagaimana dimaksud dalam Pasal 112 sampai dengan Pasal 116 dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "original_pdf_pages": [
+        42,
+        43
+      ],
+      "proposed_pdf_pages": [
+        42
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 42,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p042-200dpi.png",
+          "dpi": 200,
+          "sha256": "dc9605939cbe96c9298bfc97d86a190f724e5c265e0af043f2f82d17157f3c63",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.42 menunjukkan Pasal 117 berakhir pada p.42. Kandidat memasukkan heading ‘Bagian Keempat Pidana dan Tindakan bagi Korporasi’ dan mencantumkan p.43; heading bagian berikutnya bukan bagian Pasal 117, sehingga proposed page scope dikoreksi menjadi p.42 saja."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 42,
+          "line_start": 34,
+          "line_end": 38
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 102,
+      "unit_id": "UU-1-2023:pasal-119",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b0a0bf152c419cc49d4f3a68c311d371076aab7653566fa84907c958a1e7a624",
+      "before_text": "Pidana pokok sebagaimana dimaksud dalam Pasal 118\n                     huruf a adalah pidana denda.",
+      "proposed_text": "Pidana pokok sebagaimana dimaksud dalam Pasal 118 huruf a adalah pidana denda.",
+      "original_pdf_pages": [
+        43
+      ],
+      "proposed_pdf_pages": [
+        43
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 43,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p043-200dpi.png",
+          "dpi": 200,
+          "sha256": "a96ec2c80cc28b9fe0d5c53b4a81a8c32c8ef7a4382dd9b598491b44ef6a48c1",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.43 mengonfirmasi bunyi Pasal 119 lengkap. Spasi tata letak dinormalisasi; unit dibatasi sebelum Pasal 120."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 43,
+          "line_start": 16,
+          "line_end": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 103,
+      "unit_id": "UU-1-2023:pasal-122",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "4a233c2feb41160479f8155ff19636ba3cc1c36be22b461b78d0ffcb639c767e",
+      "before_text": "(1) Pidana denda wajib dibayar dalam jangka waktu\n                             tertentu yang dimuat dalam putusan pengadilan.\n                   (2) Putusan pengadilan sebagaimana dimaksud pada\n                          ayat (1) dapat menentukan pembayaran pidana denda\n                        dengan cara mengangsur.\n                   (3) Jika pidana denda sebagaimana dimaksud pada ayat (1)\n                      tidak dibayar dalam jangka waktu yang telah\n                            ditentukan, kekayaan atau pendapatan Korporasi dapat\n                             disita dan dilelang oleh jaksa untuk melunasi pidana\n                        denda yang tidak dibayar.\n                   (4) Dalam hal kekayaan atau pendapatan Korporasi tidak\n                       mencukupi untuk melunasi pidana denda sebagaimana\n                     dimaksud pada ayat (3), Korporasi dikenai pidana\n                         pengganti berupa pembekuan sebagian atau seluruh\n                           kegiatan usaha Korporasi.\n\n                                                   7I\n                               -45-\n\n                                      Paragraf 2\n                                 Tindakan",
+      "proposed_text": "(1) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan.\n(2) Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur.\n(3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan Korporasi dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar.\n(4) Dalam hal kekayaan atau pendapatan Korporasi tidak mencukupi untuk melunasi pidana denda sebagaimana dimaksud pada ayat (3), Korporasi dikenai pidana pengganti berupa pembekuan sebagian atau seluruh kegiatan usaha Korporasi.",
+      "original_pdf_pages": [
+        44,
+        45
+      ],
+      "proposed_pdf_pages": [
+        44
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 44,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p044-200dpi.png",
+          "dpi": 200,
+          "sha256": "baadf4f9cf14df2803e1bc4ff95fc30e6f290a4db980551bcceea0daf4884ccf",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.44 menunjukkan Pasal 122 Ayat (1)–(4) berakhir lengkap di p.44. Kandidat mencantumkan p.45 dan menambahkan heading ‘Paragraf 2 Tindakan’; p.45 berisi bagian setelah Pasal 122, sehingga proposed page scope dikoreksi menjadi p.44 saja."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 44,
+          "line_start": 28,
+          "line_end": 43
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 104,
+      "unit_id": "UU-1-2023:pasal-124",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "5fccb4a7c06515478d55c8e57f04c775ec1fb407d09c566ba57b0597ce02ae61",
+      "before_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan\n                     pidana dan tindakan bagi Korporasi sebagaimana dimaksud\n                  dalam Pasal 118 sampai dengan Pasal 123 diatur dengan\n                      Peraturan Pemerintah.\n\n                                Bagian Kelima\n                                  Perbarengan",
+      "proposed_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana dan tindakan bagi Korporasi sebagaimana dimaksud dalam Pasal 118 sampai dengan Pasal 123 diatur dengan Peraturan Pemerintah.",
+      "original_pdf_pages": [
+        45
+      ],
+      "proposed_pdf_pages": [
+        45
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 45,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p045-200dpi.png",
+          "dpi": 200,
+          "sha256": "0986855cf66233ede391eee8cb151ecf31e8582bf7011f5e1d4d763f3270e21f",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.45 mengonfirmasi bunyi Pasal 124 lengkap. Kandidat memasukkan heading ‘Bagian Kelima Perbarengan’ setelah akhir pasal; heading bagian tersebut dikeluarkan dari proposed text."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 45,
+          "line_start": 13,
+          "line_end": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

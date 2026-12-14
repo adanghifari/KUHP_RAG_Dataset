@@ -1,0 +1,576 @@
+{
+  "draft_id": "session_01_pages_054-056_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    54,
+    55
+  ],
+  "context_only_pdf_pages": [
+    56
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 54,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+      "dpi": 200,
+      "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 55,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+      "dpi": 200,
+      "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 56,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p056-200dpi.png",
+      "dpi": 200,
+      "sha256": "d2c821d7ce3a72b393a1a793994021e9def9c7baec89dda913c6d0e541256b5c",
+      "use": "boundary_context_only_for_session_ordinal_142"
+    }
+  ],
+  "units_in_draft": 12,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only worklist ordinals 131-142 are included. p.56 is boundary context only for Pasal 167; Pasal 168 and subsequent units are not reviewed in this batch.",
+    "Proposed scope narrowed for Pasal 159 (p.54 only) and Pasal 167 (p.55 only) after direct visual confirmation of their endings.",
+    "Pasal 166 candidate OCR typo “digunalan” corrected to the visually confirmed “digunakan”.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status, queue, ledger, curated record, or registration mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 131,
+      "unit_id": "UU-1-2023:pasal-156",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b0f69411f86b2e0dcd4df357f2ee498fbf96d168d3d29df696b9838df7d0dbf8",
+      "before_text": "Kekerasan adalah setiap perbuatan dengan atau tanpa\n                 menggunakan kekuatan fisik yang menimbulkan bahaya\n                     bagi badan atau nyawa, mengakibatkan penderitaan fisik,\n                    seksual, atau psikologis, dan merampas kemerdekaan,\n                   termasuk menjadikan orang pingsan atau tidak berdaya.",
+      "proposed_text": "Kekerasan adalah setiap perbuatan dengan atau tanpa\n                 menggunakan kekuatan fisik yang menimbulkan bahaya\n                     bagi badan atau nyawa, mengakibatkan penderitaan fisik,\n                    seksual, atau psikologis, dan merampas kemerdekaan,\n                   termasuk menjadikan orang pingsan atau tidak berdaya.",
+      "original_pdf_pages": [
+        54
+      ],
+      "proposed_pdf_pages": [
+        54
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 54,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+          "dpi": 200,
+          "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.54 menunjukkan Pasal 156 lengkap pada satu halaman. Bunyi kalimat, termasuk frasa kekuatan fisik dan akibatnya, cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_end": 31,
+          "line_start": 26
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 132,
+      "unit_id": "UU-1-2023:pasal-157",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0dc44de6d8a41543df97b08e6ee188fadfb2aac5e8d11881fb5196721798b14c",
+      "before_text": "Ancaman Kekerasan adalah setiap perbuatan berupa\n                    ucapan, tulisan, gambar, simbol, atau gerakan tubuh, baik\n                   dengan maupun tanpa menggunakan sarana dalam bentuk\n                       elektronik atau nonelektronik yang dapat menimbulkan rasa\n                        takut, cemas, atau khawatir akan dilakukannya Kekerasan.",
+      "proposed_text": "Ancaman Kekerasan adalah setiap perbuatan berupa\n                    ucapan, tulisan, gambar, simbol, atau gerakan tubuh, baik\n                   dengan maupun tanpa menggunakan sarana dalam bentuk\n                       elektronik atau nonelektronik yang dapat menimbulkan rasa\n                        takut, cemas, atau khawatir akan dilakukannya Kekerasan.",
+      "original_pdf_pages": [
+        54
+      ],
+      "proposed_pdf_pages": [
+        54
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 54,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+          "dpi": 200,
+          "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.54 menunjukkan Pasal 157 lengkap. Istilah nonelektronik dan susunan unsur ancaman cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_end": 38,
+          "line_start": 33
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 133,
+      "unit_id": "UU-1-2023:pasal-158",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "8f87c3d457209ad48a25409b37ffe84bd0ba44147040cab1ed39846676cb31c6",
+      "before_text": "Di Muka Umum adalah di suatu tempat atau Ruang yang\n                   dapat dilihat, didatangi, diketahui, atau disaksikan oleh\n                  orang lain baik secara langsung maupun secara tidak\n                   langsung melalui media elektronik yang membuat publik\n                 dapat mengakses Informasi Elektronik atau dokumen\n                        elektronik.",
+      "proposed_text": "Di Muka Umum adalah di suatu tempat atau Ruang yang\n                   dapat dilihat, didatangi, diketahui, atau disaksikan oleh\n                  orang lain baik secara langsung maupun secara tidak\n                   langsung melalui media elektronik yang membuat publik\n                 dapat mengakses Informasi Elektronik atau dokumen\n                        elektronik.",
+      "original_pdf_pages": [
+        54
+      ],
+      "proposed_pdf_pages": [
+        54
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 54,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+          "dpi": 200,
+          "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.54 menunjukkan Pasal 158 lengkap. Ejaan kapitalisasi istilah dan frasa media elektronik cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_end": 46,
+          "line_start": 40
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 134,
+      "unit_id": "UU-1-2023:pasal-159",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "75bb3e9d726c4ccb90971e89dc054239f59cce37bf4ac3f93f42f645e575b43f",
+      "before_text": "Harta Kekayaan adalah benda bergerak atau benda tidak\n                       bergerak, baik yang berwujud maupun yang tidak berwujud,\n                   yang memiliki nilai ekonomi.\n\n                                  [fr?rl?trIilIlllEtrtrEm\n                               -55-",
+      "proposed_text": "Harta Kekayaan adalah benda bergerak atau benda tidak\n                       bergerak, baik yang berwujud maupun yang tidak berwujud,\n                   yang memiliki nilai ekonomi.\n\n                                  [fr?rl?trIilIlllEtrtrEm\n                               -55-",
+      "original_pdf_pages": [
+        54,
+        55
+      ],
+      "proposed_pdf_pages": [
+        54
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 54,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+          "dpi": 200,
+          "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "boundary_context_only_for_session_ordinal_134"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 159 berakhir di p.54 pada frasa nilai ekonomi. p.55 hanya dipakai sebagai konteks batas karena memulai Pasal 160; halaman itu dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_end": 51,
+          "line_start": 48
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 135,
+      "unit_id": "UU-1-2023:pasal-160",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "215fb8d4adfa864d63f4af5ba5d66a083332be0bcbf6aa42318b6cef4b9e9ef9",
+      "before_text": "Makar adalah niat untuk melakukan serangan yang telah\n                     diwujudkan dengan persiapan perbuatan tersebut.",
+      "proposed_text": "Makar adalah niat untuk melakukan serangan yang telah\n                     diwujudkan dengan persiapan perbuatan tersebut.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 menunjukkan Pasal 160 lengkap. Bunyi dan batas unit cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 6,
+          "line_start": 4
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 136,
+      "unit_id": "UU-1-2023:pasal-161",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "5af4ea87e9bdc9821d82968fe3f4337fbe1f99c2b9d3a6e5971138012ffb1f75",
+      "before_text": "Perang adalah termasuk juga Perang saudara dengan\n                   mengangkat senjata.",
+      "proposed_text": "Perang adalah termasuk juga Perang saudara dengan\n                   mengangkat senjata.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 menunjukkan Pasal 161 lengkap. Bunyi dan batas unit cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 10,
+          "line_start": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 137,
+      "unit_id": "UU-1-2023:pasal-162",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e518b3c1b1a6a007c90db734658ef3d0f3354bde4464b95020883bb27d2c7d76",
+      "before_text": "Waktu Perang adalah termasuk waktu di mana bahaya\n                    Perang mengancam dan/atau ada perintah untuk mobilisasi\n                    Tentara Nasional Indonesia dan selama keadaan mobilisasi\n                       tersebut masih berlangsung.",
+      "proposed_text": "Waktu Perang adalah termasuk waktu di mana bahaya\n                    Perang mengancam dan/atau ada perintah untuk mobilisasi\n                    Tentara Nasional Indonesia dan selama keadaan mobilisasi\n                       tersebut masih berlangsung.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 menunjukkan Pasal 162 lengkap. Frasa dan/atau, nama Tentara Nasional Indonesia, dan akhir kalimat cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 16,
+          "line_start": 12
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 138,
+      "unit_id": "UU-1-2023:pasal-163",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d1e8b4dc22b9da5e9d1863cf4e0d50195057ac3a36b420e5ed4f65ec6075842b",
+      "before_text": "Musuh adalah termasuk juga pemberontak dan negara atau\n                    kekuasaan yang diperkirakan akan menjadi lawan Perang.",
+      "proposed_text": "Musuh adalah termasuk juga pemberontak dan negara atau\n                    kekuasaan yang diperkirakan akan menjadi lawan Perang.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 menunjukkan Pasal 163 lengkap. Bunyi, kapitalisasi istilah Perang, dan batas unit cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 20,
+          "line_start": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 139,
+      "unit_id": "UU-1-2023:pasal-164",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "60d4b8bf9e7a47d08b6ebab9e697420fca5a7ea4788eb1748775fc2ef2cdc7a4",
+      "before_text": "Masuk adalah termasuk mengakses Komputer atau Masuk\n                     ke dalam sistem Komputer.",
+      "proposed_text": "Masuk adalah termasuk mengakses Komputer atau Masuk\n                     ke dalam sistem Komputer.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 menunjukkan Pasal 164 lengkap. Bunyi dan kapitalisasi Komputer cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 24,
+          "line_start": 22
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 140,
+      "unit_id": "UU-1-2023:pasal-165",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d1b1df44b69b4750ddbb7f74a606baeb3c799d3ebbaf12c7acb3b0d50a46974c",
+      "before_text": "Memanjat adalah termasuk Masuk dengan melalui lubang\n                   yang sudah ada tetapi tidak untuk tempat orang lewat, atau\n                  Masuk melalui lubang dalam tanah yang sengaja digali, atau\n                 Masuk melalui atau menyeberangi selokan atau parit yang\n                   gunanya sebagai pembatas halaman.",
+      "proposed_text": "Memanjat adalah termasuk Masuk dengan melalui lubang\n                   yang sudah ada tetapi tidak untuk tempat orang lewat, atau\n                  Masuk melalui lubang dalam tanah yang sengaja digali, atau\n                 Masuk melalui atau menyeberangi selokan atau parit yang\n                   gunanya sebagai pembatas halaman.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 menunjukkan Pasal 165 lengkap dengan tiga cara yang disebutkan; daftar berakhir sebelum Pasal 166 dan cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 31,
+          "line_start": 26
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 141,
+      "unit_id": "UU-1-2023:pasal-166",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "cc07e11f1a195b4a480e1292f07cc9f2206f779db0c916e78a7079c5b8c68389",
+      "before_text": "Anak Kunci Palsu adalah anak kunci duplikat termasuk juga\n                      segala perkakas, sistem elektronik, atau yang disamakan\n                   dengan itu yang tidak dimaksudkan untuk membuka kunci\n                   yang digunalan untuk membuka kunci.",
+      "proposed_text": "Anak Kunci Palsu adalah anak kunci duplikat termasuk juga segala perkakas, sistem elektronik, atau yang disamakan dengan itu yang tidak dimaksudkan untuk membuka kunci yang digunakan untuk membuka kunci.",
+      "original_pdf_pages": [
+        55
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.55 terbaca “yang digunakan untuk membuka kunci”. Kandidat memuat salah baca OCR “digunalan”; proposed text mengoreksinya menjadi “digunakan”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 37,
+          "line_start": 33
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 142,
+      "unit_id": "UU-1-2023:pasal-167",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "27c94fb802fcaa9aa7312b4a83218f31d7b128946950cc3252c99d33a7af4c49",
+      "before_text": "Ruang adalah termasuk bentangan atau terminal Komputer\n                   yang dapat diakses dengan cara tertentu.\n\n\n\n                                irrIrLtrtITII{' If{jm\n                               -56-",
+      "proposed_text": "Ruang adalah termasuk bentangan atau terminal Komputer\n                   yang dapat diakses dengan cara tertentu.\n\n\n\n                                irrIrLtrtITII{' If{jm\n                               -56-",
+      "original_pdf_pages": [
+        55,
+        56
+      ],
+      "proposed_pdf_pages": [
+        55
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 55,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+          "dpi": 200,
+          "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 56,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p056-200dpi.png",
+          "dpi": 200,
+          "sha256": "d2c821d7ce3a72b393a1a793994021e9def9c7baec89dda913c6d0e541256b5c",
+          "use": "boundary_context_only_for_session_ordinal_142"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 167 berakhir di p.55 pada frasa “cara tertentu”. p.56 hanya dipakai sebagai konteks batas karena memulai Pasal 168; halaman itu dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_end": 41,
+          "line_start": 39
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

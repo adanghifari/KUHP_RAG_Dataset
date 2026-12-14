@@ -1,0 +1,1261 @@
+{
+  "draft_id": "session_01_pages_047-054_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "context_only_pdf_pages": [],
+  "rendered_images": [
+    {
+      "pdf_page": 47,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p047-200dpi.png",
+      "dpi": 200,
+      "sha256": "899182f978cc5ad2e71030ff157493ba2b91f852e8b413c1c43774d83a5ca00c",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 48,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p048-200dpi.png",
+      "dpi": 200,
+      "sha256": "b64f09820896d7c1d7f49cc6232ada962f20d529f54b2ca581a23dbfed381808",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 49,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p049-200dpi.png",
+      "dpi": 200,
+      "sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 50,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p050-200dpi.png",
+      "dpi": 200,
+      "sha256": "65cd5a5aba01224f6f38c979c5dc7aaa476fd865337324e1bbeaec5c7db48117",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 51,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+      "dpi": 200,
+      "sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 52,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+      "dpi": 200,
+      "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 53,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+      "dpi": 200,
+      "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 54,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+      "dpi": 200,
+      "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+      "use": "reviewed_page"
+    }
+  ],
+  "units_in_draft": 26,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only worklist ordinals 105-130 are reviewed in this draft. Adjacent pages are cited as context only where a proposed page scope was narrowed.",
+    "Proposed page scope was narrowed for Pasal 131, Pasal 139, Pasal 148, and Pasal 154 after direct visual confirmation of the article end and following heading.",
+    "Pasal 133, Pasal 136, and Pasal 143 continue across pages; all assigned portions were checked against the rendered page images.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status, queue, ledger, curated record, or registration mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 105,
+      "unit_id": "UU-1-2023:pasal-130",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bb8df9958694b839177c970e37cfa5893e3cab305d26dca950f493fd11dc9a1b",
+      "before_text": "(1) Jika te{adi perbarengan 5sfagaimana dimaksud dalam\n                         Pasal 127 dan Pasal 129, penjatuhan pidana tambahan\n                          dilakukan dengan ketentuan sebagai berikut:\n                      a. pidana pencabutan hak yang sama dijadikan satu\n                           dengan ketentuan:\n                                          l.  paling singkat 2 (dua) tahun dan paling lama\n                              5 (lima) tahun lebih lama dari pidana pokok yang\n                                  dljatuhkan; atau\n                         2. apabila pidana pokok yang diancamkan hanya\n                           pidana denda, lama pidana paling singkat\n                             2 (dua) tahun dan paling lama 5 (lima) tahun.\n                      b. pidana pencabutan hak yang berbeda dijatuhkan\n                           secara sendiri-sendiri untuk tiap Tindak Pidana\n                             tanpa dikurangi; atau\n                       c. pidana perampasan Barang tertentu atau pidana\n                            pengganti dijatuhkan secara sendiri-sendiri untuk\n                                  tiap Tindak Pidana tanpa dikurangi.\n                                                                               bagi                       l2l Ketentuan mengenai lamanya pidana pengganti\n                     pidana perampasan Barang tertentu sebagaimana\n                     dimaksud pada ayat. (1) huruf c berlaku ketentuan\n                         pidana pengganti untuk denda.",
+      "proposed_text": "(1) Jika terjadi perbarengan sebagaimana dimaksud dalam Pasal 127 dan Pasal 129, penjatuhan pidana tambahan dilakukan dengan ketentuan sebagai berikut:\na. pidana pencabutan hak yang sama dijadikan satu dengan ketentuan:\n1. paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun lebih lama dari pidana pokok yang dijatuhkan; atau\n2. apabila pidana pokok yang diancamkan hanya pidana denda, lama pidana paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun.\nb. pidana pencabutan hak yang berbeda dijatuhkan secara sendiri-sendiri untuk tiap Tindak Pidana tanpa dikurangi; atau\nc. pidana perampasan Barang tertentu atau pidana pengganti dijatuhkan secara sendiri-sendiri untuk tiap Tindak Pidana tanpa dikurangi.\n(2) Ketentuan mengenai lamanya pidana pengganti bagi pidana perampasan Barang tertentu sebagaimana dimaksud pada ayat (1) huruf c berlaku ketentuan pidana pengganti untuk denda.",
+      "original_pdf_pages": [
+        47
+      ],
+      "proposed_pdf_pages": [
+        47
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 47,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p047-200dpi.png",
+          "dpi": 200,
+          "sha256": "899182f978cc5ad2e71030ff157493ba2b91f852e8b413c1c43774d83a5ca00c",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.47 menunjukkan Pasal 130 Ayat (1)–(2) lengkap. Kandidat OCR salah pada ‘terjadi’, ‘sebagaimana’, label Ayat (2), huruf/hierarki angka, dan ‘dijatuhkan’; semua diperiksa pada citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 47,
+          "line_start": 5,
+          "line_end": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 106,
+      "unit_id": "UU-1-2023:pasal-131",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bb9764e8231b29c896bc4f35bad3f70d59cc845cc3267844d70dfb9f8048f0c7",
+      "before_text": "(1) Jika Setiap Orang telah dijatuhi pidana dan kembali\n                        dinyatakan bersalah melakukan Tindak Pidana lain\n                       sebelum putusan pidana itu diiatuhkan, pidana yang\n                         terdahulu diperhitungkan terhadap pidana yang akan\n                          dijatuhkan dengan menggunalan aturan perbarengan\n                        sebagaimana dimaksud dalam Pasal 125 sampai dengan\n                         Pasal l3O, seperti jika Tindak Pidana itu diadili secara\n                         bersama.\n                  (21 Jika pidana yang dijatuhkan sebagaimana dimaksud\n                        pada ayat (1) telah mencapai maksimum pidana, hakim\n                     cukup menyatakan bahwa terdakwa bersalah tanpa\n                           perlu diikuti pidana.\n\n\n                             BAB IV\n               GUGURNYA KEWENANGAN PENUNTUTAN\n                    DAN PELAKSANAAN PIDANA\n\n                                Bagran Kesatu\n                      Gugurnya Kewenangan Penuntutan",
+      "proposed_text": "(1) Jika Setiap Orang telah dijatuhi pidana dan kembali dinyatakan bersalah melakukan Tindak Pidana lain sebelum putusan pidana itu dijatuhkan, pidana yang terdahulu diperhitungkan terhadap pidana yang akan dijatuhkan dengan menggunakan aturan perbarengan sebagaimana dimaksud dalam Pasal 125 sampai dengan Pasal 130, seperti jika Tindak Pidana itu diadili secara bersama.\n(2) Jika pidana yang dijatuhkan sebagaimana dimaksud pada ayat (1) telah mencapai maksimum pidana, hakim cukup menyatakan bahwa terdakwa bersalah tanpa perlu diikuti pidana.",
+      "original_pdf_pages": [
+        47,
+        48
+      ],
+      "proposed_pdf_pages": [
+        47
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 47,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p047-200dpi.png",
+          "dpi": 200,
+          "sha256": "899182f978cc5ad2e71030ff157493ba2b91f852e8b413c1c43774d83a5ca00c",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 48,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p048-200dpi.png",
+          "dpi": 200,
+          "sha256": "b64f09820896d7c1d7f49cc6232ada962f20d529f54b2ca581a23dbfed381808",
+          "use": "boundary_context_only_for_session_ordinal_106"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.47 menunjukkan Pasal 131 Ayat (1)–(2) selesai di p.47. Kandidat memasukkan BAB IV dan heading bagian baru setelah pasal; p.48 dilampirkan hanya sebagai konteks batas dan tidak termasuk proposed page scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 47,
+          "line_start": 29,
+          "line_end": 41
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 107,
+      "unit_id": "UU-1-2023:pasal-132",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "6fbe9190c415e8601173406256971d856019e56e69d436fa041da2947d679449",
+      "before_text": "(1) Kewenangan penuntutan dinyatakan gugur jika:\n                      a. ada putusan pengadilan yang telah memperoleh\n                           kekuatan hukum tetap terhadap Setiap Orang atas\n                              perkara yang sama;\n                      b. tersangka atau terdakwa meninggal dunia;\n                        c. kedaluwarsa;\n                      d. maksimum pidana denda dibayar dengan sukarela\n                            bagi Tindak Pidana yang hanya diancam dengan\n                             pidana denda paling banyak kategori II;\n                      e. maksimum pidana denda kategori IV dibayar dengan\n                             sukarela bagi Tindak Pidana yang diancam dengan\n                           pidana penjara paling lama I  (satu) tahun atau\n                             pidana denda paling banyak kategori III;\n                                 f.  ditariknya pengaduan bagi Tindak Pidana aduan;\n                      g. telah ada penyelesaian di luar proses peradilan\n                           sebagaimana diatur dalam Undang-Undang; atau\n                      h. diberikannya amnesti atau abolisi.\n                  (21 Ketentuan mengenai gugurnya kewenangan\n                        penuntutan bagi Korporasi memperhatikan ketentuan\n                        sebagaimana dimaksud dalam Pasal 121.",
+      "proposed_text": "(1) Kewenangan penuntutan dinyatakan gugur jika:\na. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama;\nb. tersangka atau terdakwa meninggal dunia;\nc. kedaluwarsa;\nd. maksimum pidana denda dibayar dengan sukarela bagi Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II;\ne. maksimum pidana denda kategori IV dibayar dengan sukarela bagi Tindak Pidana yang diancam dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III;\nf. ditariknya pengaduan bagi Tindak Pidana aduan;\ng. telah ada penyelesaian di luar proses peradilan sebagaimana diatur dalam Undang-Undang; atau\nh. diberikannya amnesti atau abolisi.\n(2) Ketentuan mengenai gugurnya kewenangan penuntutan bagi Korporasi memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 121.",
+      "original_pdf_pages": [
+        48
+      ],
+      "proposed_pdf_pages": [
+        48
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 48,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p048-200dpi.png",
+          "dpi": 200,
+          "sha256": "b64f09820896d7c1d7f49cc6232ada962f20d529f54b2ca581a23dbfed381808",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.48 menunjukkan Pasal 132 Ayat (1)–(2) lengkap. Label ayat dan huruf a–h diperiksa; kandidat memiliki OCR rusak pada angka 1 dan label Ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 48,
+          "line_start": 9,
+          "line_end": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 108,
+      "unit_id": "UU-1-2023:pasal-133",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bd402f01abe043246c7fefbe0bc6ba364ed2f315ee3e5bb91f4e6be501d510ae",
+      "before_text": "(1) Pidana denda sebagaimana dimaksud dalam Pasal 132\n                        ayat (1) huruf d dan huruf e serta biaya yang telah\n                          dikeluarkan jika penuntutan telah dimulai, dibayarkan\n                      kepada Pejabat yang berwenang dalam jangka waktu\n                       yang telah ditetapkan.\n                  (21 Jika diancamkan pula pidana tambahan berupa\n                      perampasan Barang atau tagihan, Barang dan/ atau\n                         tagihan yang dirampas harus diserahkan atau harus\n                     dibayar menurut taksiran Pejabat sebagaimana\n                      dimaksud pada ayat (1) dalam hal Barang dan/ atau\n                          tagihan tersebut sudah tidak berada dalam kekuasaan\n                             terpidana.\n\n                                                                                                                                ,(\n\n\n\n                                  EEtrIEtrN\n                                          rfrlTl:Tf fXTItlI.TJt{f nl\n                               -49-\n                   (3) Jika  pidana diperberat ka-rena pengulangan,\n                    pemberatan tersebut tetap berlaku sekalipun\n                      kewenangan menuntut pidana terhadap Tindak Pidana\n                   yang dilakukan lebih dahulu gugur berdasarkan\n                       ketentuan sebagaimana dimaksud dalam Pasal 132\n                           ayat (1) huruf d dan huruf e.",
+      "proposed_text": "(1) Pidana denda sebagaimana dimaksud dalam Pasal 132 ayat (1) huruf d dan huruf e serta biaya yang telah dikeluarkan jika penuntutan telah dimulai, dibayarkan kepada Pejabat yang berwenang dalam jangka waktu yang telah ditetapkan.\n(2) Jika diancamkan pula pidana tambahan berupa perampasan Barang atau tagihan, Barang dan/atau tagihan yang dirampas harus diserahkan atau harus dibayar menurut taksiran Pejabat sebagaimana dimaksud pada ayat (1) dalam hal Barang dan/atau tagihan tersebut sudah tidak berada dalam kekuasaan terpidana.\n(3) Jika pidana diperberat karena pengulangan, pemberatan tersebut tetap berlaku sekalipun kewenangan menuntut pidana terhadap Tindak Pidana yang dilakukan lebih dahulu gugur berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 132 ayat (1) huruf d dan huruf e.",
+      "original_pdf_pages": [
+        48,
+        49
+      ],
+      "proposed_pdf_pages": [
+        48,
+        49
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 48,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p048-200dpi.png",
+          "dpi": 200,
+          "sha256": "b64f09820896d7c1d7f49cc6232ada962f20d529f54b2ca581a23dbfed381808",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 49,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p049-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.48–49 menunjukkan Pasal 133 Ayat (1)–(3) lengkap dan lintas halaman. Ayat (3) berlanjut dari p.48 ke p.49; artefak gambar/footer dari kandidat dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 48,
+          "line_start": 30,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 49,
+          "line_start": 8,
+          "line_end": 13
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 109,
+      "unit_id": "UU-1-2023:pasal-134",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2826d50ef5e3fa8d0bfe692a6d64fdf351e3035062dbc65921f2b6f25ec9556a",
+      "before_text": "Seseorang tidak dapat dituntut untuk kedua kalinya dalam\n                       1 (satu) perkara yang sama jika untuk perkara tersebut telah\n                  ada putusan pengadilan yang telah memperoleh kekuatan\n                hukum tetap.",
+      "proposed_text": "Seseorang tidak dapat dituntut untuk kedua kalinya dalam 1 (satu) perkara yang sama jika untuk perkara tersebut telah ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap.",
+      "original_pdf_pages": [
+        49
+      ],
+      "proposed_pdf_pages": [
+        49
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 49,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p049-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.49 mengonfirmasi bunyi Pasal 134 lengkap; batas unit berada sebelum Pasal 135."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 49,
+          "line_start": 15,
+          "line_end": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 110,
+      "unit_id": "UU-1-2023:pasal-135",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "171a461ebd76a6eecbc81f7a8f47d125f0d1ce6f137f7639b2bea921c6b4f83d",
+      "before_text": "Jika putusan sebagaimana dimaksud dalam Pasal 134\n                      berasal dari pengadilan luar negeri, terhadap Setiap Orang\n                 yang melakukan Tindak Pidana yang sama tidak boleh\n                     diadakan penuntutan dalam hal:\n                  a.  putusan bebas dari tuduhan atau lepas dari segala\n                          tuntutan hukum; atau\n                  b.  putusan berupa pemidanaan dan pidananya telah\n                        dijalani seluruhnya, telah diberi ampun, atau\n                         pelaksanaan pidana tersebut kedaluwarsa.",
+      "proposed_text": "Jika putusan sebagaimana dimaksud dalam Pasal 134 berasal dari pengadilan luar negeri, terhadap Setiap Orang yang melakukan Tindak Pidana yang sama tidak boleh diadakan penuntutan dalam hal:\na. putusan bebas dari tuduhan atau lepas dari segala tuntutan hukum; atau\nb. putusan berupa pemidanaan dan pidananya telah dijalani seluruhnya, telah diberi ampun, atau pelaksanaan pidana tersebut kedaluwarsa.",
+      "original_pdf_pages": [
+        49
+      ],
+      "proposed_pdf_pages": [
+        49
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 49,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p049-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.49 menunjukkan Pasal 135 lengkap dengan huruf a–b. Pemenggalan baris dinormalisasi dan unit dibatasi sebelum Pasal 136."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 49,
+          "line_start": 21,
+          "line_end": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 111,
+      "unit_id": "UU-1-2023:pasal-136",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "31d50dfb07466e1ba138dabb9e3a5ab0d67d4b37e3dc2c8576dae8ebed79f682",
+      "before_text": "(1) Kewenangan penuntutan dinyatakan gugur karena\n                         kedaluwarsa apabila:\n                      a. setelah melampaui waktu 3 (tiga) tahun untuk\n                            Tindak Pidana yang diancam dengan pidana penjara\n                               paling lama 1 (satu) tahun dan/ atau hanya denda\n                                paling banyak kategori III;\n                      b. setelah melampaui waktu 6 (enam) tahun untuk\n                            Tindak Pidana yang diancam dengan pidana penjara\n                                     di atas 1 (satu) tahun dan paling lama 3 (tiga) tahun;\n                        c. setelah melampaui waktu 12 (dua belas) tahun\n                          untuk Tindak Pidana yang diancam dengan pidana\n                           penjara di atas 3 (tiga) tahun dan paling lama\n                          7 (tujuh) tahun;\n                      d. setelah melampaui waktu 18 (delapan belas) tahun\n                          untuk Tindal< Pidana yang diancam dengan pidana\n                            penjara di atas 7 (tujuh) tahun dan paling lama\n                            15 (lima belas) tahun; dan\n\n                               -50-\n                      e. setelah melampaui waktu 20 (dua puluh) tahun\n                          untuk Tindak Pidana yang diancam dengan pidana\n                             penjara paling lama 20 (dua puluh) tahun, pidana\n                              penjara seumur hidup, atau pidana mati.\n                  (21 Dalam hal Tindak Pidana dilakukan oleh Anak,\n                          tenggang waktu gugurnya kewenangan untuk menuntut\n                     karena kedaluwarsa sebagaimana dimaksud pada\n                           ayat (l) dikurangi menjadi 1/3 (satu per tiga).",
+      "proposed_text": "(1) Kewenangan penuntutan dinyatakan gugur karena kedaluwarsa apabila:\na. setelah melampaui waktu 3 (tiga) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 1 (satu) tahun dan/atau hanya denda paling banyak kategori III;\nb. setelah melampaui waktu 6 (enam) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 1 (satu) tahun dan paling lama 3 (tiga) tahun;\nc. setelah melampaui waktu 12 (dua belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 3 (tiga) tahun dan paling lama 7 (tujuh) tahun;\nd. setelah melampaui waktu 18 (delapan belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 7 (tujuh) tahun dan paling lama 15 (lima belas) tahun; dan\ne. setelah melampaui waktu 20 (dua puluh) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati.\n(2) Dalam hal Tindak Pidana dilakukan oleh Anak, tenggang waktu gugurnya kewenangan untuk menuntut karena kedaluwarsa sebagaimana dimaksud pada ayat (1) dikurangi menjadi 1/3 (satu per tiga).",
+      "original_pdf_pages": [
+        49,
+        50
+      ],
+      "proposed_pdf_pages": [
+        49,
+        50
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 49,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p049-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 50,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p050-200dpi.png",
+          "dpi": 200,
+          "sha256": "65cd5a5aba01224f6f38c979c5dc7aaa476fd865337324e1bbeaec5c7db48117",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.49–50 menunjukkan Pasal 136 Ayat (1) huruf a–e dan Ayat (2) lengkap. Huruf e berlanjut ke p.50; kandidat OCR salah pada beberapa huruf/angka serta label Ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 49,
+          "line_start": 32,
+          "line_end": 50
+        },
+        {
+          "pdf_page": 50,
+          "line_start": 2,
+          "line_end": 9
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 112,
+      "unit_id": "UU-1-2023:pasal-137",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a8b6fe77216636ae3d2adbe6b8c4bf2dc812537977df9336475cec4b4cf133d4",
+      "before_text": "Jangka waltu kedaluwarsa dihitung mulai keesokan hari\n                        setelah perbuatan dilalukan, kecuali bagi:\n                  a. Tindak Pidana pemalsuan dan Tindak Pidana\n                       perusakan mata uang, kedaluwarsa dihitung mulai\n                         keesokan harinya setelah Barang yang dipalsukan atau\n                       mata uang yang dirusak digunakan; atau\n                  b.  Tindak Pidana sebagaimana dimaksud dalam Pasal 450,\n                          Pasal 451, dan Pasal 452 kedaluwarsa dihitung mulai\n                     keesokan harinya setelah Korban Tindak Pidana\n                         dilepaskan atau mati sebagai akibat langsung dari\n                        Tindak Pidana tersebut.",
+      "proposed_text": "Jangka waktu kedaluwarsa dihitung mulai keesokan hari setelah perbuatan dilakukan, kecuali bagi:\na. Tindak Pidana pemalsuan dan Tindak Pidana perusakan mata uang, kedaluwarsa dihitung mulai keesokan harinya setelah Barang yang dipalsukan atau mata uang yang dirusak digunakan; atau\nb. Tindak Pidana sebagaimana dimaksud dalam Pasal 450, Pasal 451, dan Pasal 452 kedaluwarsa dihitung mulai keesokan harinya setelah Korban Tindak Pidana dilepaskan atau mati sebagai akibat langsung dari Tindak Pidana tersebut.",
+      "original_pdf_pages": [
+        50
+      ],
+      "proposed_pdf_pages": [
+        50
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 50,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p050-200dpi.png",
+          "dpi": 200,
+          "sha256": "65cd5a5aba01224f6f38c979c5dc7aaa476fd865337324e1bbeaec5c7db48117",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.50 mengonfirmasi Pasal 137 lengkap dengan huruf a–b. Kandidat OCR salah membaca ‘Jangka waktu’ dan ‘dilakukan’; ejaan serta rujukan Pasal 450–452 dicocokkan langsung."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 50,
+          "line_start": 11,
+          "line_end": 22
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 113,
+      "unit_id": "UU-1-2023:pasal-138",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ae3db12570a49f70e5d704af28139aafd76d0110a0820caa0431c9b269c808be",
+      "before_text": "(l)  Tindakan penuntutan Tindak Pidana menghentikan\n                         tenggang waktu kedaluwarsa.\n                   (2) Penghentian tenggang waktu kedaluwarsa sebagaimana\n                       dimaksud pada ayat (1) dihitung keesokan hari setelah\n                    tersangka atau  terdakwa mengetahui atau\n                         diberitahukan mengenai penuntutan terhadap dirinya\n                     yang dilakukan sesuai dengan ketentuan peraturan\n                        perundang-undangan.\n                   (3) Setelah kedaluwarsa dihentikan karena tindakan\n                      penuntutan, mulai diberlakukan tenggang waktu\n                         kedaluwarsa baru.",
+      "proposed_text": "(1) Tindakan penuntutan Tindak Pidana menghentikan tenggang waktu kedaluwarsa.\n(2) Penghentian tenggang waktu kedaluwarsa sebagaimana dimaksud pada ayat (1) dihitung keesokan hari setelah tersangka atau terdakwa mengetahui atau diberitahukan mengenai penuntutan terhadap dirinya yang dilakukan sesuai dengan ketentuan peraturan perundang-undangan.\n(3) Setelah kedaluwarsa dihentikan karena tindakan penuntutan, mulai diberlakukan tenggang waktu kedaluwarsa baru.",
+      "original_pdf_pages": [
+        50
+      ],
+      "proposed_pdf_pages": [
+        50
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 50,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p050-200dpi.png",
+          "dpi": 200,
+          "sha256": "65cd5a5aba01224f6f38c979c5dc7aaa476fd865337324e1bbeaec5c7db48117",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.50 menunjukkan Pasal 138 Ayat (1)–(3) lengkap. Kandidat salah OCR pada label Ayat (1); ejaan dan urutan teks dicocokkan dengan citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 50,
+          "line_start": 24,
+          "line_end": 35
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 114,
+      "unit_id": "UU-1-2023:pasal-139",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "eef586b37879a3ac8d2551839d5500f07c5eac8d5227dac1befab4b3449ae3b1",
+      "before_text": "Apabila penuntutan dihentikan untuk sementara waktu\n                    karena ada sengketa hukum yang harus diputuskan lebih\n                    dahulu, tenggang waktu kedaluwarsa penuntutan menjadi\n                      tertunda sampai sengketa tersebut mendapatkan putusan.\n\n\n\n\n                                Bagian Kedua\n                  Gugurnya Kewenangan Pelaksanaan Pidana",
+      "proposed_text": "Apabila penuntutan dihentikan untuk sementara waktu karena ada sengketa hukum yang harus diputuskan lebih dahulu, tenggang waktu kedaluwarsa penuntutan menjadi tertunda sampai sengketa tersebut mendapatkan putusan.",
+      "original_pdf_pages": [
+        50,
+        51
+      ],
+      "proposed_pdf_pages": [
+        50
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 50,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p050-200dpi.png",
+          "dpi": 200,
+          "sha256": "65cd5a5aba01224f6f38c979c5dc7aaa476fd865337324e1bbeaec5c7db48117",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 51,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+          "dpi": 200,
+          "sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96",
+          "use": "boundary_context_only_for_session_ordinal_114"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.50 menunjukkan Pasal 139 selesai di p.50. Kandidat memasukkan heading ‘Bagian Kedua Gugurnya Kewenangan Pelaksanaan Pidana’ dan p.51; p.51 disertakan hanya sebagai konteks batas."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 50,
+          "line_start": 37,
+          "line_end": 42
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 115,
+      "unit_id": "UU-1-2023:pasal-140",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "55e0224a64fc543fcaa2f48328fc6e4f5695954f4b5584cb90f725ea1355939a",
+      "before_text": "Kewenangan pelaksanaan pidana dinyatakan gugur, jika:\n                  a.  terpidana meninggal dunia;\n                  b.  kedaluwarsa;\n                    c.  terpidana mendapat grasi atau amnesti; atau\n                  d.  penyerahan untuk pelaksanaan pidana ke negara lain.",
+      "proposed_text": "Kewenangan pelaksanaan pidana dinyatakan gugur, jika:\na. terpidana meninggal dunia;\nb. kedaluwarsa;\nc. terpidana mendapat grasi atau amnesti; atau\nd. penyerahan untuk pelaksanaan pidana ke negara lain.",
+      "original_pdf_pages": [
+        51
+      ],
+      "proposed_pdf_pages": [
+        51
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 51,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+          "dpi": 200,
+          "sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.51 menunjukkan Pasal 140 lengkap dengan huruf a–d. Ejaan dan tanda baca disalin sesuai citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 9,
+          "line_end": 14
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 116,
+      "unit_id": "UU-1-2023:pasal-141",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9ec6a6cde7d7524d310827f482dedf6fb5ba6d495de92560cec8a72395a49ab3",
+      "before_text": "Jika terpidana meninggal dunia, pidana perampasan Barang\n                     tertentu dan/atau tagihan yang telah disita tetap dapat\n                      dilaksanakan.",
+      "proposed_text": "Jika terpidana meninggal dunia, pidana perampasan Barang tertentu dan/atau tagihan yang telah disita tetap dapat dilaksanakan.",
+      "original_pdf_pages": [
+        51
+      ],
+      "proposed_pdf_pages": [
+        51
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 51,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+          "dpi": 200,
+          "sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.51 mengonfirmasi bunyi Pasal 141 lengkap; batas unit berada sebelum Pasal 142."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 15,
+          "line_end": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 117,
+      "unit_id": "UU-1-2023:pasal-142",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "eb19cdd21c0b6ccb11cea52fb1d5214b82894addd7c90357d9f3444c645bc37e",
+      "before_text": "(1) Kewenangan pelaksanaan pidana gugur karena\n                         kedaluwarsa setelah berlaku tenggang waktu yang sama\n                    dengan tenggang waktu kedaluwarsa kewenangan\n                     menuntut sebagaimana dimaksud dalam Pasal 136\n                        ditambah 1/3 (satu per tiga).\n                  (21 Tenggang waktu kedaluwarsa pelaksanaan pidana\n                       harus melebihi lama pidana yang dijatuhkan kecuali\n                       untuk pidana penjara seumur hidup.\n                   (3) Pelaksanaan pidana mati tidak mempunyai tenggang\n                       waktu kedaluwarsa,\n                  (41 Jika pidana mati diubah menjadi pidana penjara\n                       seumur hidup sebagaimana dimaksud dalam Pasal 101,\n                   kewenangan pelaksanaan pidana gugur karena\n                        kedaluwarsa setelah lewat waktu yang sama dengan\n                       tenggang waktu kedaluwarsa kewenangan menuntut\n                      sebagaimana dimaksud dalam Pasal 136 ayat (1)\n                       huruf e ditambah 1 / 3 (satu per tiga) dari tenggang\n                       waktu kedaluwarsa tersebut.",
+      "proposed_text": "(1) Kewenangan pelaksanaan pidana gugur karena kedaluwarsa setelah berlaku tenggang waktu yang sama dengan tenggang waktu kedaluwarsa kewenangan menuntut sebagaimana dimaksud dalam Pasal 136 ditambah 1/3 (satu per tiga).\n(2) Tenggang waktu kedaluwarsa pelaksanaan pidana harus melebihi lama pidana yang dijatuhkan kecuali untuk pidana penjara seumur hidup.\n(3) Pelaksanaan pidana mati tidak mempunyai tenggang waktu kedaluwarsa.\n(4) Jika pidana mati diubah menjadi pidana penjara seumur hidup sebagaimana dimaksud dalam Pasal 101, kewenangan pelaksanaan pidana gugur karena kedaluwarsa setelah lewat waktu yang sama dengan tenggang waktu kedaluwarsa kewenangan menuntut sebagaimana dimaksud dalam Pasal 136 ayat (1) huruf e ditambah 1/3 (satu per tiga) dari tenggang waktu kedaluwarsa tersebut.",
+      "original_pdf_pages": [
+        51
+      ],
+      "proposed_pdf_pages": [
+        51
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 51,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+          "dpi": 200,
+          "sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.51 menunjukkan Pasal 142 Ayat (1)–(4) lengkap. Kandidat OCR merusak label Ayat (2) dan (4), serta menyisipkan teks batas halaman; semua nilai dan rujukan dicocokkan pada citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 20,
+          "line_end": 39
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 118,
+      "unit_id": "UU-1-2023:pasal-143",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "687c8227d840c00a75f2f6686c7a53b2a1f242a1291145dd6be4c79658fda395",
+      "before_text": "(1) Tenggang waktu kedaluwarsa pelaksanaan pidana\n                          dihitung keesokan harinya sejak putusan pengadilan\n                         dapat dilaksanakan.\n                   (2) Apabila terpidana melarikan diri sewaktu menjalani\n                       pidana maka tenggang waktu kedaluwarsa dihitung\n                      keesokan harinya sejak tanggal terpidana tersebut\n                         melarikan diri.\n\n\n\n\n\n                   (3) Apabila pembebasan bersyarat terhadap narapidana\n                       dicabut, tenggang waktu kedaluwarsa dihitung\n                         keesokan harinya sejak tanggal pencabutan.\n                  (41 Tenggang waktu kedaluwarsa pelaksanaan pidana\n                          ditunda selama:\n                      a. pelaksanaan pidana tersebut ditunda berdasarkan\n                               peraturan perundang-undangan; atau\n                      b. terpidana dirampas kemerdekaannya meskipun\n                           perampasan kemerdekaan tersebut berkaitan dengan\n                            putusan pengadilan untuk Tindak Pidana lain.\n\n                             BAB V\n                         PENGERTIAN ISTII.AH",
+      "proposed_text": "(1) Tenggang waktu kedaluwarsa pelaksanaan pidana dihitung keesokan harinya sejak putusan pengadilan dapat dilaksanakan.\n(2) Apabila terpidana melarikan diri sewaktu menjalani pidana maka tenggang waktu kedaluwarsa dihitung keesokan harinya sejak tanggal terpidana tersebut melarikan diri.\n(3) Apabila pembebasan bersyarat terhadap narapidana dicabut, tenggang waktu kedaluwarsa dihitung keesokan harinya sejak tanggal pencabutan.\n(4) Tenggang waktu kedaluwarsa pelaksanaan pidana ditunda selama:\na. pelaksanaan pidana tersebut ditunda berdasarkan peraturan perundang-undangan; atau\nb. terpidana dirampas kemerdekaannya meskipun perampasan kemerdekaan tersebut berkaitan dengan putusan pengadilan untuk Tindak Pidana lain.",
+      "original_pdf_pages": [
+        51,
+        52
+      ],
+      "proposed_pdf_pages": [
+        51,
+        52
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 51,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+          "dpi": 200,
+          "sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 52,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+          "dpi": 200,
+          "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.51–52 menunjukkan Pasal 143 Ayat (1)–(4) lengkap dan lintas halaman. Ayat (3)–(4) berlanjut pada p.52; label Ayat (4) dan butir a–b dipastikan secara visual."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 40,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 52,
+          "line_start": 3,
+          "line_end": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 119,
+      "unit_id": "UU-1-2023:pasal-144",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "01f89c9a66066aa8bea7f8f72593abaa7bad9df48059b09798f38a8091191669",
+      "before_text": "Tindak Pidana adalah termasuk juga permufakatan jahat,\n                      persiapan, percobaan, dan pembantuan melakukan Tindak\n                       Pidana, kecuali ditentukan lain dalam Undang-Undang.",
+      "proposed_text": "Tindak Pidana adalah termasuk juga permufakatan jahat, persiapan, percobaan, dan pembantuan melakukan Tindak Pidana, kecuali ditentukan lain dalam Undang-Undang.",
+      "original_pdf_pages": [
+        52
+      ],
+      "proposed_pdf_pages": [
+        52
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 52,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+          "dpi": 200,
+          "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.52 mengonfirmasi teks Pasal 144 lengkap; hanya pemenggalan baris yang dinormalisasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 22,
+          "line_end": 26
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 120,
+      "unit_id": "UU-1-2023:pasal-145",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c8a24ed15c8d82b08857b2c8aaefea4ba855c94f9d4b81caf60f9f9403d1b05e",
+      "before_text": "Setiap Orang  adalah orang perseorangan, termasuk\n                       Korporasi.",
+      "proposed_text": "Setiap Orang adalah orang perseorangan, termasuk Korporasi.",
+      "original_pdf_pages": [
+        52
+      ],
+      "proposed_pdf_pages": [
+        52
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 52,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+          "dpi": 200,
+          "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.52 mengonfirmasi bunyi Pasal 145 lengkap. Spasi ganda pada kandidat dinormalisasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 27,
+          "line_end": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 121,
+      "unit_id": "UU-1-2023:pasal-146",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "99d380e56faeb9d654ac47514e2b33ae52f69e428d2759aaff96167e95f668f0",
+      "before_text": "Korporasi adalah kumpulan terorganisasi dari orang\n                   dan/atau kekayaan, baik merupakan badan hukum yang\n                  berbentuk perseroan terbatas, yayasan, perkumpulan,\n                      koperasi, badan usaha milik negara, badan usaha milik\n                    daerah, badan usaha milik desa, atau yang disamakan\n                  dengan itu, maupun perkumpulan yang tidak berbadan\n                 hukum atau badan usaha yang berbentuk firma, persekutuan\n                      komanditer, atau yang disamakan dengan itu.",
+      "proposed_text": "Korporasi adalah kumpulan terorganisasi dari orang dan/atau kekayaan, baik merupakan badan hukum yang berbentuk perseroan terbatas, yayasan, perkumpulan, koperasi, badan usaha milik negara, badan usaha milik daerah, badan usaha milik desa, atau yang disamakan dengan itu, maupun perkumpulan yang tidak berbadan hukum atau badan usaha yang berbentuk firma, persekutuan komanditer, atau yang disamakan dengan itu.",
+      "original_pdf_pages": [
+        52
+      ],
+      "proposed_pdf_pages": [
+        52
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 52,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+          "dpi": 200,
+          "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.52 mengonfirmasi teks Pasal 146 lengkap. Istilah, daftar badan, dan kapitalisasi dicocokkan dengan citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 31,
+          "line_end": 39
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 122,
+      "unit_id": "UU-1-2023:pasal-147",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0d41e8f8ba6d54b345c0203019f344d4693db05d2d94d2415c5072f5e6fb3df0",
+      "before_text": "Barang adalah benda berwujud atau tidak berwujud, benda\n                     bergerak atau tidak bergerak termasuk air dan uang giral,\n                          aliran listrik, gas, data, dan program Komputer.",
+      "proposed_text": "Barang adalah benda berwujud atau tidak berwujud, benda bergerak atau tidak bergerak termasuk air dan uang giral, aliran listrik, gas, data, dan program Komputer.",
+      "original_pdf_pages": [
+        52
+      ],
+      "proposed_pdf_pages": [
+        52
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 52,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+          "dpi": 200,
+          "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.52 mengonfirmasi teks Pasal 147 lengkap, termasuk kapitalisasi ‘Komputer’."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 40,
+          "line_end": 44
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 123,
+      "unit_id": "UU-1-2023:pasal-148",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "99ea5dcf3f8f7afe42b33649d2feb06973ffc464b313743a52fb09232514018a",
+      "before_text": "Surat adalah dokumen yang ditulis di atas kertas, termasuk\n                    juga dokumen atau data yang tertulis atau tersimpan dalam\n                         disket, pita magnetik, atau media penylmpan Komputer atau\n                    media penyimpan data elektronik lain.",
+      "proposed_text": "Surat adalah dokumen yang ditulis di atas kertas, termasuk juga dokumen atau data yang tertulis atau tersimpan dalam disket, pita magnetik, atau media penyimpan Komputer atau media penyimpan data elektronik lain.",
+      "original_pdf_pages": [
+        52,
+        53
+      ],
+      "proposed_pdf_pages": [
+        52
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 52,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+          "dpi": 200,
+          "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "boundary_context_only_for_session_ordinal_123"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.52 menunjukkan Pasal 148 selesai pada p.52. Kandidat OCR merusak kata ‘penyimpan’ dan meluas sampai p.53; p.53 dilampirkan sebagai konteks batas karena dimulai dengan Pasal 149."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 45,
+          "line_end": 49
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 124,
+      "unit_id": "UU-1-2023:pasal-149",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "1f1a174746ae3a5a0ad4552d0f2e732074c3e919c982e6d2bb490302aa0ba5ba",
+      "before_text": "Korban adalah orang yang mengalami penderitaan fisik dan\n                    mental dan/ atau kerugian ekonomi yang diakibatkan oleh\n                    Tindak Pidana.",
+      "proposed_text": "Korban adalah orang yang mengalami penderitaan fisik dan mental dan/atau kerugian ekonomi yang diakibatkan oleh Tindak Pidana.",
+      "original_pdf_pages": [
+        53
+      ],
+      "proposed_pdf_pages": [
+        53
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.53 mengonfirmasi bunyi Pasal 149 lengkap. Kapitalisasi dan ejaan mengikuti citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 125,
+      "unit_id": "UU-1-2023:pasal-150",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "717fd365d94d1f74621d008d7e72fbcfc6ab856df7778335f8462b8230e486a6",
+      "before_text": "Anak adalah seseorang yang belum berumur 18 (delapan\n                         belas) tahun.",
+      "proposed_text": "Anak adalah seseorang yang belum berumur 18 (delapan belas) tahun.",
+      "original_pdf_pages": [
+        53
+      ],
+      "proposed_pdf_pages": [
+        53
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.53 mengonfirmasi bunyi Pasal 150 lengkap."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 14,
+          "line_end": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 126,
+      "unit_id": "UU-1-2023:pasal-151",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "cdf8540804b1fd43201827849cfe05808fd9c736fd96d2f1a46195d2640c2018",
+      "before_text": "Orang Tfia adalah termasuk juga kepala keluarga.",
+      "proposed_text": "Orang Tua adalah termasuk juga kepala keluarga.",
+      "original_pdf_pages": [
+        53
+      ],
+      "proposed_pdf_pages": [
+        53
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.53 menunjukkan Pasal 151; kandidat OCR salah membaca ‘Tua’ sebagai ‘Tfia’."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 18,
+          "line_end": 20
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 127,
+      "unit_id": "UU-1-2023:pasal-152",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ee75277fb8a6dfc1d615346ff0fe23ef52bb738bac46738fb35ba9e3596af73b",
+      "before_text": "Ayah adalah termasuk juga orang yang menjalankan\n                    kekuasaan yang sama dengan Ayah.",
+      "proposed_text": "Ayah adalah termasuk juga orang yang menjalankan kekuasaan yang sama dengan Ayah.",
+      "original_pdf_pages": [
+        53
+      ],
+      "proposed_pdf_pages": [
+        53
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.53 mengonfirmasi bunyi Pasal 152 lengkap."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 21,
+          "line_end": 24
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 128,
+      "unit_id": "UU-1-2023:pasal-153",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "79894457d584c006066a0cec58d18a4ddd684272ba71988761ee469bbfc3e585",
+      "before_text": "Kekuasaan Ayah adalah termasuk juga kekuasaan kepala\n                       keluarga.",
+      "proposed_text": "Kekuasaan Ayah adalah termasuk juga kekuasaan kepala keluarga.",
+      "original_pdf_pages": [
+        53
+      ],
+      "proposed_pdf_pages": [
+        53
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.53 mengonfirmasi bunyi Pasal 153 lengkap."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 25,
+          "line_end": 28
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 129,
+      "unit_id": "UU-1-2023:pasal-154",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "05f62740c2ff16c6f87fe86b3c99cbfdad037fcc2cdf3893718307af390261fd",
+      "before_text": "Pejabat adalah setiap warga negara Indonesia yang telah\n                 memenuhi syarat yang ditentukan, diangkat oleh pejabat\n                  yang berwenang dan diserahi tugas negara, atau diserahi\n                    tugas lain oleh negara, dan digaji berdasarkan ketentuan\n                     peraturan perundang-undangan, yaitu:\n                  a.  aparatur sipil negara, anggota Kepolisian Negara\n                       Republik Indonesia, dan anggota Tentara Nasional\n                           Indonesia;\n                  b.  pejabat negara;\n                   c.  pejabat publik;\n                  d.  pejabat daerah;\n                  e.  orang yang menerima gaji atau upah dari keuangan\n                         negara atau daerah;\n                           f.   orang yang menerima gaji atau upah dari Korporasi\n                    yang selumh atau sebagran besar modalnya milik\n                         negara atau daerah; atau\n                  g.  pejabat lain yang ditentukan berdasarkan peraturan\n                        perundang-undangan.\n\n                                                                                                                                                                                               ,(\n\n\n\n\n                                   IINESIDEN\n                       REPUEUK INDOHESIA\n                               -54-",
+      "proposed_text": "Pejabat adalah setiap warga negara Indonesia yang telah memenuhi syarat yang ditentukan, diangkat oleh pejabat yang berwenang dan diserahi tugas negara, atau diserahi tugas lain oleh negara, dan digaji berdasarkan ketentuan peraturan perundang-undangan, yaitu:\na. aparatur sipil negara, anggota Kepolisian Negara Republik Indonesia, dan anggota Tentara Nasional Indonesia;\nb. pejabat negara;\nc. pejabat publik;\nd. pejabat daerah;\ne. orang yang menerima gaji atau upah dari keuangan negara atau daerah;\nf. orang yang menerima gaji atau upah dari Korporasi yang seluruh atau sebagian besar modalnya milik negara atau daerah; atau\ng. pejabat lain yang ditentukan berdasarkan peraturan perundang-undangan.",
+      "original_pdf_pages": [
+        53,
+        54
+      ],
+      "proposed_pdf_pages": [
+        53
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 53,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+          "dpi": 200,
+          "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 54,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+          "dpi": 200,
+          "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+          "use": "boundary_context_only_for_session_ordinal_129"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.53 menunjukkan Pasal 154 lengkap dengan huruf a–g dan berakhir pada p.53. Kandidat salah OCR pada kata ‘seluruh’ dan ‘sebagian’; p.54 dilampirkan hanya sebagai konteks karena halaman itu memulai Pasal 155."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 29,
+          "line_end": 47
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 130,
+      "unit_id": "UU-1-2023:pasal-155",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "4688351de3a517a0b9ca66c4cb91e338501d7d0c377c5881072ac24731488036",
+      "before_text": "Luka Berat adalah:\n                  a.  sakit atau luka yang tidak ada harapan untuk sembuh\n                   dengan sempurna atau yang dapat menimbulkan\n                       bahaya maut;\n                  b.  terus-menerus tidak cakap lagi melakukan tugas,\n                           jabatan, atau pekerjaan;\n                   c.  tidak dapat menggunakan lagi salah satu panca indera\n                         atau salah satu anggota tubuh;\n                  d.  cacat berat atau cacat permanen;\n                  e.  lumpuh;\n                           f.  daya pikir terganggu selama lebih dari 4 (empat)\n                         minggu;\n                  g.  gugur atau matinya kandungan; atau\n                  h.  rusaknya fungsi reproduksi.",
+      "proposed_text": "Luka Berat adalah:\na. sakit atau luka yang tidak ada harapan untuk sembuh dengan sempurna atau yang dapat menimbulkan bahaya maut;\nb. terus-menerus tidak cakap lagi melakukan tugas, jabatan, atau pekerjaan;\nc. tidak dapat menggunakan lagi salah satu panca indera atau salah satu anggota tubuh;\nd. cacat berat atau cacat permanen;\ne. lumpuh;\nf. daya pikir terganggu selama lebih dari 4 (empat) minggu;\ng. gugur atau matinya kandungan; atau\nh. rusaknya fungsi reproduksi.",
+      "original_pdf_pages": [
+        54
+      ],
+      "proposed_pdf_pages": [
+        54
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 54,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+          "dpi": 200,
+          "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.54 menunjukkan Pasal 155 lengkap dengan huruf a–h. Ejaan, nomor huruf, dan angka 4 (empat) dicocokkan secara visual; unit berakhir sebelum Pasal 156."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 10,
+          "line_end": 25
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

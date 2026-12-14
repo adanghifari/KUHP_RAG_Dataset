@@ -1,0 +1,683 @@
+{
+  "draft_id": "session_01_pages_004-010_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. This is not a blind independent transcription and does not establish current legal effect.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 4,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p004-200dpi.png",
+      "dpi": 200,
+      "sha256": "aa48d8797881eff37c53142df19f7be350fc7dcd60257996536f75e71e745cb3"
+    },
+    {
+      "pdf_page": 5,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p005-200dpi.png",
+      "dpi": 200,
+      "sha256": "ddd3d397af255cbb48e1a2a9b6c4c1ebccf3ad8c137ed32a2380479cd34a676a"
+    },
+    {
+      "pdf_page": 6,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p006-200dpi.png",
+      "dpi": 200,
+      "sha256": "1ec0a5e5ec3677c271df6893823d9c0f9ac95ee09a81dfca98730b99ab8398f1"
+    },
+    {
+      "pdf_page": 7,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p007-200dpi.png",
+      "dpi": 200,
+      "sha256": "208e6bfc3812882c58881758f686a06126408a6410b2bd18163090d69fc80a00"
+    },
+    {
+      "pdf_page": 8,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p008-200dpi.png",
+      "dpi": 200,
+      "sha256": "07f8bfd29982ad0a65f999a410895e960139d34d6a710fa7e003c43133f7a80c"
+    },
+    {
+      "pdf_page": 9,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p009-200dpi.png",
+      "dpi": 200,
+      "sha256": "46c06208d43e00b6b6c5063e7268f695333bd3b433bc8676a6a6c6c7b4e89f98"
+    },
+    {
+      "pdf_page": 10,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p010-200dpi.png",
+      "dpi": 200,
+      "sha256": "24ea82f82e46df8f9ef51e99aacdf7801c948a1b8a674ee08a5b81ff739086b1"
+    }
+  ],
+  "units_in_draft": 16,
+  "session_units_total": 339,
+  "session_units_remaining_after_this_draft": 323,
+  "status_mutation_performed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Exact PyMuPDF source line spans have not yet been aligned for a registrar-ready batch.",
+    "This checkpoint covers only session ordinals 1–16; remaining 323 session IDs have not been visually reviewed.",
+    "A second reviewer has not reviewed this draft.",
+    "No current-law/effective-status review was performed."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 1,
+      "unit_id": "UU-1-2023:pasal-5",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d73f5e956e6045fba68c1ab7d1277db5ea6379e4f2f3be6fb8d0c7dcaabf283d",
+      "before_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi\n                     Setiap Orang di luar wilayah Negara Kesatuan Republik\n                   Indonesia yang melakukan Tindak Pidana terhadap\n                    kepentingan Negara Kesatuan Republik Indonesia yang\n                    berhubungan dengan:\n                                                                          a. keamanan  , ,  ,\n\n\n                  a. keamanan negara atau  proses kehidupan\n                           ketatanegaraan;\n                  b.  martabat Presiden, Wakil Presiden, dan/ atau Pejabat\n                          Indonesia di luar negeri;\n                    c.  mata uang, segel, cap negara, meterai, atau Surat\n                         berharga yang dikeluarkan oleh Pemerintah Indonesia,\n                      atau kartu kredit yang dikeluarkan oleh perbankan\n                           Indonesia;\n                  d.  perekonomian, perdagangan, dan perbankan Indonesia;\n                  e.  keselamatan atau keamanan pelayaran dan\n                          penerbangan;\n                           f.   keselamatan atau keamanan bangunan, peralatan, dan\n                            aset nasional atau negara Indonesia;\n                  g.  keselamatan atau keamanan sistem komunikasi\n                             elektronik;\n                  h.  kepentingan nasional Indonesia sebagaimana\n                          ditetapkan dalam Undang-Undang; atau\n                             i..  warga negara Indonesia berdasarkan perjanjian\n                            internasional dengan negara tempat terjadinya Tindak\n                           Pidana.\n\n                                      Paragraf 3\n                               Asas Universal",
+      "proposed_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan dengan:\na. keamanan negara atau proses kehidupan ketatanegaraan;\nb. martabat Presiden, Wakil Presiden, dan/atau Pejabat Indonesia di luar negeri;\nc. mata uang, segel, cap negara, meterai, atau Surat berharga yang dikeluarkan oleh Pemerintah Indonesia, atau kartu kredit yang dikeluarkan oleh perbankan Indonesia;\nd. perekonomian, perdagangan, dan perbankan Indonesia;\ne. keselamatan atau keamanan pelayaran dan penerbangan;\nf. keselamatan atau keamanan bangunan, peralatan, dan aset nasional atau negara Indonesia;\ng. keselamatan atau keamanan sistem komunikasi elektronik;\nh. kepentingan nasional Indonesia sebagaimana ditetapkan dalam Undang-Undang; atau\ni. warga negara Indonesia berdasarkan perjanjian internasional dengan negara tempat terjadinya Tindak Pidana.",
+      "original_pdf_pages": [
+        4,
+        5
+      ],
+      "proposed_pdf_pages": [
+        4,
+        5
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 4,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p004-200dpi.png",
+          "dpi": 200,
+          "sha256": "aa48d8797881eff37c53142df19f7be350fc7dcd60257996536f75e71e745cb3"
+        },
+        {
+          "pdf_page": 5,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p005-200dpi.png",
+          "dpi": 200,
+          "sha256": "ddd3d397af255cbb48e1a2a9b6c4c1ebccf3ad8c137ed32a2380479cd34a676a"
+        }
+      ],
+      "visual_findings": [
+        "Teks kandidat memuat fragmen OCR rusak dan mengulang butir a; heading Paragraf 3 ikut masuk. Bunyi butir a–i ditranskripsi ulang dari citra p.4–5."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 2,
+      "unit_id": "UU-1-2023:pasal-6",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2d26b0901c4d5da1ad6b2ebf4c8e258c0675957d70b4063b90c18f26d7cbf461",
+      "before_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi\n                      Setiap Orang yang berada di luar wilayah Negara Kesatuan\n                      Republik Indonesia yang melakukan Tindak Pidana menurut\n                hukum internasional yang telah ditetapkan sebagai Tindak\n                     Pidana dalam Undang-Undang.",
+      "proposed_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang berada di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana menurut hukum internasional yang telah ditetapkan sebagai Tindak Pidana dalam Undang-Undang.",
+      "original_pdf_pages": [
+        5
+      ],
+      "proposed_pdf_pages": [
+        5
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 5,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p005-200dpi.png",
+          "dpi": 200,
+          "sha256": "ddd3d397af255cbb48e1a2a9b6c4c1ebccf3ad8c137ed32a2380479cd34a676a"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi cocok dengan citra p.5 setelah whitespace dirapikan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 3,
+      "unit_id": "UU-1-2023:pasal-7",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "261c0e1acd1ea642ffe179fd9b3e6325bfb527c8c63bae2772123af7979de933",
+      "before_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi\n                       Setiap Orang yang melakukan Tindak Pidana di luar wilayah\n                   Negara Kesatuan Republik Indonesia yang penuntutannya\n                     diambil alih oleh Pemerintah Indonesia atas dasar suatu\n                     perjanjian internasional yang memberikan kewenangan\n                    kepada Pemerintah Indonesia untuk melakukan penuntutan\n                      pidana.\n\n\n\n                                      Paragraf 4\n                             Asas Nasional Aktif",
+      "proposed_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia yang penuntutannya diambil alih oleh Pemerintah Indonesia atas dasar suatu perjanjian internasional yang memberikan kewenangan kepada Pemerintah Indonesia untuk melakukan penuntutan pidana.",
+      "original_pdf_pages": [
+        5,
+        6
+      ],
+      "proposed_pdf_pages": [
+        5
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 5,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p005-200dpi.png",
+          "dpi": 200,
+          "sha256": "ddd3d397af255cbb48e1a2a9b6c4c1ebccf3ad8c137ed32a2380479cd34a676a"
+        },
+        {
+          "pdf_page": 6,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p006-200dpi.png",
+          "dpi": 200,
+          "sha256": "1ec0a5e5ec3677c271df6893823d9c0f9ac95ee09a81dfca98730b99ab8398f1"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok; heading Paragraf 4 ikut terbaca dan p.6 tidak memuat bunyi Pasal 7. Usulan locator dipersempit ke p.5."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 4,
+      "unit_id": "UU-1-2023:pasal-8",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0688626fc515b74c202b5aa14117bae88fef6687097ef1f3260684cf0e4ebae6",
+      "before_text": "(1) Ketentuan pidana dalam Undang-Undang berlaku bagi\n                            setiap warga negara Indonesia yang melakukan Tindak\n                      Pidana di luar wilayah Negara Kesatuan Republik\n                           Indonesia.\n                  (21 Ketentuan sebagaimana dimaksud pada ayat (1) berlaku\n                              jika perbuatan tersebut juga merupakan Tindak Pidana\n                               di negara tempat Tindak Pidana dilakukan.\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                        berlaku untuk Tindak Pidana yang diancam dengan\n                         pidana denda paling banyak kategori III.\n                  (41 Penuntutan terhadap Tindak Pidana sebagaimana\n                       dimaksud pada ayat (1) dilakukan walaupun tersangka\n                         menjadi warga negara Indonesia, setelah Tindak Pidana\n                       tersebut dilakukan sepanjang perbuatan tersebut\n                     merupakan Tindak Pidana di negara tempat Tindak\n                         Pidana dilakukan.\n                   (5) Warga negara Indonesia di luar wilayah Negara\n                       Kesatuan Republik Indonesia yang melakukan Tindak\n                         Pidana sebagaimana dimaksud pada ayat (1) tidak dapat\n                          dijatuhi pidana mati jika Tindak Pidana tersebut\n                       menurut hukum negara tempat Tindak Pidana tersebut\n                          dilakukan tidak diancam dengaa pidana mati.\n\n                                      Paragraf 5\n                                   Pengecualian",
+      "proposed_text": "(1) Ketentuan pidana dalam Undang-Undang berlaku bagi setiap warga negara Indonesia yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) berlaku jika perbuatan tersebut juga merupakan Tindak Pidana di negara tempat Tindak Pidana dilakukan.\n(3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk Tindak Pidana yang diancam dengan pidana denda paling banyak kategori III.\n(4) Penuntutan terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan walaupun tersangka menjadi warga negara Indonesia, setelah Tindak Pidana tersebut dilakukan sepanjang perbuatan tersebut merupakan Tindak Pidana di negara tempat Tindak Pidana dilakukan.\n(5) Warga negara Indonesia di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dapat dijatuhi pidana mati jika Tindak Pidana tersebut menurut hukum negara tempat Tindak Pidana tersebut dilakukan tidak diancam dengan pidana mati.",
+      "original_pdf_pages": [
+        6
+      ],
+      "proposed_pdf_pages": [
+        6
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 6,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p006-200dpi.png",
+          "dpi": 200,
+          "sha256": "1ec0a5e5ec3677c271df6893823d9c0f9ac95ee09a81dfca98730b99ab8398f1"
+        }
+      ],
+      "visual_findings": [
+        "Label (2) dan (4) rusak pada kandidat; kata \"dengan\" terbaca OCR sebagai \"dengaa\"; heading Paragraf 5 bukan bagian pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 5,
+      "unit_id": "UU-1-2023:pasal-9",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e04286d0f5536466fc092169cb34b25e46bd37c24d31259ab628de8c78906720",
+      "before_text": "Penerapan ketentuan sebagaimana dimaksud dalam Pasal 4\n                   sampai dengan Pasal 8 dibatasi oleh hal yang dikecualikan\n                   menurut pe{anjian internasional yang berlaku.\n\n                                Bagian Ketiga\n                          Waktu Tindak Pidana",
+      "proposed_text": "Penerapan ketentuan sebagaimana dimaksud dalam Pasal 4 sampai dengan Pasal 8 dibatasi oleh hal yang dikecualikan menurut perjanjian internasional yang berlaku.",
+      "original_pdf_pages": [
+        6
+      ],
+      "proposed_pdf_pages": [
+        6
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 6,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p006-200dpi.png",
+          "dpi": 200,
+          "sha256": "1ec0a5e5ec3677c271df6893823d9c0f9ac95ee09a81dfca98730b99ab8398f1"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat membaca \"perjanjian\" sebagai \"pe{anjian\" dan memasukkan heading bagian berikutnya."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 6,
+      "unit_id": "UU-1-2023:pasal-10",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "46950d7fbad351e6274df52e643854e60ce4c347062a9d40216a921c7725a2e9",
+      "before_text": "Waktu Tindak Pidana merupakan saat dilakukannya\n                     perbuatan yang dapat dipidana.\n\n\n\n\n\n                               Baglan Keempat\n                           Tempat Tindak Pidana",
+      "proposed_text": "Waktu Tindak Pidana merupakan saat dilakukannya perbuatan yang dapat dipidana.",
+      "original_pdf_pages": [
+        6,
+        7
+      ],
+      "proposed_pdf_pages": [
+        6
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 6,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p006-200dpi.png",
+          "dpi": 200,
+          "sha256": "1ec0a5e5ec3677c271df6893823d9c0f9ac95ee09a81dfca98730b99ab8398f1"
+        },
+        {
+          "pdf_page": 7,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p007-200dpi.png",
+          "dpi": 200,
+          "sha256": "208e6bfc3812882c58881758f686a06126408a6410b2bd18163090d69fc80a00"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok; heading Bagian Keempat bukan bagian Pasal 10. Usulan locator dipersempit ke p.6."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 7,
+      "unit_id": "UU-1-2023:pasal-11",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "6860610c41ef475369446b3b4fcd1f400c2fca00544ff2fa450212da029b8b99",
+      "before_text": "Tempat Tindak Pidana merupakan tempat dilakukannya\n                     perbuatan yang dapat dipidana.\n\n                            BAB II\n           TINDAK PIDANA DAN PERTANGGUNGJAWABAN PIDANA\n\n                                Bagian Kesatu\n                                Tindak Pidana\n\n                                    Paragraf 1\n                        Umum",
+      "proposed_text": "Tempat Tindak Pidana merupakan tempat dilakukannya perbuatan yang dapat dipidana.",
+      "original_pdf_pages": [
+        7
+      ],
+      "proposed_pdf_pages": [
+        7
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 7,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p007-200dpi.png",
+          "dpi": 200,
+          "sha256": "208e6bfc3812882c58881758f686a06126408a6410b2bd18163090d69fc80a00"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok; heading BAB II, Bagian Kesatu, dan Paragraf 1 bukan bagian Pasal 11."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 8,
+      "unit_id": "UU-1-2023:pasal-12",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0d3ff67a1db4d3fd026dfba3a6e6c61370e7adf90f0632f2ed89008abdf9d22f",
+      "before_text": "(1) Tindak Pidana merupakan perbuatan yang oleh\n                      peraturan perundang-undangan diancam dengan\n                           sanksi pidana dan/ atau tindakan.\n                                                                     suatu                       l2l Untuk dinyatakan sebagai Tindak Pidana,                      perbuatan yang diancam dengan sanksi pidana\n                    dan/atau tindakan oleh peraturan perundang-\n                   undangan harus bersifat melawan hukum atau\n                       bertentangan dengan hukum yang hidup dalam\n                         masyarakat.\n                   (3) Setiap Tindak Pidana selalu bersifat melawan hukum,\n                            kecuali ada alasan pembenar.\n\n                                      Paragraf 2\n                             Permufakatan Jahat",
+      "proposed_text": "(1) Tindak Pidana merupakan perbuatan yang oleh peraturan perundang-undangan diancam dengan sanksi pidana dan/atau tindakan.\n(2) Untuk dinyatakan sebagai Tindak Pidana, suatu perbuatan yang diancam dengan sanksi pidana dan/atau tindakan oleh peraturan perundang-undangan harus bersifat melawan hukum atau bertentangan dengan hukum yang hidup dalam masyarakat.\n(3) Setiap Tindak Pidana selalu bersifat melawan hukum, kecuali ada alasan pembenar.",
+      "original_pdf_pages": [
+        7
+      ],
+      "proposed_pdf_pages": [
+        7
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 7,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p007-200dpi.png",
+          "dpi": 200,
+          "sha256": "208e6bfc3812882c58881758f686a06126408a6410b2bd18163090d69fc80a00"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat memuat OCR label (2) sebagai l2l, fragmen kata \"suatu\" tersisip, dan heading Paragraf 2 ikut masuk."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 9,
+      "unit_id": "UU-1-2023:pasal-13",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "3d5cc0c6ea54c807ec72aafca36d4d280b4544ce0ef2292de84d5273b76eb03c",
+      "before_text": "(1) Permufalatan jahat terjadi jika 2 (dua) orang atau lebih\n                          bersepakat untuk melakukan Tindak Pidana.\n                         Permufakatan jahat melakukan Tindak Pidana dipidana                       l2l                              jika ditentukan secara tegas dalam Undang-Undang.\n\n\n\n\n                                               llrr-{rT;trIllilTlTatrtltrtrIrtr\n                                -8-\n                  (3) Pidana untuk permufakatan jahat melakukan Tindak\n                         Pidana paling banyak I /3 (satu per tiga) dari maksimum\n                    ancaman pidana pokok untuk Tindak Pidana yang\n                          bersangkutan.\n                                       melakukan Tindak Pidana yang                       l4l Permufakatan jahat\n                     diancam dengan pidana mati atau pidana penjara\n                      seumur hidup dipidana dengan pidana penjara paling\n                       lama 7 (tujuh) tahun.\n                   (5) Pidana tambahan untuk permufakatan jahat\n                    melakukan Tindak Pidana sama dengan pidana\n                       tambahan untuk Tindak Pidana yang bersangkutan.",
+      "proposed_text": "(1) Permufakatan jahat terjadi jika 2 (dua) orang atau lebih bersepakat untuk melakukan Tindak Pidana.\n(2) Permufakatan jahat melakukan Tindak Pidana dipidana jika ditentukan secara tegas dalam Undang-Undang.\n(3) Pidana untuk permufakatan jahat melakukan Tindak Pidana paling banyak 1/3 (satu per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n(4) Permufakatan jahat melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n(5) Pidana tambahan untuk permufakatan jahat melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "original_pdf_pages": [
+        7,
+        8
+      ],
+      "proposed_pdf_pages": [
+        7,
+        8
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 7,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p007-200dpi.png",
+          "dpi": 200,
+          "sha256": "208e6bfc3812882c58881758f686a06126408a6410b2bd18163090d69fc80a00"
+        },
+        {
+          "pdf_page": 8,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p008-200dpi.png",
+          "dpi": 200,
+          "sha256": "07f8bfd29982ad0a65f999a410895e960139d34d6a710fa7e003c43133f7a80c"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat memuat OCR salah pada \"Permufakatan\", label ayat, beberapa kata, nomor halaman/header, serta teks Pasal 14 di sekitar batas. Bunyi Pasal 13 terbaca pada pp.7–8."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 10,
+      "unit_id": "UU-1-2023:pasal-14",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ff04060cae8ab41b8f49ec87721708eec319e7e032ffdffe1ef51fe41e62a181",
+      "before_text": "Permufakatan jahat melakukan Tindak Pidana tidak\n                       dipidana, jika pelaku:\n                  a.  menarik diri dari kesepakatan itu; atau\n                  b.  melakukan tindakan yang patut untuk mencegah\n                             terjadinya Tindak Pidana.\n\n                                      Paragraf 3\n                                    Persiapan",
+      "proposed_text": "Permufakatan jahat melakukan Tindak Pidana tidak dipidana, jika pelaku:\na. menarik diri dari kesepakatan itu; atau\nb. melakukan tindakan yang patut untuk mencegah terjadinya Tindak Pidana.",
+      "original_pdf_pages": [
+        8
+      ],
+      "proposed_pdf_pages": [
+        8
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 8,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p008-200dpi.png",
+          "dpi": 200,
+          "sha256": "07f8bfd29982ad0a65f999a410895e960139d34d6a710fa7e003c43133f7a80c"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok dengan citra p.8; heading Paragraf 3 bukan bagian Pasal 14."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 11,
+      "unit_id": "UU-1-2023:pasal-15",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9c8b25a0b50209e46f9e71cb40af997625fc8cfd61753cb0ff28c17c6c66f9fb",
+      "before_text": "(1) Persiapan melakukan Tindak Pidana terjadi jika pelaku\n                        berusaha untuk mendapatkan atau menyiapkan sarana\n                       berupa alat, mengumpulkan informasi atau men5rusun\n                      perencanaan tindakan, atau melakukan tindakan\n                         serupa yang dimaksudkan untuk menciptakan kondisi\n                    untuk dilakukannya suatu perbuatan yang secara\n                         langsung ditujukan bagi penyelesaian Tindak Pidana.\n                  (21 Persiapan melakukan Tindak Pidana dipidana, jika\n                         ditentukan secara tegas dalam Undang-Undang.\n                   (3) Pidana untuk persiapan melakukan Tindak Pidana\n                         paling banyak l/2  (satu per dua) dari maksimum\n                       ancarnan pidana pokok untuk Tindak Pidana yang\n                          bersangkutan.\n                   (4) Persiapan melakukan Tindak Pidana yang diancam\n                        dengan pidana mati atau pidana penjara seumur hidup\n                     dipidana dengan pidana penjara paling lama\n                         10 (sepuluh) tahun.\n\n\n\n\n\n                  (5) Pidana tambahan untuk persiapan melakukan Tindak\n                       Pidana sama dengan pidana tambahan untuk Tindak\n                         Pidana yang bersangkutan.",
+      "proposed_text": "(1) Persiapan melakukan Tindak Pidana terjadi jika pelaku berusaha untuk mendapatkan atau menyiapkan sarana berupa alat, mengumpulkan informasi atau menyusun perencanaan tindakan, atau melakukan tindakan serupa yang dimaksudkan untuk menciptakan kondisi untuk dilakukannya suatu perbuatan yang secara langsung ditujukan bagi penyelesaian Tindak Pidana.\n(2) Persiapan melakukan Tindak Pidana dipidana, jika ditentukan secara tegas dalam Undang-Undang.\n(3) Pidana untuk persiapan melakukan Tindak Pidana paling banyak 1/2 (satu per dua) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n(4) Persiapan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.\n(5) Pidana tambahan untuk persiapan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "original_pdf_pages": [
+        8,
+        9
+      ],
+      "proposed_pdf_pages": [
+        8,
+        9
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 8,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p008-200dpi.png",
+          "dpi": 200,
+          "sha256": "07f8bfd29982ad0a65f999a410895e960139d34d6a710fa7e003c43133f7a80c"
+        },
+        {
+          "pdf_page": 9,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p009-200dpi.png",
+          "dpi": 200,
+          "sha256": "46c06208d43e00b6b6c5063e7268f695333bd3b433bc8676a6a6c6c7b4e89f98"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat memuat OCR salah pada \"menyusun\", label (2), rasio 1/2, dan \"ancaman\". Ayat (5) berlanjut ke p.9."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 12,
+      "unit_id": "UU-1-2023:pasal-16",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b5c0b136248e52d999cdbdce68359076ec95e1cb6212291d5e746a8760c2f55c",
+      "before_text": "Persiapan melakukan Tindak Pidana tidak dipidana jika\n                pelaku menghentikan atau mencegah kemungkinan\n                      terciptanya kondisi sebagaimana dimaksud dalam Pasal 15\n                      ayat (1).\n\n                                      Paragraf 4\n                                  Percobaan",
+      "proposed_text": "Persiapan melakukan Tindak Pidana tidak dipidana jika pelaku menghentikan atau mencegah kemungkinan terciptanya kondisi sebagaimana dimaksud dalam Pasal 15 ayat (1).",
+      "original_pdf_pages": [
+        9
+      ],
+      "proposed_pdf_pages": [
+        9
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 9,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p009-200dpi.png",
+          "dpi": 200,
+          "sha256": "46c06208d43e00b6b6c5063e7268f695333bd3b433bc8676a6a6c6c7b4e89f98"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok dengan citra p.9; heading Paragraf 4 bukan bagian Pasal 16."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 13,
+      "unit_id": "UU-1-2023:pasal-17",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ecfb8ff77f321bbbf8a766c66c9fe2aa16c8e68273a56665ee957aed48a412c8",
+      "before_text": "(1) Percobaan melakukan Tindak Pidana terjadi jika niat\n                         pelaku telah nyata dari adanya permulaan pelaksanaan\n                             dari Tindak Pidana yang ditqju, tetapi pelaksanaannya\n                     tidak selesai, tidak mencapai hasil, atau tidak\n                     menimbulkan akibat yang dilarang, bukan karena\n                        semata-mata atas kehendaknya sendiri.\n                                                                   pada                      l2l Permulaan pelaksanaan sebagaimana dimaksud                          ayat (1) terjadi jika:\n                      a. perbuatan yang dilakukan itu diniatkan atau\n                              ditqiukan untuk te{adinya Tindak Pidana; dan\n                      b. perbuatan yang dilakukan langsung berpotensi\n                         menimbulkan Tindak Pidana yang dituju.\n                  (3) Pidana untuk percobaan melakukan Tindak Pidana\n                        paling banyak 2/3 (dua per tiga) dari maksimum\n                      ancarnan pidana pokok untuk Tindak Pidana yang\n                          bersangkutan.\n                  (4) Percobaan melakukan Tindak Pidana yang diancam\n                       dengan pidana mati atau pidana penjara seumur hidup,\n                     dipidana dengan pidana penjara paling lama\n                         15 (lima belas) tahun.\n                  (5) Pidana tambahan untuk percobaan melakukan Tindak\n                       Pidana sama dengan pidana tambahan untuk Tindak\n                         Pidana yang bersangkutan.\n\n\n\n                          EITtrELItrEEIIEIn\n\n                                               - 10-",
+      "proposed_text": "(1) Percobaan melakukan Tindak Pidana terjadi jika niat pelaku telah nyata dari adanya permulaan pelaksanaan dari Tindak Pidana yang dituju, tetapi pelaksanaannya tidak selesai, tidak mencapai hasil, atau tidak menimbulkan akibat yang dilarang, bukan karena semata-mata atas kehendaknya sendiri.\n(2) Permulaan pelaksanaan sebagaimana dimaksud pada ayat (1) terjadi jika:\na. perbuatan yang dilakukan itu diniatkan atau ditujukan untuk terjadinya Tindak Pidana; dan\nb. perbuatan yang dilakukan langsung berpotensi menimbulkan Tindak Pidana yang dituju.\n(3) Pidana untuk percobaan melakukan Tindak Pidana paling banyak 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n(4) Percobaan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(5) Pidana tambahan untuk percobaan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "original_pdf_pages": [
+        9,
+        10
+      ],
+      "proposed_pdf_pages": [
+        9
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 9,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p009-200dpi.png",
+          "dpi": 200,
+          "sha256": "46c06208d43e00b6b6c5063e7268f695333bd3b433bc8676a6a6c6c7b4e89f98"
+        },
+        {
+          "pdf_page": 10,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p010-200dpi.png",
+          "dpi": 200,
+          "sha256": "24ea82f82e46df8f9ef51e99aacdf7801c948a1b8a674ee08a5b81ff739086b1"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat memuat OCR salah pada \"dituju\", \"ditujukan\", \"terjadinya\", dan \"ancaman\", ditambah header/footer halaman. Bunyi Pasal 17 selesai di p.9; p.10 dimulai Pasal 18."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 14,
+      "unit_id": "UU-1-2023:pasal-18",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "4350519ed2893b31583b024242c1b6db8eb9de189c1404146937bcd5244514ef",
+      "before_text": "(l)  Percobaan melakukan Tindak Pidana tidak dipidana\n                             jika pelaku setelah melakukan permulaan pelaksanaan\n                        sebagaimana dimaksud dalam Pasal 17 ayat (1):\n                      a. tidak  menyelesaikan perbuatannya karena\n                          kehendaknya sendiri secara sukarela; atau\n                      b. dengan kehendaknya sendiri mencegah tercapainya\n                             tqiuan atau akibat perbuatannya.\n                  (21 Dalam hal percobaan sebagaimana dimaksud pada\n                       ayat (1) telah menimbulkan kerugian atau menurut\n                       peraturan perundang-undangan mempakan Tindak\n                         Pidana tersendiri, pelaku dapat dipertanggungiawabkan\n                        untuk Tindak Pidana tersebut.",
+      "proposed_text": "(1) Percobaan melakukan Tindak Pidana tidak dipidana jika pelaku setelah melakukan permulaan pelaksanaan sebagaimana dimaksud dalam Pasal 17 ayat (1):\na. tidak menyelesaikan perbuatannya karena kehendaknya sendiri secara sukarela; atau\nb. dengan kehendaknya sendiri mencegah tercapainya tujuan atau akibat perbuatannya.\n(2) Dalam hal percobaan sebagaimana dimaksud pada ayat (1) telah menimbulkan kerugian atau menurut peraturan perundang-undangan merupakan Tindak Pidana tersendiri, pelaku dapat dipertanggungjawabkan untuk Tindak Pidana tersebut.",
+      "original_pdf_pages": [
+        10
+      ],
+      "proposed_pdf_pages": [
+        10
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 10,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p010-200dpi.png",
+          "dpi": 200,
+          "sha256": "24ea82f82e46df8f9ef51e99aacdf7801c948a1b8a674ee08a5b81ff739086b1"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat memuat salah baca label (1)/(2), \"tujuan\", \"merupakan\", dan \"dipertanggungjawabkan\". Bunyi cocok dengan citra p.10."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 15,
+      "unit_id": "UU-1-2023:pasal-19",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "09c2086ec830e38da4513942530b5022ee4e5466f1a8df850bba5a3627f27d3c",
+      "before_text": "Percobaan melakukan Tindak Pidana yang hanya diancam\n                  dengan pidana denda paling banyak kategori II, tidak\n                       dipidana.\n\n                                      Paragraf 5\n                                   Penyertaan",
+      "proposed_text": "Percobaan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II, tidak dipidana.",
+      "original_pdf_pages": [
+        10
+      ],
+      "proposed_pdf_pages": [
+        10
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 10,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p010-200dpi.png",
+          "dpi": 200,
+          "sha256": "24ea82f82e46df8f9ef51e99aacdf7801c948a1b8a674ee08a5b81ff739086b1"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok; heading Paragraf 5 bukan bagian Pasal 19."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 16,
+      "unit_id": "UU-1-2023:pasal-20",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "eb2365b457e7e40896270cb130b1f6793f72c145d993e8e962817b57521255ed",
+      "before_text": "Setiap Orang dipidana sebagai pelaku Tindak Pidana jika:\n                  a.  melakukan sendiri Tindak Pidana;\n                  b.  melakukan Tindak Pidana dengan perantaraan alat\n                   atau menyuruh orang lain yang tidak dapat\n                             dipertan ggun gj awabkan  ;\n                    c.  turut serta melakukan Tindak Pidana; atau\n                  d.  menggerakkan orang lain supaya melakukan Tindak\n                         Pidana dengan cara memberi atau menjanjikan sesuatu,\n                    menyalahgunakan kekuasaan atau  martabat,\n                   melakukan Kekerasan, menggunakan Ancaman\n                       Kekerasan, melakukan penyesatan, atau dengan\n                       memberi kesempatan, sarana, atau keterangan.\n\n\n\n                                                                    I\n                                                                                                                                           ll\n\n                                                 - 11-",
+      "proposed_text": "Setiap Orang dipidana sebagai pelaku Tindak Pidana jika:\na. melakukan sendiri Tindak Pidana;\nb. melakukan Tindak Pidana dengan perantaraan alat atau menyuruh orang lain yang tidak dapat dipertanggungjawabkan;\nc. turut serta melakukan Tindak Pidana; atau\nd. menggerakkan orang lain supaya melakukan Tindak Pidana dengan cara memberi atau menjanjikan sesuatu, menyalahgunakan kekuasaan atau martabat, melakukan Kekerasan, menggunakan Ancaman Kekerasan, melakukan penyesatan, atau dengan memberi kesempatan, sarana, atau keterangan.",
+      "original_pdf_pages": [
+        10,
+        11
+      ],
+      "proposed_pdf_pages": [
+        10
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 10,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p010-200dpi.png",
+          "dpi": 200,
+          "sha256": "24ea82f82e46df8f9ef51e99aacdf7801c948a1b8a674ee08a5b81ff739086b1"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi Pasal 20 lengkap terlihat pada p.10; OCR menambahkan karakter halaman di akhir dan p.11 bukan bagian unit ini. Usulan locator dipersempit ke p.10."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation; current generated line locators require separate alignment to the registered PyMuPDF page text",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

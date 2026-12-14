@@ -1,0 +1,584 @@
+{
+  "draft_id": "session_01_pages_026-030_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "context_only_pdf_pages": [
+    31
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 26,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p026-200dpi.png",
+      "dpi": 200,
+      "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 27,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p027-200dpi.png",
+      "dpi": 200,
+      "sha256": "04d09dc74ff8cba01852a8189fd6768a0d0e7655859fa0f5e338365b6445903b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 28,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p028-200dpi.png",
+      "dpi": 200,
+      "sha256": "615baefdd7261c8f41926fc3b4fc780dffbf2e137b51a45b9901cc3ed36d6a6f",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 29,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p029-200dpi.png",
+      "dpi": 200,
+      "sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 30,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p030-200dpi.png",
+      "dpi": 200,
+      "sha256": "b92799b75d444740a2bde0360b8979738d9c1ece7d838fa096ebb62ba983f06b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 31,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+      "dpi": 200,
+      "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+      "use": "boundary_context_only_for_session_ordinal_78"
+    }
+  ],
+  "units_in_draft": 11,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "p.31 was opened only to verify the continuation/boundary of Pasal 82; Pasal 83 and later IDs on that page are not reviewed in this draft.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status or ledger mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 68,
+      "unit_id": "UU-1-2023:pasal-72",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0c0a7484fc18e84f62b82968f59298c993c013e008f84c27dc645de2d1b82897",
+      "before_text": "(1) Narapidana yang telah menjalani paling singkat\n                               2l 3 ldua per tiga) dari pidana penjara yang dijatuhkan\n                      dengan ketentuan 213 ldua per tiga) tersebut tidak                   kurang dari 9  (sembilan) Bulan dapat diberi\n                       pembebasan bersyarat.\n                  (21 Narapidana yang menjalani beberapa pidana penjara\n                         berturut turut rlianggap jumlah pidananya sebagai\n                          1 (satu) pidana.\n                   (3) Dalam  memberikan pembebasan bersyarat\n                        sebagaimana dimaksud pada ayat (1), ditentukan masa\n                         percobaan dan syarat yang harus dipenuhi selama masa\n                          percobaan.\n                   (4) Masa percobaan sebagaimana dimaksud pada ayat (3)\n                    sama dengan sisa waktu pidana penjara yang belum\n                               dijalani ditambah dengan 1 (satu) tahun.\n                   (5) Narapidana sebagaimana dimaksud pada ayat (1) yang\n                          ditahan sebagai tersangka atau terdakwa dalam perkara\n                               lain tidak diperhitungkan waktu penahanannya sebagai\n                     masa percobaan.",
+      "proposed_text": "(1) Narapidana yang telah menjalani paling singkat 2/3 (dua per tiga) dari pidana penjara yang dijatuhkan dengan ketentuan 2/3 (dua per tiga) tersebut tidak kurang dari 9 (sembilan) Bulan dapat diberi pembebasan bersyarat.\n(2) Narapidana yang menjalani beberapa pidana penjara berturut turut dianggap jumlah pidananya sebagai 1 (satu) pidana.\n(3) Dalam memberikan pembebasan bersyarat sebagaimana dimaksud pada ayat (1), ditentukan masa percobaan dan syarat yang harus dipenuhi selama masa percobaan.\n(4) Masa percobaan sebagaimana dimaksud pada ayat (3) sama dengan sisa waktu pidana penjara yang belum dijalani ditambah dengan 1 (satu) tahun.\n(5) Narapidana sebagaimana dimaksud pada ayat (1) yang ditahan sebagai tersangka atau terdakwa dalam perkara lain tidak diperhitungkan waktu penahanannya sebagai masa percobaan.",
+      "original_pdf_pages": [
+        26
+      ],
+      "proposed_pdf_pages": [
+        26
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 26,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p026-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.26 menunjukkan Pasal 72 Ayat (1)–(5) lengkap. Kandidat mengalami OCR rusak pada pecahan 2/3 dan label Ayat (2); teks Pasal 72 dibatasi sampai sebelum Pasal 73."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 40,
+          "line_start": 22,
+          "pdf_page": 26
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 69,
+      "unit_id": "UU-1-2023:pasal-73",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "5837311487bb33e5a400841388ff07fdb3d8842968b6b15c408fe29efa18d99b",
+      "before_text": "(l)  Syarat yang harus dipenuhi selama masa percobaan\n                        sebagaimana dimalsud dalam Pasal 72 ayal (3) terdiri\n                              atas:\n                      a. syarat umum berupa narapidana tidak akan\n                          melakukan Tindak Pidana; dan\n\n                      b. syarat khusus berupa narapidana harus melakukan\n                          atau tidak melakukan perbuatan tertentu, tanpa\n                        mengurangi kemerdekaan beragama, menganut\n                              kepercayaan, dan berpolitik, kecuali ditentukan lain\n                                oleh hakim.\n                  (21 Syarat khusus sebagaimana dimaksud pada ayat (1)\n                        huruf b dapat diubah, dihapus, atau diadakan syarat\n                  baru  yang  semata-mata bertujuan untuk\n                       pembimbingan narapidana.\n                   (3) Narapidana yang melanggar syarat sebagaimana\n                     dimaksud pada ayat (1) dapat dicabut pembebasan\n                           bersyaratnya.\n                   (4) Pembebasan bersyarat sebagaimana dimaksud pada\n                          ayat (3) tidak dapat dicabut setelah melampaui 3 (tiga)\n                       Bulan terhitung sejak saat habisnya masa percobaan,\n                          kecuali dalam waktu 3 (tiga) Bulan terhitung sejak\n                         habisnya masa percobaan, narapidana dituntut karena\n                       melakukan Tindak Pidana yang dilakukan dalam masa\n                          percobaan.\n                   (5) Dalam hal narapidana sebagaimana dimaksud pada\n                          ayat (4) dijatuhi pidana penjara untuk waktu tertentu\n                   atau pidana denda paling sedikit kategori [I,\n                       pembebasan bersyarat yang bersangkutan dicabut.",
+      "proposed_text": "(1) Syarat yang harus dipenuhi selama masa percobaan sebagaimana dimaksud dalam Pasal 72 ayat (3) terdiri atas:\na. syarat umum berupa narapidana tidak akan melakukan Tindak Pidana; dan\nb. syarat khusus berupa narapidana harus melakukan atau tidak melakukan perbuatan tertentu, tanpa mengurangi kemerdekaan beragama, menganut kepercayaan, dan berpolitik, kecuali ditentukan lain oleh hakim.\n(2) Syarat khusus sebagaimana dimaksud pada ayat (1) huruf b dapat diubah, dihapus, atau diadakan syarat baru yang semata-mata bertujuan untuk pembimbingan narapidana.\n(3) Narapidana yang melanggar syarat sebagaimana dimaksud pada ayat (1) dapat dicabut pembebasan bersyaratnya.\n(4) Pembebasan bersyarat sebagaimana dimaksud pada ayat (3) tidak dapat dicabut setelah melampaui 3 (tiga) Bulan terhitung sejak saat habisnya masa percobaan, kecuali dalam waktu 3 (tiga) Bulan terhitung sejak habisnya masa percobaan, narapidana dituntut karena melakukan Tindak Pidana yang dilakukan dalam masa percobaan.\n(5) Dalam hal narapidana sebagaimana dimaksud pada ayat (4) dijatuhi pidana penjara untuk waktu tertentu atau pidana denda paling sedikit kategori III, pembebasan bersyarat yang bersangkutan dicabut.",
+      "original_pdf_pages": [
+        26,
+        27
+      ],
+      "proposed_pdf_pages": [
+        26,
+        27
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 26,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p026-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 27,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p027-200dpi.png",
+          "dpi": 200,
+          "sha256": "04d09dc74ff8cba01852a8189fd6768a0d0e7655859fa0f5e338365b6445903b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.26–27 menunjukkan Ayat (1)–(5) lengkap. Huruf b Ayat (1) berlanjut dari p.26 ke p.27; kandidat salah OCR pada rujukan Pasal 72, label ayat, dan kategori denda (citra: III)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 48,
+          "line_start": 42,
+          "pdf_page": 26
+        },
+        {
+          "line_end": 25,
+          "line_start": 3,
+          "pdf_page": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 70,
+      "unit_id": "UU-1-2023:pasal-74",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "37ba6c2edb85bea6845e0ea37caa322c4988f5d55fe8c059577f29b80d119a48",
+      "before_text": "(1) Orang yang melakukan Tindak Pidana yang diancam\n                    dengan pidana penjara karena keadaan pribadi,\n                         perbuatannya dapat dijatuhi pidana tutupan.\n                  (21 Pidana tutupan sebagaimana dimaksud pada ayat (1)\n                       dapat dijatuhkan kepada terdakwa yang melakukan\n                      Tindak Pidana karena terdorong oleh maksud yang\n                           patut dihormati.\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (2) tidak\n                            berlaku, jika cara melakukan atau akibat dari Tindak\n                       Pidana tersebut sedemikian rupa sehingga terdakwa\n                              lebih tepat untuk dljatuhi pidana penjara.",
+      "proposed_text": "(1) Orang yang melakukan Tindak Pidana yang diancam dengan pidana penjara karena keadaan pribadi, perbuatannya dapat dijatuhi pidana tutupan.\n(2) Pidana tutupan sebagaimana dimaksud pada ayat (1) dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana karena terdorong oleh maksud yang patut dihormati.\n(3) Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku, jika cara melakukan atau akibat dari Tindak Pidana tersebut sedemikian rupa sehingga terdakwa lebih tepat untuk dijatuhi pidana penjara.",
+      "original_pdf_pages": [
+        27
+      ],
+      "proposed_pdf_pages": [
+        27
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 27,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p027-200dpi.png",
+          "dpi": 200,
+          "sha256": "04d09dc74ff8cba01852a8189fd6768a0d0e7655859fa0f5e338365b6445903b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.27 menunjukkan Ayat (1)–(3) lengkap. Kandidat salah OCR pada label Ayat (2) dan kata “dijatuhi”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 37,
+          "line_start": 26,
+          "pdf_page": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 71,
+      "unit_id": "UU-1-2023:pasal-75",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "10ed30fe95373108d1750c7a3327226888362edb00508b15aae789d00956119d",
+      "before_text": "Terdakwa yang melakukan Tindak Pidana yang diancam\n                  dengan pidana penjara paling lama 5 (lima) tahun dapat\n                       dijatuhi pidana pengawasan dengan tetap memperhatikan\n                    ketentuan sebagaimana dimaksud dalam Pasal 51 sampai\n                    dengan Pasal 54 dan Pasal 70.",
+      "proposed_text": "Terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara paling lama 5 (lima) tahun dapat dijatuhi pidana pengawasan dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54 dan Pasal 70.",
+      "original_pdf_pages": [
+        27,
+        28
+      ],
+      "proposed_pdf_pages": [
+        27
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 27,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p027-200dpi.png",
+          "dpi": 200,
+          "sha256": "04d09dc74ff8cba01852a8189fd6768a0d0e7655859fa0f5e338365b6445903b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.27 mengonfirmasi teks Pasal 75 lengkap. p.28 memulai Pasal 76; scope kandidat p.28 bukan bagian Pasal 75."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 44,
+          "line_start": 39,
+          "pdf_page": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 72,
+      "unit_id": "UU-1-2023:pasal-76",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "3a0fb5b68290ea4ff57066c7b35ef611327db3cf38abc1b1071b489efc4fa8db",
+      "before_text": "(1) Pidana pengawasan sebagaimana dimaksud dalam\n                         Pasal 75 dijatuhkan paling lama sama dengan pidana\n                           penjara yang diancamkan yang tidak lebih dari 3 (tiga)\n                          tahun.\n                  (21 Dalam putusan pidana pengawasan ditetapkan syarat\n                    umum, berupa terpidana tidak akan melakukan Tindak\n                         Pidana lagi.\n                   (3) Selain syarat umum sebagaimana dimaksud pada\n                          ayat (21, dalam putusan juga dapat ditetapkan syarat\n                         khusus, berupa:\n                      a. terpidana dalam waktu tertentu yang lebih pendek\n                            dari masa pidana pengawasan harus mengganti\n                             seluruh atau sebagian kemgian yang timbul akibat\n                            Tindak Pidana yang dilakukan; dan/atau\n                      b. terpidana harus melakukan atau tidak melakukan\n                             sesuatu tanpa mengurangi kemerdekaan beragama,\n                        kemerdekaan menganut kepercayaan, dan/atau\n                          kemerdekaan berpolitik.\n                   (4) Dalam hal terpidana melanggar syarat umum\n                       sebagaimana dimaksud pada ayat (2), terpidana wajib\n                           menjalani pidana penjara yang lamanya tidak lebih dari\n                         ancarnan pidana penjara bagi Tindak Pidana itu.\n                   (5) Dalam hal terpidana melanggar syarat khusus tanpa\n                       alasan yang sah, jaksa berdasarkan pertimbangan\n                     pembimbing kemasyarakatan mengusulkan kepada\n                     hakim agar terpidana menjalani pidana penjara atau\n                      memperpanjang masa pengawasan yang ditentukan\n                       oleh hakim yang lamanya tidak lebih dari pidana\n                       pengawasan yang dij atuhkan.\n                   (6) Jaksa dapat mengusulkan pengurangan masa\n                    pengawasan kepada hakim jika selama dalam\n                      pengawasan terpidana menunjukkan kelakuan yang\n                      baik,  berdasarkan pertimbangan pembimbing\n\n                                                                           batas                       l7l Ketentuan lebih lanjut tentang tata cara dan                      pengurangan dan perpanjangan masa pengawasan\n                            diatur dengan Peraturan Pemerintah.\n\n\n                                                   7I\n                                -29-",
+      "proposed_text": "(1) Pidana pengawasan sebagaimana dimaksud dalam Pasal 75 dijatuhkan paling lama sama dengan pidana penjara yang diancamkan yang tidak lebih dari 3 (tiga) tahun.\n(2) Dalam putusan pidana pengawasan ditetapkan syarat umum, berupa terpidana tidak akan melakukan Tindak Pidana lagi.\n(3) Selain syarat umum sebagaimana dimaksud pada ayat (2), dalam putusan juga dapat ditetapkan syarat khusus, berupa:\na. terpidana dalam waktu tertentu yang lebih pendek dari masa pidana pengawasan harus mengganti seluruh atau sebagian kerugian yang timbul akibat Tindak Pidana yang dilakukan; dan/atau\nb. terpidana harus melakukan atau tidak melakukan sesuatu tanpa mengurangi kemerdekaan beragama, kemerdekaan menganut kepercayaan, dan/atau kemerdekaan berpolitik.\n(4) Dalam hal terpidana melanggar syarat umum sebagaimana dimaksud pada ayat (2), terpidana wajib menjalani pidana penjara yang lamanya tidak lebih dari ancaman pidana penjara bagi Tindak Pidana itu.\n(5) Dalam hal terpidana melanggar syarat khusus tanpa alasan yang sah, jaksa berdasarkan pertimbangan pembimbing kemasyarakatan mengusulkan kepada hakim agar terpidana menjalani pidana penjara atau memperpanjang masa pengawasan yang ditentukan oleh hakim yang lamanya tidak lebih dari pidana pengawasan yang dijatuhkan.\n(6) Jaksa dapat mengusulkan pengurangan masa pengawasan kepada hakim jika selama dalam pengawasan terpidana menunjukkan kelakuan yang baik, berdasarkan pertimbangan pembimbing kemasyarakatan.\n(7) Ketentuan lebih lanjut tentang tata cara dan batas pengurangan dan perpanjangan masa pengawasan diatur dengan Peraturan Pemerintah.",
+      "original_pdf_pages": [
+        28,
+        29
+      ],
+      "proposed_pdf_pages": [
+        28
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 28,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p028-200dpi.png",
+          "dpi": 200,
+          "sha256": "615baefdd7261c8f41926fc3b4fc780dffbf2e137b51a45b9901cc3ed36d6a6f",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.28 menunjukkan Pasal 76 Ayat (1)–(7) lengkap di satu halaman. Kandidat salah OCR pada label ayat, “kerugian”, “ancaman”, dan “dijatuhkan”, serta membawa artefak/header dari halaman berikutnya; scope dipersempit ke p.28."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 39,
+          "line_start": 3,
+          "pdf_page": 28
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 73,
+      "unit_id": "UU-1-2023:pasal-77",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "376e64a1e65bda5722f57eda7aab6ed6b998c189d03744238435fd858f427933",
+      "before_text": "(1) Jika terpidana selama menjalani pidana pengawasan\n                      melakukan Tindak Pidana dan dijatuhi pidana yang\n                       bukan pidana mati atau bukan pidana penjara, pidana\n                       pengawasan tetap dilaksanakan.\n                   (21 Jika terpidana dijatuhi pidana penjara, pidana\n                       pengawasan ditunda dan dilaksanakan kembali setelah\n                           terpidana selesai menjalani pidana penjara.",
+      "proposed_text": "(1) Jika terpidana selama menjalani pidana pengawasan melakukan Tindak Pidana dan dijatuhi pidana yang bukan pidana mati atau bukan pidana penjara, pidana pengawasan tetap dilaksanakan.\n(2) Jika terpidana dijatuhi pidana penjara, pidana pengawasan ditunda dan dilaksanakan kembali setelah terpidana selesai menjalani pidana penjara.",
+      "original_pdf_pages": [
+        29
+      ],
+      "proposed_pdf_pages": [
+        29
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 29,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p029-200dpi.png",
+          "dpi": 200,
+          "sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.29 menunjukkan dua ayat Pasal 77 lengkap. Kandidat salah OCR pada label Ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 11,
+          "line_start": 4,
+          "pdf_page": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 74,
+      "unit_id": "UU-1-2023:pasal-78",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c3c1435e6353be849664b0291ba523384bd8b8d66a9af5a98ac20b68b220f4f7",
+      "before_text": "(1) Pidana denda merupakan sejumlah uang yang wajib\n                    dibayar oleh terpidana berdasarkan putusan\n                           pengadilan.\n                   (21 Jika tidak ditentukan minimum khusus, pidana denda\n                           ditetapkan paling sedikit Rp50.000,00 (lima puluh ribu\n                              rupiah).",
+      "proposed_text": "(1) Pidana denda merupakan sejumlah uang yang wajib dibayar oleh terpidana berdasarkan putusan pengadilan.\n(2) Jika tidak ditentukan minimum khusus, pidana denda ditetapkan paling sedikit Rp50.000,00 (lima puluh ribu rupiah).",
+      "original_pdf_pages": [
+        29
+      ],
+      "proposed_pdf_pages": [
+        29
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 29,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p029-200dpi.png",
+          "dpi": 200,
+          "sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.29 mengonfirmasi dua ayat Pasal 78; kandidat salah OCR pada label Ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 19,
+          "line_start": 13,
+          "pdf_page": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 75,
+      "unit_id": "UU-1-2023:pasal-79",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2bb858a291e58c6acee58e703c83a1a64a3b63d5d8c82186a23458c09da0458e",
+      "before_text": "(l)  Pidana denda paling banyak ditetapkan berdasarkan:\n                      a. kategori I, Rp1.000.00O,0O (satu juta rupiah);\n                      b. kategori II, Rp10.000.000,00 (sepuluh juta rupiah);\n                      c. kategori III, Rp50.0O0.O00,0O (lima puluh juta\n                                 rupiah);\n                      d. kategori IV, Rp200.000.000,00 (dua ratus juta\n                                 rupiah);\n                      e. kategori V, Rp500.000.000,O0 (lima ratus juta\n                                 rupiah);\n                               f.  kategori VI, Rp2.000.000.000,00 (dua miliar rupiah);\n                      g. kategori VII, RpS.0O0.O00.0O0,O0 (lima miliar\n                                 rupiah); dan\n                      h. kategori VIII, Rp5O.0O0.O0O.00O,0O (lima puluh\n                                  miliar rupiah).\n                  (21 Dalam hal terjadi perubahan nilai uang, ketentuan\n                        besarnya pidana denda ditetapkan dengan Peraturan\n                          Pemerintah.",
+      "proposed_text": "(1) Pidana denda paling banyak ditetapkan berdasarkan:\na. kategori I, Rp1.000.000,00 (satu juta rupiah);\nb. kategori II, Rp10.000.000,00 (sepuluh juta rupiah);\nc. kategori III, Rp50.000.000,00 (lima puluh juta rupiah);\nd. kategori IV, Rp200.000.000,00 (dua ratus juta rupiah);\ne. kategori V, Rp500.000.000,00 (lima ratus juta rupiah);\nf. kategori VI, Rp2.000.000.000,00 (dua miliar rupiah);\ng. kategori VII, Rp5.000.000.000,00 (lima miliar rupiah); dan\nh. kategori VIII, Rp50.000.000.000,00 (lima puluh miliar rupiah).\n(2) Dalam hal terjadi perubahan nilai uang, ketentuan besarnya pidana denda ditetapkan dengan Peraturan Pemerintah.",
+      "original_pdf_pages": [
+        29
+      ],
+      "proposed_pdf_pages": [
+        29
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 29,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p029-200dpi.png",
+          "dpi": 200,
+          "sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.29 mengonfirmasi seluruh nominal kategori I–VIII dan Ayat (2). Banyak angka/huruf pada kandidat salah OCR; nominal ditranskripsikan langsung dari citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 38,
+          "line_start": 21,
+          "pdf_page": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 76,
+      "unit_id": "UU-1-2023:pasal-80",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "046ee5582b2819c4a11dfa94fb2e626e79f7e8b9a6ff3f3b353af688b5fa3935",
+      "before_text": "(l) Dalam menjatuhkan pidana denda, hakim wajib\n                     mempertimbangkan kemampuan terdakwa dengan\n                        memperhatikan penghasilan dan pengeluaran terdakwa\n                           secara nyata,\n\n\n                                                                                   i\n\n\n                                rrflrFlflxllf.r]Ilsnl\n                               -30-\n                  (21 Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                        mengurangi penerapan minimum khusus pidana denda\n                        yang ditetapkan.",
+      "proposed_text": "(1) Dalam menjatuhkan pidana denda, hakim wajib mempertimbangkan kemampuan terdakwa dengan memperhatikan penghasilan dan pengeluaran terdakwa secara nyata,\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak mengurangi penerapan minimum khusus pidana denda yang ditetapkan.",
+      "original_pdf_pages": [
+        29,
+        30
+      ],
+      "proposed_pdf_pages": [
+        29,
+        30
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 29,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p029-200dpi.png",
+          "dpi": 200,
+          "sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 30,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p030-200dpi.png",
+          "dpi": 200,
+          "sha256": "b92799b75d444740a2bde0360b8979738d9c1ece7d838fa096ebb62ba983f06b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.29–30 menunjukkan Pasal 80 Ayat (1)–(2) lintas halaman. Punctuation Ayat (1) dicatat sebagai koma sebagaimana tercetak; Ayat (2) berlanjut di p.30."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 46,
+          "line_start": 40,
+          "pdf_page": 29
+        },
+        {
+          "line_end": 8,
+          "line_start": 6,
+          "pdf_page": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 77,
+      "unit_id": "UU-1-2023:pasal-81",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "de2e3a0a2843955ecde528ca1940709870cf2520f81186f26310ff8c4e56d9f3",
+      "before_text": "(l)  Pidana denda wajib dibayar dalam jangka waktu\n                             tertentu yang dimuat dalam putusan pengadilan.\n                  (21 Putusan pengadilan sebagaimana dimaksud pada\n                          ayat (1) dapat menentukan pembayaran pidana denda\n                        dengan cara mengangsur.\n                   (3) Jika pidana denda sebagaimana dimaksud pada\n                         ayat (1) tidak dibayar dalam jangka waktu yang telah\n                           ditentukan, kekayaan atau pendapatan terpidana dapat\n                             disita dan dilelang oleh jaksa untuk melunasi pidana\n                        denda yang tidak dibayar.",
+      "proposed_text": "(1) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan.\n(2) Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur.\n(3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan terpidana dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar.",
+      "original_pdf_pages": [
+        30
+      ],
+      "proposed_pdf_pages": [
+        30
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 30,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p030-200dpi.png",
+          "dpi": 200,
+          "sha256": "b92799b75d444740a2bde0360b8979738d9c1ece7d838fa096ebb62ba983f06b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.30 mengonfirmasi Ayat (1)–(3) Pasal 81 lengkap. Kandidat salah OCR pada kedua label ayat pertama."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 20,
+          "line_start": 10,
+          "pdf_page": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 78,
+      "unit_id": "UU-1-2023:pasal-82",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "fb0a475effcd6c525076c39d11ff8e4b12d0e0627ce1c1fe5ebbf49b1641d116",
+      "before_text": "(1) Jika penyitaan dan pelelangan kekayaan atau\n                       pendapatan sebagaimana dimaksud dalam Pasal 81\n                          ayat (3) tidak cukup atau tidak memungkinkan untuk\n                           dilaksanakan, pidana denda yang tidak dibayar tersebut\n                           diganti dengan pidana penjara, pidana pengawasan,\n                     atau pidana kerja sosial dengan ketentuan pidana\n                        denda tersebut tidak melebihi pidana denda kategori II.\n                                            sebagaimana dimaksud pada                       l2l Lama pidana pengganti\n                           ayat (r) meliputi:\n                      a. untuk pidana penjara pengganti, paling singkat\n                                     I (satu) Bulan dan paling lama 1 (satu) tahun yang\n                       dapat diperberat paling lama 1 (satu) tahun\n                          4 (empat) Bulan jika ada perbarengan;\n                      b. untuk pidana pengawasan pengganti, paling singkat\n                                     I  (satu) Bulan dan paling lama 1 (satu) tahun,\n                             berlaku syarat-syarat sebagaimana dimaksud dalam\n                              Pasal 76 ayat(21 dan ayat (3); atau\n                        c. untuk pidana kerja sosial pengganti paling singkat\n                   8 (delapan) jam dan paling lama 240 (dua ratus\n                          empat puluh) jam.\n                   (3) Jika pada saat menjalani pidana pengganti sebagian\n                         pidana denda dibayar, lama pidana pengganti dikurangi\n                       menurut ukuran yang sepadan.\n\n\n                                        l-firrlT:IIIIiITITttrIItlgA\n                               -3r-\n\n                                                             sebagaimana                       l4l Perhitungan lama pidana pengganti\n                       dimaksud pada ayat (3) didasarkan pada ukuran untuk\n                          setiap pidana denda Rp50.O0O,0O (lima puluh ribu\n                           rupiah) atau kurang yang disepadankan dengan:\n                      a. 1 (satu) jam pidana kerja sosial pengganti; atau\n                      b. 1 (satu) Hari pidana pengawasan atau pidana\n                              penjara pengganti.",
+      "proposed_text": "(1) Jika penyitaan dan pelelangan kekayaan atau pendapatan sebagaimana dimaksud dalam Pasal 81 ayat (3) tidak cukup atau tidak memungkinkan untuk dilaksanakan, pidana denda yang tidak dibayar tersebut diganti dengan pidana penjara, pidana pengawasan, atau pidana kerja sosial dengan ketentuan pidana denda tersebut tidak melebihi pidana denda kategori II.\n(2) Lama pidana pengganti sebagaimana dimaksud pada ayat (1) meliputi:\na. untuk pidana penjara pengganti, paling singkat 1 (satu) Bulan dan paling lama 1 (satu) tahun yang dapat diperberat paling lama 1 (satu) tahun 4 (empat) Bulan jika ada perbarengan;\nb. untuk pidana pengawasan pengganti, paling singkat 1 (satu) Bulan dan paling lama 1 (satu) tahun, berlaku syarat-syarat sebagaimana dimaksud dalam Pasal 76 ayat (2) dan ayat (3); atau\nc. untuk pidana kerja sosial pengganti paling singkat 8 (delapan) jam dan paling lama 240 (dua ratus empat puluh) jam.\n(3) Jika pada saat menjalani pidana pengganti sebagian pidana denda dibayar, lama pidana pengganti dikurangi menurut ukuran yang sepadan.\n(4) Perhitungan lama pidana pengganti sebagaimana dimaksud pada ayat (3) didasarkan pada ukuran untuk setiap pidana denda Rp50.000,00 (lima puluh ribu rupiah) atau kurang yang disepadankan dengan:\na. 1 (satu) jam pidana kerja sosial pengganti; atau\nb. 1 (satu) Hari pidana pengawasan atau pidana penjara pengganti.",
+      "original_pdf_pages": [
+        30,
+        31
+      ],
+      "proposed_pdf_pages": [
+        30,
+        31
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 30,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p030-200dpi.png",
+          "dpi": 200,
+          "sha256": "b92799b75d444740a2bde0360b8979738d9c1ece7d838fa096ebb62ba983f06b",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 31,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+          "dpi": 200,
+          "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+          "use": "boundary_context_only_for_session_ordinal_78"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.30–31 menunjukkan Pasal 82 Ayat (1)–(4) lengkap. Ayat (2) dan (4) melintasi halaman; kandidat salah OCR pada label, nilai Rp50.000,00, dan rujukan ayat. p.31 dibuka hanya untuk kelanjutan Pasal 82; Pasal 83 dan sesudahnya tidak dimasukkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 46,
+          "line_start": 22,
+          "pdf_page": 30
+        },
+        {
+          "line_end": 10,
+          "line_start": 4,
+          "pdf_page": 31
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

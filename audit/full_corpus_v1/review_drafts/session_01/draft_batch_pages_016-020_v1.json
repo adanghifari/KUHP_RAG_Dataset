@@ -1,0 +1,800 @@
+{
+  "draft_id": "session_01_pages_016-020_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 16,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+      "dpi": 200,
+      "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+    },
+    {
+      "pdf_page": 17,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p017-200dpi.png",
+      "dpi": 200,
+      "sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6"
+    },
+    {
+      "pdf_page": 18,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p018-200dpi.png",
+      "dpi": 200,
+      "sha256": "e0e36b0c007c2ff70a562c34e5c929925614d48863b7446f9d603afb3a4a3b1f"
+    },
+    {
+      "pdf_page": 19,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p019-200dpi.png",
+      "dpi": 200,
+      "sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88"
+    },
+    {
+      "pdf_page": 20,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p020-200dpi.png",
+      "dpi": 200,
+      "sha256": "89ebfa161196f99b61aa3223bd36a1033e3203c24301b45810b3a15dfbe19d0f"
+    }
+  ],
+  "units_in_draft": 17,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status or ledger mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 36,
+      "unit_id": "UU-1-2023:pasal-40",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "1e6f1b731279cf0ca39e76ece305851262a4da807de66cc612bfdcf318cd30a3",
+      "before_text": "Pertanggunglawaban pidana tidak dapat dikenakan terhadap\n                 anak yang pada waktu melakukan Tindak Pidana belum\n                  berumur 12 (dua belas) tahun.",
+      "proposed_text": "Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun.",
+      "original_pdf_pages": [
+        16
+      ],
+      "proposed_pdf_pages": [
+        16
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 16,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+          "dpi": 200,
+          "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.16 mengonfirmasi bunyi Pasal 40. Kandidat salah OCR pada kata “Pertanggungjawaban”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 9,
+          "line_end": 12,
+          "pdf_page": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 37,
+      "unit_id": "UU-1-2023:pasal-41",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b3fff25dbdd190a49df0720856038a4af09ec133285d3821f2310853d016533b",
+      "before_text": "Dalam hal anak yang belum berumur 12 (dua belas) tahun\n                   melakukan atau diduga melakukan Tindak Pidana, penyidik,\n                   pembimbing kemasyarakatan, dan pekerja sosial profesional\n                   mengambil keputusan untuk:\n                  a.  menyerahkan kembali kepada Orang T\\ra/wali; atau\n                  b.  mengikutsertakan dalam program pendidikan,\n                        pembinaan, dan pembimbingan di instansi pemerintah\n                        atau lembaga penyelenggaraan kesejahteraan sosial di\n                            instansi yang menangani bidang kesejahteraan sosial,\n                         baik pada tingkat pusat maupun daerah, paling lama\n                      6 (enam) Bulan.",
+      "proposed_text": "Dalam hal anak yang belum berumur 12 (dua belas) tahun melakukan atau diduga melakukan Tindak Pidana, penyidik, pembimbing kemasyarakatan, dan pekerja sosial profesional mengambil keputusan untuk:\na. menyerahkan kembali kepada Orang Tua/wali; atau\nb. mengikutsertakan dalam program pendidikan, pembinaan, dan pembimbingan di instansi pemerintah atau lembaga penyelenggaraan kesejahteraan sosial di instansi yang menangani bidang kesejahteraan sosial, baik pada tingkat pusat maupun daerah, paling lama 6 (enam) Bulan.",
+      "original_pdf_pages": [
+        16
+      ],
+      "proposed_pdf_pages": [
+        16
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 16,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+          "dpi": 200,
+          "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.16 mengonfirmasi dua opsi. Kandidat salah baca “Orang Tua/wali”; seluruh butir b terbaca lengkap pada p.16."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 14,
+          "line_end": 25,
+          "pdf_page": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 38,
+      "unit_id": "UU-1-2023:pasal-42",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "820d7c9b4bee4169b804b0a57226ac8ea2bc65b2aba8dce90e06ac9a00af762d",
+      "before_text": "Setiap Orang yang melakukan Tindak Pidana tidak dipidana\n                      karena:\n                  a.  dipaksa oleh kekuatan yang tidak dapat ditahan; atau\n                  b.  dipaksa oleh adanya ancarnan, tekanan, atau kekuatan\n                        yang tidak dapat dihindari.",
+      "proposed_text": "Setiap Orang yang melakukan Tindak Pidana tidak dipidana karena:\na. dipaksa oleh kekuatan yang tidak dapat ditahan; atau\nb. dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari.",
+      "original_pdf_pages": [
+        16
+      ],
+      "proposed_pdf_pages": [
+        16
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 16,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+          "dpi": 200,
+          "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.16 mengonfirmasi dua alasan. Kandidat salah OCR pada “ancaman”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 27,
+          "line_end": 32,
+          "pdf_page": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 39,
+      "unit_id": "UU-1-2023:pasal-43",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2c6bdf362efc7a90e025751df74026ef92665651a6d6ad995b64f312d633474b",
+      "before_text": "Setiap Orang yang melakukan pembelaan terpaksa yang\n                   melampaui batas yang langsung disebabkan keguncangan\n                     jiwa yang hebat karena serangan atau ancaman ser€rngan\n                        seketika yang melawan hukum, tidak dipidana.",
+      "proposed_text": "Setiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana.",
+      "original_pdf_pages": [
+        16
+      ],
+      "proposed_pdf_pages": [
+        16
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 16,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+          "dpi": 200,
+          "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.16 mengonfirmasi teks lengkap. Kandidat salah OCR pada “serangan”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 34,
+          "line_end": 38,
+          "pdf_page": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 40,
+      "unit_id": "UU-1-2023:pasal-44",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "07b9b42eec124652b3381a4b03937e4535c69304ca62171880ca58b5cf5999f5",
+      "before_text": "Perintah jabatan yang diberikan tanpa wewenang tidak\n                   mengakibatkan hapusnya pidana, kecuali jika orang yang\n                      diperintahkan dengan iktikad baik mengira bahwa perintah\n                      tersebut diberikan dengan wewenang dan pelaksanaannya,\n                    termasuk dalam lingkup pekerjaannya.\n                                            :lrlTl :E]1ITllir.TII*Tnt\n                                 -t7-\n\n                                      Paragraf 3\n                            Pertanggungl awaban Korporasi",
+      "proposed_text": "Perintah jabatan yang diberikan tanpa wewenang tidak mengakibatkan hapusnya pidana, kecuali jika orang yang diperintahkan dengan iktikad baik mengira bahwa perintah tersebut diberikan dengan wewenang dan pelaksanaannya, termasuk dalam lingkup pekerjaannya.",
+      "original_pdf_pages": [
+        16,
+        17
+      ],
+      "proposed_pdf_pages": [
+        16
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 16,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+          "dpi": 200,
+          "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.16 menunjukkan Pasal 44 berakhir dengan “lingkup pekerjaannya”. p.17 memulai Paragraf 3 dan Pasal 45; heading tersebut bukan bagian Pasal 44."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 40,
+          "line_end": 45,
+          "pdf_page": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 41,
+      "unit_id": "UU-1-2023:pasal-45",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e48542572037ea34e77e400a6b3e08cf73ebfa1efa98c54726cc541fd7f7b608",
+      "before_text": "(1)  Korporasi merupakan subjek Tindak Pidana.\n                                                                                                                (1)                               l2t  Korporasi sebagaimana dimaksud pada ayat\n                    mencakup badan hukum yang berbentuk perseroan\n                             terbatas, yayasan, koperasi, badan usaha milik negara,\n                    badan usaha milik daerah, atau yang disamakan\n                      dengan itu, serta perkumpulan baik yang berbadan\n                    hukum maupun tidak berbadan hukum, badan usaha\n                      yang berbentuk lirma, persekutuan komanditer, atau\n                      yang disamakan dengan itu sesuai dengan ketentuan\n                          peraturan perundang-undangan.",
+      "proposed_text": "(1) Korporasi merupakan subjek Tindak Pidana.\n(2) Korporasi sebagaimana dimaksud pada ayat (1) mencakup badan hukum yang berbentuk perseroan terbatas, yayasan, koperasi, badan usaha milik negara, badan usaha milik daerah, atau yang disamakan dengan itu, serta perkumpulan baik yang berbadan hukum maupun tidak berbadan hukum, badan usaha yang berbentuk firma, persekutuan komanditer, atau yang disamakan dengan itu sesuai dengan ketentuan peraturan perundang-undangan.",
+      "original_pdf_pages": [
+        17
+      ],
+      "proposed_pdf_pages": [
+        17
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 17,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p017-200dpi.png",
+          "dpi": 200,
+          "sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.17 menunjukkan dua ayat lengkap. Kandidat mengalami tabrakan OCR pada label Ayat (2) dan salah baca “firma”; label Ayat (2) dan rujukan ayat (1) dibaca dari citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 7,
+          "line_end": 17,
+          "pdf_page": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 42,
+      "unit_id": "UU-1-2023:pasal-46",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "3fdd68baf3bf15b5197e37321b879b86601aff631940e9325d1a5e5db03358f1",
+      "before_text": "Tindak Pidana oleh Korporasi merupakan Tindak Pidana\n                   yang dilakukan oleh pengurus yang mempunyai kedudukan\n                      fungsional dalam struktur organisasi Korporasi atau orang\n               yang berdasarkan hubungan kerja atau berdasarkan\n                hubungan lain yang bertindak untuk dan atas nama\n                      Korporasi atau bertindak demi kepentingan Korporasi, dalam\n                      lingkup usaha atau kegiatan Korporasi tersebut, baik secara\n                        sendiri-sendiri maupun bersama-sama.",
+      "proposed_text": "Tindak Pidana oleh Korporasi merupakan Tindak Pidana yang dilakukan oleh pengurus yang mempunyai kedudukan fungsional dalam struktur organisasi Korporasi atau orang yang berdasarkan hubungan kerja atau berdasarkan hubungan lain yang bertindak untuk dan atas nama Korporasi atau bertindak demi kepentingan Korporasi, dalam lingkup usaha atau kegiatan Korporasi tersebut, baik secara sendiri-sendiri maupun bersama-sama.",
+      "original_pdf_pages": [
+        17
+      ],
+      "proposed_pdf_pages": [
+        17
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 17,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p017-200dpi.png",
+          "dpi": 200,
+          "sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.17 mengonfirmasi teks Pasal 46 lengkap dan batasnya."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "line_start": 19,
+          "line_end": 27,
+          "pdf_page": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 43,
+      "unit_id": "UU-1-2023:pasal-47",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e857878803d0eaac16776dfe599cdfd5d0522a9ad98459c0a2e1de2bc6929df3",
+      "before_text": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46,\n                    Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi\n                       perintah, pemegang kendali, atau pemilik manfaat Korporasi\n                yang berada di luar struktur organisasi, tetapi dapat\n                    mengendalikan Korporasi.",
+      "proposed_text": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46, Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi perintah, pemegang kendali, atau pemilik manfaat Korporasi yang berada di luar struktur organisasi, tetapi dapat mengendalikan Korporasi.",
+      "original_pdf_pages": [
+        17
+      ],
+      "proposed_pdf_pages": [
+        17
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 17,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p017-200dpi.png",
+          "dpi": 200,
+          "sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.17 mengonfirmasi teks Pasal 47 lengkap dan batasnya."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "line_start": 29,
+          "line_end": 34,
+          "pdf_page": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 44,
+      "unit_id": "UU-1-2023:pasal-48",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ee5f6d8713ab7966d6a816a414f7215c68c99fc0ff13b90cecae036dbab229f9",
+      "before_text": "Tindak Pidana oleh Korporasi sebagaimana dimaksud dalam\n                       Pasal 46 dan Pasal 47 dapat dipertanggungjawabkan, jika:\n                  a.  termasuk dalam lingkup usaha atau kegiatan\n                       sebagaimana ditentukan dalam anggaran dasar atau\n                         ketentuan lain yang berlaku bagi Korporasi;\n                  b.  menguntungkan Korporasi secara melawan hukum;\n\n\n                                           rNIitr[FEtA\n\n                                               - 18-\n                    c.  diterima sebagai kebijakan Korporasi;\n                  d.  Korporasi tidak melakukan langkah-langkah yang\n                          diperlukan untuk melakukan pencegahan, mencegah\n                     dampak yang lebih besar dan memastikan kepatuhan\n                      terhadap ketentuan hukum yang berlaku guna\n                        menghindari terjadinya tindak pidana; dan/ atau\n                  e.  Korporasi membiarkan terjadinya tindak pidana.",
+      "proposed_text": "Tindak Pidana oleh Korporasi sebagaimana dimaksud dalam Pasal 46 dan Pasal 47 dapat dipertanggungjawabkan, jika:\na. termasuk dalam lingkup usaha atau kegiatan sebagaimana ditentukan dalam anggaran dasar atau ketentuan lain yang berlaku bagi Korporasi;\nb. menguntungkan Korporasi secara melawan hukum;\nc. diterima sebagai kebijakan Korporasi;\nd. Korporasi tidak melakukan langkah-langkah yang diperlukan untuk melakukan pencegahan, mencegah dampak yang lebih besar dan memastikan kepatuhan terhadap ketentuan hukum yang berlaku guna menghindari terjadinya tindak pidana; dan/atau\ne. Korporasi membiarkan terjadinya tindak pidana.",
+      "original_pdf_pages": [
+        17,
+        18
+      ],
+      "proposed_pdf_pages": [
+        17,
+        18
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 17,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p017-200dpi.png",
+          "dpi": 200,
+          "sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6"
+        },
+        {
+          "pdf_page": 18,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p018-200dpi.png",
+          "dpi": 200,
+          "sha256": "e0e36b0c007c2ff70a562c34e5c929925614d48863b7446f9d603afb3a4a3b1f"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.17–18 mengonfirmasi Pasal 48 lintas halaman. Cue “c. diterima ...” pada p.17 dilanjutkan lengkap di p.18; header halaman dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 36,
+          "line_end": 42,
+          "pdf_page": 17
+        },
+        {
+          "line_start": 4,
+          "line_end": 10,
+          "pdf_page": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 45,
+      "unit_id": "UU-1-2023:pasal-49",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "189707eba943f1c9686b612311426d549730eef1f9a29a512cc92fced9bba522",
+      "before_text": "Pertanggunglawaban atas Tindak Pidana oleh Korporasi\n                    sebagaimana dimaksud dalam Pasal 48 dikenakan terhadap\n                   Korporasi, pengurus yang mempunyai kedudukan\n                       fungsional, pemberi perintah, pemegang kendali, dan/ atau\n                       pemilik manfaat Korporasi.",
+      "proposed_text": "Pertanggungjawaban atas Tindak Pidana oleh Korporasi sebagaimana dimaksud dalam Pasal 48 dikenakan terhadap Korporasi, pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi.",
+      "original_pdf_pages": [
+        18
+      ],
+      "proposed_pdf_pages": [
+        18
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 18,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p018-200dpi.png",
+          "dpi": 200,
+          "sha256": "e0e36b0c007c2ff70a562c34e5c929925614d48863b7446f9d603afb3a4a3b1f"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.18 mengonfirmasi bunyi Pasal 49. Kandidat salah OCR pada “Pertanggungjawaban”; teks selesai di p.18."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 12,
+          "line_end": 17,
+          "pdf_page": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 46,
+      "unit_id": "UU-1-2023:pasal-50",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2549d3ffe10e36e33edf7c28965a87a6024567291366db02051af68feb27b184",
+      "before_text": "Alasan pembenar dan alasan pemaaf yang dapat diajukan\n                   oleh pengurus yang mempunyai kedudukan fungsional,\n                  pemberi perintah, pemegang kendali, dan/ atau pemilik\n                  manfaat Korporasi dapat juga diajukan oleh Korporasi\n                     sepanjang alasan tersebut berhubungan langsung dengan\n                    Tindak Pidana yang didakwakan kepada Korporasi.\n\n                            BAB III\n                  PEMIDANAAN, PIDANA, DAN TINDAKAN\n\n                                Bagian Kesatu\n                          Ttrjuan dan Pedoman Pemidanaan\n\n                                     Paragraf 1\n                                  T\\:juan Pemidanaan",
+      "proposed_text": "Alasan pembenar dan alasan pemaaf yang dapat diajukan oleh pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi dapat juga diajukan oleh Korporasi sepanjang alasan tersebut berhubungan langsung dengan Tindak Pidana yang didakwakan kepada Korporasi.",
+      "original_pdf_pages": [
+        18
+      ],
+      "proposed_pdf_pages": [
+        18
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 18,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p018-200dpi.png",
+          "dpi": 200,
+          "sha256": "e0e36b0c007c2ff70a562c34e5c929925614d48863b7446f9d603afb3a4a3b1f"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.18 mengonfirmasi teks Pasal 50 lengkap. Heading BAB III dan bagian/paragraph berikutnya yang ikut pada kandidat bukan bagian Pasal 50."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 19,
+          "line_end": 25,
+          "pdf_page": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 47,
+      "unit_id": "UU-1-2023:pasal-51",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "8451bc487824fb57c7d5af54d0ed9e23a42e408a31b3a3550032c9ac9da1d7c1",
+      "before_text": "Pemidanaan bertujuan:\n                  a.  mencegah dilakukannya Tindak Pidana dengan\n                     menegakkan norma hukum demi pelindungan dan\n                       pengayoman masyarakat;\n                  b.  memasyaralatkan terpidana dengan mengadalan\n                       pembinaan dan pembimbingan agar menjadi orang yang\n                           baik dan berguna;\n\n                        c   menyelesaikan konflik yang ditimbulkan akibat Tindak\n                   Pidana, memulihkan keseimbangan, serta\n                    mendatangkan rasa arnan dan damai dalam\n                          masyarakat; dan\n                    d   menumbuhkan rasa penyesalan dan membebaskan\n                          rasa bersalah pada terpidana.",
+      "proposed_text": "Pemidanaan bertujuan:\na. mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat;\nb. memasyarakatkan terpidana dengan mengadakan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna;\nc. menyelesaikan konflik yang ditimbulkan akibat Tindak Pidana, memulihkan keseimbangan, serta mendatangkan rasa aman dan damai dalam masyarakat; dan\nd. menumbuhkan rasa penyesalan dan membebaskan rasa bersalah pada terpidana.",
+      "original_pdf_pages": [
+        18,
+        19
+      ],
+      "proposed_pdf_pages": [
+        18,
+        19
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 18,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p018-200dpi.png",
+          "dpi": 200,
+          "sha256": "e0e36b0c007c2ff70a562c34e5c929925614d48863b7446f9d603afb3a4a3b1f"
+        },
+        {
+          "pdf_page": 19,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p019-200dpi.png",
+          "dpi": 200,
+          "sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.18–19 mengonfirmasi empat tujuan dan kelanjutan huruf c–d. Kandidat salah OCR pada “memasyarakatkan”, “mengadakan”, dan “aman”; cue huruf c pada p.18 menandai kelanjutan ke p.19."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 35,
+          "line_end": 42,
+          "pdf_page": 18
+        },
+        {
+          "line_start": 4,
+          "line_end": 9,
+          "pdf_page": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 48,
+      "unit_id": "UU-1-2023:pasal-52",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2a8b30e4e9c53708678236e65f483fcce211f5b823a84321a3dcae5b43fae42a",
+      "before_text": "Pemidanaan tidak dimaksudkan untuk merendahkan\n                     martabat manusia.\n\n                                      Paragraf 2\n                         Pedoman Pemidanaan",
+      "proposed_text": "Pemidanaan tidak dimaksudkan untuk merendahkan martabat manusia.",
+      "original_pdf_pages": [
+        19
+      ],
+      "proposed_pdf_pages": [
+        19
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 19,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p019-200dpi.png",
+          "dpi": 200,
+          "sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.19 mengonfirmasi bunyi Pasal 52. Heading Paragraf 2 setelahnya tidak termasuk."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 11,
+          "line_end": 13,
+          "pdf_page": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 49,
+      "unit_id": "UU-1-2023:pasal-53",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0bd1176a8e9e3a1d459bfed814c515c6b61e878cf1d2ce78cf77dad7893f5863",
+      "before_text": "(1) Dalam mengadili suatu perkara pidana, hakim wajib\n                      menegakkan hukum dan keadilan.\n                               menegakkan hukum dan keadilan                       l2l Jika dalam                      sebagaimana dimaksud pada ayat (1) terdapat\n                         pertentangan antara kepastian hukum dan keadilan,\n                       hakim wajib mengutamakan keadilan.",
+      "proposed_text": "(1) Dalam mengadili suatu perkara pidana, hakim wajib menegakkan hukum dan keadilan.\n(2) Jika dalam menegakkan hukum dan keadilan sebagaimana dimaksud pada ayat (1) terdapat pertentangan antara kepastian hukum dan keadilan, hakim wajib mengutamakan keadilan.",
+      "original_pdf_pages": [
+        19
+      ],
+      "proposed_pdf_pages": [
+        19
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 19,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p019-200dpi.png",
+          "dpi": 200,
+          "sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.19 menunjukkan Ayat (1) dan (2) lengkap. Kandidat mengulang fragmen akhir Ayat (1) dan salah baca label Ayat (2); duplikasi artefak dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 18,
+          "line_end": 23,
+          "pdf_page": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 50,
+      "unit_id": "UU-1-2023:pasal-54",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ea7bb346ce256b5b5f1d53d93883792e234365c5a897224bea1b8894aaef2c1f",
+      "before_text": "(1) Dalam pemidanaan wajib dipertimbangkan:\n                      a. bentuk kesalahan pelaku Tindak Pidana;\n                      b. motif dan tujuan melakukan Tindak Pidana;\n                        c. sikap batin pelaku Tindak Pidana;\n                      d. Tindak Pidana dilakukan dengan direncanakan atau\n                                tidak direncanakan;\n                      e. cara melakukan Tindak Pidana;\n                                 f.  sikap dan tindakan pelaku sesudah melakukan\n                            Tindak Pidana;\n                      g. riwayat hidup, keadaan sosial, dan keadaan\n                           ekonomi pelalu Tindak Pidana;\n                      h. pengaruh pidana terhadap masa depan pelaku\n                            Tindak Pidana;\n                                     i.  pengaruh Tindak Pidana terhadap Korban atau\n                              keluarga Korban;\n\n\n\n\n\n\n                                    j.  pemaafan dari Korban dan/atau keluarga Korban;\n                             dan/ atau\n                       k. nilai hukum dan keadilan yang hidup dalam\n                             masyarakat.\n                   (2) Ringannya perbuatan, keadaan pribadi pelaku, atau\n                      keadaan pada waktu dilakukan Tindak Pidana serta\n                 yang terjadi kemudian dapat dijadikan dasar\n                        pertimbangan untuk tidak menjatuhkan pidana atau\n                      tidak   mengenakan  tindakan    dengan\n                       mempertimbangkan segi keadilan dan kemanusiaan.",
+      "proposed_text": "(1) Dalam pemidanaan wajib dipertimbangkan:\na. bentuk kesalahan pelaku Tindak Pidana;\nb. motif dan tujuan melakukan Tindak Pidana;\nc. sikap batin pelaku Tindak Pidana;\nd. Tindak Pidana dilakukan dengan direncanakan atau tidak direncanakan;\ne. cara melakukan Tindak Pidana;\nf. sikap dan tindakan pelaku sesudah melakukan Tindak Pidana;\ng. riwayat hidup, keadaan sosial, dan keadaan ekonomi pelaku Tindak Pidana;\nh. pengaruh pidana terhadap masa depan pelaku Tindak Pidana;\ni. pengaruh Tindak Pidana terhadap Korban atau keluarga Korban;\nj. pemaafan dari Korban dan/atau keluarga Korban; dan/atau\nk. nilai hukum dan keadilan yang hidup dalam masyarakat.\n(2) Ringannya perbuatan, keadaan pribadi pelaku, atau keadaan pada waktu dilakukan Tindak Pidana serta yang terjadi kemudian dapat dijadikan dasar pertimbangan untuk tidak menjatuhkan pidana atau tidak mengenakan tindakan dengan mempertimbangkan segi keadilan dan kemanusiaan.",
+      "original_pdf_pages": [
+        19,
+        20
+      ],
+      "proposed_pdf_pages": [
+        19,
+        20
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 19,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p019-200dpi.png",
+          "dpi": 200,
+          "sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88"
+        },
+        {
+          "pdf_page": 20,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p020-200dpi.png",
+          "dpi": 200,
+          "sha256": "89ebfa161196f99b61aa3223bd36a1033e3203c24301b45810b3a15dfbe19d0f"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.19–20 menunjukkan Ayat (1) huruf a–k dan Ayat (2) lengkap. Kandidat salah OCR pada “pelaku” dan menggabungkan label/teks list secara rusak; daftar bernomor dan kelanjutan halaman direkonstruksi dari citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 25,
+          "line_end": 41,
+          "pdf_page": 19
+        },
+        {
+          "line_start": 10,
+          "line_end": 19,
+          "pdf_page": 20
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 51,
+      "unit_id": "UU-1-2023:pasal-55",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "109d173e32b515671197dbb8f401f24ab794f4588b86c12dbe64a0a3c2a28983",
+      "before_text": "Setiap Orang yang melakukan Tindak Pidana tidak\n                    dibebaskan dari pertanggungiawaban pidana berdasarkan\n                     alasan peniadaan pidana jika orang tersebut telah dengan\n                   sengaja menyebabkan terjadinya keadaan yang dapat\n                     menjadi alasan peniadaan pidana tersebut.",
+      "proposed_text": "Setiap Orang yang melakukan Tindak Pidana tidak dibebaskan dari pertanggungjawaban pidana berdasarkan alasan peniadaan pidana jika orang tersebut telah dengan sengaja menyebabkan terjadinya keadaan yang dapat menjadi alasan peniadaan pidana tersebut.",
+      "original_pdf_pages": [
+        20
+      ],
+      "proposed_pdf_pages": [
+        20
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 20,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p020-200dpi.png",
+          "dpi": 200,
+          "sha256": "89ebfa161196f99b61aa3223bd36a1033e3203c24301b45810b3a15dfbe19d0f"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.20 mengonfirmasi bunyi Pasal 55. Kandidat salah OCR pada “pertanggungjawaban”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 21,
+          "line_end": 26,
+          "pdf_page": 20
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 52,
+      "unit_id": "UU-1-2023:pasal-56",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7fffd67b853b170e7ec0a8afee87fa7c144837710dfdfbb04ff0e6554a07964b",
+      "before_text": "Dalam pemidanaan terhadap Korporasi wajib\n                      dipertimbangkan:\n                  a.  tingkat kerugian atau dampak yang ditimbulkan;\n                  b.  tingkat keterlibatan pengunrs yang mempunyai\n                    kedudukan fungsional Korporasi dan/ atau peran\n                         pemberi perintah, pemegang kendali, dan/ atau pemilik\n                         manfaat Korporasi;\n                   c.  lamanya Tindak Pidana yang telah dilakukan;\n                  d.  frekuensi Tindak Pidana oleh Korporasi;\n                  e.  bentuk kesalahan Tindak Pidana;\n                           f.   keterlibatanPejabat;\n                  g.  nilai hukum dan keadilan yang hidup dalam\n                          masyarakat;\n                  h.  rekam jejak Korporasi dalam melakukan usaha atau\n                            kegiatan;\n                              i.   pengaruh pemidanaan terhadap Korporasi; dan/ atau\n                              j.   kerja sama Korporasi dalam penanganan Tindak\n                           Pidana.\n\n\n                               PRESTDEN\n                               -2r-\n\n                                      Paragraf 3\n       Pedoman Penerapan Pidana Penjara dengan Perumusan Tunggal dan\n                          Perumusan Alternatif",
+      "proposed_text": "Dalam pemidanaan terhadap Korporasi wajib dipertimbangkan:\na. tingkat kerugian atau dampak yang ditimbulkan;\nb. tingkat keterlibatan pengurus yang mempunyai kedudukan fungsional Korporasi dan/atau peran pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi;\nc. lamanya Tindak Pidana yang telah dilakukan;\nd. frekuensi Tindak Pidana oleh Korporasi;\ne. bentuk kesalahan Tindak Pidana;\nf. keterlibatan Pejabat;\ng. nilai hukum dan keadilan yang hidup dalam masyarakat;\nh. rekam jejak Korporasi dalam melakukan usaha atau kegiatan;\ni. pengaruh pemidanaan terhadap Korporasi; dan/atau\nj. kerja sama Korporasi dalam penanganan Tindak Pidana.",
+      "original_pdf_pages": [
+        20,
+        21
+      ],
+      "proposed_pdf_pages": [
+        20
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 20,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p020-200dpi.png",
+          "dpi": 200,
+          "sha256": "89ebfa161196f99b61aa3223bd36a1033e3203c24301b45810b3a15dfbe19d0f"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.20 menunjukkan Pasal 56 lengkap sampai huruf j. Kandidat salah OCR pada “pengurus” dan menghilangkan spasi pada “keterlibatan Pejabat”; cue Paragraf 3 di akhir p.20 bukan bagian pasal, sehingga p.21 dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_start": 28,
+          "line_end": 46,
+          "pdf_page": 20
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}
