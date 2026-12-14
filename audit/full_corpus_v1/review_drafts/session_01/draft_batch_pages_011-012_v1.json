@@ -1,0 +1,223 @@
+{
+  "draft_id": "session_01_pages_011-012_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    11,
+    12
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 11,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p011-200dpi.png",
+      "dpi": 200,
+      "sha256": "30bc43ca10168bb04452b05715b1d66d5f043793228edec691bc412b24ccf68b"
+    },
+    {
+      "pdf_page": 12,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p012-200dpi.png",
+      "dpi": 200,
+      "sha256": "2deef4d07a794be7b4eddc6cc516860678903fd01fafdf1689a94d3ad522c782"
+    }
+  ],
+  "units_in_draft": 5,
+  "status_mutation_performed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Exact PyMuPDF source line spans pending.",
+    "Second reviewer not performed.",
+    "No legal-effect review."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 17,
+      "unit_id": "UU-1-2023:pasal-21",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "783a0bffa0349d5cbcca6b5c0661e47c384cc70331508403b22c08ba3b06b535",
+      "before_text": "(1) Setiap Orang dipidana sebagai pembantu Tindak Pidana\n                              jika dengan sengaja:\n                      a. memberi kesempatan, sar€rna, atau keterangan\n                          untuk melakukan Tindak Pidana; atau\n                      b. memberi bantuan pada waktu Tindak Pidana\n                              dilakukan.\n                  (21 Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                          berlaku untuk pembantuan melakukan Tindak Pidana\n                    yang hanya diancam dengan pidana denda paling\n                        banyak kategori II.\n                   (3) Pidana untuk pembantuan melakukan Tindak Pidana\n                         paling banyak 213 (dua per tiga) dari maksimum\n                      ancarnan pidana pokok untuk Tindak Pidana yang\n                          bersangkutan.\n                  (41 Pembantuan melakukan Tindak Pidana yang diancam\n                        dengan pidana mati atau pidana penjara seumur hidup,\n                     dipidana dengan pidana penjara paling lama\n                         15 (lima belas) tahun.\n                   (5) Pidana tambahan untuk pembantuan melakukan\n                       Tindak Pidana sama dengan pidana tambahan untuk\n                        Tindak Pidana yang bersangkutan.",
+      "proposed_text": "(1) Setiap Orang dipidana sebagai pembantu Tindak Pidana jika dengan sengaja:\na. memberi kesempatan, sarana, atau keterangan untuk melakukan Tindak Pidana; atau\nb. memberi bantuan pada waktu Tindak Pidana dilakukan.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk pembantuan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II.\n(3) Pidana untuk pembantuan melakukan Tindak Pidana paling banyak 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n(4) Pembantuan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(5) Pidana tambahan untuk pembantuan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "original_pdf_pages": [
+        11
+      ],
+      "proposed_pdf_pages": [
+        11
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 11,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p011-200dpi.png",
+          "dpi": 200,
+          "sha256": "30bc43ca10168bb04452b05715b1d66d5f043793228edec691bc412b24ccf68b"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat memuat karakter rusak pada \"sarana\", salah baca label ayat (2) dan (4), serta angka 2/3 dan \"ancaman\" salah OCR. Bunyi terlihat lengkap pada p.11."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 18,
+      "unit_id": "UU-1-2023:pasal-22",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "aadfec795a01674388961a0e4c3e35a00a717d12a6368ea2242cc80167c66d19",
+      "before_text": "Keadaan pribadi pelaku sebagaimana dimaksud dalam\n                   Pasal 2O atau pembantu sebagaimana dimaksud dalam\n                      Pasal 21 dapat menghapus, mengurangi, atau memperberat\n                     pidananya.\n\n                                      Paragraf 6\n                                 Pengulangan",
+      "proposed_text": "Keadaan pribadi pelaku sebagaimana dimaksud dalam Pasal 20 atau pembantu sebagaimana dimaksud dalam Pasal 21 dapat menghapus, mengurangi, atau memperberat pidananya.",
+      "original_pdf_pages": [
+        11
+      ],
+      "proposed_pdf_pages": [
+        11
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 11,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p011-200dpi.png",
+          "dpi": 200,
+          "sha256": "30bc43ca10168bb04452b05715b1d66d5f043793228edec691bc412b24ccf68b"
+        }
+      ],
+      "visual_findings": [
+        "Bunyi pasal cocok; heading Paragraf 6 bukan bagian Pasal 22."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 19,
+      "unit_id": "UU-1-2023:pasal-23",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "10ee087e83a3609b49c5c9ef779d4b6229e63ead36468b42b0335b4bad1ee352",
+      "before_text": "(l)  Pengulangan Tindak Pidana terjadi jika Setiap Orang:\n                      a. melakukan Tindak Pidana kembali dalam waktu\n                   5 (lima) tahun setelah menjalani seluruh atau\n                             sebagian pidana pokok yang dijatuhkan atau pidana\n                           pokok yang dijatuhkan telah dihapuskan; atau\n\n\n                      b. pada waktu melakukan Tindak Pidana, kewajiban\n                             menjalani pidana pokok yang dijatuhkan terdahulu\n                          belum kedaluwarsa.\n                   (2) Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                         lnencakup Tindak Pidana yang diancam dengan pidana\n                     minimum khusus, pidana penjara 4 (empat) tahun atau\n                               lebih, atau pidana denda paling sedikit kategori III.\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (1) juga\n                          berlaku untuk Tindak Pidana mengenai penganiayaan.\n\n                                      Paragraf 7\n                             Tindak Pidana Aduan",
+      "proposed_text": "(1) Pengulangan Tindak Pidana terjadi jika Setiap Orang:\na. melakukan Tindak Pidana kembali dalam waktu 5 (lima) tahun setelah menjalani seluruh atau sebagian pidana pokok yang dijatuhkan atau pidana pokok yang dijatuhkan telah dihapuskan; atau\nb. pada waktu melakukan Tindak Pidana, kewajiban menjalani pidana pokok yang dijatuhkan terdahulu belum kedaluwarsa.\n(2) Tindak Pidana sebagaimana dimaksud pada ayat (1) mencakup Tindak Pidana yang diancam dengan pidana minimum khusus, pidana penjara 4 (empat) tahun atau lebih, atau pidana denda paling sedikit kategori III.\n(3) Ketentuan sebagaimana dimaksud pada ayat (1) juga berlaku untuk Tindak Pidana mengenai penganiayaan.",
+      "original_pdf_pages": [
+        11,
+        12
+      ],
+      "proposed_pdf_pages": [
+        11,
+        12
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 11,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p011-200dpi.png",
+          "dpi": 200,
+          "sha256": "30bc43ca10168bb04452b05715b1d66d5f043793228edec691bc412b24ccf68b"
+        },
+        {
+          "pdf_page": 12,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p012-200dpi.png",
+          "dpi": 200,
+          "sha256": "2deef4d07a794be7b4eddc6cc516860678903fd01fafdf1689a94d3ad522c782"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat salah baca label (1) dan kata \"mencakup\"; heading Paragraf 7 bukan bagian Pasal 23. Bunyi pasal berlanjut dari p.11 ke p.12."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 20,
+      "unit_id": "UU-1-2023:pasal-24",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7a5f8b9c4a90d97584875090721a19df337b872a4f3f3e7829eb89c4f5068c54",
+      "before_text": "(1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat\n                            dituntut atas dasar pengaduan.\n                  (21 Tindak Pidana aduan harus ditentukan secara tegas\n                       dalam Undang-Undang.",
+      "proposed_text": "(1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan.\n(2) Tindak Pidana aduan harus ditentukan secara tegas dalam Undang-Undang.",
+      "original_pdf_pages": [
+        12
+      ],
+      "proposed_pdf_pages": [
+        12
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 12,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p012-200dpi.png",
+          "dpi": 200,
+          "sha256": "2deef4d07a794be7b4eddc6cc516860678903fd01fafdf1689a94d3ad522c782"
+        }
+      ],
+      "visual_findings": [
+        "Label (2) pada kandidat terbaca (21); bunyi Pasal 24 lengkap pada p.12."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 21,
+      "unit_id": "UU-1-2023:pasal-25",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "f146b412e84cf408b82a12d16cb250a2b0c375deb37c712bf744c482f8dcd6c8",
+      "before_text": "(1) Dalam hal Korban Tindak Pidana aduan belum berumur\n                 16 (enam belas) tahun, yang berhak mengadu\n                       merupakan Orang T\\ra atau walinya.\n                  (21 Dalam hal Orang T\\ra atau wali sebagaimana dimaksud\n                      pada ayat (l) tidak ada atau Orang T\\ra atau wali itu\n                           sendiri yang harus diadukan, pengaduan dilakukan\n                            oleh keluarga sedarah dalam garis lurus.\n                   (3) Dalam hal keluarga sedarah dalam garis lurus\n                      sebagaimana dimaksud pada ayat (2) tidak ada,\n                     pengaduan dilakukan oleh keluarga sedarah dalam\n                             garis menyamping sampai derqiat ketiga.\n                   (4) Dalam hal Korban Tindak Pidana sebagaimana\n                       dimaksud pada ayat (1) tidak memiliki Orang T\\ra, wali,\n                     atau keluarga sedarah dalam garis lurus ke atas\n                        ataupun menyamping sampai derajat ketiga, pengaduan\n                          dilakukan oleh diri sendiri dan/atau pendamping.",
+      "proposed_text": "(1) Dalam hal Korban Tindak Pidana aduan belum berumur 16 (enam belas) tahun, yang berhak mengadu merupakan Orang Tua atau walinya.\n(2) Dalam hal Orang Tua atau wali sebagaimana dimaksud pada ayat (1) tidak ada atau Orang Tua atau wali itu sendiri yang harus diadukan, pengaduan dilakukan oleh keluarga sedarah dalam garis lurus.\n(3) Dalam hal keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.\n(4) Dalam hal Korban Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak memiliki Orang Tua, wali, atau keluarga sedarah dalam garis lurus ke atas ataupun menyamping sampai derajat ketiga, pengaduan dilakukan oleh diri sendiri dan/atau pendamping.",
+      "original_pdf_pages": [
+        12,
+        13
+      ],
+      "proposed_pdf_pages": [
+        12
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 12,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p012-200dpi.png",
+          "dpi": 200,
+          "sha256": "2deef4d07a794be7b4eddc6cc516860678903fd01fafdf1689a94d3ad522c782"
+        }
+      ],
+      "visual_findings": [
+        "Kandidat salah baca \"Orang Tua\", label ayat (2), dan \"derajat\"; Pasal 25 lengkap terlihat pada p.12. Usulan locator dipersempit dari p.12–13 ke p.12."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "exact_source_spans": "pending before batch preparation",
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

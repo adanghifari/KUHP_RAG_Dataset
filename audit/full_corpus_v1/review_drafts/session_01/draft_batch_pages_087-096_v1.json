@@ -1,0 +1,1218 @@
+{
+  "draft_id": "session_01_pages_087-096_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "assignment_worklist_sha256": "a190f8c93a45ec81fbf63ebac0a49525b6d4f653cb1d822ae2bf77353640bf22",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of Poppler-rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "context_only_pdf_pages": [
+    96
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 87,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p087-200dpi.png",
+      "dpi": 200,
+      "sha256": "9376c55dc53838e2af014ba6baed35a89f7db645b22ed122206374e2d072fb06",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 88,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+      "dpi": 200,
+      "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 89,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p089-200dpi.png",
+      "dpi": 200,
+      "sha256": "0dfa8afa64503f375ad9f8eea2a14378cb9214c68fbbcd498f405be42446461b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 90,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p090-200dpi.png",
+      "dpi": 200,
+      "sha256": "c01ed251be808345a2461a73ce30477bb8e6709ca6dfc5f3761a7b6a4e5186fe",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 91,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p091-200dpi.png",
+      "dpi": 200,
+      "sha256": "0db195c4d1fafaf7a3e447714edb011a1398741f0630828213fa09e6712e9f32",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 92,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p092-200dpi.png",
+      "dpi": 200,
+      "sha256": "547563023487f2cd66a0c9ffc97b8ed83739c557254f3760dd8958664c44f768",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 93,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p093-200dpi.png",
+      "dpi": 200,
+      "sha256": "2ace7e8641ba1056863ebd50841be60be7fefdaeeedcdf56d326227f838231e2",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 94,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p094-200dpi.png",
+      "dpi": 200,
+      "sha256": "2b07c02a019c009ab41b6ba9ba47f3c6d4b36767bb0f2588b8e404ce5e234739",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 95,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p095-200dpi.png",
+      "dpi": 200,
+      "sha256": "7edfe096efaf4a406f10e3dfaef32cb520933615b85d5f48b674ee0dfb658785",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 96,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p096-200dpi.png",
+      "dpi": 200,
+      "sha256": "98149dc3043701e049de4cd24b1e35d579c5ac89b7b3f11c86e5415cab52774f",
+      "use": "boundary_context_only_for_session_ordinal_240"
+    }
+  ],
+  "units_in_draft": 25,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only Session 1 worklist ordinals 216–240 are proposed. No unassigned article ID was added or reviewed as a review target.",
+    "Page 96 was opened only as boundary context for Pasal 288; it begins Pasal 289, which is outside this draft and the assigned IDs.",
+    "Proposed page scope is narrowed for Pasal 264, 270, 273, 276, 285, and 288 after checking spillover/boundaries against adjacent page images.",
+    "Material OCR corrections include Pasal 268, 272–274, 278–280, 282–283; structural spillover/headings/footer fragments were removed where visible.",
+    "Review is single-pass visual after candidate text was visible; no independent second reviewer or legal-effect review was performed.",
+    "This remains an unapproved draft. No status, queue, curated record, ledger, or registered batch was changed."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 216,
+      "unit_id": "UU-1-2023:pasal-264",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "fa5343c0672ee2e6e4d048258e45f86931db3bbbd41bc3d9d9d39fd2bd8f7952",
+      "before_text": "Setiap Orang yang menyiarkan berita yang tidak pasti,\n                      berlebih-lebihan, atau yang tidak lengkap sedangkan\n                     diketahuinya atau patut diduga, bahwa berita demikian\n                    dapat mengakibatkan kerusuhan di masyarakat, dipidana\n                  dengan pidana penjara paling lama 2 (dua) tahun atau\n                     pidana denda paling banyak kategori III.\n\n\n                                      Paragraf 8\n         Gangguan terhadap Ketenteraman Lingkungan dan Rapat Umum",
+      "proposed_text": "Setiap Orang yang menyiarkan berita yang tidak pasti, berlebih-lebihan, atau yang tidak lengkap sedangkan diketahuinya atau patut diduga, bahwa berita demikian dapat mengakibatkan kerusuhan di masyarakat, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        87,
+        88
+      ],
+      "proposed_pdf_pages": [
+        87
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 87,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p087-200dpi.png",
+          "dpi": 200,
+          "sha256": "9376c55dc53838e2af014ba6baed35a89f7db645b22ed122206374e2d072fb06",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 264 cocok dengan citra p.87. Judul Paragraf 8 di bagian bawah halaman bukan bagian pasal; halaman p.88 hanya menjadi konteks batas."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 87,
+          "line_start": 36,
+          "line_end": 42
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 217,
+      "unit_id": "UU-1-2023:pasal-265",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "5b7aae969dc664daf7f765edda69ac77cd9c859964fbdf081462a931d9b370c8",
+      "before_text": "Dipidana dengan pidana denda paling banyak kategori  II,\n                     Setiap Orang yang mengganggu ketenteraman lingkungan\n                     dengan:\n                  a.  membuat hingar-bingar atau berisik tetangga pada\n                       Malam; atau\n                  b.  membuat seruan atau tanda-tanda bahaya palsu.",
+      "proposed_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang mengganggu ketenteraman lingkungan dengan: a. membuat hingar-bingar atau berisik tetangga pada Malam; atau b. membuat seruan atau tanda-tanda bahaya palsu.",
+      "original_pdf_pages": [
+        88
+      ],
+      "proposed_pdf_pages": [
+        88
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 88,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+          "dpi": 200,
+          "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Spasi ganda pada kategori denda dirapikan; isi dan urutan butir cocok dengan citra p.88."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 7,
+          "line_end": 13
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 218,
+      "unit_id": "UU-1-2023:pasal-266",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9216bcf7fb8a2bf4ab303cfba74d267abd257e8496d73dbd161fa58afbbf3c24",
+      "before_text": "Setiap Orang yang membuat kekacauan sehingga\n                   mengganggu rapat umum yang sah, dipidana dengan pidana\n                    denda paling banyak kategori II.",
+      "proposed_text": "Setiap Orang yang membuat kekacauan sehingga mengganggu rapat umum yang sah, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        88
+      ],
+      "proposed_pdf_pages": [
+        88
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 88,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+          "dpi": 200,
+          "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 266 cocok dengan citra p.88."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 14,
+          "line_end": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 219,
+      "unit_id": "UU-1-2023:pasal-267",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9920d8e43331dc031afe1defef0ca2fda167151a4f8d51f230b5da9c9870ee00",
+      "before_text": "Setiap Orang yang dengan Kekerasan atau Ancaman\n                    Kekerasan merintangi atau membubarkan rapat umum yang\n                     sah, dipidana dengan pidana penjara paling lama 1 (satu)\n                    tahun atau pidana denda paling banyak kategori II.\n\n                                      Paragraf 9\n                 Gangguan terhadap Pemakaman dan Jenazah",
+      "proposed_text": "Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan merintangi atau membubarkan rapat umum yang sah, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        88
+      ],
+      "proposed_pdf_pages": [
+        88
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 88,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+          "dpi": 200,
+          "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Judul Paragraf 9 setelah pasal dikeluarkan dari teks; bunyi Pasal 267 cocok dengan citra p.88."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 19,
+          "line_end": 23
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 220,
+      "unit_id": "UU-1-2023:pasal-268",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a607e3f29df6747a0a93a611db84866abdfa82dacf3f5cea3a617981aab043bc",
+      "before_text": "Setiap Orang yang merintangi, menghalang-halangi, atau\n                  mengganggu jalan Masuk ke pemakaman, pengangkutan\n                         jenazalr ke pemakaman, atau upacara pemakaman   j enazah,\n                      dipidana dengan pidana denda paling banyak kategori II.",
+      "proposed_text": "Setiap Orang yang merintangi, menghalang-halangi, atau mengganggu jalan Masuk ke pemakaman, pengangkutan jenazah ke pemakaman, atau upacara pemakaman jenazah, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        88
+      ],
+      "proposed_pdf_pages": [
+        88
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 88,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+          "dpi": 200,
+          "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "OCR “jenazalr” dan pemisahan “j enazah” dikoreksi menjadi “jenazah” sesuai citra p.88."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 28,
+          "line_end": 32
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 221,
+      "unit_id": "UU-1-2023:pasal-269",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "1496cbd33d4506cf0214ff70c438e038c28d44054a87dea2517ec7ee98366392",
+      "before_text": "Setiap Orang yang menodai atau secara melawan hukum\n                  merusak atau menghancurkan makam atau tanda-tanda\n                   yang ada di atas makam, dipidana dengan pidana penjara\n                        paling lama 1 (satu) tahun atau pidana denda paling banyak\n                        kategori II.",
+      "proposed_text": "Setiap Orang yang menodai atau secara melawan hukum merusak atau menghancurkan makam atau tanda-tanda yang ada di atas makam, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        88
+      ],
+      "proposed_pdf_pages": [
+        88
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 88,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+          "dpi": 200,
+          "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 269 cocok dengan citra p.88 setelah perapian spasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 34,
+          "line_end": 39
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 222,
+      "unit_id": "UU-1-2023:pasal-270",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "8985858b8a37adbbd1b4e01933c9a29bb5829524678861cf1cc90da5993ab4bd",
+      "before_text": "Setiap Orang yang mengubur, menyembunyikan, membawa,\n                atau menghilangkan jenazah untuk menyembunyikan\n                  kematian atau kelahirannya, dipidana dengan pidana\n                    penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau\n                     pidana denda paling banyak kategori II.\n\n\n                                                                                                                                                                                                                                                                                                    .                                                                    Pasal 271 ..\n                                              IIIFFIIItrN]\n                             EIfIIEtrLIf,EENtrEIn\n                               -89-",
+      "proposed_text": "Setiap Orang yang mengubur, menyembunyikan, membawa, atau menghilangkan jenazah untuk menyembunyikan kematian atau kelahirannya, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        88,
+        89
+      ],
+      "proposed_pdf_pages": [
+        88
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 88,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+          "dpi": 200,
+          "sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 270 selesai pada p.88. Teks ekstraksi yang menambahkan footer dan fragmen Pasal 271 dari batas halaman dihapus; p.89 hanya dipakai untuk memeriksa batas."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 40,
+          "line_end": 45
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 223,
+      "unit_id": "UU-1-2023:pasal-271",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e10df561c424eba555644aa4c7b02ba81910ca83336b11f1dda35826a8609c5f",
+      "before_text": "Setiap Orang yang secara melawan hukum menggali atau\n                membongkar makam, mengambil, memindahkan, atau\n                  mengangkut jenazah, dan/atau memperlakukan jenazah\n                       secara tidak beradab, dipidana dengan pidana penjara paling\n                 lama 2 (dua) tahun atau pidana denda paling banyak\n                        kategori III.\n\n                                 Bagian Kelima\n                 Penggunaan ljazah atau Gelar Akademik Palsu",
+      "proposed_text": "Setiap Orang yang secara melawan hukum menggali atau membongkar makam, mengambil, memindahkan, atau mengangkut jenazah, dan/atau memperlakukan jenazah secara tidak beradab, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        89
+      ],
+      "proposed_pdf_pages": [
+        89
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 89,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p089-200dpi.png",
+          "dpi": 200,
+          "sha256": "0dfa8afa64503f375ad9f8eea2a14378cb9214c68fbbcd498f405be42446461b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Heading Bagian Kelima setelah Pasal 271 dikeluarkan dari teks. Teks pasal dicocokkan dengan citra p.89."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 89,
+          "line_start": 4,
+          "line_end": 10
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 224,
+      "unit_id": "UU-1-2023:pasal-272",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bae0f49e70b5058a25c93276d6590f41ad1fbd71913353b8d4a5246d379f3427",
+      "before_text": "(1) Setiap Orang yang memalsukan atau membuat palsu\n                           ijazah atau sertifikat kompetensi dan dokumen yang\n                         menyertainya, dipidana dengan pidana penjara paling\n                        lama 6 (enam) tahun atau pidana denda paling banyak\n                             kategori V.\n                  (21 Setiap Orang yang menggunakan ijazah, sertifikat\n                          kompetensi, gelar akademik, profesi, atau vokasi palsu,\n                          dipidana dengan pidana penjara paling lama 6 (enam)\n                         tahun atau pidana denda paling banyak kategori V.\n                   (3) Setiap Orang yang menerbitkan dan/ atau memberikan\n                             ijazah, sertifikat kompetensi, gelar akademik, profesi,\n                      atau vokasi palsu dipidana dengan pidana penjara\n                          paling lama 1O (sepuluh) tahun atau pidana denda\n                             paling banyak kategori VL\n\n                                Bagian Keenam\n                            Tindak Pidana Perizinan\n\n                                     Paragraf 1\n                               Gadai Tanpa Izin",
+      "proposed_text": "(1) Setiap Orang yang memalsukan atau membuat palsu ijazah atau sertifikat kompetensi dan dokumen yang menyertainya, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V. (2) Setiap Orang yang menggunakan ijazah, sertifikat kompetensi, gelar akademik, profesi, atau vokasi palsu, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V. (3) Setiap Orang yang menerbitkan dan/atau memberikan ijazah, sertifikat kompetensi, gelar akademik, profesi, atau vokasi palsu dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI.",
+      "original_pdf_pages": [
+        89
+      ],
+      "proposed_pdf_pages": [
+        89
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 89,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p089-200dpi.png",
+          "dpi": 200,
+          "sha256": "0dfa8afa64503f375ad9f8eea2a14378cb9214c68fbbcd498f405be42446461b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21”, angka 10 dan kategori VI dikoreksi dari salah baca “1O” dan “VL”; heading Bagian Keenam/Paragraf 1 dikeluarkan sesuai citra p.89."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 89,
+          "line_start": 15,
+          "line_end": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 225,
+      "unit_id": "UU-1-2023:pasal-273",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c2c8a0b82d56d31eba7d675078f4b564a8fbd9331cacad4f078f6ea705d12606",
+      "before_text": "Setiap Orang yang tanpa izin            uang atau\n                   Barang dalam bentuk gadai, jual beli dengan boleh dibeli\n                      kembali, atau perjanjian komisi sebagai mata pencaharian,\n                      dipidana dengan pidana penjara paling lama 1 (satu) tahun\n                     atau pidana denda paling banyak kategori III.\n\n\n\n\n                                      Paragraf 2\n                      Penyelenggaraan Pesta atau Keramaian",
+      "proposed_text": "Setiap Orang yang tanpa izin meminjamkan uang atau Barang dalam bentuk gadai, jual beli dengan boleh dibeli kembali, atau perjanjian komisi sebagai mata pencaharian, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        89,
+        90
+      ],
+      "proposed_pdf_pages": [
+        89
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 89,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p089-200dpi.png",
+          "dpi": 200,
+          "sha256": "0dfa8afa64503f375ad9f8eea2a14378cb9214c68fbbcd498f405be42446461b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.89 terbaca “meminjamkan uang”; frasa itu hilang pada ekstraksi kandidat dan dipulihkan. Pasal 273 berakhir pada p.89; heading Paragraf 2 dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 89,
+          "line_start": 37,
+          "line_end": 42
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 226,
+      "unit_id": "UU-1-2023:pasal-274",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7fe597ed21366162a43071cefb4664f75bc4ad1da4482545077b42a50468102b",
+      "before_text": "(1) Setiap Orang yang tanpa izin mengadakan pesta atau\n                         keramaian untuk umum di jalan umum atau di tempat\n                   umum, dipidana dengan pidana denda paling banyak\n                             kategori II.\n                  (21 Setiap Orang yang melakukan Tindak Pidana\n                    sebagaimana dimaksud pada ayat  (l)  yang\n                      mengakibatkan terganggunya kepentingan umum,\n                    menimbulkan keonaran, atau huru-hara dalam\n                        masyarakat, dipidana dengan pidana penjara paling\n                        lama 6 (enam) Bulan atau pidana denda paling banyak\n                             kategori II.\n\n                                      Paragraf 3\n          Menjalankan Pekerjaan tanpa Izin atau Melampaui Kewenangan",
+      "proposed_text": "(1) Setiap Orang yang tanpa izin mengadakan pesta atau keramaian untuk umum di jalan umum atau di tempat umum, dipidana dengan pidana denda paling banyak kategori II. (2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan terganggunya kepentingan umum, menimbulkan keonaran, atau huru-hara dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        90
+      ],
+      "proposed_pdf_pages": [
+        90
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 90,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p090-200dpi.png",
+          "dpi": 200,
+          "sha256": "c01ed251be808345a2461a73ce30477bb8e6709ca6dfc5f3761a7b6a4e5186fe",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2), rujukan ayat (1), serta tanda baca dikoreksi dari salah baca OCR; heading Paragraf 3 bukan bagian teks Pasal 274."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 8,
+          "line_end": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 227,
+      "unit_id": "UU-1-2023:pasal-275",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2f0d01acfc990272c8a908ccfa38ceff830341f905a8323daa02a832914a4f05",
+      "before_text": "Dipidana dengan pidana denda paling banyak kategori II,\n                       Setiap Orang yang:\n                  a.  tanpa izin menjalankan pekerjaan yang menurut\n                     ketentuan peraturan perundang-undangan harus\n                           memiliki izin; atau\n                  b. melampaui wewenang yang diizinkan dalam\n                        menjalankan pekerjaan menurut ketentuan peraturan\n                         perundang-undangan.\n\n                                      Paragraf 4\n          Pemberian atau Penerimaan Barang kepada dan dari Narapidana",
+      "proposed_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang: a. tanpa izin menjalankan pekerjaan yang menurut ketentuan peraturan perundang-undangan harus memiliki izin; atau b. melampaui wewenang yang diizinkan dalam menjalankan pekerjaan menurut ketentuan peraturan perundang-undangan.",
+      "original_pdf_pages": [
+        90
+      ],
+      "proposed_pdf_pages": [
+        90
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 90,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p090-200dpi.png",
+          "dpi": 200,
+          "sha256": "c01ed251be808345a2461a73ce30477bb8e6709ca6dfc5f3761a7b6a4e5186fe",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 275 cocok dengan citra p.90 setelah tata letak dirapikan; heading Paragraf 4 setelahnya dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 24,
+          "line_end": 32
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 228,
+      "unit_id": "UU-1-2023:pasal-276",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "cd6e111a244a896f64fe8754b40aa24754f15e24fd40c4bcdb8939c7fe3e5973",
+      "before_text": "Setiap Orang yang tanpa izin memberi kepada atau\n                   menerima dari narapidana suatu Barang, dipidana dengan\n                    pidana penjara paling lama 6 (enam) Bulan atau pidana\n                    denda paling banyak kategori II.\n\n\n\n\n                                Bagran Ketqjuh\n          Gangguan terhadap Tanah, Benih, Tanaman, dan Pekarangan",
+      "proposed_text": "Setiap Orang yang tanpa izin memberi kepada atau menerima dari narapidana suatu Barang, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        90,
+        91
+      ],
+      "proposed_pdf_pages": [
+        90
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 90,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p090-200dpi.png",
+          "dpi": 200,
+          "sha256": "c01ed251be808345a2461a73ce30477bb8e6709ca6dfc5f3761a7b6a4e5186fe",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 276 selesai pada p.90. Fragmen heading Bagian Ketujuh dikeluarkan; p.91 hanya dipakai untuk pemeriksaan batas."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 37,
+          "line_end": 41
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 229,
+      "unit_id": "UU-1-2023:pasal-277",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c7959937268593385d4432c5a23eb364396fa74f57b30461711c8804b878b159",
+      "before_text": "Dipidana dengan pidana denda paling banyak kategori  II,\n                       Setiap Orang yang:\n                  a.  berjalan atau berkendaraan di atas tanah pembenihan,\n                     penanaman, atau yang disiapkan untuk itu yang\n                       merupakan milik orang lain; atau\n                  b.  tanpa hak berjalan atau berkendaraan di atas tanah\n                       yang oleh pemiliknya dilarang Masuk atau sudah diberi\n                          larangan Masuk dengan jelas.\n\n                            BAB VI\n              TINDAK PIDANA TERHADAP PROSES PERADILAN\n\n                                Bagian Kesatu\n                          Penyesatan Proses Peradilan",
+      "proposed_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang: a. berjalan atau berkendaraan di atas tanah pembenihan, penanaman, atau yang disiapkan untuk itu yang merupakan milik orang lain; atau b. tanpa hak berjalan atau berkendaraan di atas tanah yang oleh pemiliknya dilarang Masuk atau sudah diberi larangan Masuk dengan jelas.",
+      "original_pdf_pages": [
+        91
+      ],
+      "proposed_pdf_pages": [
+        91
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 91,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p091-200dpi.png",
+          "dpi": 200,
+          "sha256": "0db195c4d1fafaf7a3e447714edb011a1398741f0630828213fa09e6712e9f32",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Judul BAB VI dan Bagian Kesatu yang terambil setelah Pasal 277 dikeluarkan; bunyi pasal cocok dengan citra p.91."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 91,
+          "line_start": 9,
+          "line_end": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 230,
+      "unit_id": "UU-1-2023:pasal-278",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "fa89d8adcfc17c61416e7dec3547d7c480880a719d4828f276ce21b687d368ab",
+      "before_text": "(1) Dipidana karena penyesatan proses peradilan dengan\n                         pidana penjara paling lama 6 (enam) tahun atau pidana\n                        denda paling banyak kategori V, Setiap Orang yang:\n                      a. memalsukan, membuat, atau mengajukan bukti\n                              palsu untuk dipergunakan dalam proses peradilan;\n                      b. mengarahkan saksi untuk memberikan keterangan\n                              palsu di sidang pengadilan;\n                        c. mengubah,  merusak,   menyembunyikan,\n                             menghilangkan, atau menghancurkan alat bukti;\n                      d. mengubah,  merusak,   menyembunyikan,\n                             menghilangkan, atau menghancurkan Barang, alat,\n                            atau sarana yang dipakai untuk melakukan Tindak\n                          Pidana atau menjadi obyek Tindak Pidana, atau\n                                hasil yang dapat menjadi bukti fisik dilakukannya\n                           Tindak Pidana, atau menariknya dari pemeriksaan\n                       yang dilakukan Pejabat yang berwenang setelah\n                            Tindak Pidana terjadi; atau\n                      e. menampilkan diri seolah-olah sebagai pelaku Tindak\n                          Pidana, sehingga yang bersangkutan menjalani\n                              proses peradilan pidana.\n\n                  (21 Dalam hal Tindak Pidana sebagaimana dimaksud pada\n                           ayat (1) dilakukan:\n                      a. dalam proses peradilan, dipidana dengan pidana\n                              penjara paling lama 7 (tqiuh) tahun 6 (enam) Bulan\n                              atau pidana denda paling banyak kategori VI; dan\n                      b. oleh aparat penegak hukum atau petugas\n                               pengadilan, dipidana dengan pidana penjara paling\n                          lama 9 (sembilan) tahun atau pidana denda paling\n                           banyak kategori VI.\n                   (3) Apabila perbuatan sebagaimana dimaksud pada ayat (2)\n                        mengakibatkan seseorang:\n                      a. yang seharusnya bersalah, dinyatakan tidak\n                                bersalah;\n                      b. yang seharusnya tidak bersalah, dinyatakan\n                                bersalah; atau\n                        c. dikenakan pasal yang lebih ringan atau lebih berat\n                                 dari yang seharusnya,\n                       pidananya dapat ditambah 1/3 (satu per tiga) dari\n                          pidana sebagaimana dimaksud pada ayat (2).\n\n                                Bagian Kedua\n                 Mengganggu dan Merintangi Proses Peradilan",
+      "proposed_text": "(1) Dipidana karena penyesatan proses peradilan dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. memalsukan, membuat, atau mengajukan bukti palsu untuk dipergunakan dalam proses peradilan; b. mengarahkan saksi untuk memberikan keterangan palsu di sidang pengadilan; c. mengubah, merusak, menyembunyikan, menghilangkan, atau menghancurkan alat bukti; d. mengubah, merusak, menyembunyikan, menghilangkan, atau menghancurkan Barang, alat, atau sarana yang dipakai untuk melakukan Tindak Pidana atau menjadi obyek Tindak Pidana, atau hasil yang dapat menjadi bukti fisik dilakukannya Tindak Pidana, atau menariknya dari pemeriksaan yang dilakukan Pejabat yang berwenang setelah Tindak Pidana terjadi; atau e. menampilkan diri seolah-olah sebagai pelaku Tindak Pidana, sehingga yang bersangkutan menjalani proses peradilan pidana. (2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan: a. dalam proses peradilan, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori VI; dan b. oleh aparat penegak hukum atau petugas pengadilan, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun atau pidana denda paling banyak kategori VI. (3) Apabila perbuatan sebagaimana dimaksud pada ayat (2) mengakibatkan seseorang: a. yang seharusnya bersalah, dinyatakan tidak bersalah; b. yang seharusnya tidak bersalah, dinyatakan bersalah; atau c. dikenakan pasal yang lebih ringan atau lebih berat dari yang seharusnya, pidananya dapat ditambah 1/3 (satu per tiga) dari pidana sebagaimana dimaksud pada ayat (2).",
+      "original_pdf_pages": [
+        91,
+        92
+      ],
+      "proposed_pdf_pages": [
+        91,
+        92
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 91,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p091-200dpi.png",
+          "dpi": 200,
+          "sha256": "0db195c4d1fafaf7a3e447714edb011a1398741f0630828213fa09e6712e9f32",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 92,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p092-200dpi.png",
+          "dpi": 200,
+          "sha256": "547563023487f2cd66a0c9ffc97b8ed83739c557254f3760dd8958664c44f768",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21”, “tqiuh” dikoreksi menjadi “tujuh”, dan teks ayat (2)–(3) disusun ulang menurut urutan citra pp.91–92. Heading Bagian Kedua setelah pasal dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 91,
+          "line_start": 25,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 92,
+          "line_start": 4,
+          "line_end": 22
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 231,
+      "unit_id": "UU-1-2023:pasal-279",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "be06412ec54ff50c9ed9ca4779fbca2ba533478f62ab074fc206e2d54ea64a9a",
+      "before_text": "(1) Setiap Orang yang membuat gaduh di dekat Ruang\n                         sidang pengadilan pada saat sidang berlangsung dan\n                           tidak pergi sesudah diperintahkan sampai 3 (tiga) kali\n                            oleh atau atas nama petugas yang berwenang, dipidana\n                        dengan pidana denda paling banyak kategori I.\n                  (21 Setiap Orang yang membuat gaduh dalam sidang\n                        pengadilan dan tidak pergi sesudah diperintahkan\n                         sampai 3 (tiga) kali oleh atau atas nama hakim, dipidana\n                        dengan pidana penjara paling lama 6 (enam) Bulan atau\n                          pidana denda paling banyak kategori II.",
+      "proposed_text": "(1) Setiap Orang yang membuat gaduh di dekat Ruang sidang pengadilan pada saat sidang berlangsung dan tidak pergi sesudah diperintahkan sampai 3 (tiga) kali oleh atau atas nama petugas yang berwenang, dipidana dengan pidana denda paling banyak kategori I. (2) Setiap Orang yang membuat gaduh dalam sidang pengadilan dan tidak pergi sesudah diperintahkan sampai 3 (tiga) kali oleh atau atas nama hakim, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        92
+      ],
+      "proposed_pdf_pages": [
+        92
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 92,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p092-200dpi.png",
+          "dpi": 200,
+          "sha256": "547563023487f2cd66a0c9ffc97b8ed83739c557254f3760dd8958664c44f768",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21”; teks pasal cocok dengan citra p.92."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 92,
+          "line_start": 27,
+          "line_end": 37
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 232,
+      "unit_id": "UU-1-2023:pasal-280",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a41c67f4122ba2299d939732ea94771930f75f3a740c4f813649e4c612ad636d",
+      "before_text": "(1) Dipidana dengan pidana denda paling banyak kategori\n                                 II, Setiap Orang yang pada saat sidang pengadilan\n                          berlangsung:\n                      a. tidak mematuhi perintah pengadilan yang\n                              dikeluarkan untuk kepentingan proses peradilan;\n\n                               EdIItrtrf,INEEtrtrEIN\n                               -93-\n                      b. bersikap tidak hormat terhadap aparat penegak\n                     hukum, petugas pengadilan, atau persidangan\n                            padahal telah diperingatkan oleh hakim;\n                        c. menyerang integritas aparat penegak hukum,\n                             petugas pengadilan, atau persidangan dalam sidang\n                               pengadilan; atau\n                      d. tanpa izin pengadilan memublikasikan proses\n                             persidangan secara langsung.\n                  (21 Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                          huruf b atau huruf c hanya dapat dituntut berdasarkan\n                         aduan.\n                   (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat\n                          dilakukan secara tertulis oleh hakim.",
+      "proposed_text": "(1) Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang pada saat sidang pengadilan berlangsung: a. tidak mematuhi perintah pengadilan yang dikeluarkan untuk kepentingan proses peradilan; b. bersikap tidak hormat terhadap aparat penegak hukum, petugas pengadilan, atau persidangan padahal telah diperingatkan oleh hakim; c. menyerang integritas aparat penegak hukum, petugas pengadilan, atau persidangan dalam sidang pengadilan; atau d. tanpa izin pengadilan memublikasikan proses persidangan secara langsung. (2) Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf b atau huruf c hanya dapat dituntut berdasarkan aduan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh hakim.",
+      "original_pdf_pages": [
+        92,
+        93
+      ],
+      "proposed_pdf_pages": [
+        92,
+        93
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 92,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p092-200dpi.png",
+          "dpi": 200,
+          "sha256": "547563023487f2cd66a0c9ffc97b8ed83739c557254f3760dd8958664c44f768",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 93,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p093-200dpi.png",
+          "dpi": 200,
+          "sha256": "2ace7e8641ba1056863ebd50841be60be7fefdaeeedcdf56d326227f838231e2",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 280 berlanjut dari p.92 ke p.93; label ayat (2) dipulihkan dari “(21”. Urutan butir dan kalimat lintas halaman mengikuti citra sumber."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 92,
+          "line_start": 39,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 93,
+          "line_start": 3,
+          "line_end": 15
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 233,
+      "unit_id": "UU-1-2023:pasal-281",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "94d34fed9e84abdbf0350f34a46e8428941223e09310f7947815c14b0d33f2e5",
+      "before_text": "Setiap Orang yang menghalang-halangi, mengintimidasi,\n                 atau memengaruhi Pejabat yang melaksanakan tugas\n                      penyidikan, penuntutan, pemeriksaan di sidang pengadilan,\n                    atau putusan pengadilan dengan maksud untuk memaksa\n                    atau membujuknya agar melakukan atau tidak melakukan\n                   tugasnya dipidana dengan pidana penjara paling lama\n                7 (tujuh) tahun 6 (enam) Bulan atau pidana denda paling\n                    banyak kategori VI.",
+      "proposed_text": "Setiap Orang yang menghalang-halangi, mengintimidasi, atau memengaruhi Pejabat yang melaksanakan tugas penyidikan, penuntutan, pemeriksaan di sidang pengadilan, atau putusan pengadilan dengan maksud untuk memaksa atau membujuknya agar melakukan atau tidak melakukan tugasnya dipidana dengan pidana penjara paling lama 7 (tujuh) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori VI.",
+      "original_pdf_pages": [
+        93
+      ],
+      "proposed_pdf_pages": [
+        93
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 93,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p093-200dpi.png",
+          "dpi": 200,
+          "sha256": "2ace7e8641ba1056863ebd50841be60be7fefdaeeedcdf56d326227f838231e2",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 281 cocok dengan citra p.93 setelah perapian tata letak."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 93,
+          "line_start": 17,
+          "line_end": 25
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 234,
+      "unit_id": "UU-1-2023:pasal-282",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "473e7b76c37e41734c0e01f5a3feea19ab293c97285c2789c7f479f4ec728959",
+      "before_text": "(l)  Dipidana dengan pidana penjara paling lama 1 (satu)\n                      tahun atau pidana denda paling banyak kategori  III,\n                            Setiap Orang yang:\n                      a. menyembunyikan orang yang melakukan Tindak\n                         Pidana atau orang yang dituntut atau dijatuhi\n                               pidana; atau\n                      b. memberikan pertolongan kepada orang yang\n                           melakukan Tindak Pidana untuk melarikan diri dari\n                               penyidikan, penuntutan, atau pelaksanaan putusan\n                             pidana oleh Pejabat yang berwenang.\n                                               sebagaimana dimaksud pada                       l2l Dalam hal Tindak Pidana\n                        ayat (1) adalah Tindak Pidana yang diancam dengan\n                       pidana penjara 5 (lima) tahun atau lebih, dipidana\n                       dengan pidana penjara paling lama 3 (tiga) tahun atau\n                         pidana denda kategori IV.\n\n\n\n                   (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                        berlaku jika perbuatan tersebut dilakukan dengan\n                  maksud untuk menghindarkan dari penuntutan\n                         terhadap keluarga sedarah atau semenda dalam garis\n                        lurus derajat kedua atau dalam garis menyamping\n                             der4iat ketiga, terhadap istri atau suami, atau terhadap\n                      mantan istri atau suaminya.",
+      "proposed_text": "(1) Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III, Setiap Orang yang: a. menyembunyikan orang yang melakukan Tindak Pidana atau orang yang dituntut atau dijatuhi pidana; atau b. memberikan pertolongan kepada orang yang melakukan Tindak Pidana untuk melarikan diri dari penyidikan, penuntutan, atau pelaksanaan putusan pidana oleh Pejabat yang berwenang. (2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) adalah Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda kategori IV. (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku jika perbuatan tersebut dilakukan dengan maksud untuk menghindarkan dari penuntutan terhadap keluarga sedarah atau semenda dalam garis lurus derajat kedua atau dalam garis menyamping derajat ketiga, terhadap istri atau suami, atau terhadap mantan istri atau suaminya.",
+      "original_pdf_pages": [
+        93,
+        94
+      ],
+      "proposed_pdf_pages": [
+        93,
+        94
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 93,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p093-200dpi.png",
+          "dpi": 200,
+          "sha256": "2ace7e8641ba1056863ebd50841be60be7fefdaeeedcdf56d326227f838231e2",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 94,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p094-200dpi.png",
+          "dpi": 200,
+          "sha256": "2b07c02a019c009ab41b6ba9ba47f3c6d4b36767bb0f2588b8e404ce5e234739",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "OCR mencampur urutan judul ayat (2) dengan akhir ayat (1); label ayat (1), (2), dan (3) serta kelanjutan pasal dipulihkan menurut citra pp.93–94. “der4iat” dikoreksi menjadi “derajat”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 93,
+          "line_start": 27,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 94,
+          "line_start": 5,
+          "line_end": 11
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 235,
+      "unit_id": "UU-1-2023:pasal-283",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "66cd731eb22722dd68ac2a5dc326fb9b84fd420b06fba6c8bf25f99d5cf0dbf7",
+      "before_text": "Setiap Orang yang mencegah, menghalang halangi, atau\n                   menggagalkan pemeriksaat jenazah untuk kepentingan\n                      peradilan, dipidana dengan pidana penjara paling lama\n              1  (satu) tahun atau pidana denda paling banyak\n                        kategori III.",
+      "proposed_text": "Setiap Orang yang mencegah, menghalang halangi, atau menggagalkan pemeriksaan jenazah untuk kepentingan peradilan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        94
+      ],
+      "proposed_pdf_pages": [
+        94
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 94,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p094-200dpi.png",
+          "dpi": 200,
+          "sha256": "2b07c02a019c009ab41b6ba9ba47f3c6d4b36767bb0f2588b8e404ce5e234739",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Kata “pemeriksaat” pada kandidat dikoreksi menjadi “pemeriksaan” dari citra p.94. Bentuk “menghalang halangi” ditranskripsikan sesuai cetakan sumber."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 94,
+          "line_start": 13,
+          "line_end": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 236,
+      "unit_id": "UU-1-2023:pasal-284",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d1f3eb213ab7a6a7eed22e7b4697343dc431da5834acdcea241611b6e0807772",
+      "before_text": "Setiap Orang yang melepaskan atau memberi pertolongan\n                    ketika seseorang meloloskan diri dari penahanan yang\n                   dilakukan atas perintah Pejabat yang berwenang atau\n                    meloloskan diri dari pidana penjara atau pidana tutupan,\n                      dipidana dengan pidana penjara paling lama 3 (tiga) tahun\n                     atau pidana denda paling banyak kategori IV.",
+      "proposed_text": "Setiap Orang yang melepaskan atau memberi pertolongan ketika seseorang meloloskan diri dari penahanan yang dilakukan atas perintah Pejabat yang berwenang atau meloloskan diri dari pidana penjara atau pidana tutupan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "original_pdf_pages": [
+        94
+      ],
+      "proposed_pdf_pages": [
+        94
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 94,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p094-200dpi.png",
+          "dpi": 200,
+          "sha256": "2b07c02a019c009ab41b6ba9ba47f3c6d4b36767bb0f2588b8e404ce5e234739",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 284 cocok dengan citra p.94."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 94,
+          "line_start": 21,
+          "line_end": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 237,
+      "unit_id": "UU-1-2023:pasal-285",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0941ae20bde0146dfef7f1ae90276ede19e46174dd220bd321580373cd8270e8",
+      "before_text": "Setiap Orang yang secara melawan hukum tidak datang pada\n                      saat dipanggil sebagai saksi, ahli, atau juru bahasa, atau\n                    tidak memenuhi suatu kewajiban yang harus dipenuhi\n                     sesuai dengan ketentuan peraturan perundang-undangan,\n                      dipidana dengan:\n                  a.  pidana penjara paling lama 9 (sembilan) Bulan atau\n                        pidana denda paling banyak kategori II, bagi perkara\n                           pidana; atau\n                  b.  pidana penjara paling lama 6 (enam) Bulan atau pidana\n                        denda paling banyak kategori II, bagi perkara lain.\n\n\n\n                                                   IJ\n                               -95-",
+      "proposed_text": "Setiap Orang yang secara melawan hukum tidak datang pada saat dipanggil sebagai saksi, ahli, atau juru bahasa, atau tidak memenuhi suatu kewajiban yang harus dipenuhi sesuai dengan ketentuan peraturan perundang-undangan, dipidana dengan: a. pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II, bagi perkara pidana; atau b. pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, bagi perkara lain.",
+      "original_pdf_pages": [
+        94,
+        95
+      ],
+      "proposed_pdf_pages": [
+        94
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 94,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p094-200dpi.png",
+          "dpi": 200,
+          "sha256": "2b07c02a019c009ab41b6ba9ba47f3c6d4b36767bb0f2588b8e404ce5e234739",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 285 selesai pada p.94; fragmen judul Pasal 286 di footer bukan bagian pasal. Teks cocok dengan citra p.94."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 94,
+          "line_start": 30,
+          "line_end": 40
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 238,
+      "unit_id": "UU-1-2023:pasal-286",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bf72393f74f835c0fd9be35943e4f6210eb1db611d80a857f2441fc4a9e7ba9d",
+      "before_text": "Setiap Orang yang telah dinyatakan pailit atau dinyatakan\n                    dalam keadaan tidak mampu membayar utang, atau menjadi\n                              istri atau suami orang yang pailit dalam perkawinan dengan\n                    persatuan Harta Kekayaan, atau sebagai pengurus atau\n                     komisaris suatu persekutuan perdata, perkumpulan, atau\n                  yayasan yang telah dinyatakan pailit, yang tidak hadir\n                   setelah dipanggil secara sah berdasarkan peraturan\n                   perundang-undangan untuk memberikan keterangan, atau\n                    tidak mau memberikan keterangan yang diminta, atau\n                   memberikan keterangan yang tidak benar, dipidana dengan\n                     pidana penjara paling lama 1 (satu) tahun 3 (tiga) Bulan atau\n                     pidana denda paling banyak kategori III.",
+      "proposed_text": "Setiap Orang yang telah dinyatakan pailit atau dinyatakan dalam keadaan tidak mampu membayar utang, atau menjadi istri atau suami orang yang pailit dalam perkawinan dengan persatuan Harta Kekayaan, atau sebagai pengurus atau komisaris suatu persekutuan perdata, perkumpulan, atau yayasan yang telah dinyatakan pailit, yang tidak hadir setelah dipanggil secara sah berdasarkan peraturan perundang-undangan untuk memberikan keterangan, atau tidak mau memberikan keterangan yang diminta, atau memberikan keterangan yang tidak benar, dipidana dengan pidana penjara paling lama 1 (satu) tahun 3 (tiga) Bulan atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        95
+      ],
+      "proposed_pdf_pages": [
+        95
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 95,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p095-200dpi.png",
+          "dpi": 200,
+          "sha256": "7edfe096efaf4a406f10e3dfaef32cb520933615b85d5f48b674ee0dfb658785",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 286 cocok dengan citra p.95 setelah tata letak dirapikan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 95,
+          "line_start": 4,
+          "line_end": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 239,
+      "unit_id": "UU-1-2023:pasal-287",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "75bfa431096f9ec8c14f4170ff264f3b6c28031e0b00b8787df2355d25b60f0d",
+      "before_text": "Setiap Orang yang tidak memenuhi perintah Pejabat yang\n                   berwenang dalam proses peradilan untuk menyerahkan\n                      Surat yang dianggap palsu atau dipalsukan atau yang harus\n                       dipakai untuk dibandingkan dengan Surat lain yang diduga\n                     palsu atau dipalsukan atau yang kebenarannya disangkal\n                      atau tidak diakui, dipidana dengan:\n                  a.  pidana penjara paling lama 9 (sembilan) Bulan atau\n                        pidana denda paling banyak kategori II, bagi perkara\n                           pidana; atau\n                  b.  pidana penjara paling lama 6 (enam) Bulan atau pidana\n                        denda paling banyak kategori II, bagi perkara lain.",
+      "proposed_text": "Setiap Orang yang tidak memenuhi perintah Pejabat yang berwenang dalam proses peradilan untuk menyerahkan Surat yang dianggap palsu atau dipalsukan atau yang harus dipakai untuk dibandingkan dengan Surat lain yang diduga palsu atau dipalsukan atau yang kebenarannya disangkal atau tidak diakui, dipidana dengan: a. pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II, bagi perkara pidana; atau b. pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, bagi perkara lain.",
+      "original_pdf_pages": [
+        95
+      ],
+      "proposed_pdf_pages": [
+        95
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 95,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p095-200dpi.png",
+          "dpi": 200,
+          "sha256": "7edfe096efaf4a406f10e3dfaef32cb520933615b85d5f48b674ee0dfb658785",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 287 cocok dengan citra p.95 setelah tata letak dirapikan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 95,
+          "line_start": 18,
+          "line_end": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 240,
+      "unit_id": "UU-1-2023:pasal-288",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e11fb4a1ac4dea707e46fd67acc780d2b53a58fcbc421fdfbae7c21c7c533a56",
+      "before_text": "Setiap Orang yang tanpa alasan yang sah tidak datang\n                  menghadap atau dalam hal yang diizinkan tidak meminta\n                    wakilnya menghadap, jika dipanggil di muka pengadilan\n                  untuk didengar sebagai keluarga sedarah atau keluarga\n                  semenda, suami atau istri, wali atau wali pengawas,\n                  pengampu atau pengampu pengawas dalam perkara orang\n                 yang akan ditaruh atau yang sudah ditaruh di bawah\n                pengampuan atau dalam perkara orang yang akan\n                   dimasukkan atau sudah dimasukkan ke rumah sakit jiwa,\n                      dipidana dengan pidana denda paling banyak kategori  II.",
+      "proposed_text": "Setiap Orang yang tanpa alasan yang sah tidak datang menghadap atau dalam hal yang diizinkan tidak meminta wakilnya menghadap, jika dipanggil di muka pengadilan untuk didengar sebagai keluarga sedarah atau keluarga semenda, suami atau istri, wali atau wali pengawas, pengampu atau pengampu pengawas dalam perkara orang yang akan ditaruh atau yang sudah ditaruh di bawah pengampuan atau dalam perkara orang yang akan dimasukkan atau sudah dimasukkan ke rumah sakit jiwa, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        95,
+        96
+      ],
+      "proposed_pdf_pages": [
+        95
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 95,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p095-200dpi.png",
+          "dpi": 200,
+          "sha256": "7edfe096efaf4a406f10e3dfaef32cb520933615b85d5f48b674ee0dfb658785",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 96,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p096-200dpi.png",
+          "dpi": 200,
+          "sha256": "98149dc3043701e049de4cd24b1e35d579c5ac89b7b3f11c86e5415cab52774f",
+          "use": "boundary_context_only_for_session_ordinal_240"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 288 selesai pada p.95. p.96 hanya menjadi konteks batas dan memulai Pasal 289 yang tidak termasuk worklist; tidak ada teks Pasal 289 yang dimasukkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 95,
+          "line_start": 31,
+          "line_end": 41
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

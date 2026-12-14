@@ -1,0 +1,1219 @@
+{
+  "draft_id": "session_01_pages_058-068_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. 400 dpi supplementary renders were used to resolve visibly overlapping/OCR-damaged text on pp.59 and 62. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    58,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67
+  ],
+  "context_only_pdf_pages": [
+    68
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 58,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p058-200dpi.png",
+      "dpi": 200,
+      "sha256": "cf74694e407788338db0446cb1d0b22222d1d82493d53df7400323f7a0c69d11",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 59,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p059-200dpi.png",
+      "dpi": 200,
+      "sha256": "1528c937ed2f5f568f272c4bc0113cb8e5bb84e2b5ef0f51abf51474aec266a9",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 60,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p060-200dpi.png",
+      "dpi": 200,
+      "sha256": "163e0fc2dde4364a152a5380bb44068eda6f35f9aa2fbf52c07e874d95e97fe0",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 61,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p061-200dpi.png",
+      "dpi": 200,
+      "sha256": "e8a915f19a990d96a7d941f4e83f7150b441a72bedf703380a94f3aeba103944",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 62,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-200dpi.png",
+      "dpi": 200,
+      "sha256": "b1188c86c269e756959aef1c6da64f915d0fefe0e72301106633537bb67654c8",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 63,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p063-200dpi.png",
+      "dpi": 200,
+      "sha256": "d039c9cf12cddabc06adf70525d1b49ce4bae7fbfe94f9e6353a42057c2bf912",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 64,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+      "dpi": 200,
+      "sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 65,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p065-200dpi.png",
+      "dpi": 200,
+      "sha256": "53a6c41bbe5446be6e53fff48604b7ed620b100b2971fa5067dcab5a59a3e1a1",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 66,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p066-200dpi.png",
+      "dpi": 200,
+      "sha256": "1e3881e06c52588a321173344f514caeb81c759d120829095f8dc079e184cf13",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 67,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p067-200dpi.png",
+      "dpi": 200,
+      "sha256": "a34d4af4f5554fae3465a2d69448753cc22847c06b025294945e6872569cc521",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 68,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p068-200dpi.png",
+      "dpi": 200,
+      "sha256": "a9e698fbfdaf2a467c9854b339b78a7c5de26607c41bbd86e81108ab5cd9f324",
+      "use": "boundary_context_only_for_session_ordinal_165"
+    },
+    {
+      "pdf_page": 59,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p059-400dpi.png",
+      "dpi": 400,
+      "sha256": "2e59b3c9f4390dd11fd41a84ecc2df016449307a77825563f162344b6559e1f4",
+      "use": "supplemental_close_read"
+    },
+    {
+      "pdf_page": 62,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-400dpi.png",
+      "dpi": 400,
+      "sha256": "e8f6e2a2f86c78af4a86c1544c37d8551bd8459e0c19d0260271e37a0fcee422",
+      "use": "supplemental_close_read"
+    }
+  ],
+  "units_in_draft": 23,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only worklist ordinals 143-165 are included. p.68 is boundary context only for Pasal 209; Pasal 210 and later units are not reviewed in this batch.",
+    "Proposed page scope narrowed for Pasal 187, 193, 197, 201, 203, 206, and 209 based on the visible ending and next page heading.",
+    "OCR or transcription discrepancies corrected from source images include damaged ayat labels, penalty figures, Pasal 195 clause a text, Pasal 197 wording, and Pasal 209 cross-reference numbers.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status, queue, ledger, curated record, or registration mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 143,
+      "unit_id": "UU-1-2023:pasal-187",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bd33c2056a8aa3972cc59a8c439263c57faf36d70d0a56ce87ce019ee0491bce",
+      "before_text": "Ketentuan dalam Bab I sampai dengan Bab V Buku Kesatu\n                      berlaku juga bagi perbuatan yang dapat dipidana menurut\n                      peraturan perundang-undangan lain, kecuali ditentukan lain\n                   menurut Undang-Undang.\n\n\n                        BUKU KEDUA\n                           TINDAK PIDANA\n\n                             BAB  I\n              TINDAK PIDANA TERHADAP KEAMANAN NEGARA\n\n                                Bagran Kesatu\n                     Tindak Pidana terhadap Ideologi Negara\n\n                                    Paragraf 1\n                     Penyebaran dan Pengembangan Ajaran\n               Komunisme/Marxisme-Leninisme  atau Paham Lain\n                     yang Bertentangan dengan Pancasila",
+      "proposed_text": "Ketentuan dalam Bab I sampai dengan Bab V Buku Kesatu berlaku juga bagi perbuatan yang dapat dipidana menurut peraturan perundang-undangan lain, kecuali ditentukan lain menurut Undang-Undang.",
+      "original_pdf_pages": [
+        58,
+        59
+      ],
+      "proposed_pdf_pages": [
+        58
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 58,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p058-200dpi.png",
+          "dpi": 200,
+          "sha256": "cf74694e407788338db0446cb1d0b22222d1d82493d53df7400323f7a0c69d11",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 59,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p059-200dpi.png",
+          "dpi": 200,
+          "sha256": "1528c937ed2f5f568f272c4bc0113cb8e5bb84e2b5ef0f51abf51474aec266a9",
+          "use": "boundary_context_only_for_session_ordinal_143"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 187 berakhir di p.58 pada Undang-Undang. p.59 memulai Buku Kedua dan judul bagian; teks itu dikeluarkan dari kandidat."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 58,
+          "line_start": 37,
+          "line_end": 41
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 144,
+      "unit_id": "UU-1-2023:pasal-188",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "4b96477a364e1b01cfcf1149e3120c7bc46c2a483b79d087454a9d59ed4c2fb7",
+      "before_text": "(1) Setiap Orang yang menyebarkan dan mengembangkan\n                        ajaran komunisme/marxisme-leninisme atau paham\n                          lain yang bertentangan dengan Pancasila Di Muka\n             Umum dengan lisan atau tulisan termasuk\n                       menyebarkan atau mengembangkan melalui media apa\n                     pun, dipidana dengan pidana penjara paling lama\n                      4 (empat) tahun.\n                  (21 Dalam hal perbuatan sebagaimana dimaksud pada\n                       ayat (1) dilakukan dengan maksud mengubah atau\n                       mengganti Pancasila sebagai dasar negara, dipidana\n                        dengan pidana penjara paling lama 7 (tujuh) tahun.\n                   (3) Dalam hal perbuatan sebagaimana dimaksud pada\n                     ayal (1) atau ayat (2) mengakibatkan terjadinya\n                      kerusuhan dalam masyarakat atau kerugian Harta\n                         Kekayaan, dipidana dengan pidana penjara paling lama\n                           l0 (sepuluh) tahun.\n                                          sebagaimana dimaksud pada                       l4l Dalam hal perbuatan\n                         ayat (3) mengakibatkan orang menderita Luka Berat,\n                     dipidana dengan pidana penjara paling lama\n                         12 (dua belas) tahun.\n                   (5) Dalam hal perbuatan sebagaimana dimaksud pada\n                            ayat (3) mengakibatkan matinya orang, dipidana dengan\n                         pidana penjara paling lama 15 (lima belas) tahun.\n\n\n                               -60-\n                   (6) Tidak dipidana orang yang melakukan kajian terhadap\n                        ajaran komunisme/marxisme-leninisme atau paham\n                       lain yang bertentangan dengan Pancasila untuk\n                         kepentingan ilmu pengetahuan.",
+      "proposed_text": "(1) Setiap Orang yang menyebarkan dan mengembangkan ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila Di Muka Umum dengan lisan atau tulisan termasuk menyebarkan atau mengembangkan melalui media apa pun, dipidana dengan pidana penjara paling lama 4 (empat) tahun.\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan dengan maksud mengubah atau mengganti Pancasila sebagai dasar negara, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n(3) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) atau ayat (2) mengakibatkan terjadinya kerusuhan dalam masyarakat atau kerugian Harta Kekayaan, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.\n(4) Dalam hal perbuatan sebagaimana dimaksud pada ayat (3) mengakibatkan orang menderita Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(5) Dalam hal perbuatan sebagaimana dimaksud pada ayat (3) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(6) Tidak dipidana orang yang melakukan kajian terhadap ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila untuk kepentingan ilmu pengetahuan.",
+      "original_pdf_pages": [
+        59,
+        60
+      ],
+      "proposed_pdf_pages": [
+        59,
+        60
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 59,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p059-200dpi.png",
+          "dpi": 200,
+          "sha256": "1528c937ed2f5f568f272c4bc0113cb8e5bb84e2b5ef0f51abf51474aec266a9",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 60,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p060-200dpi.png",
+          "dpi": 200,
+          "sha256": "163e0fc2dde4364a152a5380bb44068eda6f35f9aa2fbf52c07e874d95e97fe0",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 59,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p059-400dpi.png",
+          "dpi": 400,
+          "sha256": "2e59b3c9f4390dd11fd41a84ecc2df016449307a77825563f162344b6559e1f4",
+          "use": "supplemental_close_read_for_session_ordinal_144"
+        }
+      ],
+      "visual_findings": [
+        "Citra 400 dpi p.59 digunakan untuk membaca bagian ayat (4) yang bertumpuk pada ekstraksi teks. Label ayat, angka pidana 4/7/10/12/15, dan ayat (6) dicocokkan ke citra p.59–60; OCR label (2), (4), dan beberapa kata/angka dibetulkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 17,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 60,
+          "line_start": 2,
+          "line_end": 5
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 145,
+      "unit_id": "UU-1-2023:pasal-189",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d7aa0db308f83400912bb48e5019526283557a1c2d3824554aae78e19e02c24a",
+      "before_text": "Dipidana dengan pidana penjara paling lama 10 (sepuluh)\n                     tahun, Setiap Orang yang:\n                  a.  mendirikan organisasi yang diketahui atau patut diduga\n                       menganut ajaran komunisme/ marxisme-leninisme atau\n                     paham lain yang bertentangan dengan Pancasila; atau\n                  b.  mengadakan hubungan dengan atau memberikan\n                   bantuan kepada atau menerima bantuan dari\n                             organisasi, baik di dalam maupun di luar negeri, yang\n                   sepatutnya  diketahui  menganut   ajaran\n                        komunisme/marxisme-leninisme atau paham lain yang\n                       bertentangan dengan Pancasila, dengan maksud\n                 mengubah dasar negara atau  menggulingkan\n                          pemerintah.\n\n                                      Paragraf 2\n                  Peniadaan dan Penggantian Ideologi Pancasila",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun, Setiap Orang yang:\na. mendirikan organisasi yang diketahui atau patut diduga menganut ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila; atau\nb. mengadakan hubungan dengan atau memberikan bantuan kepada atau menerima bantuan dari organisasi, baik di dalam maupun di luar negeri, yang sepatutnya diketahui menganut ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila, dengan maksud mengubah dasar negara atau menggulingkan pemerintah.",
+      "original_pdf_pages": [
+        60
+      ],
+      "proposed_pdf_pages": [
+        60
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 60,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p060-200dpi.png",
+          "dpi": 200,
+          "sha256": "163e0fc2dde4364a152a5380bb44068eda6f35f9aa2fbf52c07e874d95e97fe0",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 189 lengkap di p.60. Heading Paragraf 2 yang ikut terseret pada kandidat berada setelah kalimat akhir Pasal 189 dan dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 60,
+          "line_start": 7,
+          "line_end": 20
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 146,
+      "unit_id": "UU-1-2023:pasal-190",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a61e2f07cba0458274e0432119662e2e01ca122bc1f4e047d18ff8e5aabf73b1",
+      "before_text": "(1) Setiap Orang yang menyatakan keinginannya Di Muka\n                Umum dengan lisan, tulisan, atau melalui media apa\n                 pun untuk meniadakan atau mengganti Pancasila\n                          sebagai dasar negara, dipidana dengan pidana penjara\n                            paling lama 5 (lima) tahun.\n                  (21 Dalam hal perbuatan sebagaimana dimaksud pada\n                           ayat (l) mengakibatkan:\n                      a. terjadinya kerusuhan dalam masyarakat atau\n                         timbulnya kerugian Harta Kekayaan, dipidana\n                         dengan pidana penjara paling lama 1O (sepuluh)\n                              tahun;\n                      b. terjadinya kerusuhan dalam masyarakat yang\n                         mengalibatkan orang menderita Luka Berat,\n                         dipidana dengan pidana penjara paling lama\n                            12 (dua belas) tahun; atau\n\n\n\n                            c  terjadinya kerusuhan dalam masyarakat yang\n                         mengakibatkan matinya orang, dipidana dengan\n                            pidana penjara paling lama 15 (lima belas) tahun.\n\n                                Bagian Kedua\n                             Tindak Pidana Makar\n\n                                    Paragraf 1\n               Makar terhadap Presiden dan/ atau Wakil Presiden",
+      "proposed_text": "(1) Setiap Orang yang menyatakan keinginannya Di Muka Umum dengan lisan, tulisan, atau melalui media apa pun untuk meniadakan atau mengganti Pancasila sebagai dasar negara, dipidana dengan pidana penjara paling lama 5 (lima) tahun.\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan:\na. terjadinya kerusuhan dalam masyarakat atau timbulnya kerugian Harta Kekayaan, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun;\nb. terjadinya kerusuhan dalam masyarakat yang mengakibatkan orang menderita Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun; atau\nc. terjadinya kerusuhan dalam masyarakat yang mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "original_pdf_pages": [
+        60,
+        61
+      ],
+      "proposed_pdf_pages": [
+        60,
+        61
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 60,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p060-200dpi.png",
+          "dpi": 200,
+          "sha256": "163e0fc2dde4364a152a5380bb44068eda6f35f9aa2fbf52c07e874d95e97fe0",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 61,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p061-200dpi.png",
+          "dpi": 200,
+          "sha256": "e8a915f19a990d96a7d941f4e83f7150b441a72bedf703380a94f3aeba103944",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 190 berlanjut dari p.60 ke p.61. Citra menunjukkan label ayat (2) serta huruf c; OCR (21), (l), (1O), dan teks ayat/huruf yang bertumpuk dikoreksi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 60,
+          "line_start": 25,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 61,
+          "line_start": 4,
+          "line_end": 6
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 147,
+      "unit_id": "UU-1-2023:pasal-191",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "f6624f591bbf257852bb7b3fa081473407f1dce6009e609f8dfa7b00d2e43ead",
+      "before_text": "Setiap Orang yang melakukan Makar dengan maksud\n              membunuh atau merampas kemerdekaan Presiden\n                     dan/ atau Wakil Presiden atau menjadikan Presiden\n                     dan/ atau Wakil Presiden tidak mampu menjalankan\n                     pemerintahan, dipidana dengan pidana mati, pidana penjara\n               seumur hidup, atau pidana penjara paling lama\n                  2O (dua puluh) tahun.\n\n                                      Paragraf 2\n              Makar terhadap Negara Kesatuan Republik Indonesia",
+      "proposed_text": "Setiap Orang yang melakukan Makar dengan maksud membunuh atau merampas kemerdekaan Presiden dan/atau Wakil Presiden atau menjadikan Presiden dan/atau Wakil Presiden tidak mampu menjalankan pemerintahan, dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "original_pdf_pages": [
+        61
+      ],
+      "proposed_pdf_pages": [
+        61
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 61,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p061-200dpi.png",
+          "dpi": 200,
+          "sha256": "e8a915f19a990d96a7d941f4e83f7150b441a72bedf703380a94f3aeba103944",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 191 lengkap di p.61. Angka 20 pada ancaman pidana terbaca sebagai 2O pada ekstraksi teks dan dinormalisasi menjadi 20; heading paragraf berikutnya dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 14,
+          "line_end": 21
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 148,
+      "unit_id": "UU-1-2023:pasal-192",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c2cb2c75db7c65a2bc7a56341d182c2db021dbf041d15cd1b17f3002f52c5e26",
+      "before_text": "Setiap Orang yang melakukan Makar dengan maksud\n                  supaya sebagian atau seluruh wilayah Negara Kesatuan\n                   Republik Indonesia jatuh kepada kekuasaan asing atau\n                 untuk memisahkan diri dari Negara Kesatuan Republik\n                      Indonesia, dipidana dengan pidana mati, pidana penjara\n               seumur hidup, atau pidana penjara paling lama\n                   20 (dua puluh) tahun.\n\n                                      Paragraf 3\n                        Makar terhadap Pemerintah",
+      "proposed_text": "Setiap Orang yang melakukan Makar dengan maksud supaya sebagian atau seluruh wilayah Negara Kesatuan Republik Indonesia jatuh kepada kekuasaan asing atau untuk memisahkan diri dari Negara Kesatuan Republik Indonesia, dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "original_pdf_pages": [
+        61
+      ],
+      "proposed_pdf_pages": [
+        61
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 61,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p061-200dpi.png",
+          "dpi": 200,
+          "sha256": "e8a915f19a990d96a7d941f4e83f7150b441a72bedf703380a94f3aeba103944",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 192 lengkap di p.61 dan berakhir sebelum heading Paragraf 3. Heading tersebut dikeluarkan dari kandidat."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 26,
+          "line_end": 33
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 149,
+      "unit_id": "UU-1-2023:pasal-193",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0134f555c6b79fdef3d2917ef6da55d13c2dfdf55e879de9a9ee377ec0d36106",
+      "before_text": "(1)  Setiap Orang yang melakukan Makar dengan maksud\n                       menggulingkan pemerintah, dipidana dengan pidana\n                          penjara paling lama 12 (dua belas) tahun.\n               (21 Pemimpin atau pengatur Makar sebagaimana dimaksud\n                      pada ayat (1), dipidana dengan pidana penjara paling\n                      lama 15 (lima belas) tahun.\n\n                                 irIrfrEtrIilIIEEtrtrEm\n                               -62-",
+      "proposed_text": "(1) Setiap Orang yang melakukan Makar dengan maksud menggulingkan pemerintah, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(2) Pemimpin atau pengatur Makar sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "original_pdf_pages": [
+        61,
+        62
+      ],
+      "proposed_pdf_pages": [
+        61
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 61,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p061-200dpi.png",
+          "dpi": 200,
+          "sha256": "e8a915f19a990d96a7d941f4e83f7150b441a72bedf703380a94f3aeba103944",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 62,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-200dpi.png",
+          "dpi": 200,
+          "sha256": "b1188c86c269e756959aef1c6da64f915d0fefe0e72301106633537bb67654c8",
+          "use": "boundary_context_only_for_session_ordinal_149"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 193 berakhir di p.61 pada ancaman pidana ayat (2). Citra p.62 hanya dipakai untuk memastikan batas; label ayat (2) dikoreksi dari (21), dan p.62 dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 38,
+          "line_end": 44
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 150,
+      "unit_id": "UU-1-2023:pasal-194",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "747292391b93131d4fb05c957073c6b70d97b3d826276945a2ea589b9c01ebb1",
+      "before_text": "(l)  Dipidana karena pemberontakan dengan pidana\n                           penjara paling lama 15 (lima belas) tahun, Setiap Orang\n                           yang:\n                      a. melawan pemerintah dengan\n                            kekuatan senjata; atau\n                      b.  dengan maksud untuk melawan pemerintah\n                           bergerak bersama-sama atau menyatukan diri\n                        dengan gerombolan yang melawan pemerintah\n                            dengan menggunakan kekuatan senjata.\n                  (21 Pemimpin atau pengatur pemberontakan sebagaimana\n                     dimaksud pada ayat (1), dipidana dengan pidana\n                           penjara seumur hidup atau pidana penjara paling lama\n                       20 (dua puluh) tahun.",
+      "proposed_text": "(1) Dipidana karena pemberontakan dengan pidana penjara paling lama 15 (lima belas) tahun, Setiap Orang yang:\na. melawan pemerintah dengan kekuatan senjata; atau\nb. dengan maksud untuk melawan pemerintah bergerak bersama-sama atau menyatukan diri dengan gerombolan yang melawan pemerintah dengan menggunakan kekuatan senjata.\n(2) Pemimpin atau pengatur pemberontakan sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "original_pdf_pages": [
+        62
+      ],
+      "proposed_pdf_pages": [
+        62
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 62,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-200dpi.png",
+          "dpi": 200,
+          "sha256": "b1188c86c269e756959aef1c6da64f915d0fefe0e72301106633537bb67654c8",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 62,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-400dpi.png",
+          "dpi": 400,
+          "sha256": "e8f6e2a2f86c78af4a86c1544c37d8551bd8459e0c19d0260271e37a0fcee422",
+          "use": "supplemental_close_read_for_session_ordinal_150"
+        }
+      ],
+      "visual_findings": [
+        "Citra 400 dpi p.62 digunakan untuk memastikan label (1) dan (2), yang diekstrak sebagai (l) dan (21). Bunyi ayat, huruf a/b, dan angka pidana 15/20 cocok dengan sumber."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 62,
+          "line_start": 4,
+          "line_end": 17
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 151,
+      "unit_id": "UU-1-2023:pasal-195",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "834a3169e47d376c0ff88e77a000edbbcb002ee611f6a18136faa683f37165b0",
+      "before_text": "(1) Dipidana dengan pidana penjara paling lama\n                         1O (sepuluh) tahun, Setiap Orang yang:\n                      a. mengadakan hubungan dengan orang atau\n                                 organisasi yang berkedudukan di luar negeri dengan\n                           maksud:\n                           1. membujuk orang atau organisasi;\n                         2. memperkuat niat dari orang atau organisasi;\n                         3. menjanjikan atau memberikan bantuan kepada\n                               orang atau organisasi; atau\n                         4. memasukkan suatu Barang ke wilayah Negara\n                              Kesatuan Republik Indonesia,\n                         untuk             atau mengambil alih\n                              pemerintah;\n                      b. memasukkan suatu Barang ke wilayah Negara\n                     Kesatuan Republik Indonesia yang dapat\n                            dipergunalan untuk memberikan bantuan materiel\n                   dalam mempersiapkan, memudahkan, atau\n                   melakukan    penggulingan   dan/atau\n                           pengambilalihan pemerintah, padahal diketahui\n                           atau ada alasan yang kuat untuk menduga bahwa\n                           Barang tersebut digunakan untuk maksud tersebut;\n                            atau\n\n                                               [ItI-IIf+fnt\n                                -63-\n                       c. menguasai atau menjadikan suatu Barang sebagai\n                       pokok perjanjian yang dapat digunakan untuk\n                   memberikan bantuan  materiel  dalam\n                         mempersiapkan, memudahkan, atau melakukan\n                     penggulingan dan/atau    pengambilalihan\n                             pemerintah, padahal mengetahui atau ada alasan\n                         yang kuat untuk menduga bahwa Barang tersebut\n                          digunakan untuk maksud tersebut, atau Barang\n                                lain sebagai penggantinya dimasukkan ke wilayah\n                            Negara Kesatuan Republik Indonesia untuk maksud\n                               tersebut, atau digunakan untuk maksud tersebut\n                             oleh orang atau badan yang berkedudukan di luar\n                                  negeri.\n                  (21 Barang yang digunakan untuk melakukan atau yang\n                     berhubungan dengan Tindak Pidana sebagaimana\n                       dimaksud pada ayat (1) huruf b dan huruf c dirampas\n                       untuk negara atau dimusnahkan.",
+      "proposed_text": "(1) Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun, Setiap Orang yang:\na. mengadakan hubungan dengan orang atau organisasi yang berkedudukan di luar negeri dengan maksud:\n1. membujuk orang atau organisasi;\n2. memperkuat niat dari orang atau organisasi;\n3. menjanjikan atau memberikan bantuan kepada orang atau organisasi; atau\n4. memasukkan suatu Barang ke wilayah Negara Kesatuan Republik Indonesia, untuk menggulingkan atau mengambil alih pemerintah;\nb. memasukkan suatu Barang ke wilayah Negara Kesatuan Republik Indonesia yang dapat dipergunakan untuk memberikan bantuan materiel dalam mempersiapkan, memudahkan, atau melakukan penggulingan dan/atau pengambilalihan pemerintah, padahal diketahui atau ada alasan yang kuat untuk menduga bahwa Barang tersebut digunakan untuk maksud tersebut; atau\nc. menguasai atau menjadikan suatu Barang sebagai pokok perjanjian yang dapat digunakan untuk memberikan bantuan materiel dalam mempersiapkan, memudahkan, atau melakukan penggulingan dan/atau pengambilalihan pemerintah, padahal mengetahui atau ada alasan yang kuat untuk menduga bahwa Barang tersebut digunakan untuk maksud tersebut, atau Barang lain sebagai penggantinya dimasukkan ke wilayah Negara Kesatuan Republik Indonesia untuk maksud tersebut, atau digunakan untuk maksud tersebut oleh orang atau badan yang berkedudukan di luar negeri.\n(2) Barang yang digunakan untuk melakukan atau yang berhubungan dengan Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf b dan huruf c dirampas untuk negara atau dimusnahkan.",
+      "original_pdf_pages": [
+        62,
+        63
+      ],
+      "proposed_pdf_pages": [
+        62,
+        63
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 62,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-200dpi.png",
+          "dpi": 200,
+          "sha256": "b1188c86c269e756959aef1c6da64f915d0fefe0e72301106633537bb67654c8",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 63,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p063-200dpi.png",
+          "dpi": 200,
+          "sha256": "d039c9cf12cddabc06adf70525d1b49ce4bae7fbfe94f9e6353a42057c2bf912",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 62,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-400dpi.png",
+          "dpi": 400,
+          "sha256": "e8f6e2a2f86c78af4a86c1544c37d8551bd8459e0c19d0260271e37a0fcee422",
+          "use": "supplemental_close_read_for_session_ordinal_151"
+        }
+      ],
+      "visual_findings": [
+        "Citra 400 dpi p.62 mengonfirmasi frasa yang hilang pada OCR: “untuk menggulingkan atau mengambil alih pemerintah”. Kata “dipergunalan” dibaca “dipergunakan”; label ayat (2) juga dipulihkan. Pasal berlanjut ke p.63."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 62,
+          "line_start": 19,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 63,
+          "line_start": 3,
+          "line_end": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 152,
+      "unit_id": "UU-1-2023:pasal-196",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "38464f496331cf355a3068b819a7db31a0c200622c1efdc20b3a2d2d646caf2e",
+      "before_text": "(1) Setiap Orang yang melakukan permufakatan jahat atau\n                    persiapan untuk  melakukan Tindak Pidana\n                        sebagaimana dimaksud dalam Pasal 191 sampai dengan\n                          Pasal 194 dipidana.\n                  (21 Setiap Orang yang mempersiapkan perubahan\n                         ketatanegaraan secara konstitusional, tidak dipidana.\n\n                                Bagian Ketiga\n                   Tindak Pidana terhadap Pertahanan Negara\n\n                                    Paragraf 1\n                              Pertahanan Negara",
+      "proposed_text": "(1) Setiap Orang yang melakukan permufakatan jahat atau persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 191 sampai dengan Pasal 194 dipidana.\n(2) Setiap Orang yang mempersiapkan perubahan ketatanegaraan secara konstitusional, tidak dipidana.",
+      "original_pdf_pages": [
+        63
+      ],
+      "proposed_pdf_pages": [
+        63
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 63,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p063-200dpi.png",
+          "dpi": 200,
+          "sha256": "d039c9cf12cddabc06adf70525d1b49ce4bae7fbfe94f9e6353a42057c2bf912",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 196 lengkap di p.63. Label ayat (2) pada citra terbaca jelas; salah baca OCR (21) dikoreksi. Heading Bagian Ketiga setelah pasal dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 63,
+          "line_start": 21,
+          "line_end": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 153,
+      "unit_id": "UU-1-2023:pasal-197",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2ff1428bb2bc195b4f7dd63fcc3200632ce4a3d024e76daa7c329c62fa18444f",
+      "before_text": "Setiap Orang yang tanpa wewenang membuat,\n              mengumpulkan,   ffi€mpunyai,     menyimpan,\n                   menyembunyikan, atau mengangkut gambar potret, gambar\n                        lukis, gambar tangan, atau video pengukuran, penulisan,\n                     keterangan, atau petunjuk lain mengenai suatu hal yang\n                  bersangkutan dengan kepentingan pertahanan negara,\n                     dipidana dengan pidana penjara paling lama 2 (dua) tahun\n                     atau pidana denda paling banyak kategori IV.",
+      "proposed_text": "Setiap Orang yang tanpa wewenang membuat, mengumpulkan, mempunyai, menyimpan, menyembunyikan, atau mengangkut gambar potret, gambar lukis, gambar tangan, atau video pengukuran, penulisan, keterangan, atau petunjuk lain mengenai suatu hal yang bersangkutan dengan kepentingan pertahanan negara, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori IV.",
+      "original_pdf_pages": [
+        63,
+        64
+      ],
+      "proposed_pdf_pages": [
+        63
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 63,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p063-200dpi.png",
+          "dpi": 200,
+          "sha256": "d039c9cf12cddabc06adf70525d1b49ce4bae7fbfe94f9e6353a42057c2bf912",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 64,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+          "dpi": 200,
+          "sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba",
+          "use": "boundary_context_only_for_session_ordinal_153"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 197 berakhir di p.63 pada kategori IV. OCR “ffi€mpunyai” dipulihkan menjadi “mempunyai”; p.64 dipakai hanya untuk memastikan Pasal 198 dimulai sesudahnya dan dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 63,
+          "line_start": 35,
+          "line_end": 43
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 154,
+      "unit_id": "UU-1-2023:pasal-198",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a4d792bacd2369b7ba233894d26eba98b70c6c815c39e7f552224bcff196d933",
+      "before_text": "Setiap Orang yang ditugaskan oleh Pemerintah Indonesia\n                untuk mengadakan perundingan dengan negara asing\n                     bertindak merugikan pertahanan negara, dipidana dengan\n                     pidana penjara paling lama 12 (dua belas) tahun.",
+      "proposed_text": "Setiap Orang yang ditugaskan oleh Pemerintah Indonesia\n                untuk mengadakan perundingan dengan negara asing\n                     bertindak merugikan pertahanan negara, dipidana dengan\n                     pidana penjara paling lama 12 (dua belas) tahun.",
+      "original_pdf_pages": [
+        64
+      ],
+      "proposed_pdf_pages": [
+        64
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 64,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+          "dpi": 200,
+          "sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.64 menunjukkan Pasal 198 lengkap dalam satu halaman. Bunyi dan ancaman 12 (dua belas) tahun cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 4,
+          "line_end": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 155,
+      "unit_id": "UU-1-2023:pasal-199",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9fc6eaaa081a135b6e6a764e910dd3bbd57773d6dc710d615e2dd28ba9bd843a",
+      "before_text": "(1) Setiap warga negara Indonesia yang ikut  serta\n                       melakukan Perang atau latihan militer atau bergabung\n                    dalam suatu organisasi tertentu untuk melakukan\n                       Perang atau latihan militer di luar negeri, dipidana\n                        dengan pidana penjara paling lama 6 (enam) tahun.\n                  (21 Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                         berlaku bagi anggota Tentara Nasional Indonesia dan\n                           Kepolisian Negara Republik Indonesia yang mendapat\n                           persetujuan Pemerintah Indonesia.",
+      "proposed_text": "(1) Setiap warga negara Indonesia yang ikut serta melakukan Perang atau latihan militer atau bergabung dalam suatu organisasi tertentu untuk melakukan Perang atau latihan militer di luar negeri, dipidana dengan pidana penjara paling lama 6 (enam) tahun.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia yang mendapat persetujuan Pemerintah Indonesia.",
+      "original_pdf_pages": [
+        64
+      ],
+      "proposed_pdf_pages": [
+        64
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 64,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+          "dpi": 200,
+          "sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 199 lengkap di p.64. Label ayat (2) dipulihkan dari salah baca OCR (21); pengecualian bagi anggota TNI dan Kepolisian cocok dengan citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 10,
+          "line_end": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 156,
+      "unit_id": "UU-1-2023:pasal-200",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b1a30512fd274851d9fe09eb6298ab40917c1e46cab15838016dd01a251fa911",
+      "before_text": "Dipidana dengan pidana penjara palin glama 7 (tqiuh) tahun,\n                       Setiap Orang yang:\n                  a.  dalam suatu Perang yang tidak melibatkan Indonesia,\n                     melakukan perbuatan yang membahayakan sikap\n                         kenetralan negara atau melanggar suatu peraturan\n                       yang khusus dibuat oleh Pemerintah Indonesia untuk\n                        menjaga kenetralan negara; atau\n                  b.  dalam Waktu Perang, melanggar suatu peraturan yang\n                      dikeluarkan dan diumumkan oleh Pemerintah\n                        Indonesia untuk kepentingan pertahanan keamanan\n                           negara.",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun, Setiap Orang yang:\na. dalam suatu Perang yang tidak melibatkan Indonesia, melakukan perbuatan yang membahayakan sikap kenetralan negara atau melanggar suatu peraturan yang khusus dibuat oleh Pemerintah Indonesia untuk menjaga kenetralan negara; atau\nb. dalam Waktu Perang, melanggar suatu peraturan yang dikeluarkan dan diumumkan oleh Pemerintah Indonesia untuk kepentingan pertahanan keamanan negara.",
+      "original_pdf_pages": [
+        64
+      ],
+      "proposed_pdf_pages": [
+        64
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 64,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+          "dpi": 200,
+          "sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.64 menunjukkan 7 (tujuh) tahun; ekstraksi teks merusak “paling lama” dan “tujuh”. Huruf a/b dan batas akhir pasal cocok dengan citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 22,
+          "line_end": 33
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 157,
+      "unit_id": "UU-1-2023:pasal-201",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "cce297892ffce20f7dd9fa61abb6e5eeecaed8c20e89734b5d166174caf08080",
+      "before_text": "Setiap Orang yang tanpa izin Presiden atau Pejabat yang\n                        diberi wewenang, mengajak warga negara Indonesia untuk\n                   menjadi anggota tentara asing, dipidana dengan pidana\n                      penjara paling lama 2 (dua) tahun atau pidana denda paling\n                    banyak kategori III.\n\n\n\n                                                           I'NT-trNIiEITtr\n                               -65-",
+      "proposed_text": "Setiap Orang yang tanpa izin Presiden atau Pejabat yang diberi wewenang, mengajak warga negara Indonesia untuk menjadi anggota tentara asing, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        64,
+        65
+      ],
+      "proposed_pdf_pages": [
+        64
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 64,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+          "dpi": 200,
+          "sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 65,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p065-200dpi.png",
+          "dpi": 200,
+          "sha256": "53a6c41bbe5446be6e53fff48604b7ed620b100b2971fa5067dcab5a59a3e1a1",
+          "use": "boundary_context_only_for_session_ordinal_157"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 201 berakhir di p.64 pada kategori III. p.65 hanya dipakai sebagai konteks batas karena memulai Pasal 202; page number/header p.65 yang ikut kandidat dihapus dari teks dan scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 36,
+          "line_end": 41
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 158,
+      "unit_id": "UU-1-2023:pasal-202",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d978cfadbf96fb6524d59960ec09d784a26b6046de47a631f143759617f36658",
+      "before_text": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun\n                   6 (enam) Bulan atau pidana denda paling banyak kategori II,\n                       Setiap Orang yang tanpa wewenang:\n                  a.  memasuki wilayah yang sedang dibangun untuk\n                        keperluan pertahanan keamanan negara dalam jarak\n                       kurang dari 5O0 (lima ratus) meter, kecuali pada jalan\n                          besar untuk lalu lintas umum;\n                  b.  memasuki bangunan angkatan darat, angkatan laut,\n                        atau angkatan udara, serta Pesawat Udara atau kapal\n                         perang melalui jalan lain dari jalan Masuk biasa;\n                    c.  membawa alat pemotret ke dalam suatu bagian\n                      lapangan yang dilarang oleh ketentuan peraturan\n                         perundang-undangan; atau\n                  d.  mempunyai hasil pemotretan, gambar, atau uraian dari\n                         proyek pertahanan keamanan negara dari seluruh atau\n                       sebagian lapangan sebagaimana dimaksud dalam\n                          huruf c.\n\n                                       Paragral 2\n                        terhadap Negara dan Pembocoran Rahasia Negara",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang tanpa wewenang:\na. memasuki wilayah yang sedang dibangun untuk keperluan pertahanan keamanan negara dalam jarak kurang dari 500 (lima ratus) meter, kecuali pada jalan besar untuk lalu lintas umum;\nb. memasuki bangunan angkatan darat, angkatan laut, atau angkatan udara, serta Pesawat Udara atau kapal perang melalui jalan lain dari jalan Masuk biasa;\nc. membawa alat pemotret ke dalam suatu bagian lapangan yang dilarang oleh ketentuan peraturan perundang-undangan; atau\nd. mempunyai hasil pemotretan, gambar, atau uraian dari proyek pertahanan keamanan negara dari seluruh atau sebagian lapangan sebagaimana dimaksud dalam huruf c.",
+      "original_pdf_pages": [
+        65
+      ],
+      "proposed_pdf_pages": [
+        65
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 65,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p065-200dpi.png",
+          "dpi": 200,
+          "sha256": "53a6c41bbe5446be6e53fff48604b7ed620b100b2971fa5067dcab5a59a3e1a1",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.65 menunjukkan jarak “500 (lima ratus) meter”; OCR 5O0 dinormalisasi menjadi 500. Heading Paragraf 2 setelah Pasal 202 dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 4,
+          "line_end": 21
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 159,
+      "unit_id": "UU-1-2023:pasal-203",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ebf5b1bdc1f6f9ba1862ff95c5047fee0eea98b6c27ac2e7e17f98b28bcc063b",
+      "before_text": "(l)  Dipidana dengan pidana penjara paling lama\n                         12 (dua belas) tahun, Setiap Orang yang:\n                      a. mengadakan hubungan dengan negara asing atau\n                               organisasi asing dengan maksud menggerakkannya\n                      untuk melakukan perbuatan permusuhan atau\n                     Perang dengan Negara Kesatuan Republik\n                               Indonesia;\n                      b. memperkuat niat negara asing atau organisasi asing\n                               tersebut untuk melakukan perbuatan sebagaimana\n                          dimaksud dalam huruf a; atau\n                        c. menjanjikan bantuan atau membantu negara asing\n                         atau organisasi asing mempersiapkan perbuatan\n                           sslagaimana dimaksud dalam huruf a.\n                   (2) Jika perbuatan permusuhsn s6lagaimana dimaksud\n                  pada ayat (1) mengakibatkan terjadinya Perang,\n                          dipidana dengan pidana penjara paling lama 15 (lima\n                              belas) tahun.",
+      "proposed_text": "(1) Dipidana dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang:\na. mengadakan hubungan dengan negara asing atau organisasi asing dengan maksud menggerakkannya untuk melakukan perbuatan permusuhan atau Perang dengan Negara Kesatuan Republik Indonesia;\nb. memperkuat niat negara asing atau organisasi asing tersebut untuk melakukan perbuatan sebagaimana dimaksud dalam huruf a; atau\nc. menjanjikan bantuan atau membantu negara asing atau organisasi asing mempersiapkan perbuatan sebagaimana dimaksud dalam huruf a.\n(2) Jika perbuatan permusuhan sebagaimana dimaksud pada ayat (1) mengakibatkan terjadinya Perang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "original_pdf_pages": [
+        65,
+        66
+      ],
+      "proposed_pdf_pages": [
+        65
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 65,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p065-200dpi.png",
+          "dpi": 200,
+          "sha256": "53a6c41bbe5446be6e53fff48604b7ed620b100b2971fa5067dcab5a59a3e1a1",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 66,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p066-200dpi.png",
+          "dpi": 200,
+          "sha256": "1e3881e06c52588a321173344f514caeb81c759d120829095f8dc079e184cf13",
+          "use": "boundary_context_only_for_session_ordinal_159"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 203 berakhir di p.65 pada 15 (lima belas) tahun. OCR label ayat (1) dan beberapa kata pada ayat (2) dibetulkan dari citra; p.66 menjadi konteks batas dan dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 26,
+          "line_end": 43
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 160,
+      "unit_id": "UU-1-2023:pasal-204",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "dfc94b5e5abc20d7a9956df160677ea73ba426cbda5bf4bc91cb51006a93476e",
+      "before_text": "Setiap Orang yang mengumumkan, memberitahukan, atau\n                   memberikan Surat, berita, atau keterangan mengenai suatu\n                   hal kepada negara asing atau organisasi asing, padahal\n                  orang tersebut mengetahui bahwa hal tersebut harus\n                     dirahasiakan untuk kepentingan negara, dipidana dengan\n                     pidana penjara paling lama 7 (tqjuh) tahun.",
+      "proposed_text": "Setiap Orang yang mengumumkan, memberitahukan, atau memberikan Surat, berita, atau keterangan mengenai suatu hal kepada negara asing atau organisasi asing, padahal orang tersebut mengetahui bahwa hal tersebut harus dirahasiakan untuk kepentingan negara, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.",
+      "original_pdf_pages": [
+        66
+      ],
+      "proposed_pdf_pages": [
+        66
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 66,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p066-200dpi.png",
+          "dpi": 200,
+          "sha256": "1e3881e06c52588a321173344f514caeb81c759d120829095f8dc079e184cf13",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.66 menunjukkan Pasal 204 lengkap. Ancaman 7 (tujuh) tahun dibetulkan dari OCR (tqjuh)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 66,
+          "line_start": 4,
+          "line_end": 10
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 161,
+      "unit_id": "UU-1-2023:pasal-205",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "94d4324eb4713eb3c3754b99b99ce1624dea59e5357568c5552bbea0442e3e7a",
+      "before_text": "Setiap Orang yang mengumumkan, memberitahukan, atau\n                  memberikan kepada orang yang tidak berhak mengetahui\n                     seluruh atau sebagian Surat, peta bumi, rencana, gambar,\n                     atau Barang yang bersifat rahasia negara yang berhubungan\n                dengan pertahanan dan keamanan negara terhadap\n                  serangan dari luar, yang ada padanya, atau yang\n                     diketahuinya mengenai isi, bentuk, atau cara membuat\n                   Barang rahasia tersebut, dipidana dengan pidana penjara\n                       paling lama 5 (lima) tahun.",
+      "proposed_text": "Setiap Orang yang mengumumkan, memberitahukan, atau\n                  memberikan kepada orang yang tidak berhak mengetahui\n                     seluruh atau sebagian Surat, peta bumi, rencana, gambar,\n                     atau Barang yang bersifat rahasia negara yang berhubungan\n                dengan pertahanan dan keamanan negara terhadap\n                  serangan dari luar, yang ada padanya, atau yang\n                     diketahuinya mengenai isi, bentuk, atau cara membuat\n                   Barang rahasia tersebut, dipidana dengan pidana penjara\n                       paling lama 5 (lima) tahun.",
+      "original_pdf_pages": [
+        66
+      ],
+      "proposed_pdf_pages": [
+        66
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 66,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p066-200dpi.png",
+          "dpi": 200,
+          "sha256": "1e3881e06c52588a321173344f514caeb81c759d120829095f8dc079e184cf13",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.66 menunjukkan Pasal 205 lengkap sampai ancaman 5 (lima) tahun. Bunyi kandidat cocok dengan citra."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 66,
+          "line_start": 12,
+          "line_end": 21
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 162,
+      "unit_id": "UU-1-2023:pasal-206",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0646d10452855ec507b301f1fde6590d7a2c6c1f9f0502d76946e60abc601ef0",
+      "before_text": "Dipidana dengan pidana penjara paling lama 2 (dua) tahun\n                     atau pidana denda paling banyak kategori IV, Setiap Orang\n                      yang:\n                  a.  memberikan fasilitas kepada orang yang diketahuinya\n                        tidak mempunyai wewenang, mempunyai niat atau\n                     sedang mencoba untuk mengetahui seluruh atau\n                        sebagian Surat, peta bumi, rencana, gambar, atau\n                        Barang yang bersifat rahasia negara sebagaimana yang\n                      dimaksud dalam Pasal 205 atau untuk mengetahui\n                         letak, bentuk, susunan persenjataan, perbekalan,\n                         perlengkapan amunisi atau kekuatan orang dari proyek\n                     pertahanan negara atau suatu hal lain yang\n                        bersangkutan dengan kepentingan pertahanan negara;\n                         atau\n                  b.  menyembunyikan Barang yang diketahuinya akan\n                          digu.nakan untuk melakukan perbuatan sebagaimana\n                       dimaksud dalam huruf a.\n\n\n\n                          REPUEIJK INDOXESIA\n\n                                 -67 -",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang:\na. memberikan fasilitas kepada orang yang diketahuinya tidak mempunyai wewenang, mempunyai niat atau sedang mencoba untuk mengetahui seluruh atau sebagian Surat, peta bumi, rencana, gambar, atau Barang yang bersifat rahasia negara sebagaimana yang dimaksud dalam Pasal 205 atau untuk mengetahui letak, bentuk, susunan persenjataan, perbekalan, perlengkapan amunisi atau kekuatan orang dari proyek pertahanan negara atau suatu hal lain yang bersangkutan dengan kepentingan pertahanan negara; atau\nb. menyembunyikan Barang yang diketahuinya akan digunakan untuk melakukan perbuatan sebagaimana dimaksud dalam huruf a.",
+      "original_pdf_pages": [
+        66,
+        67
+      ],
+      "proposed_pdf_pages": [
+        66
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 66,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p066-200dpi.png",
+          "dpi": 200,
+          "sha256": "1e3881e06c52588a321173344f514caeb81c759d120829095f8dc079e184cf13",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 67,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p067-200dpi.png",
+          "dpi": 200,
+          "sha256": "a34d4af4f5554fae3465a2d69448753cc22847c06b025294945e6872569cc521",
+          "use": "boundary_context_only_for_session_ordinal_162"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 206 berakhir di p.66 sebelum Pasal 207. OCR “digu.nakan” dipulihkan menjadi “digunakan”; p.67 hanya konteks batas dan dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 66,
+          "line_start": 23,
+          "line_end": 40
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 163,
+      "unit_id": "UU-1-2023:pasal-207",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7391fc884aeb45e59e19f60c40c7d1d800f247b342f9dfdde883b0e95dc11069",
+      "before_text": "Setiap Orang yang karena tugasnya wajib menyimpan Surat,\n                   peta bumi, rencana, gambar, atau Barang yang bersifat\n                     rahasia negara sebagaimana dimaksud dalam Pasal 205,\n                   karena kealpaannya menyebabkan isi, bentuk, atau cara\n                  membuatnya, seluruh atau sebagian diketahui oleh orang\n                       lain yang tidak berhak mengetahuinya, dipidana dengan\n                     pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan.",
+      "proposed_text": "Setiap Orang yang karena tugasnya wajib menyimpan Surat,\n                   peta bumi, rencana, gambar, atau Barang yang bersifat\n                     rahasia negara sebagaimana dimaksud dalam Pasal 205,\n                   karena kealpaannya menyebabkan isi, bentuk, atau cara\n                  membuatnya, seluruh atau sebagian diketahui oleh orang\n                       lain yang tidak berhak mengetahuinya, dipidana dengan\n                     pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan.",
+      "original_pdf_pages": [
+        67
+      ],
+      "proposed_pdf_pages": [
+        67
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 67,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p067-200dpi.png",
+          "dpi": 200,
+          "sha256": "a34d4af4f5554fae3465a2d69448753cc22847c06b025294945e6872569cc521",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.67 menunjukkan Pasal 207 lengkap dalam satu halaman. Bunyi dan ancaman 1 (satu) tahun 6 (enam) Bulan cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 67,
+          "line_start": 5,
+          "line_end": 12
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 164,
+      "unit_id": "UU-1-2023:pasal-208",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "625dc5d6714b14ecc41a85900f61f0040edf35de5beb1fd50e2a41b70bc45c91",
+      "before_text": "Dipidana dengan pidana penjara paling lama 4 (empat)\n                     tahun, Setiap Orang yang:\n                  a.  melihat atau mempelajari Surat, peta bumi, rencana,\n                       gambar, atau Barang yang bersifat rahasia negara\n                        sebagaimana dimaksud dalam Pasal 205, seluruh atau\n                          sebagian yang diketahuinya atau patut diduga bahwa\n                           Surat, peta bumi, rencana, gambar, atau Barang yang\n                        bersifat rahasia negara tersebut tidak  boleh\n                           diketahuinya;\n                  b.  membuat atau meminta membuat cetakan, gambar,\n                       atau tiruan dari Surat, peta bumi, rencana, gambar,\n                         atau Barang yang bersifat rahasia negara sebagaimana\n                       dimaksud dalam huruf a; atau\n                    c.   tidak menyerahkan Surat, peta bumi, rencana, gambar,\n                      atau Barang yang bersifat rahasia negara tersebut\n                      kepada Pejabat yang berwenang padahal Surat, peta\n                      bumi, rencana, gambar, atau Barang yang bersifat\n                           rahasia negara tersebut jatuh ke tangannya.",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 4 (empat)\n                     tahun, Setiap Orang yang:\n                  a.  melihat atau mempelajari Surat, peta bumi, rencana,\n                       gambar, atau Barang yang bersifat rahasia negara\n                        sebagaimana dimaksud dalam Pasal 205, seluruh atau\n                          sebagian yang diketahuinya atau patut diduga bahwa\n                           Surat, peta bumi, rencana, gambar, atau Barang yang\n                        bersifat rahasia negara tersebut tidak  boleh\n                           diketahuinya;\n                  b.  membuat atau meminta membuat cetakan, gambar,\n                       atau tiruan dari Surat, peta bumi, rencana, gambar,\n                         atau Barang yang bersifat rahasia negara sebagaimana\n                       dimaksud dalam huruf a; atau\n                    c.   tidak menyerahkan Surat, peta bumi, rencana, gambar,\n                      atau Barang yang bersifat rahasia negara tersebut\n                      kepada Pejabat yang berwenang padahal Surat, peta\n                      bumi, rencana, gambar, atau Barang yang bersifat\n                           rahasia negara tersebut jatuh ke tangannya.",
+      "original_pdf_pages": [
+        67
+      ],
+      "proposed_pdf_pages": [
+        67
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 67,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p067-200dpi.png",
+          "dpi": 200,
+          "sha256": "a34d4af4f5554fae3465a2d69448753cc22847c06b025294945e6872569cc521",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.67 menunjukkan Pasal 208 lengkap sampai huruf c dan frasa jatuh ke tangannya. Struktur huruf a–c cocok dengan kandidat."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 67,
+          "line_start": 14,
+          "line_end": 32
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 165,
+      "unit_id": "UU-1-2023:pasal-209",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "19a71d504f5b7df6378cf9872dc29ae7afd8c323e0882bafa59e2ddd6d7eb199",
+      "before_text": "Setiap Orang yang melakukan Tindak Pidana sebagaimana\n                   dimaksud dalam Pasal l97,Pasal202, Pasal 205, Pasal 206,\n                   atau Pasal 208 dengan mempergunakan cara curang atau\n                 dilakukan dengan cara memberi atau menerima,\n                menimbulkan harapan, atau menjanjikan hadiah,\n                   keuntungan, atau upah dalam bentuk apa pun juga atau\n                   dilakukan dengan Kekerasan atau Ancaman Kekerasan,\n                   dipidana 2 (dua) kali lipat dari pidana sebagaimana\n                   dimaksud dalam Pasal 197, Pasal 2O2,Pasal2O1,Pasal2O6,\n                     atau Pasal 208.\n\n\n\n\n                                      Paragraf 3\n                  Sabotase dan Tindak Pidana pada Waktu Perang",
+      "proposed_text": "Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208 dengan mempergunakan cara curang atau dilakukan dengan cara memberi atau menerima, menimbulkan harapan, atau menjanjikan hadiah, keuntungan, atau upah dalam bentuk apa pun juga atau dilakukan dengan Kekerasan atau Ancaman Kekerasan, dipidana 2 (dua) kali lipat dari pidana sebagaimana dimaksud dalam Pasal 197, Pasal 202, Pasal 205, Pasal 206, atau Pasal 208.",
+      "original_pdf_pages": [
+        67,
+        68
+      ],
+      "proposed_pdf_pages": [
+        67
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 67,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p067-200dpi.png",
+          "dpi": 200,
+          "sha256": "a34d4af4f5554fae3465a2d69448753cc22847c06b025294945e6872569cc521",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 68,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p068-200dpi.png",
+          "dpi": 200,
+          "sha256": "a9e698fbfdaf2a467c9854b339b78a7c5de26607c41bbd86e81108ab5cd9f324",
+          "use": "boundary_context_only_for_session_ordinal_165"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 209 berakhir di p.67 sebelum heading Paragraf 3. Nomor rujukan yang terbaca l/O pada OCR dipulihkan dari citra: 197, 202, 205, 206, dan 208. p.68 hanya konteks batas dan dikeluarkan dari proposed scope."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 67,
+          "line_start": 34,
+          "line_end": 44
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

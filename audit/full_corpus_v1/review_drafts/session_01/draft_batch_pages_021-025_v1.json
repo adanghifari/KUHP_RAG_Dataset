@@ -1,0 +1,752 @@
+{
+  "draft_id": "session_01_pages_021-025_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "context_only_pdf_pages": [
+    26
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 21,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p021-200dpi.png",
+      "dpi": 200,
+      "sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 22,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+      "dpi": 200,
+      "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 23,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p023-200dpi.png",
+      "dpi": 200,
+      "sha256": "c8b9ea8c37421fba81e06a05464e7260622539d10f78f3571d9a916e94d32535",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 24,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p024-200dpi.png",
+      "dpi": 200,
+      "sha256": "d3cc680a36f3a8a4dd10414318c4863f92962251fd1182429e06458ca8953f52",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 25,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p025-200dpi.png",
+      "dpi": 200,
+      "sha256": "44ceae7442a3e05bd8f66f112f060694ddcc70b05dafae736d6666ccafe51e26",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 26,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p026-200dpi.png",
+      "dpi": 200,
+      "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4",
+      "use": "boundary_context_only_for_session_ordinal_67"
+    }
+  ],
+  "units_in_draft": 15,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "p.26 was opened only to verify the continuation/boundary of Pasal 71; Pasal 72 and later IDs on that page are not reviewed in this draft.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status or ledger mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 53,
+      "unit_id": "UU-1-2023:pasal-57",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "adc538fcf7675c4e6febaee81ce141ab62170685c2dc298ca6b4f25ce82ef7ee",
+      "before_text": "Dalam hal Tindak Pidana diancam dengan pidana pokok\n                       secara alternatif, penjatuhan pidana pokok yang lebih ringan\n                    harus lebih diutamakan, jika hal itu dipertimbangkan telah\n                 sesuai dan dapat menunjang tercapainya tujuan\n                    pemidanaan.\n\n                                      Paragraf 4\n                              Pemberatan Pidana",
+      "proposed_text": "Dalam hal Tindak Pidana diancam dengan pidana pokok secara alternatif, penjatuhan pidana pokok yang lebih ringan harus lebih diutamakan, jika hal itu dipertimbangkan telah sesuai dan dapat menunjang tercapainya tujuan pemidanaan.",
+      "original_pdf_pages": [
+        21
+      ],
+      "proposed_pdf_pages": [
+        21
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 21,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p021-200dpi.png",
+          "dpi": 200,
+          "sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.21 mengonfirmasi Pasal 57 lengkap. Heading Paragraf 4 setelahnya bukan bagian pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 14,
+          "pdf_page": 21,
+          "line_start": 9
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 54,
+      "unit_id": "UU-1-2023:pasal-58",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c19a5610cd92657f07db0dc3ee1c5778f7360dec71327b8c2cf1a8aaed3ead3f",
+      "before_text": "Faktor yang memperberat pidana meliputi:\n                  a.  Pejabat yang melakukan Tindak Pidana sehingga\n                      melanggar kewajiban jabatan yang khusus atau\n                      melakukan Tindak Pidana dengan menyalahgunakan\n                       kewenangan, kesempatan, atau sarana yang diberikan\n                       kepadanya karena jabatan;\n                  b.  penggunaan bendera kebangsaan, lagu kebangsaan,\n                         atau lambang negara Indonesia pada waktu melakukan\n                        Tindak Pidana; atau\n                   c.  pengulangan Tindak Pidana.",
+      "proposed_text": "Faktor yang memperberat pidana meliputi:\na. Pejabat yang melakukan Tindak Pidana sehingga melanggar kewajiban jabatan yang khusus atau melakukan Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan;\nb. penggunaan bendera kebangsaan, lagu kebangsaan, atau lambang negara Indonesia pada waktu melakukan Tindak Pidana; atau\nc. pengulangan Tindak Pidana.",
+      "original_pdf_pages": [
+        21
+      ],
+      "proposed_pdf_pages": [
+        21
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 21,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p021-200dpi.png",
+          "dpi": 200,
+          "sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.21 mengonfirmasi teks Pasal 58, termasuk seluruh butir a–c dan tanda baca."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "line_end": 29,
+          "pdf_page": 21,
+          "line_start": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 55,
+      "unit_id": "UU-1-2023:pasal-59",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b3a113c99b01398978c26c43b072c71014a34e185424c9a426087ab3e4900901",
+      "before_text": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat\n                    ditambah paling banyak 1/3 (satu per tiga) dari maksimum\n                  ancaman pidana.\n\n                                      Paragraf 5\n                       Ketentuan Lain tentang Pemidanaan",
+      "proposed_text": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat ditambah paling banyak 1/3 (satu per tiga) dari maksimum ancaman pidana.",
+      "original_pdf_pages": [
+        21
+      ],
+      "proposed_pdf_pages": [
+        21
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 21,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p021-200dpi.png",
+          "dpi": 200,
+          "sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.21 mengonfirmasi Pasal 59. Heading Paragraf 5 sesudah teks adalah heading berikutnya dan dikeluarkan dari lingkup pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 34,
+          "pdf_page": 21,
+          "line_start": 31
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 56,
+      "unit_id": "UU-1-2023:pasal-60",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "37a7cf03b2557fdb14e74322fbebe8de3ad14d7756f3fde0db41b9454f24f336",
+      "before_text": "(l)  Pidana penjara dan pidana tutupan bagi terpidana yang\n                      sudah berada di dalam tahanan mulai berlaku pada\n                         saat putusan pengadilan telah memperoleh kekuatan\n                    hukum tetap.\n\n\n                               -22-\n                  (21 Dalam hal terpidana tidak berada di dalam tahanan,\n                       pidana sebagaimana dimaksud pada ayat (1) berlaku\n                        pada saat putusan pengadilan mulai dilaksanakan.",
+      "proposed_text": "(1) Pidana penjara dan pidana tutupan bagi terpidana yang sudah berada di dalam tahanan mulai berlaku pada saat putusan pengadilan telah memperoleh kekuatan hukum tetap.\n(2) Dalam hal terpidana tidak berada di dalam tahanan, pidana sebagaimana dimaksud pada ayat (1) berlaku pada saat putusan pengadilan mulai dilaksanakan.",
+      "original_pdf_pages": [
+        21,
+        22
+      ],
+      "proposed_pdf_pages": [
+        21,
+        22
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 21,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p021-200dpi.png",
+          "dpi": 200,
+          "sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 22,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+          "dpi": 200,
+          "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.21–22 menunjukkan Ayat (1) dan (2) lengkap lintas halaman. Label Ayat (2) dan awalnya muncul sebagai cue di bagian bawah p.21; body berlanjut di p.22. Kandidat salah baca kedua label ayat."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 45,
+          "pdf_page": 21,
+          "line_start": 39
+        },
+        {
+          "line_end": 4,
+          "pdf_page": 22,
+          "line_start": 3
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 57,
+      "unit_id": "UU-1-2023:pasal-61",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "0fd218da425c7f14b0792f7f985465d5223bcae0b7f68968bd0a1023f37c291f",
+      "before_text": "(1) Pidana penjara untuk waktu tertentu atau pidana denda\n                        yang dijatuhkan dikurangi seluruh atau sebagian masa\n                       penangkapan dan/atau penahanan yang telah dijalani\n                      terdakwa sebelum putusan pengadilan memperoleh\n                        kekuatan hukum tetap.\n                   (2) Pengurangan pidana denda sebagaimana dimaksud\n                   pada ayat (1) disepadankan dengan penghitungan\n                         pidana penjara pengganti denda.",
+      "proposed_text": "(1) Pidana penjara untuk waktu tertentu atau pidana denda yang dijatuhkan dikurangi seluruh atau sebagian masa penangkapan dan/atau penahanan yang telah dijalani terdakwa sebelum putusan pengadilan memperoleh kekuatan hukum tetap.\n(2) Pengurangan pidana denda sebagaimana dimaksud pada ayat (1) disepadankan dengan penghitungan pidana penjara pengganti denda.",
+      "original_pdf_pages": [
+        22
+      ],
+      "proposed_pdf_pages": [
+        22
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 22,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+          "dpi": 200,
+          "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.22 mengonfirmasi dua ayat Pasal 61 lengkap dan batasnya."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "line_end": 14,
+          "pdf_page": 22,
+          "line_start": 6
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 58,
+      "unit_id": "UU-1-2023:pasal-62",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "10cc523668d6fe34be5275174b62e807561c0206f0e833d4c0c09852224e0e38",
+      "before_text": "(1) Permohonan grasi tidak menunda pelaksanaan putusan\n                       pemidanaan bagi terpidana, kecuali dalam hal putusan\n                         pidana mati.\n                  (21 Ketentuan mengenai syarat dan tata cara permohonan\n                              grasi sebagaimana dimaksud pada ayat (1) diatur dalam\n                       Undang-Undang.",
+      "proposed_text": "(1) Permohonan grasi tidak menunda pelaksanaan putusan pemidanaan bagi terpidana, kecuali dalam hal putusan pidana mati.\n(2) Ketentuan mengenai syarat dan tata cara permohonan grasi sebagaimana dimaksud pada ayat (1) diatur dalam Undang-Undang.",
+      "original_pdf_pages": [
+        22
+      ],
+      "proposed_pdf_pages": [
+        22
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 22,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+          "dpi": 200,
+          "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.22 menunjukkan dua ayat lengkap. Kandidat salah OCR pada label Ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 22,
+          "pdf_page": 22,
+          "line_start": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 59,
+      "unit_id": "UU-1-2023:pasal-63",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9334f52a92dfb394221c7187a677a102fb28ade7827fefb1a11ed819c4fa5615",
+      "before_text": "Jika narapidana melarikan diri, masa selama narapidana\n                      melarikan diri tidak diperhitungkan sebagai waktu menjalani\n                     pidana penjara.\n\n                                 gagian                                    Kedua\n                              Pidana dan Tindakan\n\n                                     Paragraf 1\n                                     Pidana",
+      "proposed_text": "Jika narapidana melarikan diri, masa selama narapidana melarikan diri tidak diperhitungkan sebagai waktu menjalani pidana penjara.",
+      "original_pdf_pages": [
+        22
+      ],
+      "proposed_pdf_pages": [
+        22
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 22,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+          "dpi": 200,
+          "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.22 mengonfirmasi Pasal 63 lengkap. Heading Bagian Kedua dan Paragraf 1 yang ikut pada kandidat tidak termasuk teks pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 27,
+          "pdf_page": 22,
+          "line_start": 24
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 60,
+      "unit_id": "UU-1-2023:pasal-64",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "8e0d0d0364f11d4118618adaa9fea4d7618496d3b175c480a03265c8d880c164",
+      "before_text": "Pidana terdiri atas:\n                  a.  pidana pokok;\n                  b.  pidana tambahan; dan\n                   c.  pidana yang bersifat khusus untuk Tindak Pidana\n                             tertentu yang ditentukan dalam Undang-Undang.\n\n                                  iilT.frIItrf,INEEtrtrEm\n                               -23-",
+      "proposed_text": "Pidana terdiri atas:\na. pidana pokok;\nb. pidana tambahan; dan\nc. pidana yang bersifat khusus untuk Tindak Pidana tertentu yang ditentukan dalam Undang-Undang.",
+      "original_pdf_pages": [
+        22,
+        23
+      ],
+      "proposed_pdf_pages": [
+        22
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 22,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+          "dpi": 200,
+          "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.22 mengonfirmasi Pasal 64 lengkap di p.22. p.23 hanya memuat header halaman dan Pasal 65; scope kandidat p.23 dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 40,
+          "pdf_page": 22,
+          "line_start": 35
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 61,
+      "unit_id": "UU-1-2023:pasal-65",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "19da8188cce95bb706f66ab00bfbe678d0a142055d797371e15ddda9eae569db",
+      "before_text": "(1) Pidana pokok sebagaimana dimaksud dalam Pasal 64\n                          huruf a terdiri atas:\n                      a. pidana penjara;\n                      b. pidana tutupan;\n                       c. pidana pengawasan;\n                      d. pidana denda; dan\n                      e. pidana kerja sosial.\n                  (21 Urutan pidana sebagaimana dimaksud pada ayat (1)\n                      menentukan berat atau ringannya pidana.",
+      "proposed_text": "(1) Pidana pokok sebagaimana dimaksud dalam Pasal 64 huruf a terdiri atas:\na. pidana penjara;\nb. pidana tutupan;\nc. pidana pengawasan;\nd. pidana denda; dan\ne. pidana kerja sosial.\n(2) Urutan pidana sebagaimana dimaksud pada ayat (1) menentukan berat atau ringannya pidana.",
+      "original_pdf_pages": [
+        23
+      ],
+      "proposed_pdf_pages": [
+        23
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 23,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p023-200dpi.png",
+          "dpi": 200,
+          "sha256": "c8b9ea8c37421fba81e06a05464e7260622539d10f78f3571d9a916e94d32535",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.23 mengonfirmasi dua ayat dan daftar a–e. Kandidat salah OCR pada label Ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 13,
+          "pdf_page": 23,
+          "line_start": 4
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 62,
+      "unit_id": "UU-1-2023:pasal-66",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "6f3e34854c986729796865b31050f8352c33c25c03d7d9a262923f40e3ee43f5",
+      "before_text": "(1)  Pidana tambahan sebagaimana dimaksud dalam\n                           Pasal 64 huruf b terdiri atas:\n                      a. pencabutan hak tertentu;\n                      b. perampasan Barang tertentu dan/ atau tagihan;\n                       c. pengumuman putusan hakim;\n                      d. pembayaran ganti nrgi;\n                      e. pencabutan izin tertentu; dan\n                                 f. pemenuhan kewajiban adat setempat.\n                                (2t  Pidana tambahan sebagaimana dimaksud pada\n                          ayat (l) dapat dikenakan dalam hal penjatuhan pidana\n                   pokok saja tidak cukup untuk mencapai tujuan\n                   (3) Pidana tambahan sebagaimana dimaksud pada\n                           ayat (1) dapat dijatuhkan 1 (satu) jenis atau lebih.\n                  (41 Pidana tambahan untuk percobaan dan pembantuan\n                sama dengan pidana tambahan untuk Tindak\n                          Pidananya.\n                   (5) Pidana tambahan bagi anggota Tentara Nasional\n                       Indonesia yang melakukan Tindak Pidana da-lam\n                          perkara koneksitas dikenakan sesuai dengan ketentuan\n                         peraturan perundang-undangan bagi Tentara Nasional\n                           Indonesia.",
+      "proposed_text": "(1) Pidana tambahan sebagaimana dimaksud dalam Pasal 64 huruf b terdiri atas:\na. pencabutan hak tertentu;\nb. perampasan Barang tertentu dan/atau tagihan;\nc. pengumuman putusan hakim;\nd. pembayaran ganti rugi;\ne. pencabutan izin tertentu; dan\nf. pemenuhan kewajiban adat setempat.\n(2) Pidana tambahan sebagaimana dimaksud pada ayat (1) dapat dikenakan dalam hal penjatuhan pidana pokok saja tidak cukup untuk mencapai tujuan pemidanaan.\n(3) Pidana tambahan sebagaimana dimaksud pada ayat (1) dapat dijatuhkan 1 (satu) jenis atau lebih.\n(4) Pidana tambahan untuk percobaan dan pembantuan sama dengan pidana tambahan untuk Tindak Pidananya.\n(5) Pidana tambahan bagi anggota Tentara Nasional Indonesia yang melakukan Tindak Pidana dalam perkara koneksitas dikenakan sesuai dengan ketentuan peraturan perundang-undangan bagi Tentara Nasional Indonesia.",
+      "original_pdf_pages": [
+        23
+      ],
+      "proposed_pdf_pages": [
+        23
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 23,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p023-200dpi.png",
+          "dpi": 200,
+          "sha256": "c8b9ea8c37421fba81e06a05464e7260622539d10f78f3571d9a916e94d32535",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.23 menunjukkan Ayat (1)–(5) lengkap. Beberapa nomor ayat rusak pada text layer; kata “ganti rugi” dan “dalam” serta batas daftar dikonfirmasi dari citra. Pemenggalan “da-lam” digabung menjadi “dalam”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 36,
+          "pdf_page": 23,
+          "line_start": 15
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 63,
+      "unit_id": "UU-1-2023:pasal-67",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "635c464c733456d163a738cd805e284ab05935736870091dec562c8b5ea874c7",
+      "before_text": "Pidana yang bersifat khusus sebagaimana dimaksud dalam\n                   Pasal 64 huruf c merupakan pidana mati yang selalu\n                   diancamkan secara alternatif.\n\n\n                                -24-",
+      "proposed_text": "Pidana yang bersifat khusus sebagaimana dimaksud dalam Pasal 64 huruf c merupakan pidana mati yang selalu diancamkan secara alternatif.",
+      "original_pdf_pages": [
+        23,
+        24
+      ],
+      "proposed_pdf_pages": [
+        23
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 23,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p023-200dpi.png",
+          "dpi": 200,
+          "sha256": "c8b9ea8c37421fba81e06a05464e7260622539d10f78f3571d9a916e94d32535",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.23 mengonfirmasi Pasal 67 lengkap. p.24 adalah halaman berikutnya dengan Pasal 68 dan bukan bagian Pasal 67."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 41,
+          "pdf_page": 23,
+          "line_start": 38
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 64,
+      "unit_id": "UU-1-2023:pasal-68",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "11db05389bcc36fe8f181407c21e4541512c9ca5c377a400783775c1f825d084",
+      "before_text": "(U Pidana penjara dijatuhkan untuk seumur hidup atau\n                        untuk waktu tertentu.\n                  (21 Pidana penjara untuk waktu tertentu dijatuhkan paling\n                      lama 15 (lima belas) tahun berturut turut atau paling\n                         singkat 1 (satu) Hari, kecuali ditentukan minimum\n                         khusus.\n                   (3) Dalam hal terdapat pilihan antara pidana mati dan\n                          pidana penjara seumur hidup atau terdapat pemberatan\n                          pidana atas Tindak Pidana yang dijatuhi pidana penjara\n                    15 (lima belas) tahun, pidana penjara untuk waktu\n                            tertentu dapat dijatuhkan untuk waktu 20 (dua puluh)\n                         tahun berturut turut.\n                  (41 Pidana penjara untuk waktu tertentu tidak boleh\n                          dijatuhkan lebih dari 20 (dua puluh) tahun.",
+      "proposed_text": "(1) Pidana penjara dijatuhkan untuk seumur hidup atau untuk waktu tertentu.\n(2) Pidana penjara untuk waktu tertentu dijatuhkan paling lama 15 (lima belas) tahun berturut turut atau paling singkat 1 (satu) Hari, kecuali ditentukan minimum khusus.\n(3) Dalam hal terdapat pilihan antara pidana mati dan pidana penjara seumur hidup atau terdapat pemberatan pidana atas Tindak Pidana yang dijatuhi pidana penjara 15 (lima belas) tahun, pidana penjara untuk waktu tertentu dapat dijatuhkan untuk waktu 20 (dua puluh) tahun berturut turut.\n(4) Pidana penjara untuk waktu tertentu tidak boleh dijatuhkan lebih dari 20 (dua puluh) tahun.",
+      "original_pdf_pages": [
+        24
+      ],
+      "proposed_pdf_pages": [
+        24
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 24,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p024-200dpi.png",
+          "dpi": 200,
+          "sha256": "d3cc680a36f3a8a4dd10414318c4863f92962251fd1182429e06458ca8953f52",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.24 mengonfirmasi Ayat (1)–(4). Label Ayat (1), (2), dan (4) salah terbaca pada text layer. Ejaan “berturut turut” ditranskripsikan sebagaimana tercetak; tidak dinormalisasi menjadi bentuk berhubung."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 17,
+          "pdf_page": 24,
+          "line_start": 3
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 65,
+      "unit_id": "UU-1-2023:pasal-69",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c5de008c5d0fbf4023f203cb2f1327b5ccef54fdbfcc019cf1c389c69899a179",
+      "before_text": "(1) Jika narapidana yang menjalani pidana penjara seumur\n                        hidup telah menjalani pidana penjara paling singkat 15\n                              (lima belas) tahun, pidana penjara seumur hidup dapat\n                        diubah menjadi pidana penjara 20 (dua puluh) tahun\n                    dengan Keputusan Presiden setelah mendapatkan\n                         pertimbangan Mahkamah Agung.\n                                                                      pidana                       l2l Ketentuan mengenai tata cara perubahan\n                           penjara seumur hidup menjadi pidana penjara 20 (dua\n                        puluh) tahun sebagaimana dimaksud pada ayat (1)\n                             diatur dengan Peraturan Pemerintah.",
+      "proposed_text": "(1) Jika narapidana yang menjalani pidana penjara seumur hidup telah menjalani pidana penjara paling singkat 15 (lima belas) tahun, pidana penjara seumur hidup dapat diubah menjadi pidana penjara 20 (dua puluh) tahun dengan Keputusan Presiden setelah mendapatkan pertimbangan Mahkamah Agung.\n(2) Ketentuan mengenai tata cara perubahan pidana penjara seumur hidup menjadi pidana penjara 20 (dua puluh) tahun sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+      "original_pdf_pages": [
+        24
+      ],
+      "proposed_pdf_pages": [
+        24
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 24,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p024-200dpi.png",
+          "dpi": 200,
+          "sha256": "d3cc680a36f3a8a4dd10414318c4863f92962251fd1182429e06458ca8953f52",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.24 mengonfirmasi Ayat (1)–(2). Ayat (2) salah terbaca/tertabrak oleh artefak pada text layer; p.24 mencakup seluruh pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 29,
+          "pdf_page": 24,
+          "line_start": 19
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 66,
+      "unit_id": "UU-1-2023:pasal-70",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "798d8e1bbb8d158182cd5770d99f31265e6e5b20f50bc684c3c8436e4cc1a465",
+      "before_text": "(1) Dengan tetap  mempertimbangkan ketentuan\n                        sebagaimana dimaksud dalam Pasal 51 sampai dengan\n                      Pasal 54, pidana penjara sedapat mungkin tidak\n                           dijatuhkan jika ditemukan keadaan:\n                      a. terdakwa adalah Anak;\n                      b. terdakwa berumur di atas 75 (tujuh puluh lima)\n                              tahun;\n                        c. terdakwa baru pertama kali melakukan Tindak\n                               Pidana;\n                      d. kerugian dan penderitaan Korban tidak terlalu\n                                besar;\n                      e. terdakwa telah membayar ganti rugi kepada Korban;\n\n                                 f.  terdakwa tidak menyadari bahwa Tindak Pidana\n                          yang dilakukan akan menimbulkan kerugian yang\n                                besar;\n                      g. Tindak Pidana terjadi karena hasutan yang sangat\n                            kuat dari orang lain;\n                      h. Korban Tindak Pidana mendorong atau\n                          menggerakkan terjadinya Tindak Pidana tersebut;\n                                     i. Tindak Pidana tersebut merupakan akibat dari\n                            suatu keadaan yang tidak mungkin terulang lagi;\n                                     j.  kepribadian dan perilaku terdakwa meyakinkan\n                         bahwa ia tidak akan melakukan Tindak Pidana yang\n                                      lain;\n                        k. pidana penjara akan menimbulkan penderitaan\n                          yang besar bagi terdakwa atau keluarganya;\n                 L pembinaan di  luar lemb\"ga pemasyarakatan\n                               diperkirakan akan berhasil untuk diri terdakwa;\n                    m. penjatuhan pidana yang lebih ringan tidak akan\n                        mengurangi sifat berat Tindak Pidana yang\n                              dilakukan terdakwa;\n                      n. Tindak Pidana terjadi di kalangan keluarga;\n                              dan/ atau\n                      o. Tindak Pidana terjadi karena kealpaan.\n                   (21 Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                          berlaku bagi:\n                      a. Tindak Pidana yang diancam dengan pidana penjara\n                          5 (lima) tahun atau lebih;\n                      b. Tindak Pidana yang diancam dengan pidana\n                        minimum khusus;\n                        c. Tindak Pidana tertentu yang sangat membahayakan\n                              atau merugikan masyarakat; atau\n                      d. Tindak Pidana yang merugikan keuangan atau\n                           perekonomian negara.",
+      "proposed_text": "(1) Dengan tetap mempertimbangkan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54, pidana penjara sedapat mungkin tidak dijatuhkan jika ditemukan keadaan:\na. terdakwa adalah Anak;\nb. terdakwa berumur di atas 75 (tujuh puluh lima) tahun;\nc. terdakwa baru pertama kali melakukan Tindak Pidana;\nd. kerugian dan penderitaan Korban tidak terlalu besar;\ne. terdakwa telah membayar ganti rugi kepada Korban;\nf. terdakwa tidak menyadari bahwa Tindak Pidana yang dilakukan akan menimbulkan kerugian yang besar;\ng. Tindak Pidana terjadi karena hasutan yang sangat kuat dari orang lain;\nh. Korban Tindak Pidana mendorong atau menggerakkan terjadinya Tindak Pidana tersebut;\ni. Tindak Pidana tersebut merupakan akibat dari suatu keadaan yang tidak mungkin terulang lagi;\nj. kepribadian dan perilaku terdakwa meyakinkan bahwa ia tidak akan melakukan Tindak Pidana yang lain;\nk. pidana penjara akan menimbulkan penderitaan yang besar bagi terdakwa atau keluarganya;\nl. pembinaan di luar lembaga pemasyarakatan diperkirakan akan berhasil untuk diri terdakwa;\nm. penjatuhan pidana yang lebih ringan tidak akan mengurangi sifat berat Tindak Pidana yang dilakukan terdakwa;\nn. Tindak Pidana terjadi di kalangan keluarga; dan/atau\no. Tindak Pidana terjadi karena kealpaan.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi:\na. Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;\nb. Tindak Pidana yang diancam dengan pidana minimum khusus;\nc. Tindak Pidana tertentu yang sangat membahayakan atau merugikan masyarakat; atau\nd. Tindak Pidana yang merugikan keuangan atau perekonomian negara.",
+      "original_pdf_pages": [
+        24,
+        25
+      ],
+      "proposed_pdf_pages": [
+        24,
+        25
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 24,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p024-200dpi.png",
+          "dpi": 200,
+          "sha256": "d3cc680a36f3a8a4dd10414318c4863f92962251fd1182429e06458ca8953f52",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 25,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p025-200dpi.png",
+          "dpi": 200,
+          "sha256": "44ceae7442a3e05bd8f66f112f060694ddcc70b05dafae736d6666ccafe51e26",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.24–25 menunjukkan Pasal 70 Ayat (1) huruf a–o dan Ayat (2) huruf a–d lengkap. Kandidat salah OCR pada huruf l serta memuat halaman/batas yang perlu dibaca melintasi p.24–25."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 43,
+          "pdf_page": 24,
+          "line_start": 31
+        },
+        {
+          "line_end": 34,
+          "pdf_page": 25,
+          "line_start": 3
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 67,
+      "unit_id": "UU-1-2023:pasal-71",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "f951f0a17193211258434eed9a83ffcecafc6ce92ed426553aa5233f82e737fc",
+      "before_text": "(1) Jika seseorang melakukan Tindak Pidana yang hanya\n                      diancam dengan pidana penjara di bawah 5 (lima)\n                      tahun, sedangkan hakim berpendapat tidak perlu\n                  menjatuhkan  pidana   penjara     setelah\n                      mempertimbangkan tujuan pemidanaan dan pedoman\n                      pemidanaan sebagai62na dimaksud dalam Pasal 51\n                        sampai dengan Pasal 54, orang tersebut dapat dijatuhi\n                          pidana denda.\n\n                                                                                        1\n\n\n\n\n                                T{!TTilTTTIT'T']ITSrJ\n                               -26-\n                  (21 Pidana denda sebagaimana dimaksud pada ayat (1)\n                       hanya dapat dijatuhkan jika:\n                      a. tanpa Korban;\n                      b. Korban tidak mempermasalahkan; atau\n                       c. bukan pengulangan Tindak Pidana.\n                   (3) Pidana denda yang dapat dijatuhkan berdasarkan\n                         ketentuan sebagaimana dimaksud pada ayat (1) adalah\n                       pidana denda paling banyak kategori V dan pidana\n                        denda paling sedikit kategori III.\n                  (41 Ketentuan sebagaimana dimaksud pada ayat (21\n                         huruf c tidak berlaku bagi orang yang pernah dijatuhi\n                       pidana penjara untuk Tindak Pidana yang dilakukan\n                        sebelum berumur 18 (delapan belas) tahun.",
+      "proposed_text": "(1) Jika seseorang melakukan Tindak Pidana yang hanya diancam dengan pidana penjara di bawah 5 (lima) tahun, sedangkan hakim berpendapat tidak perlu menjatuhkan pidana penjara setelah mempertimbangkan tujuan pemidanaan dan pedoman pemidanaan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54, orang tersebut dapat dijatuhi pidana denda.\n(2) Pidana denda sebagaimana dimaksud pada ayat (1) hanya dapat dijatuhkan jika:\na. tanpa Korban;\nb. Korban tidak mempermasalahkan; atau\nc. bukan pengulangan Tindak Pidana.\n(3) Pidana denda yang dapat dijatuhkan berdasarkan ketentuan sebagaimana dimaksud pada ayat (1) adalah pidana denda paling banyak kategori V dan pidana denda paling sedikit kategori III.\n(4) Ketentuan sebagaimana dimaksud pada ayat (2) huruf c tidak berlaku bagi orang yang pernah dijatuhi pidana penjara untuk Tindak Pidana yang dilakukan sebelum berumur 18 (delapan belas) tahun.",
+      "original_pdf_pages": [
+        25,
+        26
+      ],
+      "proposed_pdf_pages": [
+        25,
+        26
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 25,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p025-200dpi.png",
+          "dpi": 200,
+          "sha256": "44ceae7442a3e05bd8f66f112f060694ddcc70b05dafae736d6666ccafe51e26",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 26,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p026-200dpi.png",
+          "dpi": 200,
+          "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4",
+          "use": "boundary_context_only_for_session_ordinal_67"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.25–26 menunjukkan Pasal 71 Ayat (1)–(4) lengkap. Ayat (1) berakhir di p.25; Ayat (2)–(4) berlanjut di p.26. p.26 juga memulai Pasal 72, yang tidak dimasukkan ke batch ini karena ID itu berada pada ordinal berikutnya."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "line_end": 45,
+          "pdf_page": 25,
+          "line_start": 36
+        },
+        {
+          "line_end": 20,
+          "pdf_page": 26,
+          "line_start": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

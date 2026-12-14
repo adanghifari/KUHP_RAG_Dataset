@@ -1,0 +1,1326 @@
+{
+  "draft_id": "session_01_pages_105-115_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "assignment_worklist_sha256": "a190f8c93a45ec81fbf63ebac0a49525b6d4f653cb1d822ae2bf77353640bf22",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of Poppler-rendered source PDF images at 200 dpi; candidate text was visible during comparison. 400 dpi detail images for pp.112–113 were used for Pasal 333–334. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115
+  ],
+  "context_only_pdf_pages": [],
+  "rendered_images": [
+    {
+      "pdf_page": 105,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p105-200dpi.png",
+      "dpi": 200,
+      "sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 106,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p106-200dpi.png",
+      "dpi": 200,
+      "sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 107,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p107-200dpi.png",
+      "dpi": 200,
+      "sha256": "be84b9572751887e72ed567a1e97cd1713c841c86d3e158e1930f35c21451696",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 108,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p108-200dpi.png",
+      "dpi": 200,
+      "sha256": "62e7ce01a01c8acda5dcd6d27cd592b384abc469dc8f35189b959a5f30b1c0db",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 109,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p109-200dpi.png",
+      "dpi": 200,
+      "sha256": "15f2b2af985ac701a89d83353cee245ba152afb3a4265609251c061e284245e4",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 110,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p110-200dpi.png",
+      "dpi": 200,
+      "sha256": "7399847b0652a48fc5cb712523040aefc3f5a4d0e48342968aaca02302655709",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 111,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p111-200dpi.png",
+      "dpi": 200,
+      "sha256": "44e3b2e72fc5445e671b68c50f888e7aafcb63fdd6f3af8a8614a259076fc2e4",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 112,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p112-200dpi.png",
+      "dpi": 200,
+      "sha256": "29b344b5036163d32e1ddd133a9c27a9c27e07a1dd63606586957f4b6754b9bb",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 113,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p113-200dpi.png",
+      "dpi": 200,
+      "sha256": "1ef46932fa0d4d7808f0639a6c0cc78b5a1602cdbb6bdf107d2de75221766dfd",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 114,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p114-200dpi.png",
+      "dpi": 200,
+      "sha256": "ed641750f586aeef3282ec2175543c0878fcb865c2815601e758bf583b980b3f",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 115,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p115-200dpi.png",
+      "dpi": 200,
+      "sha256": "0979f647066f10cc4d814ffb78a5c868cacdd654130cbd06d98f0f16686abfb7",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 112,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p112-400dpi.png",
+      "dpi": 400,
+      "sha256": "8b7c9fbf5b22c1dad4523ae170d9734890be39bcf39b52e2c2697d53238967d1",
+      "use": "high_resolution_detail"
+    },
+    {
+      "pdf_page": 113,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p113-400dpi.png",
+      "dpi": 400,
+      "sha256": "4ea13d0124319a87132da20614285b3a314073d3309be58f0f90cf3f956f03c3",
+      "use": "high_resolution_detail"
+    }
+  ],
+  "units_in_draft": 25,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only Session 1 worklist ordinals 266–290 are proposed; no unassigned article ID is included.",
+    "Proposed page spans were narrowed for Pasal 317, 329, and 334 after direct inspection; adjacent assignment pages are retained as boundary evidence where applicable.",
+    "OCR corrections cover ayat numbering, numerals, wording, and list structure; headings, page markers, and continuation markers outside the article text are excluded.",
+    "Review is single-pass visual after candidate text was visible; no independent second reviewer or legal-effect review was performed.",
+    "This remains an unapproved draft. No status, queue, curated record, ledger, or registered batch was changed."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 266,
+      "unit_id": "UU-1-2023:pasal-314",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a754ca6455ab795371a2dd44984e584b4210ebc3c2ff87d640c05cff26282dc7",
+      "before_text": "Setiap Orang yang tanpa izin Pejabat yang berwenang\n                 membakar benda milik sendiri yang dapat mengakibatkan\n                    bahaya umum, dipidana dengan pidana denda paling banyak\n                       kategori II.",
+      "proposed_text": "Setiap Orang yang tanpa izin Pejabat yang berwenang membakar benda milik sendiri yang dapat mengakibatkan bahaya umum, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        105
+      ],
+      "proposed_pdf_pages": [
+        105
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 105,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p105-200dpi.png",
+          "dpi": 200,
+          "sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 314 cocok dengan citra p.105; halaman sumber unit dipersempit ke p.105."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 267,
+      "unit_id": "UU-1-2023:pasal-315",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "c47910770e3406c3e58bed78cb79c3bfed452aab4f1f700f8219a8f1c3081fb7",
+      "before_text": "Dipidana dengan pidana penjara paling lama 6 (enam) Bulan\n                    atau pidana denda paling banyak kategori II, Setiap Orang\n                      yang:\n                  a.  menyalakan api atau tanpa alasan melepaskan\n                       tembakan senjata api di jalan umum atau di tepi jalan\n                 umum, atau di tempat yang berdekatan dengan\n                    bangunan atau Barang yang dapat mengakibatkan\n                        bahaya kebakaran; atau\n                  b.  melepaskan balon udara yang digantungi bahan yang\n                         sedang terbakar.",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang: a. menyalakan api atau tanpa alasan melepaskan tembakan senjata api di jalan umum atau di tepi jalan umum, atau di tempat yang berdekatan dengan bangunan atau Barang yang dapat mengakibatkan bahaya kebakaran; atau b. melepaskan balon udara yang digantungi bahan yang sedang terbakar.",
+      "original_pdf_pages": [
+        105
+      ],
+      "proposed_pdf_pages": [
+        105
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 105,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p105-200dpi.png",
+          "dpi": 200,
+          "sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Seluruh huruf a–b cocok dengan citra p.105; tidak ada spillover pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 15,
+          "line_end": 25
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 268,
+      "unit_id": "UU-1-2023:pasal-316",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "253e76dc2eb3e11c57fe7716ccb3f9e26fa8cfce516e7bc84971e194bc9fe6d4",
+      "before_text": "(1) Setiap Orang yang mabuk di tempat umum mengganggu\n                           ketertiban atau mengancam keselamatan orang lain,\n                      dipidana dengan pidana denda paling banyak\n                            kategori II.\n                  (21 Setiap Orang yang dalam keadaan mabuk melakukan\n                          pekerjaan yang hanrs dijalankan dengan sangat hati-\n                              hati atau dapat mengakibatkan bahaya bagi nyawa atau\n                         kesehatan orang lain, dipidana dengan pidana penjara\n                          paling lama I (satu) tahun atau pidana denda paling\n                       banyak kategori III.",
+      "proposed_text": "(1) Setiap Orang yang mabuk di tempat umum mengganggu ketertiban atau mengancam keselamatan orang lain, dipidana dengan pidana denda paling banyak kategori II. (2) Setiap Orang yang dalam keadaan mabuk melakukan pekerjaan yang harus dijalankan dengan sangat hati-hati atau dapat mengakibatkan bahaya bagi nyawa atau kesehatan orang lain, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "original_pdf_pages": [
+        105
+      ],
+      "proposed_pdf_pages": [
+        105
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 105,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p105-200dpi.png",
+          "dpi": 200,
+          "sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21)”; “harus” dan angka “1” dikoreksi dari OCR “hanrs” dan “I” setelah dicocokkan dengan citra p.105."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 27,
+          "line_end": 37
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 269,
+      "unit_id": "UU-1-2023:pasal-317",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "fa918705a85a412c7bee09063e2ac4473f00af05703dc8631eaa37a1c46c177b",
+      "before_text": "Setiap Orang yang secara melawan hukum merintangi\n                  kebebasan bergerak orang lain di jalan umum, atau\n                    mengikuti orang lain secara mengg€rnggu, dipidana dengan\n                     pidana denda paling banyak kategori II.\n\n                            T          7l\n\n                                              - 106-\n\n                                      Paragraf 5\n                     Tanpa lzin Membuat Bahan Peledak",
+      "proposed_text": "Setiap Orang yang secara melawan hukum merintangi kebebasan bergerak orang lain di jalan umum, atau mengikuti orang lain secara mengganggu, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        105,
+        106
+      ],
+      "proposed_pdf_pages": [
+        105
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 105,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p105-200dpi.png",
+          "dpi": 200,
+          "sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 106,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p106-200dpi.png",
+          "dpi": 200,
+          "sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+          "use": "boundary_context_only_for_session_ordinal_269"
+        }
+      ],
+      "visual_findings": [
+        "Kata “mengganggu” dipulihkan dari OCR yang rusak. Pasal selesai pada p.105; p.106 hanya konteks batas (dimulai heading paragraf dan Pasal 318), sehingga halaman 106 dikeluarkan dari cakupan teks."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 39,
+          "line_end": 43
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 270,
+      "unit_id": "UU-1-2023:pasal-318",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d8913e6224f7d4bf76b7904055c0ed5dcf3efe293077c190743dc707c923b370",
+      "before_text": "Setiap Orang yang tanpa izin Pejabat yang berwenang\n                 membuat obat untuk bahan peledak, penggalak, atau mata\n                    peluru untuk senjata api, dipidana dengan pidana denda\n                       paling banyak kategori II.\n\n                                Bagian Kedua\n                      Tindak Pidana Perusakan Bangunan\n\n                                    Paragraf I\n                            Bangunan Listrik",
+      "proposed_text": "Setiap Orang yang tanpa izin Pejabat yang berwenang membuat obat untuk bahan peledak, penggalak, atau mata peluru untuk senjata api, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        106
+      ],
+      "proposed_pdf_pages": [
+        106
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 106,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p106-200dpi.png",
+          "dpi": 200,
+          "sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 318 cocok dengan citra p.106; heading Bagian Kedua dan Paragraf 1 sesudah pasal tidak disertakan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 106,
+          "line_start": 8,
+          "line_end": 12
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 271,
+      "unit_id": "UU-1-2023:pasal-319",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "3c800747c7450d022b2897474d939db07425c1ee970c03d03319ba95bb8c86e0",
+      "before_text": "Setiap Orang yang secara melawan hukum merusak,\n                  menghancurkan, atau membuat tidak dapat dipakai\n                 Bangunan Listrik atau mengakibatkan fungsi bangunan\n                     tersebut terganggu, atau menggagalkan atau mempersulit\n                 usaha penyelamatan atau perbaikan bangunan tersebut,\n                     dipidana dengan:\n                  a.  pidana penjara paling lama 5 (lima) tahun atau pidana\n                        denda paling banyak kategori V, jika perbuatan tersebut\n                     mengakibatkan rintangan atau kesulitan dalam\n                          mengalirkan tenaga listrik untuk kepentingan umum;\n                  b.  pidana penjara paling lama 7 (tqfuh) tahun, jika\n                        perbuatan tersebut mengakibatkan bahaya umum bagi\n                          orang atau Barang;\n                   c.  pidana penjara paling lama 9 (sembilan) tahun, jika\n                         perbuatan tersebut mengakibatkan Luka Berat; atau\n                  d.  pidana penjara paling lama 12 (dua belas) tahun, jika\n                         perbuatan tersebut mengakibatkan matinya orang.",
+      "proposed_text": "Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai Bangunan Listrik atau mengakibatkan fungsi bangunan tersebut terganggu, atau menggagalkan atau mempersulit usaha penyelamatan atau perbaikan bangunan tersebut, dipidana dengan: a. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan rintangan atau kesulitan dalam mengalirkan tenaga listrik untuk kepentingan umum; b. pidana penjara paling lama 7 (tujuh) tahun, jika perbuatan tersebut mengakibatkan bahaya umum bagi orang atau Barang; c. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau d. pidana penjara paling lama 12 (dua belas) tahun, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        106
+      ],
+      "proposed_pdf_pages": [
+        106
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 106,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p106-200dpi.png",
+          "dpi": 200,
+          "sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Kata “tujuh” dipulihkan dari OCR “tqfuh”; semua huruf a–d cocok dengan citra p.106."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 106,
+          "line_start": 20,
+          "line_end": 37
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 272,
+      "unit_id": "UU-1-2023:pasal-320",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "460f30a10c7f4e43c49d66ce9401ede5940389635a1be96de851893bb273711f",
+      "before_text": "Setiap Orang yang karena kealpaannya mengakibatkan\n                     suatu Bangunan Listrik rusak, hancur, tidak dapat dipakai,\n                    mengakibatkan jalannya atau bekerjanya bangunan tersebut\n                     terganggu, atau usaha untuk menjaga keselamatan atau\n                   memperbaiki bangunan tersebut gagal atau sulit, dipidana\n                     dengan:\n\n\n                            EIIEEIf,INEEtrtrEIn\n                               -to7-\n                           a.   pidana penjara paling lama I (satu) tahun 6 (enam)\n                        Bulan atau pidana denda paling banyak kategori III, jika\n                      perbuatan tersebut mengakibatkan rintangan atau\n                            kesulitan dalam mengalirkan listrik untuk kepentingan\n                umum atau menimbulkan bahaya umum bagi orang\n                         atau Barang;\n                   b   pidana penjara paling lama 3 (tiga) tahun atau pidana\n                    denda paling banyak kategori IV, jika perbuatan\n                            tersebut mengakibatkan Luka Berat; atau\n                       c   pidana penjara paling lama 5 (lima) tahun atau pidana\n                        denda paling banyak kategori V, jika perbuatan tersebut\n                        mengakibatkan matinya orang.\n\n                                      Paragraf 2\n                       Bangunan Lalu Lintas Umum",
+      "proposed_text": "Setiap Orang yang karena kealpaannya mengakibatkan suatu Bangunan Listrik rusak, hancur, tidak dapat dipakai, mengakibatkan jalannya atau bekerjanya bangunan tersebut terganggu, atau usaha untuk menjaga keselamatan atau memperbaiki bangunan tersebut gagal atau sulit, dipidana dengan: a. pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan rintangan atau kesulitan dalam mengalirkan listrik untuk kepentingan umum atau menimbulkan bahaya umum bagi orang atau Barang; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        106,
+        107
+      ],
+      "proposed_pdf_pages": [
+        106,
+        107
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 106,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p106-200dpi.png",
+          "dpi": 200,
+          "sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 107,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p107-200dpi.png",
+          "dpi": 200,
+          "sha256": "be84b9572751887e72ed567a1e97cd1713c841c86d3e158e1930f35c21451696",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal berlanjut dari p.106 ke p.107. Huruf dan angka “1” dipulihkan dari OCR “I”; penanda footer/header dan teks navigasi dikeluarkan, tiga huruf a–c dicocokkan ke citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 106,
+          "line_start": 38,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 107,
+          "line_start": 3,
+          "line_end": 14
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 273,
+      "unit_id": "UU-1-2023:pasal-321",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "aaec87ec3bc13541b5c061faab3230535a3542b975a00aece3423764f93000cc",
+      "before_text": "Setiap Orang yang secara melawan hukum merusak,\n                  menghancurkan, atau membuat tidak dapat dipakai\n                   bangunan untuk lalu lintas umum, merintangi jalan umum\n                    darat atau air, atau menggagalkan usaha untuk menjaga\n                  keselamatan bangunan atau jalan tersebut, dipidana\n                     dengan:\n                  a.  pidana penjara paling lama 7 (tqiuh) tahun, jika\n                     perbuatan tersebut mengakibatkan bahaya bagi\n                      keamanan lalu lintas;\n                  b.  pidana penjara paling lama 9 (sembilan) tahun, jika\n                         perbuatan tersebut mengakibatkan Luka Berat; atau\n                   c.  pidana penjara paling lama 12 (dua belas) tahun, jika\n                         perbuatan tersebut mengakibatkan matinya orang.",
+      "proposed_text": "Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai bangunan untuk lalu lintas umum, merintangi jalan umum darat atau air, atau menggagalkan usaha untuk menjaga keselamatan bangunan atau jalan tersebut, dipidana dengan: a. pidana penjara paling lama 7 (tujuh) tahun, jika perbuatan tersebut mengakibatkan bahaya bagi keamanan lalu lintas; b. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 12 (dua belas) tahun, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        107
+      ],
+      "proposed_pdf_pages": [
+        107
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 107,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p107-200dpi.png",
+          "dpi": 200,
+          "sha256": "be84b9572751887e72ed567a1e97cd1713c841c86d3e158e1930f35c21451696",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Kata “tujuh” dipulihkan dari OCR “tqiuh”; huruf a–c dan akhir pasal cocok dengan citra p.107."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 107,
+          "line_start": 19,
+          "line_end": 32
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 274,
+      "unit_id": "UU-1-2023:pasal-322",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9e42bcc1a131c6a6c4a78d0ac7593c0f29eb6b48e8b73d50dcd2e57d8de705f7",
+      "before_text": "Setiap Orang yang karena kealpaannya mengakibatkan\n                   bangunan untuk lalu lintas umum rusak, hancur, atau tidak\n                   dapat dipakai, mengakibatkan jalan umum darat atau air\n                       terhalang, atau mengakibatkan usaha untuk mengamankan\n                   bangunan atau jalan tersebut gagal, dipidana dengan:\n                  a.  pidana penjara paling lama 2 (dua) tahun atau pidana\n                    denda paling banyak kategori III, jika perbuatan\n                          tersebut mengakibatkan bahaya bagi keamanan lalu\n                                 lintas;\n\n\n\n                    b   pidana penjara paling lama 3 (tiga) tahun atau pidana\n                    denda paling banyak kategori IV, jika perbuatan\n                            tersebut mengakibatkan Luka Berat; atau\n                        c   pidana penjara paling lama 5 (lima) tahun atau pidana\n                        denda paling banyak kategori V, jika perbuatan tersebut\n                        mengakibatkan matinya orang.",
+      "proposed_text": "Setiap Orang yang karena kealpaannya mengakibatkan bangunan untuk lalu lintas umum rusak, hancur, atau tidak dapat dipakai, mengakibatkan jalan umum darat atau air terhalang, atau mengakibatkan usaha untuk mengamankan bangunan atau jalan tersebut gagal, dipidana dengan: a. pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan bahaya bagi keamanan lalu lintas; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        107,
+        108
+      ],
+      "proposed_pdf_pages": [
+        107,
+        108
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 107,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p107-200dpi.png",
+          "dpi": 200,
+          "sha256": "be84b9572751887e72ed567a1e97cd1713c841c86d3e158e1930f35c21451696",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 108,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p108-200dpi.png",
+          "dpi": 200,
+          "sha256": "62e7ce01a01c8acda5dcd6d27cd592b384abc469dc8f35189b959a5f30b1c0db",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal berlanjut dari p.107 ke p.108; keseluruhan huruf a–c dan penutup pasal dicocokkan pada kedua citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 107,
+          "line_start": 34,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 108,
+          "line_start": 5,
+          "line_end": 10
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 275,
+      "unit_id": "UU-1-2023:pasal-323",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "8d067b5656c85dd09ba86bb6c107cd1e67608c6804c7bdc7ffe36a9ccc522ee6",
+      "before_text": "(1) Setiap Orang yang melakukan perbuatan yang\n                       mengakibatkan bahaya bagi lalu lintas umum kereta\n                          api, dipidana dengan pidana penjara paling lama 7\n                              (tujuh) tahun.\n                  (21 Jika Tindak Pidana sebagaimana dimaksud pada ayat\n                                   (1) mengakibatkan Luka Berat, dipidana dengan pidana\n                           penjara paling lama 9 (sembilan) tahun.\n                   (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat\n                            (1) mengakibatkan matinya orang, dipidana dengan\n                         pidana penjara paling lama 12 (dua belas) tahun.",
+      "proposed_text": "(1) Setiap Orang yang melakukan perbuatan yang mengakibatkan bahaya bagi lalu lintas umum kereta api, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "original_pdf_pages": [
+        108
+      ],
+      "proposed_pdf_pages": [
+        108
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 108,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p108-200dpi.png",
+          "dpi": 200,
+          "sha256": "62e7ce01a01c8acda5dcd6d27cd592b384abc469dc8f35189b959a5f30b1c0db",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21)”; ayat (1)–(3) lengkap pada p.108."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 108,
+          "line_start": 12,
+          "line_end": 22
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 276,
+      "unit_id": "UU-1-2023:pasal-324",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ab8f5ef46b30a169cafcad64c4e54e206ebee37fd4f4a89b085d9c733f7ae4b3",
+      "before_text": "(1) Setiap Orang yang karena kealpaannya mengakibatkan\n                           terjadinya bahaya bagi lalu lintas umum kereta api,\n                         dipidana dengan pidana penjara paling lama 3 (tiga)\n                        tahun atau pidana denda paling banyak kategori IV.\n                  (21 Jika Tindak Pidana sebagaimana dimaksud pada ayat\n                                     (l) mengakibatkan Luka Berat, dipidana dengan pidana\n                          penjara paling lama 5 (lima) tahun atau pidana denda\n                            paling banyak kategori V.\n                   (3) Jika Tindak Pidana s6lagaimana dimaksud pada ayat\n                            (1) mengakibatkan matinya orang, dipidana dengan\n                         pidana penjara paling lama 7 (tqjuh) tahun atau pidana\n                        denda paling banyak kategori VI.\n\n                                      Paragraf 3\n                         Rambu Pelayaran",
+      "proposed_text": "(1) Setiap Orang yang karena kealpaannya mengakibatkan terjadinya bahaya bagi lalu lintas umum kereta api, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI.",
+      "original_pdf_pages": [
+        108
+      ],
+      "proposed_pdf_pages": [
+        108
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 108,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p108-200dpi.png",
+          "dpi": 200,
+          "sha256": "62e7ce01a01c8acda5dcd6d27cd592b384abc469dc8f35189b959a5f30b1c0db",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2), rujukan ayat (1), “sebagaimana”, dan “tujuh” dikoreksi dari salah baca OCR; heading Paragraf 3 sesudah pasal dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 108,
+          "line_start": 23,
+          "line_end": 35
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 277,
+      "unit_id": "UU-1-2023:pasal-325",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "ce426a76fa591f733a3b2f3cc8c74c76666d8e312b72dbf44a9003c3352d88f8",
+      "before_text": "Setiap Orang yang secara melawan hukum mengambil,\n                  memindahkan, merusak, atau menghancurkan rambu yang\n                 dipasang untuk keselamatan pelayaran, merintangi\n                     bekerjanya rambu tersebut, atau memasang rambu yang\n                         keliru, dipidana dengan:\n\n                                  K-IT.TIEtrf,IIIEEtrtrEM\n                               -109-\n                  a.  pidana penjara paling lama 7 (tqjuh) tahun, jika\n                     perbuatan tersebut mengakibatkan bahaya bagi\n                         keselamatan pelayaran;\n                  b.  pidana penjara paling lama 9 (sembilan) tahun, jika\n                     perbuatan tersebut mengakibatkan bahaya bagr\n                       keselamatan pelayaran dan mengakibatkan Kapal\n                         tenggelam atau terdampar;\n                   c.  pidana penjara paling lama 12 (dua belas) tahun, jika\n                       perbuatan tersebut mengakibatkan Luka Berat bagi\n                            orang; atau\n                  d.  pidana penjara paling lama 15 (lima belas) tahun, jika\n                         perbuatan tersebut mengakibatkan matinya orang.",
+      "proposed_text": "Setiap Orang yang secara melawan hukum mengambil, memindahkan, merusak, atau menghancurkan rambu yang dipasang untuk keselamatan pelayaran, merintangi bekerjanya rambu tersebut, atau memasang rambu yang keliru, dipidana dengan: a. pidana penjara paling lama 7 (tujuh) tahun, jika perbuatan tersebut mengakibatkan bahaya bagi keselamatan pelayaran; b. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut mengakibatkan bahaya bagi keselamatan pelayaran dan mengakibatkan Kapal tenggelam atau terdampar; c. pidana penjara paling lama 12 (dua belas) tahun, jika perbuatan tersebut mengakibatkan Luka Berat bagi orang; atau d. pidana penjara paling lama 15 (lima belas) tahun, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        108,
+        109
+      ],
+      "proposed_pdf_pages": [
+        108,
+        109
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 108,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p108-200dpi.png",
+          "dpi": 200,
+          "sha256": "62e7ce01a01c8acda5dcd6d27cd592b384abc469dc8f35189b959a5f30b1c0db",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 109,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p109-200dpi.png",
+          "dpi": 200,
+          "sha256": "15f2b2af985ac701a89d83353cee245ba152afb3a4265609251c061e284245e4",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Pasal berlanjut pada p.109. OCR “tqjuh” dan “bagr” dikoreksi menjadi “tujuh” dan “bagi”; penanda “a.pidana...”/footer bukan bagian teks dan dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 108,
+          "line_start": 40,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 109,
+          "line_start": 3,
+          "line_end": 14
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 278,
+      "unit_id": "UU-1-2023:pasal-326",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "29d689d1917dcd59507db2c208fb114cc6217393a124475d7319afd03844c9dd",
+      "before_text": "Setiap Orang yang karena kealpaannya mengakibatkan\n                  rambu yang dipasang untuk keselamatan pelayaran menjadi\n                      terambil, berpindah, rusak, hancur, atau terhambatnya\n                        kerja rambu tersebut, atau terpasangnya rambu yang keliru,\n                      dipidana dengan:\n                  a.  pidana penjara paling lama 2 (dua) tahun atau pidana\n                    denda paling banyak kategori III, jika perbuatan\n                            tersebut mengakibatkan bahaya lagi pelayaran;\n                  b.  pidana penjara paling lama 3 (tiga) tahun atau pidana\n                    denda paling banyak kategori IV, jika perbuatan\n                      tersebut mengakibatkan Kapal tenggelam atau\n                          terdampar;\n                   c.  pidana penjara paling lama 5 (lima) tahun atau pidana\n                        denda paling banyak kategori V, jika perbuatan tersebut\n                        mengakibatkan Luka Berat bagi orang; atau\n                  d.  pidana penjara paling lama 7 (tujuh) tahun atau pidana\n                    denda paling banyak kategori VI, jika perbuatan\n                            tersebut mengakibatkan matinya orang.\n\n                                      Paragraf 4\n                             Perusakan Gedung",
+      "proposed_text": "Setiap Orang yang karena kealpaannya mengakibatkan rambu yang dipasang untuk keselamatan pelayaran menjadi terambil, berpindah, rusak, hancur, atau terhambatnya kerja rambu tersebut, atau terpasangnya rambu yang keliru, dipidana dengan: a. pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan bahaya bagi pelayaran; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Kapal tenggelam atau terdampar; c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan Luka Berat bagi orang; atau d. pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        109
+      ],
+      "proposed_pdf_pages": [
+        109
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 109,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p109-200dpi.png",
+          "dpi": 200,
+          "sha256": "15f2b2af985ac701a89d83353cee245ba152afb3a4265609251c061e284245e4",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Kata “bagi” pada “bahaya bagi pelayaran” dipulihkan dari OCR “lagi”; huruf a–d selesai pada p.109 dan heading berikutnya tidak disertakan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 109,
+          "line_start": 16,
+          "line_end": 34
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 279,
+      "unit_id": "UU-1-2023:pasal-327",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "92faff106a21fb18e11a8882b21b54cb6396b344cfc1097925246ae8989a7b44",
+      "before_text": "Setiap Orang yang secara melawan hukum merusak,\n                   menghancurkan, atau membuat tidak dapat dipakai suatu\n                    gedung atau bangunan lain, dipidana dengan:\n                                                             a pidana\n\n\n\n                  a.  pidana penjara paling lama 9 (sembilan) tahun, jika\n                       perbuatan tersebut menimbulkan bahaya umum bagi\n                        orang atau Barang;\n                  b.  pidana penjara paling lama 12 (dua belas) tahun, jika\n                         perbuatan tersebut mengakibatkan Luka Berat; atau\n                   c.  pidana penjara paling lama 15 (lima belas) tahun, jika\n                         perbuatan tersebut mengakibatkan matinya orang.",
+      "proposed_text": "Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai suatu gedung atau bangunan lain, dipidana dengan: a. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut menimbulkan bahaya umum bagi orang atau Barang; b. pidana penjara paling lama 12 (dua belas) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 15 (lima belas) tahun, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        109,
+        110
+      ],
+      "proposed_pdf_pages": [
+        109,
+        110
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 109,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p109-200dpi.png",
+          "dpi": 200,
+          "sha256": "15f2b2af985ac701a89d83353cee245ba152afb3a4265609251c061e284245e4",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 110,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p110-200dpi.png",
+          "dpi": 200,
+          "sha256": "7399847b0652a48fc5cb712523040aefc3f5a4d0e48342968aaca02302655709",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Bagian a berlanjut dari p.109 ke p.110. Fragmen “a pidana” di ujung p.109 adalah penunjuk kelanjutan dan tidak menggantikan bunyi huruf a lengkap pada p.110; teks dan huruf a–c diperiksa di kedua citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 109,
+          "line_start": 39,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 110,
+          "line_start": 4,
+          "line_end": 10
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 280,
+      "unit_id": "UU-1-2023:pasal-328",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "e1a519c5e5dceae6560f6179e6958eb8f3b05829778367b6ff7da95daaafd148",
+      "before_text": "Setiap Orang yang karena kealpaannya mengakibatkan\n                    suatu gedung atau bangunan lain menjadi rusak, hancur,\n                     atau tidak dapat dipakai, dipidana dengan:\n                  a.  pidana penjara paling lama 2 (dua) tahun atau pidana\n                    denda paling banyak kategori III, jika perbuatan\n                            tersebut mengakibatkan bahaya umum bagi orang atau\n                          Barang;\n                  b.  pidana penjara paling lama 3 (tiga) tahun atau pidana\n                    denda paling banyak kategori IV, jika perbuatan\n                            tersebut mengakibatkan Luka Berat; atau\n                   c.  pidana penjara paling lama 5 (lima) tahun atau pidana\n                       denda paling banyak kategori V, jika perbuatan tersebut\n                        mengakibatkan matinya orang.\n\n                                Bagian Ketiga\n                        Tindak Pidana Perusakan Kapal",
+      "proposed_text": "Setiap Orang yang karena kealpaannya mengakibatkan suatu gedung atau bangunan lain menjadi rusak, hancur, atau tidak dapat dipakai, dipidana dengan: a. pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan bahaya umum bagi orang atau Barang; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        110
+      ],
+      "proposed_pdf_pages": [
+        110
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 110,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p110-200dpi.png",
+          "dpi": 200,
+          "sha256": "7399847b0652a48fc5cb712523040aefc3f5a4d0e48342968aaca02302655709",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Seluruh huruf a–c cocok dengan citra p.110; heading Bagian Ketiga sesudahnya dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 110,
+          "line_start": 12,
+          "line_end": 25
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 281,
+      "unit_id": "UU-1-2023:pasal-329",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a4846da8c160cbd3a0fcbeb5c6b8b9c8d9fb5049e9e0bd4c3714426e4706821f",
+      "before_text": "Setiap Orang yang secara melawan hukum mendamparkan,\n                    merusak, menenggelamkan, menghancurkan, atau membuat\n                       tidak dapat dipakai suatu Kapal, dipidana dengan:\n                  a.  pidana penjara paling lama 9 (sembilan) tahun, jika\n                       perbuatan tersebut menimbulkan bahaya umum bagi\n                          orang atau Barang;\n                  b.  pidana penjara paling lama 12 (dua belas) tahun, jika\n                         perbuatan tersebut mengakibatkan Luka Berat; atau\n                   c.  pidana penjara paling lama 15 (lima belas) tahun, jika\n                         perbuatan tersebut mengakibatkan matinya orang.\n\n\n                              iiE TEtrrIIIEEtrtrEIn\n\n                                              - 111-",
+      "proposed_text": "Setiap Orang yang secara melawan hukum mendamparkan, merusak, menenggelamkan, menghancurkan, atau membuat tidak dapat dipakai suatu Kapal, dipidana dengan: a. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut menimbulkan bahaya umum bagi orang atau Barang; b. pidana penjara paling lama 12 (dua belas) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 15 (lima belas) tahun, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        110,
+        111
+      ],
+      "proposed_pdf_pages": [
+        110
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 110,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p110-200dpi.png",
+          "dpi": 200,
+          "sha256": "7399847b0652a48fc5cb712523040aefc3f5a4d0e48342968aaca02302655709",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 111,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p111-200dpi.png",
+          "dpi": 200,
+          "sha256": "44e3b2e72fc5445e671b68c50f888e7aafcb63fdd6f3af8a8614a259076fc2e4",
+          "use": "boundary_context_only_for_session_ordinal_281"
+        }
+      ],
+      "visual_findings": [
+        "Pasal selesai pada p.110. p.111 hanya memuat penanda “Pasal 330...” lalu isi Pasal 330; halaman 111 dikeluarkan dari cakupan Pasal 329."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 110,
+          "line_start": 30,
+          "line_end": 40
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 282,
+      "unit_id": "UU-1-2023:pasal-330",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "6bc4f0ba0049f83c6436257b4895c40bbfb638d4855c0d417c8f19327581e284",
+      "before_text": "Setiap Orang yang karena kealpaannya mengakibatkan\n                   suatu Kapal terdampar, rusak, tenggelam, hancur, atau\n                       tidak dapat dipakai, dipidana dengan:\n                  a.  pidana penjara paling lama 2 (dua) tahun, jika\n                        perbuatan tersebut menimbulkan bahaya umum bagi\n                          orang atau Barang;\n                  b.  pidana penjara paling lama 3  (tiga) tahun, jika\n                         perbuatan tersebut mengakibatkan Luka Berat; atau\n                   c.  pidana penjara paling lama 5 (lima) tahun, jika\n                         perbuatan tersebut mengakibatkan matinya orang.\n\n                               Bagian Keempat\n              Tindak Pidana Kenakalan terhadap Orang atau Barang",
+      "proposed_text": "Setiap Orang yang karena kealpaannya mengakibatkan suatu Kapal terdampar, rusak, tenggelam, hancur, atau tidak dapat dipakai, dipidana dengan: a. pidana penjara paling lama 2 (dua) tahun, jika perbuatan tersebut menimbulkan bahaya umum bagi orang atau Barang; b. pidana penjara paling lama 3 (tiga) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 5 (lima) tahun, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "original_pdf_pages": [
+        111
+      ],
+      "proposed_pdf_pages": [
+        111
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 111,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p111-200dpi.png",
+          "dpi": 200,
+          "sha256": "44e3b2e72fc5445e671b68c50f888e7aafcb63fdd6f3af8a8614a259076fc2e4",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Angka pasal yang pada ekstraksi terbaca “33O” diverifikasi sebagai Pasal 330; teks huruf a–c lengkap pada p.111."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 111,
+          "line_start": 5,
+          "line_end": 15
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 283,
+      "unit_id": "UU-1-2023:pasal-331",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "02a805a3667be895864a75a015d8e3a3076e4d2f82663464c4a7dbc3c2848456",
+      "before_text": "Setiap Orang yang di tempat umum melakukan kenakalan\n                   terhadap orang atau Barang yang dapat menimbulkan\n                     bahaya, kerugian, atau kesusahan, dipidana dengan pidana\n                    denda paling banyak kategori II.\n\n                                Bagian Kelima\n               Tindak Pidana terhadap Informatika dan Elektronika\n\n                                     Paragraf 1\n                Penggunaan dan Perusakan Informasi Elektronik",
+      "proposed_text": "Setiap Orang yang di tempat umum melakukan kenakalan terhadap orang atau Barang yang dapat menimbulkan bahaya, kerugian, atau kesusahan, dipidana dengan pidana denda paling banyak kategori II.",
+      "original_pdf_pages": [
+        111
+      ],
+      "proposed_pdf_pages": [
+        111
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 111,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p111-200dpi.png",
+          "dpi": 200,
+          "sha256": "44e3b2e72fc5445e671b68c50f888e7aafcb63fdd6f3af8a8614a259076fc2e4",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Teks Pasal 331 cocok dengan citra p.111; heading Bagian Kelima dan Paragraf 1 sesudahnya dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 111,
+          "line_start": 20,
+          "line_end": 24
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 284,
+      "unit_id": "UU-1-2023:pasal-332",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "3aff39f308affea5a2d734284c2686018118c32593d678632b138f96093a8c3c",
+      "before_text": "(1) Setiap Orang dengan sengaja dan tanpa hak atau\n                       melawan hukum mengakses Komputer dan/ atau sistem\n                           elektronik milik Orang lain dengan cara apa pun,\n                          dipidana dengan pidana penjara paling lama 6 (enam)\n                        tahun atau pidana denda paling banyak kategori V.\n                  (21 Setiap Orang dengan sengaja dan tanpa hak atau\n                       melawan hukum mengakses Komputer dan/ atau sistem\n                            elektronik dengan cara apa pun dengan tujuan untuk\n                       memperoleh Informasi Elektronik dan/ atau dokumen\n                             elektronik, dipidana dengan pidana penjara paling lama\n                 7 (tujuh) tahun atau pidana denda paling banyak\n                             kategori V.\n\n                          REPUBIJK INDONESTA\n                                   -tt2-\n                   (3) Setiap Orang dengan sengaja dan tanpa hak atau\n                   melawan hukum mengakses Komputer dan/atau\n                      Sistem Elektronik dengan cara apa pun dengan\n                        melanggar, menerobos, melampaui, atau menjebol\n                         sistem pengamanan, dipidana dengan pidana penjara\n                             paling lama 8 (delapan) tahun atau pidana denda paling\n                        banyak kategori VI.\n\n                                  Paragrad2\n                  Tanpa Hak Menggunakan atau Mengakses\n                       Komputer dan Sistem Elektronik",
+      "proposed_text": "(1) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik milik Orang lain dengan cara apa pun, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V. (2) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik dengan cara apa pun dengan tujuan untuk memperoleh Informasi Elektronik dan/atau dokumen elektronik, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V. (3) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik dengan cara apa pun dengan melanggar, menerobos, melampaui, atau menjebol sistem pengamanan, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori VI.",
+      "original_pdf_pages": [
+        111,
+        112
+      ],
+      "proposed_pdf_pages": [
+        111,
+        112
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 111,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p111-200dpi.png",
+          "dpi": 200,
+          "sha256": "44e3b2e72fc5445e671b68c50f888e7aafcb63fdd6f3af8a8614a259076fc2e4",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 112,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p112-200dpi.png",
+          "dpi": 200,
+          "sha256": "29b344b5036163d32e1ddd133a9c27a9c27e07a1dd63606586957f4b6754b9bb",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21)”; pasal berlanjut ke ayat (3) pada p.112. Tanda pemenggalan “dan/ atau” dinormalisasi menjadi “dan/atau” sesuai teks tercetak; heading paragraf berikutnya dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 111,
+          "line_start": 32,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 112,
+          "line_start": 3,
+          "line_end": 9
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 285,
+      "unit_id": "UU-1-2023:pasal-333",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "156a1e3bab9253a5bb997c923487bed2400bcacfa4aab7e6859f65bd10cdda42",
+      "before_text": "Dipidana dengan pidana penjara paling lama 7 (tqjuh) tahun\n                     atau pidana denda paling banyak kategori VI, Setiap Orang\n                      yang:\n                  a.  tanpa hak menggunakan atau mengakses Komputer\n                       atau sistem elektronik dengan cara apa pun, dengan\n                  maksud memperoleh, mengubah, merusak, atau\n                       menghilangkan informasi pertahanan nasional atau\n                    hubungan internasional yang dapat menyebabkan\n                        gangguan atau bahaya terhadap negara atau hubungan\n                        dengan subjek hukum internasional;\n                  b.  tanpa hak melakukan tindakan yang menyebabkan\n                           transmisi dari program, informasi, kode atau perintah\n                        Komputer atau sistem elektronik yang dilindungi negara\n                         menjadi rusak;\n                    c.  tanpa hak atau melampaui wewenangnya menggunakan\n                         atau mengakses Komputer atau sistem elektronik, baik\n                         dari dalam maupun luar negeri untuk memperoleh\n                          informasi dari Komputer atau sistem elektronik yang\n                            dilindungi oleh negara;\n                  d.  tanpa hak menggunakan atau mengakses Komputer\n                         atau sistem elektronik milik pemerintah;\n                  e.  tanpa hak atau melampaui wewenangnya menggunakan\n                         atau mengakses Komputer atau sistem elektronik yang\n                            dilindungi oleh negara, yang mengakibatkan Komputer\n                         atau sistem elektronik tersebut menjadi rusak;\n                           f.   tanpa hak atau melampaui wewenangnya menggunakan\n                         atau mengakses Komputer atau sistem elektronik yang\n                         dilindungi oleh masyarakat, yang mengakibatkan\n                     Komputer atau sistem elektronik tersebut menjadi\n                           rusak;\n\n                                              - 113 -\n                             c.             atau mengakibatkan terganggunya\n                      Komputer atau sistem elektronik yang digunakan oleh\n                          pemerintah;\n                  h.  menyebarkan, memperdagangkan, atau memanfaatkan\n                     Kode Akses atau informasi yang serupa dengan hal\n                            tersebut, yang dapat digunakan menerobos Komputer\n                   atau   sistem  elektronik dengan  tujuan\n                      menyalahgunakan Komputer atau sistem elektronik\n                        yang digunakan atau dilindungi oleh pemerintah; atau\n                              i.  melakukan perbuatan dalam rangka hubungan\n                            internasional dengan maksud merusak Komputer atau\n                         sistem elektronik lainnya yang dilindungi negara dan\n                        berada di wilayah yurisdiksi Indonesia dan ditqjukan\n                        kepada siapa pun.",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang: a. tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik dengan cara apa pun, dengan maksud memperoleh, mengubah, merusak, atau menghilangkan informasi pertahanan nasional atau hubungan internasional yang dapat menyebabkan gangguan atau bahaya terhadap negara atau hubungan dengan subjek hukum internasional; b. tanpa hak melakukan tindakan yang menyebabkan transmisi dari program, informasi, kode atau perintah Komputer atau sistem elektronik yang dilindungi negara menjadi rusak; c. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik, baik dari dalam maupun luar negeri untuk memperoleh informasi dari Komputer atau sistem elektronik yang dilindungi oleh negara; d. tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik milik pemerintah; e. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik yang dilindungi oleh negara, yang mengakibatkan Komputer atau sistem elektronik tersebut menjadi rusak; f. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik yang dilindungi oleh masyarakat, yang mengakibatkan Komputer atau sistem elektronik tersebut menjadi rusak; g. memengaruhi atau mengakibatkan terganggunya Komputer atau sistem elektronik yang digunakan oleh pemerintah; h. menyebarkan, memperdagangkan, atau memanfaatkan Kode Akses atau informasi yang serupa dengan hal tersebut, yang dapat digunakan menerobos Komputer atau sistem elektronik dengan tujuan menyalahgunakan Komputer atau sistem elektronik yang digunakan atau dilindungi oleh pemerintah; atau i. melakukan perbuatan dalam rangka hubungan internasional dengan maksud merusak Komputer atau sistem elektronik lainnya yang dilindungi negara dan berada di wilayah yurisdiksi Indonesia dan ditujukan kepada siapa pun.",
+      "original_pdf_pages": [
+        112,
+        113
+      ],
+      "proposed_pdf_pages": [
+        112,
+        113
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 112,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p112-200dpi.png",
+          "dpi": 200,
+          "sha256": "29b344b5036163d32e1ddd133a9c27a9c27e07a1dd63606586957f4b6754b9bb",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 113,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p113-200dpi.png",
+          "dpi": 200,
+          "sha256": "1ef46932fa0d4d7808f0639a6c0cc78b5a1602cdbb6bdf107d2de75221766dfd",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 112,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p112-400dpi.png",
+          "dpi": 400,
+          "sha256": "8b7c9fbf5b22c1dad4523ae170d9734890be39bcf39b52e2c2697d53238967d1",
+          "use": "high_resolution_detail"
+        },
+        {
+          "pdf_page": 113,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p113-400dpi.png",
+          "dpi": 400,
+          "sha256": "4ea13d0124319a87132da20614285b3a314073d3309be58f0f90cf3f956f03c3",
+          "use": "high_resolution_detail"
+        }
+      ],
+      "visual_findings": [
+        "Pasal 333 memuat huruf a–i melintasi p.112–113. Fragmen awal halaman 113 tersambung ke huruf g pada p.112, bukan huruf c baru; huruf h dan i, serta “ditujukan”, diverifikasi pada citra. Teks daftar direkonstruksi sesuai urutan visual."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 112,
+          "line_start": 15,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 113,
+          "line_start": 2,
+          "line_end": 15
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 286,
+      "unit_id": "UU-1-2023:pasal-334",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d2096f5d512cf82936095b7ef400f569f423467cc726fa628802e97f65c3c7ab",
+      "before_text": "Dipidana dengan pidana penjara paling lama 10 (sepuluh)\n                    tahun atau pidana denda paling banyak kategori M, Setiap\n                    Orang yang:\n                  a.  tanpa hak atau melampaui wewenangnya menggunakan\n                     atau mengakses Komputer atau sistem elektronik\n                   dengan maksud memperoleh keuntungan atau\n                      memperoleh informasi keuangan dari bank sentral,\n                       lembaga perbankan atau lembaga keuangan, penerbit\n                      kartu kredit, atau kartu pembayar€rn atau yang\n                      mengandung data laporan nasabahnya;\n                  b.  tanpa hak menggunakan data atau mengakses dengan\n                           cara apa pun kartu kredit atau kartu pembayaran milik\n                  orang lain dalam transaksi elektronik untuk\n                        memperoleh keuntungan;\n                    c.  tanpa hak atau melampaui wewenangnya menggunakan\n                         atau mengakses Komputer atau sistem elektronik bank\n                             sentral, lembaga perbankan atau lembaga keuangan\n                     yang dilindungi, dengan maksud menyalahgunakan,\n                      atau untuk mendapatkan keuntungan daripadanya;\n                         atau\n                  d.  menyebarkan, memperdagangkan, atau memanfaatkan\n                     Kode Akses atau informasi yang serupa dengan hal\n                           tersebut yang dapat digunakan menerobos Komputer\n                   atau  sistem  elektronik dengan maksud\n                       menyalahgunakan yang akibatnya dapat memengaruhi\n                            sistem elektronik bank sentral, lembaga perbankan atau\n                        lembaga keuangan, serta perniagaan di dalam dan luar\n                              negeri.\n\n                                   -tt4-",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang: a. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik dengan maksud memperoleh keuntungan atau memperoleh informasi keuangan dari bank sentral, lembaga perbankan atau lembaga keuangan, penerbit kartu kredit, atau kartu pembayaran atau yang mengandung data laporan nasabahnya; b. tanpa hak menggunakan data atau mengakses dengan cara apa pun kartu kredit atau kartu pembayaran milik orang lain dalam transaksi elektronik untuk memperoleh keuntungan; c. tanpa hak atau melampaui wewenangnya menggunakan atau mengakses Komputer atau sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan yang dilindungi, dengan maksud menyalahgunakan, atau untuk mendapatkan keuntungan daripadanya; atau d. menyebarkan, memperdagangkan, atau memanfaatkan Kode Akses atau informasi yang serupa dengan hal tersebut yang dapat digunakan menerobos Komputer atau sistem elektronik dengan maksud menyalahgunakan yang akibatnya dapat memengaruhi sistem elektronik bank sentral, lembaga perbankan atau lembaga keuangan, serta perniagaan di dalam dan luar negeri.",
+      "original_pdf_pages": [
+        113,
+        114
+      ],
+      "proposed_pdf_pages": [
+        113
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 113,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p113-200dpi.png",
+          "dpi": 200,
+          "sha256": "1ef46932fa0d4d7808f0639a6c0cc78b5a1602cdbb6bdf107d2de75221766dfd",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 114,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p114-200dpi.png",
+          "dpi": 200,
+          "sha256": "ed641750f586aeef3282ec2175543c0878fcb865c2815601e758bf583b980b3f",
+          "use": "boundary_context_only_for_session_ordinal_286"
+        },
+        {
+          "pdf_page": 113,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p113-400dpi.png",
+          "dpi": 400,
+          "sha256": "4ea13d0124319a87132da20614285b3a314073d3309be58f0f90cf3f956f03c3",
+          "use": "high_resolution_detail"
+        }
+      ],
+      "visual_findings": [
+        "Kategori denda diverifikasi sebagai VI (bukan “M”); OCR “pembayar€rn” dipulihkan menjadi “pembayaran”. Huruf a–d lengkap pada p.113; p.114 yang tertera pada assignment hanya batas konteks dan memulai Pasal 335, sehingga dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 113,
+          "line_start": 16,
+          "line_end": 44
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 287,
+      "unit_id": "UU-1-2023:pasal-335",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a6c0983dd4216a9c290cc5127eb4a6999f0a849320dd7979b3b8595d0a286c0d",
+      "before_text": "Setiap Orang yang tanpa hak menggunakan atau mengakses\n                  Komputer atau sistem elektronik dengan cara apa pun,\n                  dengan maksud memperoleh, mengubah, merusak, atau\n                   menghilangkan informasi milik pemerintah yang karena\n                    statusnya harus dirahasial<an atau dilindungi, dipidana\n                    dengan pidana penjara paling lama 12 (dua belas) tahun atau\n                     pidana denda paling banyak kategori VII.\n\n                               Bagian Keenam\n              Tindak Pidana Pengusikan, Kecerobohan Pemeliharaan,\n                         dan Penganiayaan Hewan",
+      "proposed_text": "Setiap Orang yang tanpa hak menggunakan atau mengakses Komputer atau sistem elektronik dengan cara apa pun, dengan maksud memperoleh, mengubah, merusak, atau menghilangkan informasi milik pemerintah yang karena statusnya harus dirahasiakan atau dilindungi, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun atau pidana denda paling banyak kategori VII.",
+      "original_pdf_pages": [
+        114
+      ],
+      "proposed_pdf_pages": [
+        114
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 114,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p114-200dpi.png",
+          "dpi": 200,
+          "sha256": "ed641750f586aeef3282ec2175543c0878fcb865c2815601e758bf583b980b3f",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Kata “dirahasiakan” dipulihkan dari OCR rusak; teks Pasal 335 selesai pada p.114 sebelum heading bagian selanjutnya."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 114,
+          "line_start": 3,
+          "line_end": 10
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 288,
+      "unit_id": "UU-1-2023:pasal-336",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "61c5a86019c17b5d3d6d90019371fa71409fd4f1587d6a3c6cc8168ba244cde7",
+      "before_text": "Dipidana dengan pidana penjara paling lama 6 (enam) Bulan\n                    atau pidana denda paling banyak kategori II, Setiap Orang\n                      yang:\n                  a.  mengusik hewan sehingga membahayakan orang;\n                  b.  mengusik hewan yang sedang ditunggangi atau hewan\n                   yang sedang menarik kereta, gerobak, atau yang\n                           dibebani Barang;\n                    c.  tidak mencegah hewan yang ada dalam penjagaannya\n                       yang menyerang orang atau hewan;\n                  d.  tidak menjaga secara patut hewan buas yang ada dalam\n                         penjagaannya; atau\n                  e.  memelihara hewan buas yang berbahaya tidak\n                        melaporkan kepada Pejabat yang berwenang.",
+      "proposed_text": "Dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang: a. mengusik hewan sehingga membahayakan orang; b. mengusik hewan yang sedang ditunggangi atau hewan yang sedang menarik kereta, gerobak, atau yang dibebani Barang; c. tidak mencegah hewan yang ada dalam penjagaannya yang menyerang orang atau hewan; d. tidak menjaga secara patut hewan buas yang ada dalam penjagaannya; atau e. memelihara hewan buas yang berbahaya tidak melaporkan kepada Pejabat yang berwenang.",
+      "original_pdf_pages": [
+        114
+      ],
+      "proposed_pdf_pages": [
+        114
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 114,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p114-200dpi.png",
+          "dpi": 200,
+          "sha256": "ed641750f586aeef3282ec2175543c0878fcb865c2815601e758bf583b980b3f",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Seluruh daftar huruf a–e cocok dengan citra p.114; tidak ada heading lanjutan dalam teks yang diusulkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 114,
+          "line_start": 16,
+          "line_end": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 289,
+      "unit_id": "UU-1-2023:pasal-337",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9cacf9a2ca93f415b924ae9285fa3ffe8a5713f128c98f99c32e38522a7e92b3",
+      "before_text": "(1) Dipidana karena melakukan penganiayaan hewan\n                        dengan pidana penjara paling lama f (satu) tahun atau\n                        pidana denda paling banyak kategori II, Setiap Orang\n                           yang:\n                      a. menyakiti atau melukai hewan atau merugikan\n                            kesehatannya dengan melampaui batas atau tanpa\n                             tujuan yang patut; atau\n                      b. melakukan hubungan seksual dengan hewan.\n                  (21 Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        mengakibatkan hewan sakit lebih dari I (satu) minggu,\n                           cacat, Luka Berat, atau mati, dipidana dengan pidana\n                           penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau\n                         pidana denda paling banyak kategori III.\n\n                               FNESIDEN\n                       REPUBUK INOONESIA\n\n                                              - 115 -\n                   (3) Dalam hal hewan sebagaimana dimaksud pada ayat (1)\n                         milik pelaku Tindak Pidana, hewan tersebut dapat\n                        dirampas dan ditempatkan ke tempat yang layak bagi\n                        hewan.",
+      "proposed_text": "(1) Dipidana karena melakukan penganiayaan hewan dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, Setiap Orang yang: a. menyakiti atau melukai hewan atau merugikan kesehatannya dengan melampaui batas atau tanpa tujuan yang patut; atau b. melakukan hubungan seksual dengan hewan. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan hewan sakit lebih dari 1 (satu) minggu, cacat, Luka Berat, atau mati, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III. (3) Dalam hal hewan sebagaimana dimaksud pada ayat (1) milik pelaku Tindak Pidana, hewan tersebut dapat dirampas dan ditempatkan ke tempat yang layak bagi hewan.",
+      "original_pdf_pages": [
+        114,
+        115
+      ],
+      "proposed_pdf_pages": [
+        114,
+        115
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 114,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p114-200dpi.png",
+          "dpi": 200,
+          "sha256": "ed641750f586aeef3282ec2175543c0878fcb865c2815601e758bf583b980b3f",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 115,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p115-200dpi.png",
+          "dpi": 200,
+          "sha256": "0979f647066f10cc4d814ffb78a5c868cacdd654130cbd06d98f0f16686abfb7",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Dua label ayat OCR “(21” dipulihkan sebagai (2), dan dua angka yang terbaca “f/I” dipulihkan sebagai “1”. Ayat (3) melanjutkan pada p.115; teks akhir pasal cocok."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 114,
+          "line_start": 31,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 115,
+          "line_start": 5,
+          "line_end": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 290,
+      "unit_id": "UU-1-2023:pasal-338",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7d6164a6306c1abb988e03af66401d507b2673cd10a1b3e32ed64bc355885ea6",
+      "before_text": "(1) Dipidana dengan pidana penjara paling lama 1 (satu)\n                      tahun atau pidana denda paling banyak kategori II,\n                            Setiap Orang yang:\n                      a. menggunakan dan memanfaatkan hewan di luar\n                    kemampuan kodratnya yang dapat merusak\n                       kesehatan, mengancam keselamatan, atau\n                         menyebabkan kematian hewan;\n                      b. memberikan bahan atau obat-obatan yang dapat\n                        membahayakan kesehatan hewan; atau\n                       c. memanfaatkan bagian tubuh atau organ hewan\n                          untuk tujuan yang tidak patut.\n                  (21 Setiap Orang yang menerapkan bioteknologi modern\n                   untuk menghasilkan hewan atau produk hewan\n                         transgenik yang membahayakan kelestarian sumber\n                       daya hewan, kesehatan dan keselamatan masyarakat,\n                  dan kelestarian fungsi lingkungan hidup, dipidana\n                       dengan pidana penjara paling lama 2 (dua) tahun atau\n                         pidana denda paling banyak kategori IV.\n\n                               Bagian Ketqjuh\n             Tindak Pidana Kecerobohan yang Membahayakan Umum",
+      "proposed_text": "(1) Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, Setiap Orang yang: a. menggunakan dan memanfaatkan hewan di luar kemampuan kodratnya yang dapat merusak kesehatan, mengancam keselamatan, atau menyebabkan kematian hewan; b. memberikan bahan atau obat-obatan yang dapat membahayakan kesehatan hewan; atau c. memanfaatkan bagian tubuh atau organ hewan untuk tujuan yang tidak patut. (2) Setiap Orang yang menerapkan bioteknologi modern untuk menghasilkan hewan atau produk hewan transgenik yang membahayakan kelestarian sumber daya hewan, kesehatan dan keselamatan masyarakat, dan kelestarian fungsi lingkungan hidup, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori IV.",
+      "original_pdf_pages": [
+        115
+      ],
+      "proposed_pdf_pages": [
+        115
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 115,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p115-200dpi.png",
+          "dpi": 200,
+          "sha256": "0979f647066f10cc4d814ffb78a5c868cacdd654130cbd06d98f0f16686abfb7",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Label ayat (2) dipulihkan dari “(21)”; ayat (1)–(2) selesai pada p.115. Heading Bagian Ketujuh sesudah pasal dikeluarkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 115,
+          "line_start": 10,
+          "line_end": 28
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

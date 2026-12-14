@@ -1,0 +1,895 @@
+{
+  "draft_id": "session_01_pages_031-037_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+  ],
+  "context_only_pdf_pages": [
+    38
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 31,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+      "dpi": 200,
+      "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 32,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p032-200dpi.png",
+      "dpi": 200,
+      "sha256": "662d8383dc4d3b6903056104190fb73dbc24837971fc28404225af4965403a9d",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 33,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p033-200dpi.png",
+      "dpi": 200,
+      "sha256": "63746eaada2de2fc5c96d00a2da70ba5ad7ea96c767548ae199be0af17cdb5f0",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 34,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p034-200dpi.png",
+      "dpi": 200,
+      "sha256": "6b38894902a1dcc1cc3a5f10a0ec6c7245b2f3fa961f9934bfde0af50959b769",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 35,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p035-200dpi.png",
+      "dpi": 200,
+      "sha256": "cf97c55b6ee9c1b09bd197a9f5ac39267404b13ea60867c64a846b80ff427c6c",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 36,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p036-200dpi.png",
+      "dpi": 200,
+      "sha256": "9af54536750161c9e5c8f5de1d9410723d601c98942e136a7f4f21f0c13e9d27",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 37,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+      "dpi": 200,
+      "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+      "use": "reviewed_page"
+    },
+    {
+      "pdf_page": 38,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p038-200dpi.png",
+      "dpi": 200,
+      "sha256": "d7198312dd1fd8699ae1db9f0ae759f6dce9849b1806d3f2f66d7fbcb2d8c17c",
+      "use": "boundary_context_only_for_session_ordinal_95"
+    }
+  ],
+  "units_in_draft": 17,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Only worklist ordinals 79-95 are reviewed in this draft. Adjacent source text was used only to establish page/unit boundaries.",
+    "p.38 was opened only to confirm the continuation and end of assigned Pasal 99; Pasal 100 and later units on p.38 were not reviewed or included.",
+    "p.36 is excluded from proposed pages for Pasal 92 because the visual page shows Pasal 92 ends on p.35 and Pasal 93 begins on p.36.",
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status, queue, ledger, curated record, or registration mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 79,
+      "unit_id": "UU-1-2023:pasal-83",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "008c5ab5dd943c5a5931d46fe4220c76d48af54da4b78074f7ebea1d60f66b18",
+      "before_text": "(U Jika penyitaan dan pelelangan kekayaan atau\n                       pendapatan sebagaimana dimaksud dalam Pasal 81\n                         ayat (3) tidak dapat dilakukan, pidana denda di atas\n                           kategori II yang tidak dibayar diganti dengan pidana\n                          penjara paling singkat I (satu) tahun dan paling lama\n                       sebagaimana diancamkan untuk Tindak Pidana yang\n                          bersangkutan.\n                  (21 Ketentuan sebagaimana dimaksud dalam Pasal 82\n                        ayat (3) berlaku juga untuk ketentuan sebagaimana\n                      dimaksud pada ayat (1) sepanjang mengenai pidana\n                           penjara pengganti.",
+      "proposed_text": "(1) Jika penyitaan dan pelelangan kekayaan atau pendapatan sebagaimana dimaksud dalam Pasal 81 ayat (3) tidak dapat dilakukan, pidana denda di atas kategori II yang tidak dibayar diganti dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama sebagaimana diancamkan untuk Tindak Pidana yang bersangkutan.\n(2) Ketentuan sebagaimana dimaksud dalam Pasal 82 ayat (3) berlaku juga untuk ketentuan sebagaimana dimaksud pada ayat (1) sepanjang mengenai pidana penjara pengganti.",
+      "original_pdf_pages": [
+        31
+      ],
+      "proposed_pdf_pages": [
+        31
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 31,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+          "dpi": 200,
+          "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.31 menunjukkan Pasal 83 Ayat (1)–(2) lengkap. Kandidat salah OCR pada label kedua ayat, angka 1, dan ejaan beberapa kata; isi dan batas unit mengikuti bunyi yang terlihat pada citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 31,
+          "line_start": 12,
+          "line_end": 23
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 80,
+      "unit_id": "UU-1-2023:pasal-84",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "dc9a507110bc2c77284ec731c66e1a64d5129aaaa4802170c994ca0a0480e63b",
+      "before_text": "Setiap Orang yang telah berulang kali dijatuhi pidana denda\n                  untuk Tindak Pidana yang hanya diancam dengan pidana\n                 denda paling banyak kategori II dapat dijatuhi pidana\n                   pengawasan paling lama 6 (enam) Bulan dan pidana denda\n                    yang diperberat paling banyak 1/3 (satu per tiga).",
+      "proposed_text": "Setiap Orang yang telah berulang kali dijatuhi pidana denda untuk Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II dapat dijatuhi pidana pengawasan paling lama 6 (enam) Bulan dan pidana denda yang diperberat paling banyak 1/3 (satu per tiga).",
+      "original_pdf_pages": [
+        31
+      ],
+      "proposed_pdf_pages": [
+        31
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 31,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+          "dpi": 200,
+          "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.31 mengonfirmasi bunyi Pasal 84. Teks kandidat sesuai pada substansi dan susunan; hanya spasi tata letak dinormalisasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 31,
+          "line_start": 25,
+          "line_end": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 81,
+      "unit_id": "UU-1-2023:pasal-85",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "86821267ba9f4f17309ff67818e8630738111643e120f755cc600bc6e02e82d6",
+      "before_text": "(1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa\n                      yang melakukan Tindak Pidana yang diancam dengan\n                        pidana penjara kurang dari 5 (lima) tahun dan hakim\n                      menjatuhkan pidana penjara paling lama 6 (enam)\n                        Bulan atau pidana denda paling banyak kategori II.\n                  (21 Dalam menjatuhkan pidana kerja sosial sebagaimana\n                 dimaksud pada  ayat   (l),  hakim  wajib\n                        mempertimbangkan:\n                      a. pengakuan terdakwa terhadap Tindak Pidana yang\n                               dilakukan;\n                      b. kemampuan kerja terdakwa;\n\n\n                               trIiErFIIIilNEEtItrEm\n                               -32-\n                       c. persetqjuan terdakwa sesudah dijelaskan mengenai\n                           tujuan dan segala hal yang berhubungan dengan\n                             pidana kerja sosial;\n                      d. riwayat sosial terdakwa;\n                      e. pelindungan keselamatan kerja terdalwa;\n                                 f. agama, kepercayaan, dan keyakinan politik\n                              terdakwa; dan\n                      g. kemampuan terdakwa membayar pidana denda.\n                   (3) Pelaksanaan pidana kerja sosial tidak  boleh\n                           dikomersialkan.\n                         Pidana kerja sosial dijatuhkan paling singkat 8 (delapan)                       l4l\n                      jam dan paling lama 24O (d:ua ratus empat puluh) jam.\n                   (5) Pidana kerja sosial dilaksanakan paling lama\n                      8 (delapan) jam dalam 1 (satu) Hari dan dapat diangsur\n                     dalam waktu paling lama 6 (enam) Bulan dengan\n                        memperhatikan kegiatan terpidana dalam menjalankan\n                   mata pencahariannya dan/ atau kegiatan lain yang\n                          bermanfaat.\n                   (6) Pelaksanaan pidana kerja sosial sebagaimana dimaksud\n                        pada ayat (5) dimuat dalam putusan pengadilan.\n                  (71 Putusan pengadilan sebagaimana dimaksud pada\n                       ayat (6) juga memuat perintah jika terpidana tanpa\n                        alasan yang sah tidak melaksanakan seluruh atau\n                          sebagian pidana kerja sosial, terpidana wajib:\n                      a. mengulangi seluruh atau sebagian pidana kerja\n                                   sosial tersebut;\n                      b. menjalani seluruh atau sebagian pidana penjara\n                        yang diganti dengan pidana kerja sosial tersebut;\n                            atau\n                       c. membayar seluruh atau sebagran pidana denda\n                     yang diganti dengan pidana keda sosial atau\n                             menjalani pidana penjara sebagai pengganti pidana\n                           denda yang tidak dibayar.\n                   (8) Pengawasan terhadap pelaksanaan pidana kerja sosial\n                          dilakukan oleh jaksa dan pembimbingan dilakukan oleh\n                       pembimbing kemasyarakatan.\n\n\n\n                              EfltrtrLlf,EEtrtrEln\n                               -33-\n                   (9) Putusan pengadilan mengenai pidana kerja sosial juga\n                        harus memuat:\n                      a. lama pidana penjara atau besarnya denda yang\n                                       se sungguhnya dijatuhkan oleh hakim;\n                      b. lama pidana kerja sosial harus dijalani, dengan\n                        mencantumkan jumlah jam per Hari dan jangka\n                          waktu penyelesaian pidana kerja sosial; dan\n                       c. sanksi jika terpidana tidak menjalani pidana kerja\n                                   sosial yang dijatuhkan.",
+      "proposed_text": "(1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n(2) Dalam menjatuhkan pidana kerja sosial sebagaimana dimaksud pada ayat (1), hakim wajib mempertimbangkan:\na. pengakuan terdakwa terhadap Tindak Pidana yang dilakukan;\nb. kemampuan kerja terdakwa;\nc. persetujuan terdakwa sesudah dijelaskan mengenai tujuan dan segala hal yang berhubungan dengan pidana kerja sosial;\nd. riwayat sosial terdakwa;\ne. pelindungan keselamatan kerja terdakwa;\nf. agama, kepercayaan, dan keyakinan politik terdakwa; dan\ng. kemampuan terdakwa membayar pidana denda.\n(3) Pelaksanaan pidana kerja sosial tidak boleh dikomersialkan.\n(4) Pidana kerja sosial dijatuhkan paling singkat 8 (delapan) jam dan paling lama 240 (dua ratus empat puluh) jam.\n(5) Pidana kerja sosial dilaksanakan paling lama 8 (delapan) jam dalam 1 (satu) Hari dan dapat diangsur dalam waktu paling lama 6 (enam) Bulan dengan memperhatikan kegiatan terpidana dalam menjalankan mata pencahariannya dan/atau kegiatan lain yang bermanfaat.\n(6) Pelaksanaan pidana kerja sosial sebagaimana dimaksud pada ayat (5) dimuat dalam putusan pengadilan.\n(7) Putusan pengadilan sebagaimana dimaksud pada ayat (6) juga memuat perintah jika terpidana tanpa alasan yang sah tidak melaksanakan seluruh atau sebagian pidana kerja sosial, terpidana wajib:\na. mengulangi seluruh atau sebagian pidana kerja sosial tersebut;\nb. menjalani seluruh atau sebagian pidana penjara yang diganti dengan pidana kerja sosial tersebut; atau\nc. membayar seluruh atau sebagian pidana denda yang diganti dengan pidana kerja sosial atau menjalani pidana penjara sebagai pengganti pidana denda yang tidak dibayar.\n(8) Pengawasan terhadap pelaksanaan pidana kerja sosial dilakukan oleh jaksa dan pembimbingan dilakukan oleh pembimbing kemasyarakatan.\n(9) Putusan pengadilan mengenai pidana kerja sosial juga harus memuat:\na. lama pidana penjara atau besarnya denda yang sesungguhnya dijatuhkan oleh hakim;\nb. lama pidana kerja sosial harus dijalani, dengan mencantumkan jumlah jam per Hari dan jangka waktu penyelesaian pidana kerja sosial; dan\nc. sanksi jika terpidana tidak menjalani pidana kerja sosial yang dijatuhkan.",
+      "original_pdf_pages": [
+        31,
+        32,
+        33
+      ],
+      "proposed_pdf_pages": [
+        31,
+        32,
+        33
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 31,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+          "dpi": 200,
+          "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 32,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p032-200dpi.png",
+          "dpi": 200,
+          "sha256": "662d8383dc4d3b6903056104190fb73dbc24837971fc28404225af4965403a9d",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 33,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p033-200dpi.png",
+          "dpi": 200,
+          "sha256": "63746eaada2de2fc5c96d00a2da70ba5ad7ea96c767548ae199be0af17cdb5f0",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.31–33 menunjukkan Pasal 85 Ayat (1)–(9) lengkap dan lintas tiga halaman. Kandidat merusak label Ayat (2), (4), (7), serta memuat OCR pada persetujuan, terdakwa, angka 240, sebagian, kerja, dan sesungguhnya. p.33 digunakan untuk menyelesaikan Ayat (9)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 31,
+          "line_start": 32,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 32,
+          "line_start": 3,
+          "line_end": 39
+        },
+        {
+          "pdf_page": 33,
+          "line_start": 3,
+          "line_end": 11
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 82,
+      "unit_id": "UU-1-2023:pasal-86",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b92662cd84928b55431dbadda52436ea3ec5bc87ae4ac450863dbba18819281b",
+      "before_text": "Pidana tambahan berupa pencabutan hak  tertentu\n                   sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf a\n                     dapat berupa:\n                  a.  hak memegang jabatan publik pada umumnya atau\n                          jabatan tertentu;\n                  b.  hak menjadi anggota Tentara Nasional Indonesia dan\n                           Kepolisian Negara Republik Indonesia;\n                   c.  hak memilih dan dipilih dalam pemilihan yang diadakan\n                     sesuai dengan ketentuan peraturan perundang-\n                        undangan;\n                  d. hak menjadi wali, wali pengawas, pengampu, atau\n                     pengampu pengawas atas orang yang bukan Anaknya\n                               sendiri;\n                  e. hak menjalankan Kekuasaan Ayah, menjalankan\n                            perwalian, atau mengampu atas Anaknya sendiri;\n                           f.   hak menjalankan profesi tertentu; dan/ atau\n                  g.  hak memperoleh pembebasan bersyarat.",
+      "proposed_text": "Pidana tambahan berupa pencabutan hak tertentu sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf a dapat berupa:\na. hak memegang jabatan publik pada umumnya atau jabatan tertentu;\nb. hak menjadi anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia;\nc. hak memilih dan dipilih dalam pemilihan yang diadakan sesuai dengan ketentuan peraturan perundang-undangan;\nd. hak menjadi wali, wali pengawas, pengampu, atau pengampu pengawas atas orang yang bukan Anaknya sendiri;\ne. hak menjalankan Kekuasaan Ayah, menjalankan perwalian, atau mengampu atas Anaknya sendiri;\nf. hak menjalankan profesi tertentu; dan/atau\ng. hak memperoleh pembebasan bersyarat.",
+      "original_pdf_pages": [
+        33
+      ],
+      "proposed_pdf_pages": [
+        33
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 33,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p033-200dpi.png",
+          "dpi": 200,
+          "sha256": "63746eaada2de2fc5c96d00a2da70ba5ad7ea96c767548ae199be0af17cdb5f0",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.33 menunjukkan Pasal 86 lengkap dengan huruf a–g. OCR salah pada spasi/line-wrap; page scope p.33 saja."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 33,
+          "line_start": 13,
+          "line_end": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 83,
+      "unit_id": "UU-1-2023:pasal-87",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "32be9ba95e6342c5117a51a769ed82ff76a1181d7c3c2bc561f3f51e89250a81",
+      "before_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak\n                   sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b,\n                   hunrf c, dan huruf f hanya dapat dilakukan jika pelaku\n                     dipidana karena melakukan Tindak Pidana yang diancam\n                    dengan pidana penjara 5 (lima) tahun atau lebih berupa:\n                  a.  Tindak Pidana terkait jabatan atau Tindak Pidana yang\n                         melanggar kewajiban khusus suatu jabatan;\n                  b.  Tindak Pidana yang terkait dengan profesinya; atau\n\n\n                    c.  Tindak Pidana dengan menyalahgunakan kewenangan,\n                        kesempatan, atau sarana yang diberikan kepadanya\n                          karena jabatan atau profesinya.",
+      "proposed_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan huruf f hanya dapat dilakukan jika pelaku dipidana karena melakukan Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih berupa:\na. Tindak Pidana terkait jabatan atau Tindak Pidana yang melanggar kewajiban khusus suatu jabatan;\nb. Tindak Pidana yang terkait dengan profesinya; atau\nc. Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan atau profesinya.",
+      "original_pdf_pages": [
+        33,
+        34
+      ],
+      "proposed_pdf_pages": [
+        33,
+        34
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 33,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p033-200dpi.png",
+          "dpi": 200,
+          "sha256": "63746eaada2de2fc5c96d00a2da70ba5ad7ea96c767548ae199be0af17cdb5f0",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 34,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p034-200dpi.png",
+          "dpi": 200,
+          "sha256": "6b38894902a1dcc1cc3a5f10a0ec6c7245b2f3fa961f9934bfde0af50959b769",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.33–34 menunjukkan Pasal 87 lengkap dan lintas halaman: huruf c dimulai di p.33 dan selesai di p.34. Kandidat OCR mengubah huruf c menjadi ‘hunrf c’ dan memotong huruf c pada batas halaman."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 33,
+          "line_start": 32,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 34,
+          "line_start": 4,
+          "line_end": 6
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 84,
+      "unit_id": "UU-1-2023:pasal-88",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a57e6a7b4909da86f23b9a5288a019ec93cb59b119c7fc549a22a24f511d873f",
+      "before_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan\n                 hak sebagaimana dimaksud dalam Pasal 86 huruf d dan\n                      huruf e, hanya dapat dilakukan jika pelaku dipidana karena:\n                  a.  dengan sengaja melakukan Tindak Pidana bersama-\n                     sama dengan Anak yang berada dalam kekuasaannya;\n                         atau\n                  b.  melakukan Tindak Pidana terhadap Anak yang berada\n                       dalam kekuasaannya.",
+      "proposed_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf d dan huruf e, hanya dapat dilakukan jika pelaku dipidana karena:\na. dengan sengaja melakukan Tindak Pidana bersama-sama dengan Anak yang berada dalam kekuasaannya; atau\nb. melakukan Tindak Pidana terhadap Anak yang berada dalam kekuasaannya.",
+      "original_pdf_pages": [
+        34
+      ],
+      "proposed_pdf_pages": [
+        34
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 34,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p034-200dpi.png",
+          "dpi": 200,
+          "sha256": "6b38894902a1dcc1cc3a5f10a0ec6c7245b2f3fa961f9934bfde0af50959b769",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.34 menunjukkan Pasal 88 lengkap. Tanda koma setelah ‘huruf e’ dipertahankan sesuai cetakan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 34,
+          "line_start": 8,
+          "line_end": 16
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 85,
+      "unit_id": "UU-1-2023:pasal-89",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "24317181f5547221686793293d48a139c3b31de8973cd8c6cceec0865dfa0ef1",
+      "before_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan\n                  hak sebagaimana dimaksud dalam Pasal 86 huruf g hanya\n                     dapat dilakukan jika pelaku dipidana karena:\n                  a.  melakukan Tindak Pidana jabatan atau Tindak Pidana\n                        yang melanggar kewajiban khusus suatu jabatan;\n                  b.  menyalahgunakan kewenangan, kesempatan, atau\n                          sarana yang diberikan kepadanya karena jabatan; atau\n                    c.  melakukan Tindak Pidana yang diancam dengan pidana\n                           penjara paling lama 15 (lima belas) tahun atau lebih.",
+      "proposed_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf g hanya dapat dilakukan jika pelaku dipidana karena:\na. melakukan Tindak Pidana jabatan atau Tindak Pidana yang melanggar kewajiban khusus suatu jabatan;\nb. menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan; atau\nc. melakukan Tindak Pidana yang diancam dengan pidana penjara paling lama 15 (lima belas) tahun atau lebih.",
+      "original_pdf_pages": [
+        34
+      ],
+      "proposed_pdf_pages": [
+        34
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 34,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p034-200dpi.png",
+          "dpi": 200,
+          "sha256": "6b38894902a1dcc1cc3a5f10a0ec6c7245b2f3fa961f9934bfde0af50959b769",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.34 mengonfirmasi Pasal 89 Ayat/huruf a–c lengkap. Spasi tata letak dinormalisasi; bunyi dan angka 15 (lima belas) dicocokkan dengan citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 34,
+          "line_start": 18,
+          "line_end": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 86,
+      "unit_id": "UU-1-2023:pasal-90",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "074b71b89438f8ad73e7f5aeb082c10a3c253a0135606574ae2647f87a23e88d",
+      "before_text": "(1) Jika pidana pencabutan hak dijatuhkan, lama\n                        pencabutan wajib ditentukan jika:\n                      a. dijatuhi pidana mati atau pidana penjara seumur\n                              hidup, pencabutan hak dilakukan untuk selamanya;\n                      b. dijatuhi pidana penjara, pidana tutupan, atau\n                     pidana pengawasan untuk waktu tertentu,\n                          pencabutan hak dilakukan paling singkat 2 (dua)\n                            tahun dan paling lama 5 (lima) tahun lebih lama dari\n                             pidana pokok yang diiatuhkan; atau\n                        c. dijatuhi pidana denda, pencabutan hak dilakukan\n                                paling singkat 2 (dua) tahun dan paling lama 5 (lima)\n                              tahun.\n\n\n\n                   (2) Ketentuan sebagaimana dimaksud pada ayat (1)\n                       huruf b tidak berlaku jika yang dicabut adalah hak\n                        memperoleh pembebasan bersyarat.\n                   (3) Pidana pencabutan hak mulai berlaku pada tanggal\n                    putusan pengadilan telah memperoleh kekuatan\n                   hukum tetap.",
+      "proposed_text": "(1) Jika pidana pencabutan hak dijatuhkan, lama pencabutan wajib ditentukan jika:\na. dijatuhi pidana mati atau pidana penjara seumur hidup, pencabutan hak dilakukan untuk selamanya;\nb. dijatuhi pidana penjara, pidana tutupan, atau pidana pengawasan untuk waktu tertentu, pencabutan hak dilakukan paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun lebih lama dari pidana pokok yang dijatuhkan; atau\nc. dijatuhi pidana denda, pencabutan hak dilakukan paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf b tidak berlaku jika yang dicabut adalah hak memperoleh pembebasan bersyarat.\n(3) Pidana pencabutan hak mulai berlaku pada tanggal putusan pengadilan telah memperoleh kekuatan hukum tetap.",
+      "original_pdf_pages": [
+        34,
+        35
+      ],
+      "proposed_pdf_pages": [
+        34,
+        35
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 34,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p034-200dpi.png",
+          "dpi": 200,
+          "sha256": "6b38894902a1dcc1cc3a5f10a0ec6c7245b2f3fa961f9934bfde0af50959b769",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 35,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p035-200dpi.png",
+          "dpi": 200,
+          "sha256": "cf97c55b6ee9c1b09bd197a9f5ac39267404b13ea60867c64a846b80ff427c6c",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.34–35 menunjukkan Pasal 90 Ayat (1)–(3) lengkap dan lintas halaman. Kandidat OCR salah membaca ‘dijatuhkan’ pada huruf b; kelanjutan Ayat (2)–(3) dipastikan pada p.35."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 34,
+          "line_start": 29,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 35,
+          "line_start": 3,
+          "line_end": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 87,
+      "unit_id": "UU-1-2023:pasal-91",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "00e5d546f0fcc3da6c7c885e0cdc9cb8a0cc8d08b935882cab1b7d52eaaf3214",
+      "before_text": "Pidana tambahan berupa perErmpasan Barang tertentu\n                   dan/atau tagihan sebagaimana dimaksud dalam Pasal 66\n                  ayat (1) huruf b yang dapat dirampas meliputi Barang\n                        tertentu dan/ atau tagihan:\n                  a. yang dipergunakan untuk mewujudkan atau\n                       mempersiapkan Tindak Pidana;\n                  b.  yang khusus dibuat atau diperuntukkan mewujudkan\n                        Tindak Pidana;\n                   c.  yang berhubungan dengan terwujudnya Tindak Pidana;\n                  d.  milik terpidana atau orang lain yang diperoleh dari\n                        Tindak Pidana;\n                  e.  dari keuntungan ekonomi yang diperoleh, baik secara\n                        langsung maupun tidak langsung dari Tindak Pidana;\n                          dan/ atau\n                           f.  yang dipergunakan untuk  menghalang-halangi\n                         penyidikan, penuntutan, dan pemeriksaan di sidang\n                           pengadilan.",
+      "proposed_text": "Pidana tambahan berupa perampasan Barang tertentu dan/atau tagihan sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf b yang dapat dirampas meliputi Barang tertentu dan/atau tagihan:\na. yang dipergunakan untuk mewujudkan atau mempersiapkan Tindak Pidana;\nb. yang khusus dibuat atau diperuntukkan mewujudkan Tindak Pidana;\nc. yang berhubungan dengan terwujudnya Tindak Pidana;\nd. milik terpidana atau orang lain yang diperoleh dari Tindak Pidana;\ne. dari keuntungan ekonomi yang diperoleh, baik secara langsung maupun tidak langsung dari Tindak Pidana; dan/atau\nf. yang dipergunakan untuk menghalang-halangi penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan.",
+      "original_pdf_pages": [
+        35
+      ],
+      "proposed_pdf_pages": [
+        35
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 35,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p035-200dpi.png",
+          "dpi": 200,
+          "sha256": "cf97c55b6ee9c1b09bd197a9f5ac39267404b13ea60867c64a846b80ff427c6c",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.35 menunjukkan Pasal 91 lengkap dengan huruf a–f. Kandidat OCR merusak kata ‘perampasan’; semua huruf dan ejaan disesuaikan dengan citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 35,
+          "line_start": 10,
+          "line_end": 27
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 88,
+      "unit_id": "UU-1-2023:pasal-92",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "d92c644416f007c270a64c429d33f98ac09a52d5ccf4a8063d8623b1e53bd777",
+      "before_text": "(1) Pidana tambahan berupa perampasan Barang tertent\n                     sebagaimana dimaksud dalam Pasal 91  dapat\n                        dijatuhkan atas Barang yang tidak disita dengan\n                      menentukan bahwa Barang tersebut harus diserahkan\n                        atau diganti dengan sejumlah uang menurut taksiran\n                       hakim sesuai dengan harga pasar.\n                  (21 Dalam hal Barang yang tidak disita sebagaimana\n                       dimaksud pada ayat (1) tidak dapat diserahkan, Barang\n                       tersebut diganti dengan sejumlah uang menurut\n                            taksiran hakim sesuai dengan harga pasar.\n                   (3) Jika terpidana tidak mampu membayar seluruh atau\n                        sebagian harga pasar sebagaimana dimaksud pada\n                       ayat (21, diberlakukan ketentuan pidana pengganti\n                       untuk pidana denda.",
+      "proposed_text": "(1) Pidana tambahan berupa perampasan Barang tertentu sebagaimana dimaksud dalam Pasal 91 dapat dijatuhkan atas Barang yang tidak disita dengan menentukan bahwa Barang tersebut harus diserahkan atau diganti dengan sejumlah uang menurut taksiran hakim sesuai dengan harga pasar.\n(2) Dalam hal Barang yang tidak disita sebagaimana dimaksud pada ayat (1) tidak dapat diserahkan, Barang tersebut diganti dengan sejumlah uang menurut taksiran hakim sesuai dengan harga pasar.\n(3) Jika terpidana tidak mampu membayar seluruh atau sebagian harga pasar sebagaimana dimaksud pada ayat (2), diberlakukan ketentuan pidana pengganti untuk pidana denda.",
+      "original_pdf_pages": [
+        35,
+        36
+      ],
+      "proposed_pdf_pages": [
+        35
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 35,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p035-200dpi.png",
+          "dpi": 200,
+          "sha256": "cf97c55b6ee9c1b09bd197a9f5ac39267404b13ea60867c64a846b80ff427c6c",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.35 menunjukkan Pasal 92 Ayat (1)–(3) lengkap dan berakhir pada p.35. p.36 sudah memulai Pasal 93, sehingga p.36 dikeluarkan dari proposed_pdf_pages meskipun tercantum dalam page scope kandidat. OCR pada kata ‘tertentu’ dan label Ayat (2)–(3) diperbaiki."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 35,
+          "line_start": 29,
+          "line_end": 43
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 89,
+      "unit_id": "UU-1-2023:pasal-93",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "4f6e33f073251ddadda7452069981004b731c4db6325e3db3ffe0ad11388473e",
+      "before_text": "(1) Jika dalam putusan pengadilan diperintahkan supaya\n                  putusan diumumkan, harus ditetapkan cara\n                      melaksanakan pengumuman tersebut dengan biaya\n                       yang ditanggung oleh terpidana.\n                                              sebagaimana dimaksud pada                      l2l  Jika biaya pengumum€rn\n                       ayat (1) tidak dibayar oleh terpidana, diberlakukan\n                         ketentuan pidana pengganti untuk pidana denda.",
+      "proposed_text": "(1) Jika dalam putusan pengadilan diperintahkan supaya putusan diumumkan, harus ditetapkan cara melaksanakan pengumuman tersebut dengan biaya yang ditanggung oleh terpidana.\n(2) Jika biaya pengumuman sebagaimana dimaksud pada ayat (1) tidak dibayar oleh terpidana, diberlakukan ketentuan pidana pengganti untuk pidana denda.",
+      "original_pdf_pages": [
+        36
+      ],
+      "proposed_pdf_pages": [
+        36
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 36,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p036-200dpi.png",
+          "dpi": 200,
+          "sha256": "9af54536750161c9e5c8f5de1d9410723d601c98942e136a7f4f21f0c13e9d27",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.36 menunjukkan Pasal 93 Ayat (1)–(2) lengkap. OCR menyisipkan teks Ayat (2) di tengah kalimat Ayat (1); urutan dibaca langsung dari tata letak visual."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 36,
+          "line_start": 4,
+          "line_end": 11
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 90,
+      "unit_id": "UU-1-2023:pasal-94",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "093b37d8c96a921fc238e38fa1f6bc739b79d119d372a9c140537d43e1181d8b",
+      "before_text": "(1) Dalam putusan pengadilan dapat ditetapkan kewajiban\n                          terpidana untuk melaksanakan pembayaran ganti rugi\n                   kepada Korban atau ahli waris sebagai pidana\n                    tambahan sebagaimana dimaksud dalam Pasal 66\n                           ayat (1) huruf d.\n                  (2) Jika kewajiban pembayaran ganti rugi sebagaimana\n                   dimaksud pada ayat (1) tidak dilaksanakan,\n                         diberlakukan ketentuan tentang pelaksanaan pidana\n                      denda sebagaimana dimaksud dalam Pasal 81 sampai\n                        dengan Pasal 83 secara mutatis mutandis.",
+      "proposed_text": "(1) Dalam putusan pengadilan dapat ditetapkan kewajiban terpidana untuk melaksanakan pembayaran ganti rugi kepada Korban atau ahli waris sebagai pidana tambahan sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf d.\n(2) Jika kewajiban pembayaran ganti rugi sebagaimana dimaksud pada ayat (1) tidak dilaksanakan, diberlakukan ketentuan tentang pelaksanaan pidana denda sebagaimana dimaksud dalam Pasal 81 sampai dengan Pasal 83 secara mutatis mutandis.",
+      "original_pdf_pages": [
+        36
+      ],
+      "proposed_pdf_pages": [
+        36
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 36,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p036-200dpi.png",
+          "dpi": 200,
+          "sha256": "9af54536750161c9e5c8f5de1d9410723d601c98942e136a7f4f21f0c13e9d27",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.36 mengonfirmasi Pasal 94 Ayat (1)–(2) lengkap. Teks kandidat sesuai pada bunyi; spasi tata letak dirapikan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 36,
+          "line_start": 13,
+          "line_end": 23
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 91,
+      "unit_id": "UU-1-2023:pasal-95",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9b38c2de091c7e5b1d87e67bc5352aea7ee64799d4f52dc127af7f5ea6360290",
+      "before_text": "(1) Pidana tambahan berupa pencabutan izin dikenakan\n                     kepada pelaku dan pembantu Tindak Pidana yang\n                       melakukan Tindak Pidana yang berkaitan dengan izin\n                        yang dimiliki.\n                  (21 Pencabutan izin sebagaimana dimaksud pada ayat (1)\n                          dilakukan dengan mempertimbangkan:\n                      a. keadaan yang menyertai Tindak Pidana yang\n                              dilakukan;\n                      b. keadaan yang menyertai pelaku dan pembantu\n                           Tindak Pidana; dan\n                       c. keterkaitan kepemilikan izin dengan usaha atau\n                              kegiatan yang dilakukan.\n                   (3) Dalam hal dijatuhi pidana penjara, pidana tutupan,\n                   atau pidana pengawasan untuk waktu tertentu,\n                        pencabutan izin dilakukan paling singkat 2 (dua) tahun\n                      dan paling lama 5 (lima) tahun lebih lama dari pidana\n                        pokok yang dijatuhkan.\n\n\n                             K     n\n                               -37-\n                   (4) Dalam hal dljatuhi pidana denda, pencabutan izin\n                          berlaku paling singkat 1 (satu) tahun dan paling lama\n                       5 (lima) tahun.\n                   (5) Pidana pencabutan izin mulai berlaku pada tanggal\n                    putusan pengadilan telah memperoleh kekuatan\n                    hukum tetap.",
+      "proposed_text": "(1) Pidana tambahan berupa pencabutan izin dikenakan kepada pelaku dan pembantu Tindak Pidana yang melakukan Tindak Pidana yang berkaitan dengan izin yang dimiliki.\n(2) Pencabutan izin sebagaimana dimaksud pada ayat (1) dilakukan dengan mempertimbangkan:\na. keadaan yang menyertai Tindak Pidana yang dilakukan;\nb. keadaan yang menyertai pelaku dan pembantu Tindak Pidana; dan\nc. keterkaitan kepemilikan izin dengan usaha atau kegiatan yang dilakukan.\n(3) Dalam hal dijatuhi pidana penjara, pidana tutupan, atau pidana pengawasan untuk waktu tertentu, pencabutan izin dilakukan paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun lebih lama dari pidana pokok yang dijatuhkan.\n(4) Dalam hal dijatuhi pidana denda, pencabutan izin berlaku paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun.\n(5) Pidana pencabutan izin mulai berlaku pada tanggal putusan pengadilan telah memperoleh kekuatan hukum tetap.",
+      "original_pdf_pages": [
+        36,
+        37
+      ],
+      "proposed_pdf_pages": [
+        36,
+        37
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 36,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p036-200dpi.png",
+          "dpi": 200,
+          "sha256": "9af54536750161c9e5c8f5de1d9410723d601c98942e136a7f4f21f0c13e9d27",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 37,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+          "dpi": 200,
+          "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.36–37 menunjukkan Pasal 95 Ayat (1)–(5) lengkap dan lintas halaman. Kandidat salah OCR pada label Ayat (2), Ayat (4), dan kata ‘dijatuhi’; p.37 menyelesaikan Ayat (4)–(5)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 36,
+          "line_start": 25,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 37,
+          "line_start": 3,
+          "line_end": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 92,
+      "unit_id": "UU-1-2023:pasal-96",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "48b104b6e6dc8b8c1dc1117776b5b324da35d69457f38dde988b3f0b4d5cef9c",
+      "before_text": "(1) Pidana tambahan berupa pemenuhan kewajiban adat\n                     setempat diutamakan jika Tindak Pidana yang\n                   dilakukan memenuhi ketentuan sebagaimana\n                       dimaksud dalam Pasal 2 ayat (2).\n                                                             sebagaimana                       l2l Pemenuhan kewajiban adat setempat\n                      dimaksud pada ayat (1) dianggap sebanding dengan\n                         pidana denda kategori II.\n                   (3) Dalam hal kewajiban adat sebagaimana dimaksud pada\n                       ayat (1) tidak dipenuhi, pemenuhan kewajiban adat\n                            diganti dengan ganti rugi yang nilainya setara dengan\n                         pidana denda kategori II.\n                                          sebagaimana dimaksud pada                       l4l Dalam hal ganti rugi\n                            ayat (3) tidak dipenuhi, ganti rugi diganti dengan pidana\n                       pengawasan atau pidana kerja sosial.",
+      "proposed_text": "(1) Pidana tambahan berupa pemenuhan kewajiban adat setempat diutamakan jika Tindak Pidana yang dilakukan memenuhi ketentuan sebagaimana dimaksud dalam Pasal 2 ayat (2).\n(2) Pemenuhan kewajiban adat setempat sebagaimana dimaksud pada ayat (1) dianggap sebanding dengan pidana denda kategori II.\n(3) Dalam hal kewajiban adat sebagaimana dimaksud pada ayat (1) tidak dipenuhi, pemenuhan kewajiban adat diganti dengan ganti rugi yang nilainya setara dengan pidana denda kategori II.\n(4) Dalam hal ganti rugi sebagaimana dimaksud pada ayat (3) tidak dipenuhi, ganti rugi diganti dengan pidana pengawasan atau pidana kerja sosial.",
+      "original_pdf_pages": [
+        37
+      ],
+      "proposed_pdf_pages": [
+        37
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 37,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+          "dpi": 200,
+          "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.37 menunjukkan Pasal 96 Ayat (1)–(4) lengkap. OCR menginterleaving teks Ayat (2) dan (4) pada kolom/baseline yang berbeda; label serta urutannya dipulihkan dari tata letak citra."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 10,
+          "line_end": 24
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 93,
+      "unit_id": "UU-1-2023:pasal-97",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "904be6fdf5fc4d881dc32e33e2991518f5276857559e9c5a1133f1000dbf36fc",
+      "before_text": "Pidana tambahan berupa pemenuhan kewajiban adat\n                     setempat dapat dijatuhkan walaupun tidak tercantum dalam\n                 perumusan Tindak Pidana dengan tetap memperhatikan\n                     ketentuan Pasal 2 ayat(21.",
+      "proposed_text": "Pidana tambahan berupa pemenuhan kewajiban adat setempat dapat dijatuhkan walaupun tidak tercantum dalam perumusan Tindak Pidana dengan tetap memperhatikan ketentuan Pasal 2 ayat (2).",
+      "original_pdf_pages": [
+        37
+      ],
+      "proposed_pdf_pages": [
+        37
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 37,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+          "dpi": 200,
+          "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.37 mengonfirmasi teks Pasal 97. Kandidat OCR salah membaca rujukan sebagai ‘ayat (21’; citra menunjukkan ayat (2)."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 26,
+          "line_end": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 94,
+      "unit_id": "UU-1-2023:pasal-98",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a72f693df358672a1133d916ee0ad4e6f2654f03d2a00a1b69434c719ac7eea7",
+      "before_text": "Pidana mati diancamkan secara alternatif sebagai upaya\n                       terakhir untuk mencegah dilakukannya Tindak Pidana dan\n                   mengayomi masyarakat.",
+      "proposed_text": "Pidana mati diancamkan secara alternatif sebagai upaya terakhir untuk mencegah dilakukannya Tindak Pidana dan mengayomi masyarakat.",
+      "original_pdf_pages": [
+        37
+      ],
+      "proposed_pdf_pages": [
+        37
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 37,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+          "dpi": 200,
+          "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+          "use": "reviewed_page"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.37 mengonfirmasi teks Pasal 98 lengkap; hanya spasi tata letak dinormalisasi."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 32,
+          "line_end": 35
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 95,
+      "unit_id": "UU-1-2023:pasal-99",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "b01d1c16c24b184a13cd65e17d3f1f8ee6d0631f71cf9dd295e9ff0061ad59f9",
+      "before_text": "(1) Pidana mati dapat dilaksanakan setelah permohonan\n                             grasi bagi terpidana ditolak Presiden.\n                   (2) Pidana mati sebagaimana dimaksud pada ayat (1) tidak\n                         dilaksanakan Di Muka Umum.\n                   (3) Pidana mati dilaksanakan dengan menembak terpidana\n                       sampai mati oleh regu tembak atau dengan cara lain\n                        yang ditentukan dalam Undang-Undang.\n\n\n                                                        I'NI'trtITEEtA\n                               -38-\n                  (41 Pelaksanaan pidana mati terhadap perempuan hamil,\n                      perempuan yang sedang menyusui bayinya, atau orang\n                     yang sakit jiwa ditunda sampai perempuan tersebut\n                         melahirkan, perempuan tersebut tidak lagi menyusui\n                           bayinya, atau orang yang sakit jiwa tersebut sembuh.",
+      "proposed_text": "(1) Pidana mati dapat dilaksanakan setelah permohonan grasi bagi terpidana ditolak Presiden.\n(2) Pidana mati sebagaimana dimaksud pada ayat (1) tidak dilaksanakan Di Muka Umum.\n(3) Pidana mati dilaksanakan dengan menembak terpidana sampai mati oleh regu tembak atau dengan cara lain yang ditentukan dalam Undang-Undang.\n(4) Pelaksanaan pidana mati terhadap perempuan hamil, perempuan yang sedang menyusui bayinya, atau orang yang sakit jiwa ditunda sampai perempuan tersebut melahirkan, perempuan tersebut tidak lagi menyusui bayinya, atau orang yang sakit jiwa tersebut sembuh.",
+      "original_pdf_pages": [
+        37,
+        38
+      ],
+      "proposed_pdf_pages": [
+        37,
+        38
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 37,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+          "dpi": 200,
+          "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+          "use": "reviewed_page"
+        },
+        {
+          "pdf_page": 38,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p038-200dpi.png",
+          "dpi": 200,
+          "sha256": "d7198312dd1fd8699ae1db9f0ae759f6dce9849b1806d3f2f66d7fbcb2d8c17c",
+          "use": "boundary_context_only_for_session_ordinal_95"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.37–38 menunjukkan Pasal 99 Ayat (1)–(4) lengkap. p.38 hanya diperiksa untuk kelanjutan dan batas Pasal 99; Pasal 100 dan sesudahnya tidak direview atau dimasukkan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 37,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 38,
+          "line_start": 3,
+          "line_end": 7
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}

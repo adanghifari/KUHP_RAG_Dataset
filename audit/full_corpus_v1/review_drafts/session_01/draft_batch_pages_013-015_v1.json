@@ -1,0 +1,637 @@
+{
+  "draft_id": "session_01_pages_013-015_visual_review_v1",
+  "state": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "session_id": "session_01",
+  "assignment_manifest": "audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json",
+  "source_queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "review_method": "Single-pass direct visual inspection of rendered source PDF images at 200 dpi; candidate text was visible during comparison. Not blind independent transcription and not legal-effect review.",
+  "renderer": "Poppler pdftoppm 26.11.0",
+  "reviewed_pdf_pages": [
+    13,
+    14,
+    15
+  ],
+  "rendered_images": [
+    {
+      "pdf_page": 13,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p013-200dpi.png",
+      "dpi": 200,
+      "sha256": "531096712966c361b426abbb4c32717b3a49dd76f76e4b81e70f87d11bb3cf71"
+    },
+    {
+      "pdf_page": 14,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+      "dpi": 200,
+      "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+    },
+    {
+      "pdf_page": 15,
+      "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+      "dpi": 200,
+      "sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+    }
+  ],
+  "units_in_draft": 14,
+  "status_mutation_performed": false,
+  "ledger_changed": false,
+  "queue_changed": false,
+  "batch_registered": false,
+  "limitations": [
+    "Second reviewer not performed.",
+    "No legal-effect review.",
+    "Draft remains subject to user approval; no status or ledger mutation has been applied."
+  ],
+  "entries": [
+    {
+      "session_id": "session_01",
+      "session_ordinal": 22,
+      "unit_id": "UU-1-2023:pasal-26",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "413a930e3e675830768a395f41b37989886eb2b6cfd4558a1acc876ac0d73d8d",
+      "before_text": "(1) Dalam hal Korban Tindak Pidana aduan berada di\n                      bawah pengampuan, yang berhak mengadu merupakan\n                     pengampunya, kecuali bagi Korban Tindak Pidana\n                       aduan yang berada dalam pengampuan karena boros.\n                  (21 Dalam hal pengampu sebagaimana dimaksud pada ayat\n                              (1) tidak ada atau pengampu itu sendiri yang hanrs\n                        diadukan, pengaduan dilakukan oleh suami atau istri\n                        Korban atau keluarga sedarah dalam garis lurus.\n                   (3) Dalam hal suami atau istri Korban atau keluarga\n                          sedarah dalam garis lurus sebagaimana dimaksud pada\n                           ayat (21 tidak ada, pengaduan dilakukan oleh keluarga\n                          sedarah dalam garis menyamping sampai derajat ketiga.",
+      "proposed_text": "(1) Dalam hal Korban Tindak Pidana aduan berada di bawah pengampuan, yang berhak mengadu merupakan pengampunya, kecuali bagi Korban Tindak Pidana aduan yang berada dalam pengampuan karena boros.\n(2) Dalam hal pengampu sebagaimana dimaksud pada ayat (1) tidak ada atau pengampu itu sendiri yang harus diadukan, pengaduan dilakukan oleh suami atau istri Korban atau keluarga sedarah dalam garis lurus.\n(3) Dalam hal suami atau istri Korban atau keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.",
+      "original_pdf_pages": [
+        13
+      ],
+      "proposed_pdf_pages": [
+        13
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 13,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p013-200dpi.png",
+          "dpi": 200,
+          "sha256": "531096712966c361b426abbb4c32717b3a49dd76f76e4b81e70f87d11bb3cf71"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.13 menunjukkan tiga ayat lengkap. Kandidat salah membaca label ayat (2) dan (3) sebagai (21), salah baca “harus”, dan batas unit berhenti di p.13."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_end": 16,
+          "line_start": 4
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 23,
+      "unit_id": "UU-1-2023:pasal-27",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "db113b2db0e0aa6d72f384c7531aca7d76e202a4218fd84a5a5526607b4759c3",
+      "before_text": "Dalam hal Korban Tindak Pidana aduan meninggal dunia,\n                   pengaduan dapat dilakukan oleh Orang T\\ra, anak, suami,\n                   atau istri Korban, kecuali jika Korban sebelumnya secara\n                      tegas tidak menghendaki adanya penuntutan.",
+      "proposed_text": "Dalam hal Korban Tindak Pidana aduan meninggal dunia, pengaduan dapat dilakukan oleh Orang Tua, anak, suami, atau istri Korban, kecuali jika Korban sebelumnya secara tegas tidak menghendaki adanya penuntutan.",
+      "original_pdf_pages": [
+        13
+      ],
+      "proposed_pdf_pages": [
+        13
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 13,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p013-200dpi.png",
+          "dpi": 200,
+          "sha256": "531096712966c361b426abbb4c32717b3a49dd76f76e4b81e70f87d11bb3cf71"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.13 mengonfirmasi teks lengkap; kandidat salah membaca “Orang Tua”."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_end": 22,
+          "line_start": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 24,
+      "unit_id": "UU-1-2023:pasal-28",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "636fabd63e8cec22fb47f2433e792592acb273c86f36b43fe8cc6c03ae1121fc",
+      "before_text": "(1) Pengaduan dilakukan dengan cara menyampaikan\n                         pemberitahuan dan permohonan untuk dituntut.\n                                                                                                                (1)                       l2l Pengaduan sebagaimana dimaksud pada ayat\n                          diajukan secara lisan atau tertulis kepada Pejabat yang\n                         berwenang.",
+      "proposed_text": "(1) Pengaduan dilakukan dengan cara menyampaikan pemberitahuan dan permohonan untuk dituntut.\n(2) Pengaduan sebagaimana dimaksud pada ayat (1) diajukan secara lisan atau tertulis kepada Pejabat yang berwenang.",
+      "original_pdf_pages": [
+        13
+      ],
+      "proposed_pdf_pages": [
+        13
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 13,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p013-200dpi.png",
+          "dpi": 200,
+          "sha256": "531096712966c361b426abbb4c32717b3a49dd76f76e4b81e70f87d11bb3cf71"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.13 menunjukkan Ayat (1) dan (2). Text layer mencampurkan fragmen nomor/teks sehingga label Ayat (2) perlu dibaca dari gambar."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_end": 29,
+          "line_start": 24
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 25,
+      "unit_id": "UU-1-2023:pasal-29",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "5abc5ba848c5e09a204ab18ad9ed09dd8ba844aefb9ca83c453168055f0f78e9",
+      "before_text": "(1) Pengaduan harus diajukan dalam tenggang waktu:\n                      a. 6 (enam) Bulan terhitung sejak tanggal orang yang\n                            berhak mengadu mengetahui adanya Tindak Pidana\n                             jika yang berhak mengadu bertempat tinggal di\n                              wilayah Negara Kesatuan Republik Indonesia; atau\n                      b. 9 (sembilan) Bulan terhitung sejak tanggal orang\n                         yang berhak mengadu mengetahui adanya Tindak\n                              Pidana jika yang berhak mengadu bertempat tinggal\n                                      di luar wilayah Negara Kesatuan Republik Indonesia.\n\n\n\n                                                        l-NIitrIII,FfA\n                               -14-\n                  (21 Jika yang berhak mengadu lebih dari 1 (satu) orang,\n                        tenggang waktu sebagaimana dimaksud pada ayat (1)\n                      dihitung sejak tanggal masing-masing pengadu\n                        mengetahui adanya Tindak Pidana.",
+      "proposed_text": "(1) Pengaduan harus diajukan dalam tenggang waktu:\na. 6 (enam) Bulan terhitung sejak tanggal orang yang berhak mengadu mengetahui adanya Tindak Pidana jika yang berhak mengadu bertempat tinggal di wilayah Negara Kesatuan Republik Indonesia; atau\nb. 9 (sembilan) Bulan terhitung sejak tanggal orang yang berhak mengadu mengetahui adanya Tindak Pidana jika yang berhak mengadu bertempat tinggal di luar wilayah Negara Kesatuan Republik Indonesia.\n(2) Jika yang berhak mengadu lebih dari 1 (satu) orang, tenggang waktu sebagaimana dimaksud pada ayat (1) dihitung sejak tanggal masing-masing pengadu mengetahui adanya Tindak Pidana.",
+      "original_pdf_pages": [
+        13,
+        14
+      ],
+      "proposed_pdf_pages": [
+        13,
+        14
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 13,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p013-200dpi.png",
+          "dpi": 200,
+          "sha256": "531096712966c361b426abbb4c32717b3a49dd76f76e4b81e70f87d11bb3cf71"
+        },
+        {
+          "pdf_page": 14,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+          "dpi": 200,
+          "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+        }
+      ],
+      "visual_findings": [
+        "Citra pp.13–14 menunjukkan Ayat (1) huruf a–b dan kelanjutan Ayat (2). p.13 memiliki cue “(2) Jika ...” saja; bunyi Ayat (2) berada pada p.14. Header/nomor halaman dan artefak tidak termasuk teks."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_end": 40,
+          "line_start": 31
+        },
+        {
+          "pdf_page": 14,
+          "line_end": 6,
+          "line_start": 3
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 26,
+      "unit_id": "UU-1-2023:pasal-30",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "047d4928dd5cbbd750309d49e694ccc7a38ab0f5070cfaa80d7d57d68a41f34e",
+      "before_text": "(1) Pengaduan dapat ditarik kembali oleh pengadu dalam\n                       waktu 3 (tiga) Bulan terhitung sejak tanggal pengaduan\n                           diajukan.\n                  (21 Pengaduan yang ditarik kembali tidak dapat diajukan\n                                    lagi.\n\n                                      Paragraf 8\n                               Alasan Pembenar",
+      "proposed_text": "(1) Pengaduan dapat ditarik kembali oleh pengadu dalam waktu 3 (tiga) Bulan terhitung sejak tanggal pengaduan diajukan.\n(2) Pengaduan yang ditarik kembali tidak dapat diajukan lagi.",
+      "original_pdf_pages": [
+        14
+      ],
+      "proposed_pdf_pages": [
+        14
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 14,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+          "dpi": 200,
+          "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.14 menunjukkan dua ayat lengkap; kandidat mengandung salah baca label Ayat (2) dan membuntutkan heading Paragraf 8 yang bukan bagian Pasal 30."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_end": 13,
+          "line_start": 8
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 27,
+      "unit_id": "UU-1-2023:pasal-31",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "9c1dfedd2212c88f79867dc2afce46c22dca7737cd1273d30f13c316c9b93417",
+      "before_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak\n                   dipidana, jika perbuatan tersebut dilakukan untuk\n                   melaksanakan ketentuan peraturan perundang-undangan.",
+      "proposed_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "original_pdf_pages": [
+        14
+      ],
+      "proposed_pdf_pages": [
+        14
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 14,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+          "dpi": 200,
+          "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.14 mengonfirmasi teks dan batas Pasal 31; heading pasal berikutnya tidak tercakup."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_end": 21,
+          "line_start": 18
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 28,
+      "unit_id": "UU-1-2023:pasal-32",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "7227e03dec6d7faab6d50a584926dd9d75dc97d720383c7c8324e7be8ca5a8ff",
+      "before_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak\n                   dipidana, jika perbuatan tersebut dilakukan untuk\n                 melaksanakan perintah jabatan dari Pejabat yang\n                     berwenang.",
+      "proposed_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.",
+      "original_pdf_pages": [
+        14
+      ],
+      "proposed_pdf_pages": [
+        14
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 14,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+          "dpi": 200,
+          "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.14 mengonfirmasi bunyi Pasal 32 dan batasnya."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_end": 27,
+          "line_start": 23
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 29,
+      "unit_id": "UU-1-2023:pasal-33",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "a6bb4b0da0db2b32bd374e40edef0529304964b6b17370269a734484c8014ae7",
+      "before_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak\n                       dipidana, jika perbuatan tersebut dilakukan karena keadaan\n                       darurat.",
+      "proposed_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "original_pdf_pages": [
+        14
+      ],
+      "proposed_pdf_pages": [
+        14
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 14,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+          "dpi": 200,
+          "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.14 mengonfirmasi bunyi Pasal 33 dan batasnya."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_end": 32,
+          "line_start": 29
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 30,
+      "unit_id": "UU-1-2023:pasal-34",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "2463050ddc535f9962a153b2a2c7998d6f4badbae8919762645e3d5e6267730f",
+      "before_text": "Setiap Orang yang terpaksa melakukan perbuatan yang\n                       dilarang tidak dipidana, jika perbuatan tersebut dilakukan\n                 karena pembelaan terhadap serangan atau ancarnan\n                   serangan seketika yang melawan hukum terhadap diri\n                        sendiri atau orang lain, kehormatan dalam arti kesusilaan,\n                     atau harta benda sendiri atau orang lain.\n\n                                                                                                                        .(\n\n\n\n                                                                                                                                                                                          I f  rl rFIT-l r[I]\n                                                                   i-ili rIrL IITtTIIItrtIIEtrII'tr\n                               -15-",
+      "proposed_text": "Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.",
+      "original_pdf_pages": [
+        14,
+        15
+      ],
+      "proposed_pdf_pages": [
+        14
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 14,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+          "dpi": 200,
+          "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.14 menunjukkan Pasal 34 lengkap. “ancarnan” pada kandidat adalah salah OCR; p.15 hanya cue Pasal 35 dan bukan bagian Pasal 34."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_end": 40,
+          "line_start": 34
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 31,
+      "unit_id": "UU-1-2023:pasal-35",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "89e9003c9e545257c57f9a84cb097725a017ee398f7403c58ee23f2ff485479a",
+      "before_text": "Ketiadaan sifat melawan hukum dari Tindak Pidana\n                    sebagaimana dimaksud dalam Pasal 12 ayal (2) merupakan\n                     alasan pembenar.\n\n                                Bagian Kedua\n                             Pertanggungl awaban Pidana\n\n                                     Paragraf 1\n                         Umum",
+      "proposed_text": "Ketiadaan sifat melawan hukum dari Tindak Pidana sebagaimana dimaksud dalam Pasal 12 ayat (2) merupakan alasan pembenar.",
+      "original_pdf_pages": [
+        15
+      ],
+      "proposed_pdf_pages": [
+        15
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 15,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+          "dpi": 200,
+          "sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.15 mengonfirmasi bunyi Pasal 35. Heading Bagian Kedua dan Paragraf 1 setelahnya bukan bagian pasal."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_end": 12,
+          "line_start": 9
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 32,
+      "unit_id": "UU-1-2023:pasal-36",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "fe8c552bb9560e0fe435523c80f76d061b8e976f30de3b9261f72db82af022a2",
+      "before_text": "(1) Setiap  Orang  hanya  dapat    dimintai\n                      pertanggungjawaban atas Tindak Pidana yang\n                          dilakukan dengan sengaja atau karena kealpaan.\n                  (21 Perbuatan yang dapat dipidana merupakan Tindak\n                       Pidana yang dilakukan dengan sengaja, sedangkan\n                       Tindak Pidana yang dilakukan karena kealpaan dapat\n                           dipidana jika secara tegas ditentukan dalam peraturan\n                        perundang-undangan.",
+      "proposed_text": "(1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan.\n(2) Perbuatan yang dapat dipidana merupakan Tindak Pidana yang dilakukan dengan sengaja, sedangkan Tindak Pidana yang dilakukan karena kealpaan dapat dipidana jika secara tegas ditentukan dalam peraturan perundang-undangan.",
+      "original_pdf_pages": [
+        15
+      ],
+      "proposed_pdf_pages": [
+        15
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 15,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+          "dpi": 200,
+          "sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.15 mengonfirmasi dua ayat lengkap. Kandidat salah membaca label Ayat (2) sebagai (21); teks berakhir pada p.15."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_end": 28,
+          "line_start": 20
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 33,
+      "unit_id": "UU-1-2023:pasal-37",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "ordinary_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "39eb126455565344e7a694047643427c0190cb347aeea7bbec88fc210c0e5f69",
+      "before_text": "Dalam hal ditentukan oleh Undang-Undang, Setiap Orang\n                       dapat:\n                  a.  dipidana semata-mata karena telah dipenuhinya unsur-\n                     unsur Tindak Pidana tanpa memperhatikan adanya\n                          kesalahan; atau\n                  b.  dimintai pertanggungiawaban atas Tindak Pidana yang\n                          dilakukan oleh orang lain.",
+      "proposed_text": "Dalam hal ditentukan oleh Undang-Undang, Setiap Orang dapat:\na. dipidana semata-mata karena telah dipenuhinya unsur-unsur Tindak Pidana tanpa memperhatikan adanya kesalahan; atau\nb. dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan oleh orang lain.",
+      "original_pdf_pages": [
+        15
+      ],
+      "proposed_pdf_pages": [
+        15
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 15,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+          "dpi": 200,
+          "sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.15 menunjukkan dua huruf lengkap. Kandidat salah OCR pada kata “pertanggungjawaban”; pemenggalan baris “unsur-unsur” dipertahankan sebagai kata berhubung sesuai cetakan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_end": 37,
+          "line_start": 30
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 34,
+      "unit_id": "UU-1-2023:pasal-38",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "machine_agreement",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "dd1b92cf82b250db64daae6268e233379d916742bde5f1c5ea4e72f60c621671",
+      "before_text": "Setiap Orang yang pada waktu melakukan Tindak Pidana\n                menyandang disabilitas mental dan/atau disabilitas\n                       intelektual dapat dikurangi pidananya dan/atau dikenai\n                      tindakan.",
+      "proposed_text": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental dan/atau disabilitas intelektual dapat dikurangi pidananya dan/atau dikenai tindakan.",
+      "original_pdf_pages": [
+        15
+      ],
+      "proposed_pdf_pages": [
+        15
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 15,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+          "dpi": 200,
+          "sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.15 mengonfirmasi bunyi Pasal 38 lengkap dan batasnya."
+      ],
+      "proposed_action": "verify_text_and_page_scope_no_text_change",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_end": 43,
+          "line_start": 39
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    },
+    {
+      "session_id": "session_01",
+      "session_ordinal": 35,
+      "unit_id": "UU-1-2023:pasal-39",
+      "law_id": "UU-1-2023",
+      "input_record": "data/curated/normative_units.jsonl",
+      "candidate_class": "critical_text",
+      "reason": null,
+      "baseline_review_status": "needs_review",
+      "before_text_sha256": "bbb8e9fa757a6a7267ff3e717079244b99576806d9ecec24e8ca4561ed7ddfd1",
+      "before_text": "Setiap Orang yang pada waktu melakukan Tindak Pidana\n                menyandang disabilitas mental yang dalam keadaan\n                  kekambuhan akut dan disertai gambaran psikotik dan/ atau\n                         disabilitas intelektual derajat sedang atau berat tidak dapat\n                         dijatuhi pidana, tetapi dapat dikenai tindakan.\n\n\n\n                                      Paragraf 2\n                                Alasan Pemaaf",
+      "proposed_text": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
+      "original_pdf_pages": [
+        15,
+        16
+      ],
+      "proposed_pdf_pages": [
+        15
+      ],
+      "evidence_pdf_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+      "evidence_images": [
+        {
+          "pdf_page": 15,
+          "path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+          "dpi": 200,
+          "sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+        }
+      ],
+      "visual_findings": [
+        "Citra p.15 menunjukkan Pasal 39 lengkap sampai “dikenai tindakan”. “Paragraf 2 ...” adalah cue heading berikutnya dan kandidat scope p.16 tidak diperlukan."
+      ],
+      "proposed_action": "replace_text_and_or_correct_page_scope",
+      "proposed_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_end": 49,
+          "line_start": 44
+        }
+      ],
+      "registration_status": "NOT_REGISTERED",
+      "review_status_changed": false
+    }
+  ]
+}
