@@ -7,3 +7,10 @@ audit/full_corpus_v1/source_review_batches/*.json -text !eol
 audit/full_corpus_v1/agreement_audit/selection.json -text !eol
 audit/recuration_v2/source_review_batches/*.json -text !eol
 audit/recuration_v2/amendment_text_audit_v2/tesseract_ind_pages_009_050.jsonl -text !eol
+
+# Preserve raw bytes used by the RAG snapshot source-hash manifest.
+audit/recuration_v2/recurated_normative_units_v2.jsonl -text !eol
+audit/recuration_v2/normative_review_evidence_v2.jsonl -text !eol
+audit/full_corpus_v1/source_review_retractions.jsonl -text !eol
+audit/recuration_v2/validation.json -text !eol
+source_manifest.json -text !eol
