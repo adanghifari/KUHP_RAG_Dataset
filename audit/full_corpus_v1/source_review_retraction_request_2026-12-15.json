@@ -1,0 +1,18 @@
+{
+  "retracted_at": "2026-12-15T13:37:25+07:00",
+  "reason": "Pre-existing source-review hold shows the frozen unit ID/scope does not map one-to-one to the cited source. The Sesi 4 transcription may match its cited lines, but the hold requires versioned recuration before any terminal status is assigned.",
+  "items": [
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-19:pasal-103:ayat-5",
+      "reason": "The source hold records that this frozen Ayat (5) ID points to the visible Ayat (3) explanation and duplicates the context of the fragment-2 ID. Keep needs_review pending versioned recuration."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-19:pasal-103:ayat-5:fragment-2",
+      "reason": "The source hold records that this frozen Ayat (5) fragment does not establish a one-to-one target mapping with the adjacent visible Ayat (3) and Ayat (5) explanations. Keep needs_review pending versioned recuration."
+    },
+    {
+      "unit_id": "UU-1-2026:penjelasan:pasal-VII:item-43:pasal-466:ayat-5",
+      "reason": "The source hold records that p.68 contains Ayat (3), while the frozen target is Ayat (5); the source locator does not support this ID. Keep needs_review pending versioned recuration."
+    }
+  ]
+}

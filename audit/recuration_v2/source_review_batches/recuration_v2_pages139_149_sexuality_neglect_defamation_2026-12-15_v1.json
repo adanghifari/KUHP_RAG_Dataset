@@ -1,0 +1,520 @@
+{
+  "batch_id": "recuration-v2-uu2023-p139-149-sexuality-neglect-defamation-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi. Inspected complete article wording, ayat/huruf labels, sanctions, page boundaries, and adjacent headings. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 139,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-139.png",
+      "sha256": "4d6be2fcebfa06829efad019b44af4a13d4b9130ebbd96a688613ce6ebf31218",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 140,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-140.png",
+      "sha256": "7c0b159341d3e0f143f16ab2a14ea7f06031c9f3513601e251c39595cf9cf4e2",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 141,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-141.png",
+      "sha256": "07b0dd69184e977277caf595c42ab57b44fb616601910cf1c02d3ce2394c45e6",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 142,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-142.png",
+      "sha256": "5d7b34f3303e5e3839ae6813a6da2b1f351d2de193d7b02ad36e8f717d097819",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 143,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-143.png",
+      "sha256": "f54044c43049cc94ffa89e797656a6af00505f4c6f8e167a615afab63bb2a24e",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 144,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-144.png",
+      "sha256": "ddb2695bffac8c448d90bd80d7ddf9b5799abd893f33cd6ce711cc1fc94b0257",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 145,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-145.png",
+      "sha256": "d6f9830a57b32051d32da7184dccd21b83681153909c0316d31919f044f687b1",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 146,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-146.png",
+      "sha256": "3e853bb02cc97a73f5be503bcf48a8a7ab0b31036f2974a757b44cb118cf5b20",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 147,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-147.png",
+      "sha256": "729c7504559b70497dbed4e2d3bd1be593a9d6d6c5611a6bb7fed4d9fc9a5810",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 148,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-148.png",
+      "sha256": "69fdc5a2fef67f4645856926b5d20fcf49ce08eb157fd48c5224e0c55a434184",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 149,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-149.png",
+      "sha256": "3ae9ed30318568f59904116f321dd20ae2f97740d306aa109211cce69bc2e2a8",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-405",
+      "before_text_sha256": "27011d09e4fc0de8fa35c535d1bcdb85ec9554e55ef06a66cdaae6895b09cf43",
+      "before_source_spans": [
+        {
+          "pdf_page": 139,
+          "line_start": 6,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Setiap Orang sebagaimana dimaksud dalam Pasal 403 dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf d dan/atau huruf e.",
+      "verified_pdf_pages": [
+        139
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 139,
+          "line_start": 6,
+          "line_end": 10
+        }
+      ],
+      "source_image_pages": [
+        139
+      ],
+      "finding": "Visual p.139 confirms the full article and excludes BAB/Bagian headings that contaminated the baseline span."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-407",
+      "before_text_sha256": "7ba546d73d68e63453c12a620bc04d49b6e273ffc8befe14c3ba44101be6f4c6",
+      "before_source_spans": [
+        {
+          "pdf_page": 139,
+          "line_start": 29,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 140,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang memproduksi, membuat, memperbanyak, menggandakan, menyebarluaskan, menyiarkan, mengimpor, mengekspor, menawarkan, memperjualbelikan, menyewakan, atau menyediakan Pornografi, dipidana dengan pidana penjara paling singkat 6 (enam) Bulan dan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling sedikit kategori IV dan pidana denda paling banyak kategori VI.\n(2) Perbuatan sebagaimana dimaksud pada ayat (1) tidak dipidana jika merupakan karya seni, budaya, olahraga, kesehatan, dan/atau ilmu pengetahuan.",
+      "verified_pdf_pages": [
+        139
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 139,
+          "line_start": 29,
+          "line_end": 40
+        }
+      ],
+      "source_image_pages": [
+        139
+      ],
+      "finding": "Visual p.139 confirms both ayat; corrected the ayat (2) label and removed the following section heading mistakenly included by baseline spans."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-411",
+      "before_text_sha256": "3a0ecfb7c49ecc8d230edeba805a7eabc92d927e1eb9a9218a9e329a59f0f808",
+      "before_source_spans": [
+        {
+          "pdf_page": 140,
+          "line_start": 41,
+          "line_end": 49
+        },
+        {
+          "pdf_page": 141,
+          "line_start": 1,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan persetubuhan dengan orang yang bukan suami atau istrinya, dipidana karena perzinaan, dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.\n(2) Terhadap Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dilakukan penuntutan kecuali atas pengaduan:\na. suami atau istri bagi orang yang terikat perkawinan.\nb. Orang Tua atau anaknya bagi orang yang tidak terikat perkawinan.\n(3) Terhadap pengaduan sebagaimana dimaksud pada ayat (2) tidak berlaku ketentuan sebagaimana dimaksud dalam Pasal 25, Pasal 26, dan Pasal 30.\n(4) Pengaduan dapat ditarik kembali selama pemeriksaan di sidang pengadilan belum dimulai.",
+      "verified_pdf_pages": [
+        140,
+        141
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 140,
+          "line_start": 41,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 141,
+          "line_start": 3,
+          "line_end": 13
+        }
+      ],
+      "source_image_pages": [
+        140,
+        141
+      ],
+      "finding": "Visual pp.140–141 confirms all four ayat and the complaint clauses; corrected ayat labels and OCR “lagi” to the printed “bagi”."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-415",
+      "before_text_sha256": "961aa62a13f594921b48b11bd048ed9ed6e28d9723e2fff1507157dbe6bfac62",
+      "before_source_spans": [
+        {
+          "pdf_page": 142,
+          "line_start": 28,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 9 (sembilan) tahun, Setiap Orang yang:\na. melakukan perbuatan cabul dengan seseorang yang diketahui orang tersebut pingsan atau tidak berdaya; atau\nb. melakukan perbuatan cabul dengan seseorang yang diketahui atau patut diduga Anak.",
+      "verified_pdf_pages": [
+        142
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 142,
+          "line_start": 28,
+          "line_end": 35
+        }
+      ],
+      "source_image_pages": [
+        142
+      ],
+      "finding": "Visual p.142 confirms both lettered clauses; corrected OCR corruption in “seseorang”."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-416",
+      "before_text_sha256": "2c1f50f538bb34ca6aa35795071acc9a8ba330378a1af2ad9ac5e200621656c2",
+      "before_source_spans": [
+        {
+          "pdf_page": 142,
+          "line_start": 37,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 143,
+          "line_start": 1,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "(1) Jika salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 414 dan Pasal 415 mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(2) Jika salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 414 dan Pasal 415 mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "verified_pdf_pages": [
+        142,
+        143
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 142,
+          "line_start": 37,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 143,
+          "line_start": 5,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        142,
+        143
+      ],
+      "finding": "Visual pp.142–143 confirms both ayat and the page break; corrected ayat labels and removed page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-418",
+      "before_text_sha256": "9f555205a0c9219899e621302cab320d1f00008dfbfe97b5dbaa1fe5c0c37168",
+      "before_source_spans": [
+        {
+          "pdf_page": 143,
+          "line_start": 17,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan percabulan dengan Anak kandung, Anak tirinya, Anak angkatnya, atau Anak di bawah pengawasannya yang dipercayakan padanya untuk diasuh atau dididik, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(2) Dipidana dengan pidana penjara paling lama 12 (dua belas) tahun:\na. Pejabat yang melakukan percabulan dengan bawahannya atau dengan orang yang dipercayakan atau diserahkan padanya untuk dijaga; atau\nb. dokter, guru, pegawai, pengurus, atau petugas pada lembaga pemasyarakatan, lembaga negara, tempat latihan karya, rumah pendidikan, rumah yatim dan/atau piatu, rumah sakit jiwa, atau panti sosial yang melakukan perbuatan cabul dengan orang yang dimasukkan ke lembaga, rumah, atau panti tersebut.",
+      "verified_pdf_pages": [
+        143
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 143,
+          "line_start": 17,
+          "line_end": 34
+        }
+      ],
+      "source_image_pages": [
+        143
+      ],
+      "finding": "Visual p.143 confirms both ayat and clauses a–b; corrected ayat (2) marker and excluded the following paragraph heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-423",
+      "before_text_sha256": "1774f4c77870d3171069bbe46144f54734f682e30c97d1876ee8fb977ce809f7",
+      "before_source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 28,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Tindak Pidana sebagaimana dimaksud dalam Pasal 414 sampai dengan Pasal 422 merupakan tindak pidana kekerasan seksual.",
+      "verified_pdf_pages": [
+        144
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 28,
+          "line_end": 31
+        }
+      ],
+      "source_image_pages": [
+        144
+      ],
+      "finding": "Visual p.144 confirms the complete cross-reference sentence and removes the next section heading from the baseline span."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-424",
+      "before_text_sha256": "c1a1fbe5d9000efec8cec8ace5f730785a9d61b0346c1faca825024e1a520501",
+      "before_source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 35,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 145,
+          "line_start": 1,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menjual atau memberi minuman atau bahan yang memabukkan kepada orang yang sedang dalam keadaan mabuk, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.\n(2) Setiap Orang yang menjual atau memberi minuman atau bahan yang memabukkan kepada Anak, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori II.\n(3) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang meminum atau memakai bahan yang memabukkan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori III.\n(4) Jika perbuatan sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3):\na. mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori IV; atau\nb. mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n(5) Jika pelaku Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) melakukan perbuatan tersebut dalam menjalankan pekerjaannya maka dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.",
+      "verified_pdf_pages": [
+        144,
+        145
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 35,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 145,
+          "line_start": 5,
+          "line_end": 25
+        }
+      ],
+      "source_image_pages": [
+        144,
+        145
+      ],
+      "finding": "Visual pp.144–145 confirms ayat (1)–(5), sanctions, and lettered outcomes; corrected OCR labels and excluded the next section heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-425",
+      "before_text_sha256": "f0fc91f2f51348ee160e18ba10a71aefcfd365aadfd626a7135024157881595a",
+      "before_source_spans": [
+        {
+          "pdf_page": 145,
+          "line_start": 30,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 146,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang memberikan atau menyerahkan kepada orang lain anak yang ada di bawah kekuasaannya yang sah dan belum berumur 12 (dua belas) tahun, padahal diketahui bahwa anak tersebut akan dimanfaatkan untuk melakukan perbuatan meminta minta atau untuk melakukan pekerjaan yang berbahaya atau yang dapat membahayakan kesehatannya, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.\n(2) Setiap Orang yang menerima anak untuk dimanfaatkan sebagaimana dimaksud pada ayat (1), dipidana dengan pidana yang sama.",
+      "verified_pdf_pages": [
+        145
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 145,
+          "line_start": 30,
+          "line_end": 43
+        }
+      ],
+      "source_image_pages": [
+        145
+      ],
+      "finding": "Visual p.145 confirms ayat (1) and (2); separated the ayat label from OCR-interleaved text and excluded the following section heading/page."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-426",
+      "before_text_sha256": "244fdeb4861d1ba18167b12eb6aa22423acf6544defab4f996f95584ff8b4616",
+      "before_source_spans": [
+        {
+          "pdf_page": 146,
+          "line_start": 8,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 9 (sembilan) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang tanpa izin:\na. menawarkan atau memberi kesempatan untuk main judi dan menjadikan sebagai mata pencaharian atau turut serta dalam perusahaan perjudian;\nb. menawarkan atau memberi kesempatan kepada umum untuk main judi atau turut serta dalam perusahaan perjudian, terlepas dari ada tidaknya suatu syarat atau tata cara yang harus dipenuhi untuk menggunakan kesempatan tersebut; atau\nc. menjadikan turut serta pada permainan judi sebagai mata pencaharian.\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam menjalankan profesi, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.",
+      "verified_pdf_pages": [
+        146
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 146,
+          "line_start": 8,
+          "line_end": 25
+        }
+      ],
+      "source_image_pages": [
+        146
+      ],
+      "finding": "Visual p.146 confirms ayat (1), clauses a–c, and ayat (2); corrected “izin” and OCR-corrupted words, excluding the next BAB."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-427",
+      "before_text_sha256": "679528ae97019bdb2c8a39f9baf3447b9a5bbe98df145398bd76914e6774c0b5",
+      "before_source_spans": [
+        {
+          "pdf_page": 146,
+          "line_start": 27,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Setiap Orang yang menggunakan kesempatan main judi yang diadakan tanpa izin, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori III.",
+      "verified_pdf_pages": [
+        146
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 146,
+          "line_start": 27,
+          "line_end": 31
+        }
+      ],
+      "source_image_pages": [
+        146
+      ],
+      "finding": "Visual p.146 confirms the complete sentence and category III; removed following BAB heading from the source span."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-429",
+      "before_text_sha256": "c7e8da5d45c87f9a38267a37c0e47d0fd8a4d9c529e24aae32271ab18ec93c7f",
+      "before_source_spans": [
+        {
+          "pdf_page": 147,
+          "line_start": 17,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang meninggalkan anak yang belum berumur 7 (tujuh) tahun dengan maksud untuk melepaskan tanggung jawab atas anak tersebut, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori IV.\n(2) Setiap Orang sebagaimana dimaksud pada ayat (1) dipidana dengan:\na. pidana penjara paling lama 7 (tujuh) tahun, jika perbuatan tersebut mengakibatkan Luka Berat; atau\nb. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut mengakibatkan mati.\n(3) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) dan ayat (2) dilakukan oleh Ayah atau ibu dari anak sebagaimana dimaksud pada ayat (1), pidananya dapat ditambah 1/3 (satu per tiga).",
+      "verified_pdf_pages": [
+        147
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 147,
+          "line_start": 17,
+          "line_end": 33
+        }
+      ],
+      "source_image_pages": [
+        147
+      ],
+      "finding": "Visual p.147 confirms ayat (1)–(3) and aggravating outcomes; corrected ayat markers, number word, and fraction formatting from OCR."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-432",
+      "before_text_sha256": "d19e25bbd3a0f074b4cc82f6666645daa1e71802c90f26bb2f923df9748da018",
+      "before_source_spans": [
+        {
+          "pdf_page": 148,
+          "line_start": 12,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Setiap Orang yang ketika menyaksikan ada orang yang sedang menghadapi bahaya maut tidak memberi pertolongan yang dapat diberikan kepadanya tanpa menimbulkan bahaya bagi dirinya atau orang lain, jika orang tersebut mati, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        148
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 148,
+          "line_start": 12,
+          "line_end": 18
+        }
+      ],
+      "source_image_pages": [
+        148
+      ],
+      "finding": "Visual p.148 confirms the complete article and sanction; removed next BAB and section headings from baseline span."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-433",
+      "before_text_sha256": "226087b6ded4a3225093d4196c4834bd6e1de6ff6d6fa2f0378f3954d05251ec",
+      "before_source_spans": [
+        {
+          "pdf_page": 148,
+          "line_start": 26,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 149,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang dengan lisan menyerang kehormatan atau nama baik orang lain dengan cara menuduhkan suatu hal, dengan maksud supaya hal tersebut diketahui umum, dipidana karena pencemaran, dengan pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II.\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) dilakukan dengan tulisan atau gambar yang disiarkan, dipertunjukkan, atau ditempelkan di tempat umum, dipidana karena pencemaran tertulis, dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III.\n(3) Perbuatan sebagaimana dimaksud pada ayat (1) dan ayat (2) tidak dipidana jika dilakukan untuk kepentingan umum atau karena terpaksa membela diri.",
+      "verified_pdf_pages": [
+        148
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 148,
+          "line_start": 26,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        148
+      ],
+      "finding": "Visual p.148 confirms all three ayat; corrected OCR ayat (1) marker and removed following section teaser/page contamination."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-434",
+      "before_text_sha256": "b8fde5c239fb8f5733b2d37377566444ba57988e4bae33f01573c9c0765c8d07",
+      "before_source_spans": [
+        {
+          "pdf_page": 149,
+          "line_start": 6,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "(1) Jika Setiap Orang sebagaimana dimaksud dalam Pasal 433 diberi kesempatan membuktikan kebenaran hal yang dituduhkan tetapi tidak dapat membuktikannya, dan tuduhan tersebut bertentangan dengan yang diketahuinya, dipidana karena fitnah, dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.\n(2) Pembuktian kebenaran tuduhan sebagaimana dimaksud pada ayat (1), hanya dapat dilakukan dalam hal:\na. hakim memandang perlu untuk memeriksa kebenaran tuduhan tersebut guna mempertimbangkan keterangan terdakwa bahwa terdakwa melakukan perbuatan tersebut untuk kepentingan umum atau karena terpaksa untuk membela diri; atau\nb. Pejabat dituduh melakukan suatu hal dalam menjalankan tugas jabatannya.\n(3) Pembuktian sebagaimana dimaksud pada ayat (2) tidak dapat dilakukan jika hal yang dituduhkan tersebut hanya dapat dituntut atas pengaduan, sedangkan pengaduan tidak diajukan.",
+      "verified_pdf_pages": [
+        149
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 149,
+          "line_start": 6,
+          "line_end": 28
+        }
+      ],
+      "source_image_pages": [
+        149
+      ],
+      "finding": "Visual p.149 confirms all three ayat and clauses a–b; corrected OCR ayat label and spacing without adding the next Pasal."
+    }
+  ]
+}

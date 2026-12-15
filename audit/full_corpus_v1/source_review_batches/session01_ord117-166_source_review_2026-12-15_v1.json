@@ -1,0 +1,1086 @@
+{
+  "batch_id": "session01-ord117-166-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:46:44+07:00",
+  "review_method": "Archived Sesi 1 drafts document a single-pass direct visual source review with candidate text visible. This batch carries forward that reviewed transcription and image evidence. Current preparation performs conservative locator alignment to PyMuPDF page lines and excludes low-confidence/stale rows. It is not a blind re-transcription or an independent second review; no legal-effect review was performed.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session01_ord117-166_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 51,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+      "image_sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96"
+    },
+    {
+      "pdf_page": 52,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p052-200dpi.png",
+      "image_sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b"
+    },
+    {
+      "pdf_page": 53,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p053-200dpi.png",
+      "image_sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b"
+    },
+    {
+      "pdf_page": 54,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p054-200dpi.png",
+      "image_sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc"
+    },
+    {
+      "pdf_page": 55,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p055-200dpi.png",
+      "image_sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb"
+    },
+    {
+      "pdf_page": 58,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p058-200dpi.png",
+      "image_sha256": "cf74694e407788338db0446cb1d0b22222d1d82493d53df7400323f7a0c69d11"
+    },
+    {
+      "pdf_page": 59,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p059-400dpi.png",
+      "image_sha256": "2e59b3c9f4390dd11fd41a84ecc2df016449307a77825563f162344b6559e1f4"
+    },
+    {
+      "pdf_page": 60,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p060-200dpi.png",
+      "image_sha256": "163e0fc2dde4364a152a5380bb44068eda6f35f9aa2fbf52c07e874d95e97fe0"
+    },
+    {
+      "pdf_page": 61,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p061-200dpi.png",
+      "image_sha256": "e8a915f19a990d96a7d941f4e83f7150b441a72bedf703380a94f3aeba103944"
+    },
+    {
+      "pdf_page": 62,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p062-400dpi.png",
+      "image_sha256": "e8f6e2a2f86c78af4a86c1544c37d8551bd8459e0c19d0260271e37a0fcee422"
+    },
+    {
+      "pdf_page": 63,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p063-200dpi.png",
+      "image_sha256": "d039c9cf12cddabc06adf70525d1b49ce4bae7fbfe94f9e6353a42057c2bf912"
+    },
+    {
+      "pdf_page": 64,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p064-200dpi.png",
+      "image_sha256": "599560f0fd40cc31f0bb5713b621385139ebb3c4d31dcca4cba25a2aa4fec5ba"
+    },
+    {
+      "pdf_page": 65,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p065-200dpi.png",
+      "image_sha256": "53a6c41bbe5446be6e53fff48604b7ed620b100b2971fa5067dcab5a59a3e1a1"
+    },
+    {
+      "pdf_page": 66,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p066-200dpi.png",
+      "image_sha256": "1e3881e06c52588a321173344f514caeb81c759d120829095f8dc079e184cf13"
+    },
+    {
+      "pdf_page": 67,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p067-200dpi.png",
+      "image_sha256": "a34d4af4f5554fae3465a2d69448753cc22847c06b025294945e6872569cc521"
+    },
+    {
+      "pdf_page": 68,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p068-200dpi.png",
+      "image_sha256": "a9e698fbfdaf2a467c9854b339b78a7c5de26607c41bbd86e81108ab5cd9f324"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-142",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        51
+      ],
+      "expected_before_text_sha256": "eb19cdd21c0b6ccb11cea52fb1d5214b82894addd7c90357d9f3444c645bc37e",
+      "verified_pdf_pages": [
+        51
+      ],
+      "image_pages": [
+        51
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 21,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "(1) Kewenangan pelaksanaan pidana gugur karena kedaluwarsa setelah berlaku tenggang waktu yang sama dengan tenggang waktu kedaluwarsa kewenangan menuntut sebagaimana dimaksud dalam Pasal 136 ditambah 1/3 (satu per tiga).\n(2) Tenggang waktu kedaluwarsa pelaksanaan pidana harus melebihi lama pidana yang dijatuhkan kecuali untuk pidana penjara seumur hidup.\n(3) Pelaksanaan pidana mati tidak mempunyai tenggang waktu kedaluwarsa.\n(4) Jika pidana mati diubah menjadi pidana penjara seumur hidup sebagaimana dimaksud dalam Pasal 101, kewenangan pelaksanaan pidana gugur karena kedaluwarsa setelah lewat waktu yang sama dengan tenggang waktu kedaluwarsa kewenangan menuntut sebagaimana dimaksud dalam Pasal 136 ayat (1) huruf e ditambah 1/3 (satu per tiga) dari tenggang waktu kedaluwarsa tersebut.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.51 menunjukkan Pasal 142 Ayat (1)–(4) lengkap. Kandidat OCR merusak label Ayat (2) dan (4), serta menyisipkan teks batas halaman; semua nilai dan rujukan dicocokkan pada citra. Locator alignment audit matched 0.982 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-143",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        51,
+        52
+      ],
+      "expected_before_text_sha256": "687c8227d840c00a75f2f6686c7a53b2a1f242a1291145dd6be4c79658fda395",
+      "verified_pdf_pages": [
+        51,
+        52
+      ],
+      "image_pages": [
+        51,
+        52
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 41,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 52,
+          "line_start": 8,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Tenggang waktu kedaluwarsa pelaksanaan pidana dihitung keesokan harinya sejak putusan pengadilan dapat dilaksanakan.\n(2) Apabila terpidana melarikan diri sewaktu menjalani pidana maka tenggang waktu kedaluwarsa dihitung keesokan harinya sejak tanggal terpidana tersebut melarikan diri.\n(3) Apabila pembebasan bersyarat terhadap narapidana dicabut, tenggang waktu kedaluwarsa dihitung keesokan harinya sejak tanggal pencabutan.\n(4) Tenggang waktu kedaluwarsa pelaksanaan pidana ditunda selama:\na. pelaksanaan pidana tersebut ditunda berdasarkan peraturan perundang-undangan; atau\nb. terpidana dirampas kemerdekaannya meskipun perampasan kemerdekaan tersebut berkaitan dengan putusan pengadilan untuk Tindak Pidana lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.51–52 menunjukkan Pasal 143 Ayat (1)–(4) lengkap dan lintas halaman. Ayat (3)–(4) berlanjut pada p.52; label Ayat (4) dan butir a–b dipastikan secara visual. Locator alignment audit matched 0.988 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-144",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        52
+      ],
+      "expected_before_text_sha256": "01f89c9a66066aa8bea7f8f72593abaa7bad9df48059b09798f38a8091191669",
+      "verified_pdf_pages": [
+        52
+      ],
+      "image_pages": [
+        52
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 23,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Tindak Pidana adalah termasuk juga permufakatan jahat, persiapan, percobaan, dan pembantuan melakukan Tindak Pidana, kecuali ditentukan lain dalam Undang-Undang.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.52 mengonfirmasi teks Pasal 144 lengkap; hanya pemenggalan baris yang dinormalisasi. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-146",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        52
+      ],
+      "expected_before_text_sha256": "99d380e56faeb9d654ac47514e2b33ae52f69e428d2759aaff96167e95f668f0",
+      "verified_pdf_pages": [
+        52
+      ],
+      "image_pages": [
+        52
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 32,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Korporasi adalah kumpulan terorganisasi dari orang dan/atau kekayaan, baik merupakan badan hukum yang berbentuk perseroan terbatas, yayasan, perkumpulan, koperasi, badan usaha milik negara, badan usaha milik daerah, badan usaha milik desa, atau yang disamakan dengan itu, maupun perkumpulan yang tidak berbadan hukum atau badan usaha yang berbentuk firma, persekutuan komanditer, atau yang disamakan dengan itu.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.52 mengonfirmasi teks Pasal 146 lengkap. Istilah, daftar badan, dan kapitalisasi dicocokkan dengan citra. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-147",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        52
+      ],
+      "expected_before_text_sha256": "0d41e8f8ba6d54b345c0203019f344d4693db05d2d94d2415c5072f5e6fb3df0",
+      "verified_pdf_pages": [
+        52
+      ],
+      "image_pages": [
+        52
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 41,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Barang adalah benda berwujud atau tidak berwujud, benda bergerak atau tidak bergerak termasuk air dan uang giral, aliran listrik, gas, data, dan program Komputer.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.52 mengonfirmasi teks Pasal 147 lengkap, termasuk kapitalisasi ‘Komputer’. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-148",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        52,
+        53
+      ],
+      "expected_before_text_sha256": "99ea5dcf3f8f7afe42b33649d2feb06973ffc464b313743a52fb09232514018a",
+      "verified_pdf_pages": [
+        52
+      ],
+      "image_pages": [
+        52
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 46,
+          "line_end": 49
+        }
+      ],
+      "verified_text": "Surat adalah dokumen yang ditulis di atas kertas, termasuk juga dokumen atau data yang tertulis atau tersimpan dalam disket, pita magnetik, atau media penyimpan Komputer atau media penyimpan data elektronik lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.52 menunjukkan Pasal 148 selesai pada p.52. Kandidat OCR merusak kata ‘penyimpan’ dan meluas sampai p.53; p.53 dilampirkan sebagai konteks batas karena dimulai dengan Pasal 149. Locator alignment audit matched 0.968 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-149",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        53
+      ],
+      "expected_before_text_sha256": "1f1a174746ae3a5a0ad4552d0f2e732074c3e919c982e6d2bb490302aa0ba5ba",
+      "verified_pdf_pages": [
+        53
+      ],
+      "image_pages": [
+        53
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 10,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Korban adalah orang yang mengalami penderitaan fisik dan mental dan/atau kerugian ekonomi yang diakibatkan oleh Tindak Pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.53 mengonfirmasi bunyi Pasal 149 lengkap. Kapitalisasi dan ejaan mengikuti citra. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-154",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        53,
+        54
+      ],
+      "expected_before_text_sha256": "05f62740c2ff16c6f87fe86b3c99cbfdad037fcc2cdf3893718307af390261fd",
+      "verified_pdf_pages": [
+        53
+      ],
+      "image_pages": [
+        53
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 30,
+          "line_end": 47
+        }
+      ],
+      "verified_text": "Pejabat adalah setiap warga negara Indonesia yang telah memenuhi syarat yang ditentukan, diangkat oleh pejabat yang berwenang dan diserahi tugas negara, atau diserahi tugas lain oleh negara, dan digaji berdasarkan ketentuan peraturan perundang-undangan, yaitu:\na. aparatur sipil negara, anggota Kepolisian Negara Republik Indonesia, dan anggota Tentara Nasional Indonesia;\nb. pejabat negara;\nc. pejabat publik;\nd. pejabat daerah;\ne. orang yang menerima gaji atau upah dari keuangan negara atau daerah;\nf. orang yang menerima gaji atau upah dari Korporasi yang seluruh atau sebagian besar modalnya milik negara atau daerah; atau\ng. pejabat lain yang ditentukan berdasarkan peraturan perundang-undangan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.53 menunjukkan Pasal 154 lengkap dengan huruf a–g dan berakhir pada p.53. Kandidat salah OCR pada kata ‘seluruh’ dan ‘sebagian’; p.54 dilampirkan hanya sebagai konteks karena halaman itu memulai Pasal 155. Locator alignment audit matched 0.980 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-155",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        54
+      ],
+      "expected_before_text_sha256": "4688351de3a517a0b9ca66c4cb91e338501d7d0c377c5881072ac24731488036",
+      "verified_pdf_pages": [
+        54
+      ],
+      "image_pages": [
+        54
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 11,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Luka Berat adalah:\na. sakit atau luka yang tidak ada harapan untuk sembuh dengan sempurna atau yang dapat menimbulkan bahaya maut;\nb. terus-menerus tidak cakap lagi melakukan tugas, jabatan, atau pekerjaan;\nc. tidak dapat menggunakan lagi salah satu panca indera atau salah satu anggota tubuh;\nd. cacat berat atau cacat permanen;\ne. lumpuh;\nf. daya pikir terganggu selama lebih dari 4 (empat) minggu;\ng. gugur atau matinya kandungan; atau\nh. rusaknya fungsi reproduksi.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.54 menunjukkan Pasal 155 lengkap dengan huruf a–h. Ejaan, nomor huruf, dan angka 4 (empat) dicocokkan secara visual; unit berakhir sebelum Pasal 156. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-156",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        54
+      ],
+      "expected_before_text_sha256": "b0f69411f86b2e0dcd4df357f2ee498fbf96d168d3d29df696b9838df7d0dbf8",
+      "verified_pdf_pages": [
+        54
+      ],
+      "image_pages": [
+        54
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 27,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Kekerasan adalah setiap perbuatan dengan atau tanpa\n                 menggunakan kekuatan fisik yang menimbulkan bahaya\n                     bagi badan atau nyawa, mengakibatkan penderitaan fisik,\n                    seksual, atau psikologis, dan merampas kemerdekaan,\n                   termasuk menjadikan orang pingsan atau tidak berdaya.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.54 menunjukkan Pasal 156 lengkap pada satu halaman. Bunyi kalimat, termasuk frasa kekuatan fisik dan akibatnya, cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-157",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        54
+      ],
+      "expected_before_text_sha256": "0dc44de6d8a41543df97b08e6ee188fadfb2aac5e8d11881fb5196721798b14c",
+      "verified_pdf_pages": [
+        54
+      ],
+      "image_pages": [
+        54
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 34,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Ancaman Kekerasan adalah setiap perbuatan berupa\n                    ucapan, tulisan, gambar, simbol, atau gerakan tubuh, baik\n                   dengan maupun tanpa menggunakan sarana dalam bentuk\n                       elektronik atau nonelektronik yang dapat menimbulkan rasa\n                        takut, cemas, atau khawatir akan dilakukannya Kekerasan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.54 menunjukkan Pasal 157 lengkap. Istilah nonelektronik dan susunan unsur ancaman cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-158",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        54
+      ],
+      "expected_before_text_sha256": "8f87c3d457209ad48a25409b37ffe84bd0ba44147040cab1ed39846676cb31c6",
+      "verified_pdf_pages": [
+        54
+      ],
+      "image_pages": [
+        54
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 41,
+          "line_end": 46
+        }
+      ],
+      "verified_text": "Di Muka Umum adalah di suatu tempat atau Ruang yang\n                   dapat dilihat, didatangi, diketahui, atau disaksikan oleh\n                  orang lain baik secara langsung maupun secara tidak\n                   langsung melalui media elektronik yang membuat publik\n                 dapat mengakses Informasi Elektronik atau dokumen\n                        elektronik.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.54 menunjukkan Pasal 158 lengkap. Ejaan kapitalisasi istilah dan frasa media elektronik cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-162",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        55
+      ],
+      "expected_before_text_sha256": "e518b3c1b1a6a007c90db734658ef3d0f3354bde4464b95020883bb27d2c7d76",
+      "verified_pdf_pages": [
+        55
+      ],
+      "image_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 13,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Waktu Perang adalah termasuk waktu di mana bahaya\n                    Perang mengancam dan/atau ada perintah untuk mobilisasi\n                    Tentara Nasional Indonesia dan selama keadaan mobilisasi\n                       tersebut masih berlangsung.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.55 menunjukkan Pasal 162 lengkap. Frasa dan/atau, nama Tentara Nasional Indonesia, dan akhir kalimat cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-165",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        55
+      ],
+      "expected_before_text_sha256": "d1b1df44b69b4750ddbb7f74a606baeb3c799d3ebbaf12c7acb3b0d50a46974c",
+      "verified_pdf_pages": [
+        55
+      ],
+      "image_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 27,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Memanjat adalah termasuk Masuk dengan melalui lubang\n                   yang sudah ada tetapi tidak untuk tempat orang lewat, atau\n                  Masuk melalui lubang dalam tanah yang sengaja digali, atau\n                 Masuk melalui atau menyeberangi selokan atau parit yang\n                   gunanya sebagai pembatas halaman.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.55 menunjukkan Pasal 165 lengkap dengan tiga cara yang disebutkan; daftar berakhir sebelum Pasal 166 dan cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-166",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        55
+      ],
+      "expected_before_text_sha256": "cc07e11f1a195b4a480e1292f07cc9f2206f779db0c916e78a7079c5b8c68389",
+      "verified_pdf_pages": [
+        55
+      ],
+      "image_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 34,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Anak Kunci Palsu adalah anak kunci duplikat termasuk juga segala perkakas, sistem elektronik, atau yang disamakan dengan itu yang tidak dimaksudkan untuk membuka kunci yang digunakan untuk membuka kunci.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.55 terbaca “yang digunakan untuk membuka kunci”. Kandidat memuat salah baca OCR “digunalan”; proposed text mengoreksinya menjadi “digunakan”. Locator alignment audit matched 0.966 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-187",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        58,
+        59
+      ],
+      "expected_before_text_sha256": "bd33c2056a8aa3972cc59a8c439263c57faf36d70d0a56ce87ce019ee0491bce",
+      "verified_pdf_pages": [
+        58
+      ],
+      "image_pages": [
+        58
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 58,
+          "line_start": 38,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Ketentuan dalam Bab I sampai dengan Bab V Buku Kesatu berlaku juga bagi perbuatan yang dapat dipidana menurut peraturan perundang-undangan lain, kecuali ditentukan lain menurut Undang-Undang.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 187 berakhir di p.58 pada Undang-Undang. p.59 memulai Buku Kedua dan judul bagian; teks itu dikeluarkan dari kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-188",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        59,
+        60
+      ],
+      "expected_before_text_sha256": "4b96477a364e1b01cfcf1149e3120c7bc46c2a483b79d087454a9d59ed4c2fb7",
+      "verified_pdf_pages": [
+        59,
+        60
+      ],
+      "image_pages": [
+        59,
+        60
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 59,
+          "line_start": 18,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 60,
+          "line_start": 2,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyebarkan dan mengembangkan ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila Di Muka Umum dengan lisan atau tulisan termasuk menyebarkan atau mengembangkan melalui media apa pun, dipidana dengan pidana penjara paling lama 4 (empat) tahun.\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan dengan maksud mengubah atau mengganti Pancasila sebagai dasar negara, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n(3) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) atau ayat (2) mengakibatkan terjadinya kerusuhan dalam masyarakat atau kerugian Harta Kekayaan, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.\n(4) Dalam hal perbuatan sebagaimana dimaksud pada ayat (3) mengakibatkan orang menderita Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(5) Dalam hal perbuatan sebagaimana dimaksud pada ayat (3) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(6) Tidak dipidana orang yang melakukan kajian terhadap ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila untuk kepentingan ilmu pengetahuan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra 400 dpi p.59 digunakan untuk membaca bagian ayat (4) yang bertumpuk pada ekstraksi teks. Label ayat, angka pidana 4/7/10/12/15, dan ayat (6) dicocokkan ke citra p.59–60; OCR label (2), (4), dan beberapa kata/angka dibetulkan. Locator alignment audit matched 0.959 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-189",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        60
+      ],
+      "expected_before_text_sha256": "d7aa0db308f83400912bb48e5019526283557a1c2d3824554aae78e19e02c24a",
+      "verified_pdf_pages": [
+        60
+      ],
+      "image_pages": [
+        60
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 60,
+          "line_start": 8,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun, Setiap Orang yang:\na. mendirikan organisasi yang diketahui atau patut diduga menganut ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila; atau\nb. mengadakan hubungan dengan atau memberikan bantuan kepada atau menerima bantuan dari organisasi, baik di dalam maupun di luar negeri, yang sepatutnya diketahui menganut ajaran komunisme/marxisme-leninisme atau paham lain yang bertentangan dengan Pancasila, dengan maksud mengubah dasar negara atau menggulingkan pemerintah.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 189 lengkap di p.60. Heading Paragraf 2 yang ikut terseret pada kandidat berada setelah kalimat akhir Pasal 189 dan dikeluarkan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-191",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        61
+      ],
+      "expected_before_text_sha256": "f6624f591bbf257852bb7b3fa081473407f1dce6009e609f8dfa7b00d2e43ead",
+      "verified_pdf_pages": [
+        61
+      ],
+      "image_pages": [
+        61
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 15,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan Makar dengan maksud membunuh atau merampas kemerdekaan Presiden dan/atau Wakil Presiden atau menjadikan Presiden dan/atau Wakil Presiden tidak mampu menjalankan pemerintahan, dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 191 lengkap di p.61. Angka 20 pada ancaman pidana terbaca sebagai 2O pada ekstraksi teks dan dinormalisasi menjadi 20; heading paragraf berikutnya dikeluarkan. Locator alignment audit matched 0.977 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-192",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        61
+      ],
+      "expected_before_text_sha256": "c2cb2c75db7c65a2bc7a56341d182c2db021dbf041d15cd1b17f3002f52c5e26",
+      "verified_pdf_pages": [
+        61
+      ],
+      "image_pages": [
+        61
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 27,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan Makar dengan maksud supaya sebagian atau seluruh wilayah Negara Kesatuan Republik Indonesia jatuh kepada kekuasaan asing atau untuk memisahkan diri dari Negara Kesatuan Republik Indonesia, dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 192 lengkap di p.61 dan berakhir sebelum heading Paragraf 3. Heading tersebut dikeluarkan dari kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-193",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        61,
+        62
+      ],
+      "expected_before_text_sha256": "0134f555c6b79fdef3d2917ef6da55d13c2dfdf55e879de9a9ee377ec0d36106",
+      "verified_pdf_pages": [
+        61
+      ],
+      "image_pages": [
+        61
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 61,
+          "line_start": 39,
+          "line_end": 44
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan Makar dengan maksud menggulingkan pemerintah, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(2) Pemimpin atau pengatur Makar sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 193 berakhir di p.61 pada ancaman pidana ayat (2). Citra p.62 hanya dipakai untuk memastikan batas; label ayat (2) dikoreksi dari (21), dan p.62 dikeluarkan dari proposed scope. Locator alignment audit matched 0.975 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-194",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        62
+      ],
+      "expected_before_text_sha256": "747292391b93131d4fb05c957073c6b70d97b3d826276945a2ea589b9c01ebb1",
+      "verified_pdf_pages": [
+        62
+      ],
+      "image_pages": [
+        62
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 62,
+          "line_start": 5,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Dipidana karena pemberontakan dengan pidana penjara paling lama 15 (lima belas) tahun, Setiap Orang yang:\na. melawan pemerintah dengan kekuatan senjata; atau\nb. dengan maksud untuk melawan pemerintah bergerak bersama-sama atau menyatukan diri dengan gerombolan yang melawan pemerintah dengan menggunakan kekuatan senjata.\n(2) Pemimpin atau pengatur pemberontakan sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra 400 dpi p.62 digunakan untuk memastikan label (1) dan (2), yang diekstrak sebagai (l) dan (21). Bunyi ayat, huruf a/b, dan angka pidana 15/20 cocok dengan sumber. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-195",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        62,
+        63
+      ],
+      "expected_before_text_sha256": "834a3169e47d376c0ff88e77a000edbbcb002ee611f6a18136faa683f37165b0",
+      "verified_pdf_pages": [
+        62,
+        63
+      ],
+      "image_pages": [
+        62,
+        63
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 62,
+          "line_start": 20,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 63,
+          "line_start": 3,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun, Setiap Orang yang:\na. mengadakan hubungan dengan orang atau organisasi yang berkedudukan di luar negeri dengan maksud:\n1. membujuk orang atau organisasi;\n2. memperkuat niat dari orang atau organisasi;\n3. menjanjikan atau memberikan bantuan kepada orang atau organisasi; atau\n4. memasukkan suatu Barang ke wilayah Negara Kesatuan Republik Indonesia, untuk menggulingkan atau mengambil alih pemerintah;\nb. memasukkan suatu Barang ke wilayah Negara Kesatuan Republik Indonesia yang dapat dipergunakan untuk memberikan bantuan materiel dalam mempersiapkan, memudahkan, atau melakukan penggulingan dan/atau pengambilalihan pemerintah, padahal diketahui atau ada alasan yang kuat untuk menduga bahwa Barang tersebut digunakan untuk maksud tersebut; atau\nc. menguasai atau menjadikan suatu Barang sebagai pokok perjanjian yang dapat digunakan untuk memberikan bantuan materiel dalam mempersiapkan, memudahkan, atau melakukan penggulingan dan/atau pengambilalihan pemerintah, padahal mengetahui atau ada alasan yang kuat untuk menduga bahwa Barang tersebut digunakan untuk maksud tersebut, atau Barang lain sebagai penggantinya dimasukkan ke wilayah Negara Kesatuan Republik Indonesia untuk maksud tersebut, atau digunakan untuk maksud tersebut oleh orang atau badan yang berkedudukan di luar negeri.\n(2) Barang yang digunakan untuk melakukan atau yang berhubungan dengan Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf b dan huruf c dirampas untuk negara atau dimusnahkan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra 400 dpi p.62 mengonfirmasi frasa yang hilang pada OCR: “untuk menggulingkan atau mengambil alih pemerintah”. Kata “dipergunalan” dibaca “dipergunakan”; label ayat (2) juga dipulihkan. Pasal berlanjut ke p.63. Locator alignment audit matched 0.981 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-196",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        63
+      ],
+      "expected_before_text_sha256": "38464f496331cf355a3068b819a7db31a0c200622c1efdc20b3a2d2d646caf2e",
+      "verified_pdf_pages": [
+        63
+      ],
+      "image_pages": [
+        63
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 63,
+          "line_start": 22,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan permufakatan jahat atau persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 191 sampai dengan Pasal 194 dipidana.\n(2) Setiap Orang yang mempersiapkan perubahan ketatanegaraan secara konstitusional, tidak dipidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 196 lengkap di p.63. Label ayat (2) pada citra terbaca jelas; salah baca OCR (21) dikoreksi. Heading Bagian Ketiga setelah pasal dikeluarkan. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-197",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        63,
+        64
+      ],
+      "expected_before_text_sha256": "2ff1428bb2bc195b4f7dd63fcc3200632ce4a3d024e76daa7c329c62fa18444f",
+      "verified_pdf_pages": [
+        63
+      ],
+      "image_pages": [
+        63
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 63,
+          "line_start": 36,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa wewenang membuat, mengumpulkan, mempunyai, menyimpan, menyembunyikan, atau mengangkut gambar potret, gambar lukis, gambar tangan, atau video pengukuran, penulisan, keterangan, atau petunjuk lain mengenai suatu hal yang bersangkutan dengan kepentingan pertahanan negara, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 197 berakhir di p.63 pada kategori IV. OCR “ffi€mpunyai” dipulihkan menjadi “mempunyai”; p.64 dipakai hanya untuk memastikan Pasal 198 dimulai sesudahnya dan dikeluarkan dari proposed scope. Locator alignment audit matched 0.980 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-198",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        64
+      ],
+      "expected_before_text_sha256": "a4d792bacd2369b7ba233894d26eba98b70c6c815c39e7f552224bcff196d933",
+      "verified_pdf_pages": [
+        64
+      ],
+      "image_pages": [
+        64
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 5,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Setiap Orang yang ditugaskan oleh Pemerintah Indonesia\n                untuk mengadakan perundingan dengan negara asing\n                     bertindak merugikan pertahanan negara, dipidana dengan\n                     pidana penjara paling lama 12 (dua belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.64 menunjukkan Pasal 198 lengkap dalam satu halaman. Bunyi dan ancaman 12 (dua belas) tahun cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-199",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        64
+      ],
+      "expected_before_text_sha256": "9fc6eaaa081a135b6e6a764e910dd3bbd57773d6dc710d615e2dd28ba9bd843a",
+      "verified_pdf_pages": [
+        64
+      ],
+      "image_pages": [
+        64
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 11,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "(1) Setiap warga negara Indonesia yang ikut serta melakukan Perang atau latihan militer atau bergabung dalam suatu organisasi tertentu untuk melakukan Perang atau latihan militer di luar negeri, dipidana dengan pidana penjara paling lama 6 (enam) tahun.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia yang mendapat persetujuan Pemerintah Indonesia.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 199 lengkap di p.64. Label ayat (2) dipulihkan dari salah baca OCR (21); pengecualian bagi anggota TNI dan Kepolisian cocok dengan citra. Locator alignment audit matched 0.984 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-200",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        64
+      ],
+      "expected_before_text_sha256": "b1a30512fd274851d9fe09eb6298ab40917c1e46cab15838016dd01a251fa911",
+      "verified_pdf_pages": [
+        64
+      ],
+      "image_pages": [
+        64
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 23,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun, Setiap Orang yang:\na. dalam suatu Perang yang tidak melibatkan Indonesia, melakukan perbuatan yang membahayakan sikap kenetralan negara atau melanggar suatu peraturan yang khusus dibuat oleh Pemerintah Indonesia untuk menjaga kenetralan negara; atau\nb. dalam Waktu Perang, melanggar suatu peraturan yang dikeluarkan dan diumumkan oleh Pemerintah Indonesia untuk kepentingan pertahanan keamanan negara.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.64 menunjukkan 7 (tujuh) tahun; ekstraksi teks merusak “paling lama” dan “tujuh”. Huruf a/b dan batas akhir pasal cocok dengan citra. Locator alignment audit matched 0.951 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-201",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        64,
+        65
+      ],
+      "expected_before_text_sha256": "cce297892ffce20f7dd9fa61abb6e5eeecaed8c20e89734b5d166174caf08080",
+      "verified_pdf_pages": [
+        64
+      ],
+      "image_pages": [
+        64
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 64,
+          "line_start": 37,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa izin Presiden atau Pejabat yang diberi wewenang, mengajak warga negara Indonesia untuk menjadi anggota tentara asing, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 201 berakhir di p.64 pada kategori III. p.65 hanya dipakai sebagai konteks batas karena memulai Pasal 202; page number/header p.65 yang ikut kandidat dihapus dari teks dan scope. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-202",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        65
+      ],
+      "expected_before_text_sha256": "d978cfadbf96fb6524d59960ec09d784a26b6046de47a631f143759617f36658",
+      "verified_pdf_pages": [
+        65
+      ],
+      "image_pages": [
+        65
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 5,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang tanpa wewenang:\na. memasuki wilayah yang sedang dibangun untuk keperluan pertahanan keamanan negara dalam jarak kurang dari 500 (lima ratus) meter, kecuali pada jalan besar untuk lalu lintas umum;\nb. memasuki bangunan angkatan darat, angkatan laut, atau angkatan udara, serta Pesawat Udara atau kapal perang melalui jalan lain dari jalan Masuk biasa;\nc. membawa alat pemotret ke dalam suatu bagian lapangan yang dilarang oleh ketentuan peraturan perundang-undangan; atau\nd. mempunyai hasil pemotretan, gambar, atau uraian dari proyek pertahanan keamanan negara dari seluruh atau sebagian lapangan sebagaimana dimaksud dalam huruf c.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.65 menunjukkan jarak “500 (lima ratus) meter”; OCR 5O0 dinormalisasi menjadi 500. Heading Paragraf 2 setelah Pasal 202 dikeluarkan. Locator alignment audit matched 0.991 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-203",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        65,
+        66
+      ],
+      "expected_before_text_sha256": "ebf5b1bdc1f6f9ba1862ff95c5047fee0eea98b6c27ac2e7e17f98b28bcc063b",
+      "verified_pdf_pages": [
+        65
+      ],
+      "image_pages": [
+        65
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 65,
+          "line_start": 27,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang:\na. mengadakan hubungan dengan negara asing atau organisasi asing dengan maksud menggerakkannya untuk melakukan perbuatan permusuhan atau Perang dengan Negara Kesatuan Republik Indonesia;\nb. memperkuat niat negara asing atau organisasi asing tersebut untuk melakukan perbuatan sebagaimana dimaksud dalam huruf a; atau\nc. menjanjikan bantuan atau membantu negara asing atau organisasi asing mempersiapkan perbuatan sebagaimana dimaksud dalam huruf a.\n(2) Jika perbuatan permusuhan sebagaimana dimaksud pada ayat (1) mengakibatkan terjadinya Perang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 203 berakhir di p.65 pada 15 (lima belas) tahun. OCR label ayat (1) dan beberapa kata pada ayat (2) dibetulkan dari citra; p.66 menjadi konteks batas dan dikeluarkan dari proposed scope. Locator alignment audit matched 0.957 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-204",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        66
+      ],
+      "expected_before_text_sha256": "dfc94b5e5abc20d7a9956df160677ea73ba426cbda5bf4bc91cb51006a93476e",
+      "verified_pdf_pages": [
+        66
+      ],
+      "image_pages": [
+        66
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 66,
+          "line_start": 5,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Setiap Orang yang mengumumkan, memberitahukan, atau memberikan Surat, berita, atau keterangan mengenai suatu hal kepada negara asing atau organisasi asing, padahal orang tersebut mengetahui bahwa hal tersebut harus dirahasiakan untuk kepentingan negara, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.66 menunjukkan Pasal 204 lengkap. Ancaman 7 (tujuh) tahun dibetulkan dari OCR (tqjuh). Locator alignment audit matched 0.976 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-205",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        66
+      ],
+      "expected_before_text_sha256": "94d4324eb4713eb3c3754b99b99ce1624dea59e5357568c5552bbea0442e3e7a",
+      "verified_pdf_pages": [
+        66
+      ],
+      "image_pages": [
+        66
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 66,
+          "line_start": 13,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Setiap Orang yang mengumumkan, memberitahukan, atau\n                  memberikan kepada orang yang tidak berhak mengetahui\n                     seluruh atau sebagian Surat, peta bumi, rencana, gambar,\n                     atau Barang yang bersifat rahasia negara yang berhubungan\n                dengan pertahanan dan keamanan negara terhadap\n                  serangan dari luar, yang ada padanya, atau yang\n                     diketahuinya mengenai isi, bentuk, atau cara membuat\n                   Barang rahasia tersebut, dipidana dengan pidana penjara\n                       paling lama 5 (lima) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.66 menunjukkan Pasal 205 lengkap sampai ancaman 5 (lima) tahun. Bunyi kandidat cocok dengan citra. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-206",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        66,
+        67
+      ],
+      "expected_before_text_sha256": "0646d10452855ec507b301f1fde6590d7a2c6c1f9f0502d76946e60abc601ef0",
+      "verified_pdf_pages": [
+        66
+      ],
+      "image_pages": [
+        66
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 66,
+          "line_start": 24,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang:\na. memberikan fasilitas kepada orang yang diketahuinya tidak mempunyai wewenang, mempunyai niat atau sedang mencoba untuk mengetahui seluruh atau sebagian Surat, peta bumi, rencana, gambar, atau Barang yang bersifat rahasia negara sebagaimana yang dimaksud dalam Pasal 205 atau untuk mengetahui letak, bentuk, susunan persenjataan, perbekalan, perlengkapan amunisi atau kekuatan orang dari proyek pertahanan negara atau suatu hal lain yang bersangkutan dengan kepentingan pertahanan negara; atau\nb. menyembunyikan Barang yang diketahuinya akan digunakan untuk melakukan perbuatan sebagaimana dimaksud dalam huruf a.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 206 berakhir di p.66 sebelum Pasal 207. OCR “digu.nakan” dipulihkan menjadi “digunakan”; p.67 hanya konteks batas dan dikeluarkan dari proposed scope. Locator alignment audit matched 0.990 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-207",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        67
+      ],
+      "expected_before_text_sha256": "7391fc884aeb45e59e19f60c40c7d1d800f247b342f9dfdde883b0e95dc11069",
+      "verified_pdf_pages": [
+        67
+      ],
+      "image_pages": [
+        67
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 67,
+          "line_start": 6,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Setiap Orang yang karena tugasnya wajib menyimpan Surat,\n                   peta bumi, rencana, gambar, atau Barang yang bersifat\n                     rahasia negara sebagaimana dimaksud dalam Pasal 205,\n                   karena kealpaannya menyebabkan isi, bentuk, atau cara\n                  membuatnya, seluruh atau sebagian diketahui oleh orang\n                       lain yang tidak berhak mengetahuinya, dipidana dengan\n                     pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.67 menunjukkan Pasal 207 lengkap dalam satu halaman. Bunyi dan ancaman 1 (satu) tahun 6 (enam) Bulan cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-208",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        67
+      ],
+      "expected_before_text_sha256": "625dc5d6714b14ecc41a85900f61f0040edf35de5beb1fd50e2a41b70bc45c91",
+      "verified_pdf_pages": [
+        67
+      ],
+      "image_pages": [
+        67
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 67,
+          "line_start": 15,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 4 (empat)\n                     tahun, Setiap Orang yang:\n                  a.  melihat atau mempelajari Surat, peta bumi, rencana,\n                       gambar, atau Barang yang bersifat rahasia negara\n                        sebagaimana dimaksud dalam Pasal 205, seluruh atau\n                          sebagian yang diketahuinya atau patut diduga bahwa\n                           Surat, peta bumi, rencana, gambar, atau Barang yang\n                        bersifat rahasia negara tersebut tidak  boleh\n                           diketahuinya;\n                  b.  membuat atau meminta membuat cetakan, gambar,\n                       atau tiruan dari Surat, peta bumi, rencana, gambar,\n                         atau Barang yang bersifat rahasia negara sebagaimana\n                       dimaksud dalam huruf a; atau\n                    c.   tidak menyerahkan Surat, peta bumi, rencana, gambar,\n                      atau Barang yang bersifat rahasia negara tersebut\n                      kepada Pejabat yang berwenang padahal Surat, peta\n                      bumi, rencana, gambar, atau Barang yang bersifat\n                           rahasia negara tersebut jatuh ke tangannya.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.67 menunjukkan Pasal 208 lengkap sampai huruf c dan frasa jatuh ke tangannya. Struktur huruf a–c cocok dengan kandidat. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-210",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        68
+      ],
+      "expected_before_text_sha256": "30d4f55eea199073c8f5790545e57454bbed31506dfff119dff544fa9d33a23e",
+      "verified_pdf_pages": [
+        68
+      ],
+      "image_pages": [
+        68
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 68,
+          "line_start": 9,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Dipidana karena sabotase dengan pidana penjara paling lama 15 (lima belas) tahun, Setiap Orang yang: a. merusak, menghancurkan, membuat tidak dapat dipakai, atau memusnahkan instalasi negara atau instalasi militer; b. menghalangi atau menggagalkan pengadaan atau distribusi bahan pokok yang menguasai hajat hidup orang banyak sesuai dengan kebijakan pemerintah; atau c. mengganggu atau merusak secara luas perhubungan darat, laut, udara, atau telekomunikasi.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 210 pada citra p.68 cocok dengan substansi kandidat setelah tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    }
+  ]
+}

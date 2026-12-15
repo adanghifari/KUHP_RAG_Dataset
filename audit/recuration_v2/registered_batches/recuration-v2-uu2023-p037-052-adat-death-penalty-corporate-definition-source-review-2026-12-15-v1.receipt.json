@@ -1,0 +1,22 @@
+{
+  "batch_id": "recuration-v2-uu2023-p037-052-adat-death-penalty-corporate-definition-source-review-2026-12-15-v1",
+  "batch_sha256": "bb6c00852c3e68d3663060dec3e45c1cec52857021046b2427df861ae924c706",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages037_052_adat_death_penalty_corporate_definition_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-97",
+    "UU-1-2023:pasal-98",
+    "UU-1-2023:pasal-102",
+    "UU-1-2023:pasal-107",
+    "UU-1-2023:pasal-109",
+    "UU-1-2023:pasal-119",
+    "UU-1-2023:pasal-145"
+  ],
+  "unit_count": 7,
+  "scope_sha256_after_registration": "0c1463d2be984f65e772977c31fd4d98a4eb02a48e6c67e3ec7367f99bd5cf71",
+  "status_counts_after_registration": {
+    "verified_source": 1703,
+    "needs_review": 56
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

@@ -1,20 +1,22 @@
 # Panduan konteks repositori KUHP RAG
 
-Panduan ini menunjukkan **file mana yang memuat informasi apa**, mana yang menjadi rujukan status terkini, dan apa yang masih harus dikerjakan sebelum data boleh dipakai sebagai korpus RAG aktif.
+Panduan ini menunjukkan **file mana yang memuat informasi apa** dan mana yang menjadi rujukan snapshot RAG saat ini.
 
-**Status snapshot:** 14 Desember 2026. Panduan ini menjelaskan isi repositori; status hukum suatu pasal tetap harus diperiksa pada sumber resmi saat tanggal snapshot aplikasi.
+**Status snapshot:** 15 Desember 2026. RAG v2 lulus validator untuk indexing prototipe: 623 record pasal, 937 record penjelasan, 5 efek hukum, 1.928 chunk. Dua pasal utuh dan lima unit Penjelasan Pasal 240 ditandai tidak mengikat. Cakupan putusan terbatas; pemeriksa independen kedua belum dilakukan.
 
 ## Mulai dari sini
 
 | Jika ingin tahu… | Baca… | Gunanya |
 | --- | --- | --- |
 | Ringkasan proyek, struktur, dan cara membangun ekstraksi | [README.md](README.md) | Gambaran umum repositori dan perintah yang tersedia. |
-| Apa yang harus dikerjakan berikutnya dan kapan dataset lulus | [NEXT_TASKS.md](NEXT_TASKS.md) | Daftar task, gerbang RAG, serta pembagian review empat sesi. |
+| Apa langkah aplikasi berikutnya | [NEXT_TASKS.md](NEXT_TASKS.md) | Indeks lokal sudah dibuat; langkah aktif adalah benchmark retrieval, uji alur aplikasi, dan evaluasi jawaban. |
 | Cakupan, isi, batasan, dan status yang boleh diklaim | [DATASET_CARD.md](DATASET_CARD.md) | Kartu dataset; bukan pengganti ledger per unit. |
 | Metode ekstraksi/verifikasi dan aturan pemberian status | [EXTRACTION_VERIFICATION.md](EXTRACTION_VERIFICATION.md) | Protokol pembanding, review visual, status, serta bukti yang wajib dicatat. |
 | Identitas dan hash PDF sumber | [source_manifest.json](source_manifest.json) | Nama sumber, jumlah halaman, hash, tanggal snapshot yang dicatat, dan URL resmi. |
 | Penjelasan audit lama/baru dan lokasi artefak | [audit/INDEX.md](audit/INDEX.md) | Indeks laporan, ledger, antrean, pilot, dan arsip. |
-| Kondisi antrean full-corpus paling baru | [audit/full_corpus_v1/README.md](audit/full_corpus_v1/README.md) | Ringkasan run diagnostik, status, holds, bukti, dan batasannya. |
+| Snapshot RAG v2 siap diindeks | [data/rag/v2/README.md](data/rag/v2/README.md) | Panduan pemakaian, [skema](data/rag/v2/SCHEMA.md), batasan dan langkah build lokal. |
+| Laporan validasi snapshot RAG | [audit/recuration_v2/rag_snapshot_v2/validation.json](audit/recuration_v2/rag_snapshot_v2/validation.json) | PASS untuk hash, konsolidasi, provenance dan cakupan chunk. |
+| Kondisi antrean full-corpus historis | [audit/full_corpus_v1/README.md](audit/full_corpus_v1/README.md) | Ringkasan run diagnostik, status, holds, bukti, dan batasannya. |
 | Apakah artefak audit saling cocok | [audit/full_corpus_v1/validation.json](audit/full_corpus_v1/validation.json) | Hasil pemeriksaan konsistensi artefak. `PASS` di sini bukan kelulusan RAG. |
 
 ## Peta folder
@@ -24,10 +26,10 @@ Panduan ini menunjukkan **file mana yang memuat informasi apa**, mana yang menja
 | `sources/` | Dua PDF sumber yang disertakan di repo. | Bunyi sumber primer. Pastikan hash dan halaman cocok dengan `source_manifest.json`; jangan mengganti diam-diam. |
 | `data/pages/` | Ekstraksi teks per halaman. | Turunan yang memudahkan pencarian dan penelusuran; bila ada konflik, periksa PDF. |
 | `data/candidates/` | Hasil ekstraksi kandidat, termasuk Pasal 1–624 UU 1/2023 dan 55 butir perubahan UU 1/2026. | Kandidat kerja, bukan otomatis teks benar atau siap dikutip. |
-| `data/curated/` | `normative_units.jsonl`, `explanations.jsonl`, matriks perubahan dan perubahan penjelasan. | Data kurasi aktif. Baca status dan bukti per unit; sebagian besar cakupan masih belum terminal. |
-| `data/rag/` | `candidate_chunks.jsonl` dan `verified_pilot_chunks.jsonl`. | Candidate chunks belum terverifikasi penuh; pilot hanya terbatas. Belum ada indeks aktif untuk seluruh korpus. |
+| `data/curated/` | Unit dan matriks kurasi sumber. | Input audit/build; bukan berkas yang dimuat langsung oleh aplikasi. Snapshot aktif yang tervalidasi ada di `data/rag/v2/`. |
+| `data/rag/v2/` | Snapshot terkonsolidasi: 623 record pasal, 937 record penjelasan, 5 efek hukum, 1.928 chunk. | Lulus validator untuk indexing prototipe; periksa `legal_status`, manifest, dan audit rilis. |
 | `data/reference/` | Artikel pilot untuk pembandingan awal. | Referensi terbatas, bukan korpus final. |
-| `audit/full_corpus_v1/` | Antrean aktif, run manifest, comparison, source review, batch, gambar, holds, snapshot, dan validasi. | Jalur audit aktif untuk status full-corpus saat ini. Ikuti `review_queue_manifest.json` dan hasil validator. |
+| `audit/full_corpus_v1/` | Ledger, batch, antrean dan hasil audit versi 1. | Provenance dan antrean historis; queue-nya bukan antrean task aktif untuk snapshot v2. |
 | `audit/automation_v2/` | Scope beku dan eksperimen pembanding/holdout terdahulu. | Bukti diagnostik historis; tidak memberikan status terminal pada unit. |
 | `audit/tesseract_ind_pilot/` | Pilot OCR bahasa Indonesia terbatas. | Pilot/diagnostik saja; jangan gabungkan angkanya dengan status kurasi utama. |
 | `audit/` (file akar) | Laporan Task awal, koreksi, quarantine, temuan visual, dan indeks. | Riwayat tahap ekstraksi/kurasi dan bukti lama. `audit/INDEX.md` menjelaskan keterbatasannya. |
@@ -38,11 +40,10 @@ Panduan ini menunjukkan **file mana yang memuat informasi apa**, mana yang menja
 
 ## Rujukan kanonis dan cara membaca status
 
-1. **Bunyi hukum:** PDF di `sources/` dengan identitas/hash di `source_manifest.json`. File JSONL halaman adalah ekstraksi untuk navigasi, bukan pengganti PDF.
-2. **Teks dan pemetaan kerja:** rekaman di `data/curated/`, direkonsiliasi dengan scope, ledger, dan antrean `audit/full_corpus_v1/`.
-3. **Daftar unit yang masih harus ditangani pada snapshot ini:** `audit/full_corpus_v1/review_queue.jsonl`. Manifest pasangannya mencatat hash, jumlah baris, kelas kandidat, dan status pada saat queue dibuat.
-4. **Bukti review:** input batch append-only di `audit/full_corpus_v1/source_review_batches/`, ledger `source_reviews.jsonl`, gambar sumber, koreksi, dan locator addenda. Baca `source_review_batches/README.md` sebelum mendaftarkan batch.
-5. **Hasil validasi:** `validation.json` menguji konsistensi/hash/relasi artefak yang tercantum. Ia tidak menyatakan seluruh teks benar, tidak menetapkan status hukum, dan tidak otomatis meluluskan gerbang RAG.
+1. **Snapshot yang dimuat ke aplikasi:** `data/rag/v2/chunks.jsonl`; manifest dan validasi pasangannya menjelaskan versi, input, cakupan, serta bukti.
+2. **Bunyi sumber primer:** PDF di `sources/` dengan identitas/hash di `source_manifest.json`. JSONL halaman adalah ekstraksi untuk navigasi, bukan pengganti PDF.
+3. **Data dan bukti kurasi:** `data/curated/`, `audit/recuration_v2/`, dan batch/ledger di `audit/full_corpus_v1/`. Ini adalah provenance dan riwayat audit; antrean v1 bukan task aktif untuk snapshot v2.
+4. **Validasi snapshot:** `audit/recuration_v2/rag_snapshot_v2/validation.json` dan salinan `data/rag/v2/validation.json`. PASS membuktikan pemeriksaan yang tercantum di validator, bukan pendapat hukum atau cakupan semua perkembangan hukum.
 
 Bedakan tiga hal berikut:
 
@@ -54,9 +55,9 @@ Bedakan tiga hal berikut:
 
 **Jangan mengedit ledger curated atau batch terdaftar langsung.** Siapkan bukti dalam batch baru dan gunakan `scripts/register_source_review_batch.py`. Batch terdaftar immutable. Koreksi locator setelah registrasi menggunakan append-only locator addendum; addendum locator tidak boleh mengubah teks atau status.
 
-## Status aktual yang harus dipakai sebagai baseline
+## Status audit historis — checkpoint 14 Desember, disupersede oleh snapshot v2
 
-Snapshot audit mencakup **1.758 target**: 624 artikel, 55 butir perubahan, dan 1.079 unit penjelasan dalam scope audit. Statusnya:
+Angka berikut adalah checkpoint audit sebelum penyelesaian snapshot RAG v2 dan tidak lagi menunjukkan status terbaru. Snapshot yang boleh dipakai ada di data/rag/v2/. Pada checkpoint historis itu, scope audit mencakup **1.758 target**: 624 artikel, 55 butir perubahan, dan 1.079 unit penjelasan. Statusnya:
 
 - 412 `verified_source`
 - 0 `machine_agreement`
@@ -68,7 +69,7 @@ Snapshot audit mencakup **1.758 target**: 624 artikel, 55 butir perubahan, dan 1
 
 Angka ini berasal dari checkpoint yang tercatat pada 14 Desember 2026. Jika antrean atau ledger berubah, validasi ulang dan perbarui tanggal/status di dokumen ringkasan sebelum mengutip angka baru. Jangan menjumlahkan hasil pilot atau snapshot queue historis ke angka status aktif.
 
-## Pembagian review empat sesi
+## Arsip pembagian review empat sesi (antrean historis; tidak mewakili status snapshot v2)
 
 Snapshot antrean yang dibagi adalah `review_queue.jsonl` dengan SHA-256 `83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c`. Empat berkas worklist dan hash masing-masing tersimpan di [manifest pembagian](audit/full_corpus_v1/work_assignments_4_sessions_v1/manifest.json). Daftar ID per sesi adalah sumber penugasan yang tetap; antrean aktif akan berubah setelah review didaftarkan.
 
@@ -93,18 +94,11 @@ Pembagian dibuat berdasarkan urutan dokumen, halaman PDF utama (`min(pdf_pages)`
 
 Worklist dibuat dari snapshot sebelum sesi dimulai. Bila ada gate baru yang secara sah mengubah status `machine_agreement`, jangan hapus ID atau ubah worklist ini diam-diam. Buat versi assignment baru dari queue yang telah divalidasi, simpan hash/relasi ke versi lama, lalu umumkan perubahan pembagian agar tidak ada review ganda/terlewat.
 
-## Gerbang yang masih harus dilewati sebelum RAG aktif
+## Status RAG saat ini dan pekerjaan lanjutan
 
-Semua pekerjaan berikut masih terbuka; lihat urutan dan exit criteria di [NEXT_TASKS.md](NEXT_TASKS.md).
+Snapshot korpus v2 sudah dibangun dan lulus validator. Gunakan hanya `data/rag/v2/chunks.jsonl` sebagai input retrieval yang disiapkan dalam repo ini. Daftar review empat sesi, antrean full-corpus, dan gerbang sebelum v2 di bawahnya adalah catatan historis.
 
-1. **Tutup 15 boundary dan 12 target hold melalui recuration versioned.** Rekonsiliasi ID scope, label sumber, batas halaman, alias/supersession, dan cakupan satu-ke-satu. Tidak boleh menutup hold hanya dengan mengganti label atau teks.
-2. **Selesaikan status teks untuk seluruh 1.758 target.** Prioritaskan penghematan melalui gate `machine_agreement` hanya bila protokol baru, gold/holdout independen yang belum dibuka, strata, ambang false-agreement, dan aturan berhenti dibekukan sebelum evaluasi dan lulus. Gate 30/30 lama serta run V3/V4/full-corpus yang sudah terbuka tidak cukup. Jika gate gagal/tidak dibuat, verifikasi kandidat terhadap PDF sebagai `verified_source`. Kelas kandidat bukan status.
-3. **Selesaikan mapping penjelasan dan perubahan.** Khusus 37 mapping penjelasan 2023 yang masih ambigu (termasuk unit yang teksnya sudah `verified_source`), validasi parent/anchor serta hubungan 2026 sebelum membentuk teks efektif. Pemetaan visual 55 butir 2026 tidak dengan sendirinya mengesahkan semua bunyi pasal atau status hukum.
-4. **Lakukan audit independen yang direncanakan sebelum melihat hasil.** Tetapkan strata/risiko, ukuran sampel, siapa reviewer kedua, aturan adjudikasi, dan cara mencatat temuan. Sampel 30 agreement lama adalah single-pass dan bukan estimasi tingkat error populasi.
-5. **Tentukan snapshot hukum bertanggal.** Periksa sumber resmi yang relevan untuk status, tanggal berlaku, perubahan, dan pengaruh putusan/aturan lain; dua PDF saja belum membuktikan seluruh perkembangan hukum. Simpan sumber, URL/identifier, tanggal akses/snapshot, keputusan, dan unit yang ditahan bila belum pasti.
-6. **Bangun snapshot efektif dan potongan RAG baru.** Buat `data/curated/kuhp_snapshot.jsonl` dan `data/rag/active_chunks.jsonl` hanya dari unit yang teksnya terminal, mapping/versi jelas, hash/halaman/anchor valid, dan status hukum sesuai tanggal snapshot. Candidate/pilot lama jangan diperlakukan sebagai indeks aktif seluruh KUHP.
-7. **Audit kualitas korpus dan retrieval sebelum rilis.** Rekonsiliasi jumlah/cakupan serta ID unik; pastikan parent dan rujukan valid, tak ada teks kosong/duplikat, unit di luar cakupan terfilter, semua sitasi punya halaman/hash, dan unit nonterminal tak dapat diambil. Buat set evaluasi pertanyaan berlabel sumber secara independen—pasal langsung, bahasa awam, fakta ambigu, rujukan silang, perubahan 2026, tanggal/status, dan di luar cakupan—lalu ukur recall retrieval dan false citation serta uji abstention. Tetapkan target metrik sebelum membuka hasil evaluasi.
-8. **Perbarui artefak rilis.** Setelah gerbang lulus, perbarui README, DATASET_CARD, NEXT_TASKS, laporan QA, manifest snapshot, tanggal, keterbatasan, dan perintah reproduksi. Fine-tuning/Q&A bukan bagian tahap ini.
+Indeks lokal BM25 + multilingual-E5-small sudah dibuat di repo aplikasi pendamping; indeks itu tidak disimpan dalam repo dataset. Pekerjaan aktif adalah benchmark retrieval dengan label emas, uji UI source-only, integrasi generasi LLM secara bertahap, serta pemeriksaan jawaban dan abstention. Review sumber snapshot masih single-pass; satu salah baca Pasal 477 ditemukan lalu dikoreksi dengan overlay berbukti. Status dan langkah aktif ada di [NEXT_TASKS.md](NEXT_TASKS.md).
 
 ## Aturan aman untuk perubahan
 

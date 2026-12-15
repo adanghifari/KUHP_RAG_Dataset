@@ -1,0 +1,19 @@
+{
+  "batch_id": "recuration-v2-uu2023-p149-150-defamation-source-review-2026-12-15-v1",
+  "batch_sha256": "36c0a4477c0b00d657032ea195a97a37a52dd47cecaca19a820e6b23d01179c6",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_page149_150_defamation_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-435",
+    "UU-1-2023:pasal-436",
+    "UU-1-2023:pasal-437",
+    "UU-1-2023:pasal-438"
+  ],
+  "unit_count": 4,
+  "scope_sha256_after_registration": "d49a57457452c452ebdd4f769bff33201521b0e6485283dae18b8ef21e929639",
+  "status_counts_after_registration": {
+    "verified_source": 1614,
+    "needs_review": 145
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

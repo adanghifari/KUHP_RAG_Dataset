@@ -1,0 +1,109 @@
+{
+  "batch_id": "session01-pasals5-7-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:32:47+07:00",
+  "review_method": "Manual visual comparison of the complete unit text and boundaries against rendered official source PDF images for pages 4 and 5. Existing Sesi 1 draft transcription was rechecked visually and mapped to exact PyMuPDF line spans. Single-pass; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session01_pasals5-7_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 4,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p004-200dpi.png",
+      "image_sha256": "aa48d8797881eff37c53142df19f7be350fc7dcd60257996536f75e71e745cb3"
+    },
+    {
+      "pdf_page": 5,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p005-200dpi.png",
+      "image_sha256": "ddd3d397af255cbb48e1a2a9b6c4c1ebccf3ad8c137ed32a2380479cd34a676a"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-5",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        4,
+        5
+      ],
+      "expected_before_text_sha256": "d73f5e956e6045fba68c1ab7d1277db5ea6379e4f2f3be6fb8d0c7dcaabf283d",
+      "verified_pdf_pages": [
+        4,
+        5
+      ],
+      "image_pages": [
+        4,
+        5
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 4,
+          "line_start": 40,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 5,
+          "line_start": 4,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana terhadap kepentingan Negara Kesatuan Republik Indonesia yang berhubungan dengan:\na. keamanan negara atau proses kehidupan ketatanegaraan;\nb. martabat Presiden, Wakil Presiden, dan/atau Pejabat Indonesia di luar negeri;\nc. mata uang, segel, cap negara, meterai, atau Surat berharga yang dikeluarkan oleh Pemerintah Indonesia, atau kartu kredit yang dikeluarkan oleh perbankan Indonesia;\nd. perekonomian, perdagangan, dan perbankan Indonesia;\ne. keselamatan atau keamanan pelayaran dan penerbangan;\nf. keselamatan atau keamanan bangunan, peralatan, dan aset nasional atau negara Indonesia;\ng. keselamatan atau keamanan sistem komunikasi elektronik;\nh. kepentingan nasional Indonesia sebagaimana ditetapkan dalam Undang-Undang; atau\ni. warga negara Indonesia berdasarkan perjanjian internasional dengan negara tempat terjadinya Tindak Pidana.",
+      "finding": "Current visual comparison of rendered source pages 4–5 confirms the complete Pasal 5 body, including subparagraphs a–i. The span begins with the body on p.4 and ends after the final word on p.5; the following Paragraf 3/Pasal 6 is excluded. Text is transcribed from the existing Sesi 1 draft and checked against both page images."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-6",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        5
+      ],
+      "expected_before_text_sha256": "2d26b0901c4d5da1ad6b2ebf4c8e258c0675957d70b4063b90c18f26d7cbf461",
+      "verified_pdf_pages": [
+        5
+      ],
+      "image_pages": [
+        5
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 5,
+          "line_start": 29,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang berada di luar wilayah Negara Kesatuan Republik Indonesia yang melakukan Tindak Pidana menurut hukum internasional yang telah ditetapkan sebagai Tindak Pidana dalam Undang-Undang.",
+      "finding": "Current visual comparison of rendered source p.5 confirms the complete Pasal 6 sentence. The span covers the body following the Pasal 6 heading and ends before Pasal 7."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-7",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        5,
+        6
+      ],
+      "expected_before_text_sha256": "261c0e1acd1ea642ffe179fd9b3e6325bfb527c8c63bae2772123af7979de933",
+      "verified_pdf_pages": [
+        5
+      ],
+      "image_pages": [
+        5
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 5,
+          "line_start": 36,
+          "line_end": 42
+        }
+      ],
+      "verified_text": "Ketentuan pidana dalam Undang-Undang berlaku bagi Setiap Orang yang melakukan Tindak Pidana di luar wilayah Negara Kesatuan Republik Indonesia yang penuntutannya diambil alih oleh Pemerintah Indonesia atas dasar suatu perjanjian internasional yang memberikan kewenangan kepada Pemerintah Indonesia untuk melakukan penuntutan pidana.",
+      "finding": "Current visual comparison of rendered source p.5 confirms the complete Pasal 7 sentence. The span ends at “pidana.” before the following Paragraf 4 heading. The frozen scope additionally includes p.6, but p.6 is context only and is omitted from the verified locator."
+    }
+  ]
+}

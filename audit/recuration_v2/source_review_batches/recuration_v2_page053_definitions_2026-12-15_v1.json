@@ -1,0 +1,125 @@
+{
+  "batch_id": "recuration-v2-uu2023-p053-definitions-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered page image review at 200 dpi; complete definition wording, article labels, and neighboring boundaries were inspected. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 53,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-053.png",
+      "sha256": "bdd6847dd752c55843f64e91cb4a7a9d5e338e0b4340d7e670c3e63eb809fa4b",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-150",
+      "before_text_sha256": "717fd365d94d1f74621d008d7e72fbcfc6ab856df7778335f8462b8230e486a6",
+      "before_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 14,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Anak adalah seseorang yang belum berumur 18 (delapan belas) tahun.",
+      "verified_pdf_pages": [
+        53
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 14,
+          "line_end": 16
+        }
+      ],
+      "source_image_pages": [
+        53
+      ],
+      "finding": "The full definition is visible on p.53 and ends before Pasal 151."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-151",
+      "before_text_sha256": "cdf8540804b1fd43201827849cfe05808fd9c736fd96d2f1a46195d2640c2018",
+      "before_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 18,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Orang Tua adalah termasuk juga kepala keluarga.",
+      "verified_pdf_pages": [
+        53
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 18,
+          "line_end": 19
+        }
+      ],
+      "source_image_pages": [
+        53
+      ],
+      "finding": "The source image clearly reads “Orang Tua”; the frozen OCR token “Tfia” is corrected. The definition ends before Pasal 152."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-152",
+      "before_text_sha256": "ee75277fb8a6dfc1d615346ff0fe23ef52bb738bac46738fb35ba9e3596af73b",
+      "before_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 21,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Ayah adalah termasuk juga orang yang menjalankan kekuasaan yang sama dengan Ayah.",
+      "verified_pdf_pages": [
+        53
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 21,
+          "line_end": 23
+        }
+      ],
+      "source_image_pages": [
+        53
+      ],
+      "finding": "The complete Pasal 152 definition matches the rendered source and ends before Pasal 153."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-153",
+      "before_text_sha256": "79894457d584c006066a0cec58d18a4ddd684272ba71988761ee469bbfc3e585",
+      "before_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 25,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Kekuasaan Ayah adalah termasuk juga kekuasaan kepala keluarga.",
+      "verified_pdf_pages": [
+        53
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 53,
+          "line_start": 25,
+          "line_end": 27
+        }
+      ],
+      "source_image_pages": [
+        53
+      ],
+      "finding": "The complete Pasal 153 definition matches the rendered source and ends before Pasal 154."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

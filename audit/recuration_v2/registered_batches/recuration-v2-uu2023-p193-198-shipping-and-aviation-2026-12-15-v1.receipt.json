@@ -1,0 +1,26 @@
+{
+  "batch_id": "recuration-v2-uu2023-p193-198-shipping-and-aviation-2026-12-15-v1",
+  "batch_sha256": "733400fbb091cda9e9059d371947aeb2d9ba8c1f3dac49e101e85807b6a9fb1f",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages193_198_shipping_aviation_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-557",
+    "UU-1-2023:pasal-558",
+    "UU-1-2023:pasal-560",
+    "UU-1-2023:pasal-564",
+    "UU-1-2023:pasal-566",
+    "UU-1-2023:pasal-569",
+    "UU-1-2023:pasal-570",
+    "UU-1-2023:pasal-571",
+    "UU-1-2023:pasal-572",
+    "UU-1-2023:pasal-574",
+    "UU-1-2023:pasal-575"
+  ],
+  "unit_count": 11,
+  "scope_sha256_after_registration": "d6e01a7dee404d6ed3be77da39e56a13a0986aecce95cc319366dacf2f3ec494",
+  "status_counts_after_registration": {
+    "verified_source": 1643,
+    "needs_review": 116
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

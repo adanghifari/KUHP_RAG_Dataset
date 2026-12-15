@@ -1,0 +1,313 @@
+{
+  "batch_id": "recuration-v2-uu2023-p011-031-general-rules-and-fines-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original PDF pages at 200 dpi and visually inspected complete article wording, article boundaries, ayat labels, fractions, rupiah figures, and adjacent headings. Exact source wording transcribed from page images; PyMuPDF text-layer spans are retained as locators. Single-pass source verification; no second reviewer was performed.",
+  "source_images": [
+    {
+      "pdf_page": 11,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-11.png",
+      "sha256": "30bc43ca10168bb04452b05715b1d66d5f043793228edec691bc412b24ccf68b",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 14,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-14.png",
+      "sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 16,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-16.png",
+      "sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 19,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-19.png",
+      "sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 22,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-22.png",
+      "sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 26,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-26.png",
+      "sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 29,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-29.png",
+      "sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 30,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-30.png",
+      "sha256": "b92799b75d444740a2bde0360b8979738d9c1ece7d838fa096ebb62ba983f06b",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 31,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-31.png",
+      "sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-22",
+      "before_text_sha256": "aadfec795a01674388961a0e4c3e35a00a717d12a6368ea2242cc80167c66d19",
+      "before_source_spans": [
+        {
+          "pdf_page": 11,
+          "line_start": 28,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Keadaan pribadi pelaku sebagaimana dimaksud dalam Pasal 20 atau pembantu sebagaimana dimaksud dalam Pasal 21 dapat menghapus, mengurangi, atau memperberat pidananya.",
+      "verified_pdf_pages": [
+        11
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 11,
+          "line_start": 29,
+          "line_end": 32
+        }
+      ],
+      "source_image_pages": [
+        11
+      ],
+      "finding": "The image confirms the complete one-sentence article and excludes the following Paragraf 6 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-33",
+      "before_text_sha256": "a6bb4b0da0db2b32bd374e40edef0529304964b6b17370269a734484c8014ae7",
+      "before_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_start": 29,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena keadaan darurat.",
+      "verified_pdf_pages": [
+        14
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_start": 30,
+          "line_end": 32
+        }
+      ],
+      "source_image_pages": [
+        14
+      ],
+      "finding": "The image confirms the complete one-sentence article between Pasal 32 and Pasal 34."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-40",
+      "before_text_sha256": "1e6f1b731279cf0ca39e76ece305851262a4da807de66cc612bfdcf318cd30a3",
+      "before_source_spans": [
+        {
+          "pdf_page": 16,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Pertanggungjawaban pidana tidak dapat dikenakan terhadap anak yang pada waktu melakukan Tindak Pidana belum berumur 12 (dua belas) tahun.",
+      "verified_pdf_pages": [
+        16
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 16,
+          "line_start": 10,
+          "line_end": 12
+        }
+      ],
+      "source_image_pages": [
+        16
+      ],
+      "finding": "The image confirms the printed word “Pertanggungjawaban”; the text-layer spelling “Pertanggunglawaban” is corrected."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-52",
+      "before_text_sha256": "2a8b30e4e9c53708678236e65f483fcce211f5b823a84321a3dcae5b43fae42a",
+      "before_source_spans": [
+        {
+          "pdf_page": 19,
+          "line_start": 11,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Pemidanaan tidak dimaksudkan untuk merendahkan martabat manusia.",
+      "verified_pdf_pages": [
+        19
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 19,
+          "line_start": 12,
+          "line_end": 13
+        }
+      ],
+      "source_image_pages": [
+        19
+      ],
+      "finding": "The image confirms the complete one-sentence article and excludes the next paragraph heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-63",
+      "before_text_sha256": "9334f52a92dfb394221c7187a677a102fb28ade7827fefb1a11ed819c4fa5615",
+      "before_source_spans": [
+        {
+          "pdf_page": 22,
+          "line_start": 24,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Jika narapidana melarikan diri, masa selama narapidana melarikan diri tidak diperhitungkan sebagai waktu menjalani pidana penjara.",
+      "verified_pdf_pages": [
+        22
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 22,
+          "line_start": 25,
+          "line_end": 27
+        }
+      ],
+      "source_image_pages": [
+        22
+      ],
+      "finding": "The image confirms the complete article; the following Bagian heading is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-72",
+      "before_text_sha256": "0c0a7484fc18e84f62b82968f59298c993c013e008f84c27dc645de2d1b82897",
+      "before_source_spans": [
+        {
+          "pdf_page": 26,
+          "line_start": 22,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "(1) Narapidana yang telah menjalani paling singkat 2/3 (dua per tiga) dari pidana penjara yang dijatuhkan dengan ketentuan 2/3 (dua per tiga) tersebut tidak kurang dari 9 (sembilan) Bulan dapat diberi pembebasan bersyarat. (2) Narapidana yang menjalani beberapa pidana penjara berturut turut dianggap jumlah pidananya sebagai 1 (satu) pidana. (3) Dalam memberikan pembebasan bersyarat sebagaimana dimaksud pada ayat (1), ditentukan masa percobaan dan syarat yang harus dipenuhi selama masa percobaan. (4) Masa percobaan sebagaimana dimaksud pada ayat (3) sama dengan sisa waktu pidana penjara yang belum dijalani ditambah dengan 1 (satu) tahun. (5) Narapidana sebagaimana dimaksud pada ayat (1) yang ditahan sebagai tersangka atau terdakwa dalam perkara lain tidak diperhitungkan waktu penahanannya sebagai masa percobaan.",
+      "verified_pdf_pages": [
+        26
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 26,
+          "line_start": 23,
+          "line_end": 40
+        }
+      ],
+      "source_image_pages": [
+        26
+      ],
+      "finding": "The image confirms five ayat and both 2/3 fractions in ayat (1); OCR corruption in fractions and labels is corrected from the printed page."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-77",
+      "before_text_sha256": "376e64a1e65bda5722f57eda7aab6ed6b998c189d03744238435fd858f427933",
+      "before_source_spans": [
+        {
+          "pdf_page": 29,
+          "line_start": 4,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "(1) Jika terpidana selama menjalani pidana pengawasan melakukan Tindak Pidana dan dijatuhi pidana yang bukan pidana mati atau bukan pidana penjara, pidana pengawasan tetap dilaksanakan. (2) Jika terpidana dijatuhi pidana penjara, pidana pengawasan ditunda dan dilaksanakan kembali setelah terpidana selesai menjalani pidana penjara.",
+      "verified_pdf_pages": [
+        29
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 29,
+          "line_start": 5,
+          "line_end": 11
+        }
+      ],
+      "source_image_pages": [
+        29
+      ],
+      "finding": "The image confirms both ayat and the second label is (2); the next Pasal 78 heading is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-79",
+      "before_text_sha256": "2bb858a291e58c6acee58e703c83a1a64a3b63d5d8c82186a23458c09da0458e",
+      "before_source_spans": [
+        {
+          "pdf_page": 29,
+          "line_start": 21,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "(1) Pidana denda paling banyak ditetapkan berdasarkan: a. kategori I, Rp1.000.000,00 (satu juta rupiah); b. kategori II, Rp10.000.000,00 (sepuluh juta rupiah); c. kategori III, Rp50.000.000,00 (lima puluh juta rupiah); d. kategori IV, Rp200.000.000,00 (dua ratus juta rupiah); e. kategori V, Rp500.000.000,00 (lima ratus juta rupiah); f. kategori VI, Rp2.000.000.000,00 (dua miliar rupiah); g. kategori VII, Rp5.000.000.000,00 (lima miliar rupiah); dan h. kategori VIII, Rp50.000.000.000,00 (lima puluh miliar rupiah). (2) Dalam hal terjadi perubahan nilai uang, ketentuan besarnya pidana denda ditetapkan dengan Peraturan Pemerintah.",
+      "verified_pdf_pages": [
+        29
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 29,
+          "line_start": 22,
+          "line_end": 38
+        }
+      ],
+      "source_image_pages": [
+        29
+      ],
+      "finding": "The image confirms all eight fine categories and amounts, plus ayat (2); OCR letter/zero substitutions in amounts are corrected from the printed page."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-82",
+      "before_text_sha256": "fb0a475effcd6c525076c39d11ff8e4b12d0e0627ce1c1fe5ebbf49b1641d116",
+      "before_source_spans": [
+        {
+          "pdf_page": 30,
+          "line_start": 22,
+          "line_end": 49
+        },
+        {
+          "pdf_page": 31,
+          "line_start": 1,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Jika penyitaan dan pelelangan kekayaan atau pendapatan sebagaimana dimaksud dalam Pasal 81 ayat (3) tidak cukup atau tidak memungkinkan untuk dilaksanakan, pidana denda yang tidak dibayar tersebut diganti dengan pidana penjara, pidana pengawasan, atau pidana kerja sosial dengan ketentuan pidana denda tersebut tidak melebihi pidana denda kategori II. (2) Lama pidana pengganti sebagaimana dimaksud pada ayat (1) meliputi: a. untuk pidana penjara pengganti, paling singkat 1 (satu) Bulan dan paling lama 1 (satu) tahun yang dapat diperberat paling lama 1 (satu) tahun 4 (empat) Bulan jika ada perbarengan; b. untuk pidana pengawasan pengganti, paling singkat 1 (satu) Bulan dan paling lama 1 (satu) tahun, berlaku syarat-syarat sebagaimana dimaksud dalam Pasal 76 ayat (2) dan ayat (3); atau c. untuk pidana kerja sosial pengganti paling singkat 8 (delapan) jam dan paling lama 240 (dua ratus empat puluh) jam. (3) Jika pada saat menjalani pidana pengganti sebagian pidana denda dibayar, lama pidana pengganti dikurangi menurut ukuran yang sepadan. (4) Perhitungan lama pidana pengganti sebagaimana dimaksud pada ayat (3) didasarkan pada ukuran untuk setiap pidana denda Rp50.000,00 (lima puluh ribu rupiah) atau kurang yang disepadankan dengan: a. 1 (satu) jam pidana kerja sosial pengganti; atau b. 1 (satu) Hari pidana pengawasan atau pidana penjara pengganti.",
+      "verified_pdf_pages": [
+        30,
+        31
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 30,
+          "line_start": 23,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 31,
+          "line_start": 4,
+          "line_end": 10
+        }
+      ],
+      "source_image_pages": [
+        30,
+        31
+      ],
+      "finding": "The article spans pp.30–31. The images confirm ayat (2)–(4), replacement-sentence durations, Rp50.000,00 conversion unit, and that ayat (4) continues on p.31. OCR labels and figures are corrected from the printed source."
+    }
+  ]
+}

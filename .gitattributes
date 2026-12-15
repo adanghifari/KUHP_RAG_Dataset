@@ -3,3 +3,7 @@
 *.py text eol=lf
 *.md text eol=lf
 *.txt text eol=lf
+audit/full_corpus_v1/source_review_batches/*.json -text !eol
+audit/full_corpus_v1/agreement_audit/selection.json -text !eol
+audit/recuration_v2/source_review_batches/*.json -text !eol
+audit/recuration_v2/amendment_text_audit_v2/tesseract_ind_pages_009_050.jsonl -text !eol

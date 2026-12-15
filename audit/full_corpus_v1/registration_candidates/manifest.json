@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-12-15",
+  "status": "DRAFT_NOT_APPROVED_NOT_REGISTERED",
+  "assignment_set_id": "review_work_split_v1_2026-12-14",
+  "registered": false,
+  "official_ledgers_changed": false,
+  "review_queue_changed": false,
+  "total_candidate_ids": 798,
+  "unique_candidate_ids": 798,
+  "image_pages_normalized_in_s04_uu2023": 12,
+  "files": [
+    {
+      "file": "session_02_partial_137_candidate_v1.json",
+      "sha256": "a3cb61556683e476c0cb33df7397a1e28982de3173c3f4ee94b589c69e8051e7",
+      "bytes": 505950,
+      "unit_count": 137,
+      "queue_snapshot": "review_queue_after_session02_partial_137_candidate_v1.jsonl"
+    },
+    {
+      "file": "session_03_partial_327_candidate_v1.json",
+      "sha256": "866760074e06475afd89f587e927731d15a5b4a1f1835508a77ed1f8df44dcba",
+      "bytes": 344626,
+      "unit_count": 327,
+      "queue_snapshot": "review_queue_after_session03_partial_327_candidate_v1.jsonl"
+    },
+    {
+      "file": "session_04_uu2023_partial_169_candidate_v1.json",
+      "sha256": "559e3f2330087ebdfdd6060fb44aa76ba81546c6727f40b45212e4f359e47981",
+      "bytes": 371390,
+      "unit_count": 169,
+      "queue_snapshot": "review_queue_after_session04_uu2023_partial_169_candidate_v1.jsonl"
+    },
+    {
+      "file": "session_04_uu2026_partial_165_candidate_v1.json",
+      "sha256": "57e4d5ca8de4af0a13fa6b19f8ac27f3a37f7f5f699fa7dee55177f936f4fdbd",
+      "bytes": 549735,
+      "unit_count": 165,
+      "queue_snapshot": "review_queue_after_session04_uu2026_partial_165_candidate_v1.jsonl"
+    }
+  ],
+  "note": "Preparation only. Review contents and explicitly approve before invoking the registrar."
+}

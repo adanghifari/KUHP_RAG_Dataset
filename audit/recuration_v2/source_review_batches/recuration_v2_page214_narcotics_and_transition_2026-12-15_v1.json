@@ -1,0 +1,181 @@
+{
+  "batch_id": "recuration-v2-uu2023-p214-narcotics-transition-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered page image review at 200 dpi; complete article wording, numbers, labels, punctuation, section/chapter headings, and page-spanning boundaries were inspected. This is single-pass source verification, not independent legal review.",
+  "source_images": [
+    {
+      "pdf_page": 213,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-213.png",
+      "sha256": "3863a0d6f800c4e518a10fe364ba20355701dc4f8e0c829fdd2808975a290155",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 214,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-214.png",
+      "sha256": "e511351e6c3227ebbf612309c6b99bf1adf0fcd23f86abbd4cc7e714219fe1d6",
+      "role": "primary_and_boundary_context"
+    },
+    {
+      "pdf_page": 215,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-215.png",
+      "sha256": "313f7228d5e68c16b6ce1209617074645a37b0bbcf9107e6439f0da17e6ab711",
+      "role": "continuation_and_boundary_context"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-610",
+      "before_text_sha256": "5cd672c0c8d161d179ca50e13f73829d65669eae5be1212965730bb3330f3085",
+      "before_source_spans": [
+        {
+          "pdf_page": 213,
+          "line_start": 4,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 214,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang tanpa hak memproduksi, mengimpor, mengekspor, atau menyalurkan:\na. Narkotika Golongan I dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V;\nb. Narkotika Golongan II dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V; dan\nc. Narkotika Golongan III dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori V.\n(2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap:\na. Narkotika Golongan I dalam bentuk tanaman yang beratnya melebihi 1 (satu) kilogram atau melebihi 5 (lima) batang pohon, atau Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI;\nb. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan\nc. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.",
+      "verified_pdf_pages": [
+        213
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 213,
+          "line_start": 4,
+          "line_end": 40
+        }
+      ],
+      "source_image_pages": [
+        213,
+        214
+      ],
+      "finding": "The rendered p.213 shows all of Pasal 610 ends at the period in Ayat (2) Huruf c. The next page only continues with Pasal 611, so the frozen p.214 page furniture is excluded. Visual inspection corrects OCR `(l)`/`(21`, `1O`, and category `M` to `(1)`/`(2)`, `10`, and `VI`."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-611",
+      "before_text_sha256": "859dfed403accded17d37e449877341723efd931a10a022720e3a7fc056e95ac",
+      "before_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 6,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Ketentuan mengenai penggolongan dan jumlah narkotika mengacu pada Undang-Undang yang mengatur mengenai Narkotika.",
+      "verified_pdf_pages": [
+        214
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 6,
+          "line_end": 9
+        }
+      ],
+      "source_image_pages": [
+        214
+      ],
+      "finding": "The visible Pasal 611 unit ends after “Narkotika.” on p.214. “Bagian Keenam” and its title are a heading and were incorrectly included in the frozen span/text."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-612",
+      "before_text_sha256": "79fe7012ef04ae1c1687619bf52c06cf8e9fc2c9378da52cb71b806b934f8580",
+      "before_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 15,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Ketentuan mengenai permufakatan jahat, persiapan, percobaan, dan pembantuan yang diatur dalam Undang-Undang mengenai Tindak Pidana berat terhadap hak asasi manusia, Tindak Pidana terorisme, Tindak Pidana korupsi, Tindak Pidana pencucian uang, dan Tindak Pidana narkotika berlaku sesuai dengan ketentuan dalam Undang-Undang tersebut.",
+      "verified_pdf_pages": [
+        214
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 15,
+          "line_end": 22
+        }
+      ],
+      "source_image_pages": [
+        214
+      ],
+      "finding": "The complete Pasal 612 sentence ends before the “BAB XXXVI KETENTUAN PERALIHAN” heading, which was incorrectly included in the frozen text/span."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-613",
+      "before_text_sha256": "a674a441676873d4015c75147ad6a8ddf21c804333b08ce2f777c79fa855a3f6",
+      "before_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 27,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "(1) Pada saat Undang-Undang ini mulai berlaku, setiap Undang-Undang dan Peraturan Daerah yang memuat ketentuan pidana harus menyesuaikan dengan ketentuan Buku Kesatu Undang-Undang ini.\n(2) Ketentuan mengenai penyesuaian ketentuan pidana sebagaimana dimaksud pada ayat (1) diatur dengan Undang-Undang.",
+      "verified_pdf_pages": [
+        214
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 27,
+          "line_end": 34
+        }
+      ],
+      "source_image_pages": [
+        214
+      ],
+      "finding": "Rendered p.214 shows Pasal 613 Ayat (1) and (2) with the full unit ending before Pasal 614; OCR `(l)` in Ayat (1) is corrected to `(1)`."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-614",
+      "before_text_sha256": "6a82e3f6bb01d702bb0ca8b6d62bc8d46d4975d382e59f3cf6427289746245fb",
+      "before_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 36,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 215,
+          "line_start": 1,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Pada saat Undang-Undang ini mulai berlaku:\na. istilah kejahatan dan pelanggaran yang digunakan dalam Undang-Undang di luar Undang-Undang ini dan Peraturan Daerah diganti menjadi Tindak Pidana;\nb. istilah badan hukum yang berbentuk perseroan terbatas, yayasan, perkumpulan, koperasi, badan usaha milik negara, badan usaha milik daerah, badan usaha milik desa, atau yang disamakan dengan itu, maupun perkumpulan yang tidak berbadan hukum atau badan usaha yang berbentuk firma, persekutuan komanditer, atau yang disamakan dengan itu yang diatur dalam peraturan perundang-undangan di luar Undang-Undang ini disamakan dengan Korporasi sebagaimana ditentukan dalam Undang-Undang ini;\nc. istilah benda berwujud atau tidak berwujud, benda bergerak atau tidak bergerak termasuk air dan uang giral, aliran listrik, gas, data dan program Komputer yang diatur dalam Undang-Undang di luar Undang-Undang ini disamakan dengan Barang sebagaimana ditentukan dalam Undang-Undang ini; dan\nd. istilah pegawai negeri, aparatur sipil negara, anggota Kepolisian Negara Republik Indonesia, anggota Tentara Nasional Indonesia, pejabat negara, pejabat publik, pejabat daerah, orang yang menerima gaji atau upah dari keuangan negara atau daerah, orang yang menerima gaji atau upah dari Korporasi yang seluruh atau sebagian besar modalnya milik negara atau daerah, atau pejabat lain yang diatur dalam peraturan perundang-undangan di luar Undang-Undang ini dan memenuhi ketentuan sebagaimana dimaksud dalam Pasal 154 merupakan Pejabat sebagaimana ditentukan dalam Undang-Undang ini.",
+      "verified_pdf_pages": [
+        214,
+        215
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 214,
+          "line_start": 36,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 215,
+          "line_start": 3,
+          "line_end": 30
+        }
+      ],
+      "source_image_pages": [
+        214,
+        215
+      ],
+      "finding": "Rendered pp.214–215 show the full Pasal 614 with the item (a)–(d) sequence; p.215 continues item (b), so the p.214 bottom “b. istilah ...” cue and page furniture are excluded. The OCR error `selunrh` is corrected to the visibly printed `seluruh`."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

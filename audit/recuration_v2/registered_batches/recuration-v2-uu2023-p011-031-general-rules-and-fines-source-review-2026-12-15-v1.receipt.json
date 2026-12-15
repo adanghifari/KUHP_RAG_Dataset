@@ -1,0 +1,24 @@
+{
+  "batch_id": "recuration-v2-uu2023-p011-031-general-rules-and-fines-source-review-2026-12-15-v1",
+  "batch_sha256": "0f83f143009fa909ad0d26c04fd4101b534c0b858c8f10d113dd394162c5c8f8",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages011_031_general_rules_fines_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-22",
+    "UU-1-2023:pasal-33",
+    "UU-1-2023:pasal-40",
+    "UU-1-2023:pasal-52",
+    "UU-1-2023:pasal-63",
+    "UU-1-2023:pasal-72",
+    "UU-1-2023:pasal-77",
+    "UU-1-2023:pasal-79",
+    "UU-1-2023:pasal-82"
+  ],
+  "unit_count": 9,
+  "scope_sha256_after_registration": "2e73593519d00ec3e94aacec515f20ac7d19260763ad15a3ce794dd611921216",
+  "status_counts_after_registration": {
+    "verified_source": 1696,
+    "needs_review": 63
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

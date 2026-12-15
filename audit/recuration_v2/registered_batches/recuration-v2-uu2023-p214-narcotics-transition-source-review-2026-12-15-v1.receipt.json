@@ -1,0 +1,20 @@
+{
+  "batch_id": "recuration-v2-uu2023-p214-narcotics-transition-source-review-2026-12-15-v1",
+  "batch_sha256": "3dcd247cb7e07a96b27c9f1fcf8e94359deb5a50a74afbae9107655a3dfb78b1",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_page214_narcotics_and_transition_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-610",
+    "UU-1-2023:pasal-611",
+    "UU-1-2023:pasal-612",
+    "UU-1-2023:pasal-613",
+    "UU-1-2023:pasal-614"
+  ],
+  "unit_count": 5,
+  "scope_sha256_after_registration": "6ff070b5fb525e2dd3cd5f1adfcf3ec66ef59a415d8a40edb867d4f760ec348e",
+  "status_counts_after_registration": {
+    "verified_source": 1606,
+    "needs_review": 153
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

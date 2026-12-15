@@ -1,0 +1,557 @@
+{
+  "batch_id": "recuration-v2-uu2023-p176-185-creditor-property-official-crimes-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi, plus 400 dpi zoom crops for fine text. Inspected complete article wording, ayat/huruf labels, sanctions, page boundaries, and adjacent headings. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 176,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-176.png",
+      "sha256": "25788d4ff5cb0a159bf9a9090817f385cbda568c70c8f6b2a06fdbd349ea438d",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 177,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-177.png",
+      "sha256": "ad72902496a2e53559412ebd72fe2cd9a02a5015009c5c056fafc4af276f30b6",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 178,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-178.png",
+      "sha256": "ef03cf411f2d41e6affdbf88017753199050cd9f69c7b70e0042d36fa886f8c4",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 179,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-179.png",
+      "sha256": "bf8b8706aefd9ea965bb7ab9597e6f7c1ff994673ecd7fdd19b8d73600c3b112",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 180,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-180.png",
+      "sha256": "c044d3bff65078b66ed74023b6bbeacc5eaf1cdf232f9b72d2f2ba5641e27112",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 181,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-181.png",
+      "sha256": "03995690e5e4545c60c9c5ee228966c9df44ff5ce1c2d4e8796de6c8fba619d1",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 182,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-182.png",
+      "sha256": "c93dc553ecfda20799ed687f3382db92bd3a3a8660d1eba5d477dec6d673cdca",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 183,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-183.png",
+      "sha256": "3958df4af1aea81326fed06c4ea7e072517d6b2692701037c3daa78f539707dd",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 184,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-184.png",
+      "sha256": "988af49e9ed753974875d50e1f0164bd24184111d143540c15d23d4e1de95264",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 185,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-185.png",
+      "sha256": "8683aa5465797e1ff0bd99ec9548393b30d3117dba6ce9d304c5ac444119841e",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 179,
+      "path": "audit/recuration_v2/source_review_images/crop-p179-515-516.png",
+      "sha256": "7a574950dcced1dffcae38c534d5a1c0fc74e54c77f9c86c839679f3b9764a16",
+      "role": "zoom"
+    },
+    {
+      "pdf_page": 182,
+      "path": "audit/recuration_v2/source_review_images/crop-p182-521-523.png",
+      "sha256": "475c7a5363472c799ae1b637d040c0b4d1ef5da29b1271cbe243dcf7c2585df0",
+      "role": "zoom"
+    },
+    {
+      "pdf_page": 182,
+      "path": "audit/recuration_v2/source_review_images/crop-p182-523.png",
+      "sha256": "79692624c81180d7edf32461b9f19df6721552c39cd24dba454281cce7f4aa69",
+      "role": "zoom"
+    },
+    {
+      "pdf_page": 183,
+      "path": "audit/recuration_v2/source_review_images/crop-p183-524-528.png",
+      "sha256": "b48665e423fef7342d9a9be1d49a36cb19a84363857cebfb3379c48cabd3bdd2",
+      "role": "zoom"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-506",
+      "before_text_sha256": "df618c8f4e5d4da80e349f09cbdd4dd77d1e7825cc87340a8db707651436b12b",
+      "before_source_spans": [
+        {
+          "pdf_page": 176,
+          "line_start": 13,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum, menyiarkan kabar bohong yang mengakibatkan naik atau turunnya harga Barang dagangan, dana, transaksi keuangan, atau Surat berharga dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        176
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 176,
+          "line_start": 14,
+          "line_end": 19
+        }
+      ],
+      "source_image_pages": [
+        176
+      ],
+      "finding": "Visual p.176 corrects OCR corruption in “menguntungkan” and “orang lain”; sanction and boundary confirmed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-507",
+      "before_text_sha256": "ec65c114970dd31b2b5058a93296b19b78434d429b787f68b3cb123e856c6e60",
+      "before_source_spans": [
+        {
+          "pdf_page": 176,
+          "line_start": 21,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Setiap Orang yang dalam menjualkan atau menolong menjualkan Surat utang suatu negara atau bagian dari negara tersebut, saham atau Surat utang dari suatu perkumpulan, yayasan, atau perseroan, supaya membeli atau ikut mengambil bagian, menyembunyikan atau menutupi keadaan atau hal yang sebenarnya, atau memberikan harapan palsu, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V.",
+      "verified_pdf_pages": [
+        176
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 176,
+          "line_start": 22,
+          "line_end": 30
+        }
+      ],
+      "source_image_pages": [
+        176
+      ],
+      "finding": "Visual p.176 confirms full sentence, wording, and sanction; no adjacent article heading included."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-509",
+      "before_text_sha256": "20e47e90d124bbbcd56f1b9de418bd92e4fab830b71a89dbf8d7c62de40f9758",
+      "before_source_spans": [
+        {
+          "pdf_page": 176,
+          "line_start": 38,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 177,
+          "line_start": 1,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III:\na. advokat yang memasukkan atau meminta memasukkan dalam Surat gugatan atau permohonan cerai atau permohonan pailit, keterangan tentang tempat tinggal atau kediaman tergugat atau debitur, padahal diketahui atau patut diduga bahwa keterangan tersebut bertentangan dengan keadaan yang sebenarnya;\nb. suami atau istri yang mengajukan gugatan atau permohonan cerai yang memberikan keterangan yang bertentangan dengan keadaan yang sebenarnya kepada advokat sebagaimana dimaksud dalam huruf a; atau\nc. kreditur yang mengajukan permohonan pailit yang memberikan keterangan yang bertentangan dengan keadaan yang sebenarnya kepada advokat sebagaimana dimaksud dalam huruf a.",
+      "verified_pdf_pages": [
+        176,
+        177
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 176,
+          "line_start": 39,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 177,
+          "line_start": 3,
+          "line_end": 16
+        }
+      ],
+      "source_image_pages": [
+        176,
+        177
+      ],
+      "finding": "Visual pp.176–177 confirms the sentence and all three lettered clauses across the page break; omitted the teaser dots and footer."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-510",
+      "before_text_sha256": "2109d134fb0ad1ba461fa49559ee2246982aa56461f92eced95d2bb5fc8807f0",
+      "before_source_spans": [
+        {
+          "pdf_page": 177,
+          "line_start": 18,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Ketentuan pidana sebagaimana dimaksud dalam Pasal 481 berlaku juga bagi Tindak Pidana sebagaimana dimaksud dalam Pasal 492 sampai dengan Pasal 509, kecuali ketentuan sebagaimana dimaksud dalam Pasal 509 huruf b.",
+      "verified_pdf_pages": [
+        177
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 177,
+          "line_start": 18,
+          "line_end": 22
+        }
+      ],
+      "source_image_pages": [
+        177
+      ],
+      "finding": "Visual p.177 corrects OCR “bagr” to the printed “bagi”; section/chapter headings removed from this article."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-511",
+      "before_text_sha256": "6ed406a8ac5d7dcc5908ae6ab0aaf2af269232315cc2cfbbef5436bcd6190ca7",
+      "before_source_spans": [
+        {
+          "pdf_page": 177,
+          "line_start": 30,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 178,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Pengusaha yang dinyatakan pailit atau yang diizinkan melepaskan harta bendanya menurut putusan pengadilan dipidana karena merugikan kreditur, dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III jika:\na. hidup terlalu boros;\nb. dengan maksud menangguhkan kepailitannya meminjam uang dengan suatu perjanjian yang memberatkannya, sedang diketahuinya pinjaman tersebut tidak akan dapat mencegahnya jatuh pailit; atau\nc. tidak dapat memperlihatkan dalam keadaan utuh buku, Surat yang berisi catatan yang menggambarkan keadaan kekayaan perusahaan, dan Surat lain yang harus dibuat dan disimpan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "verified_pdf_pages": [
+        177,
+        178
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 177,
+          "line_start": 30,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 178,
+          "line_start": 4,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        177,
+        178
+      ],
+      "finding": "Visual pp.177–178 confirms all clauses a–c; joined the c clause across the page break and removed the header/footer."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-515",
+      "before_text_sha256": "504eea39a443857ebde0899ce8c9cb76cf28c35062e9fe05b8bc9bdfc7b30a1a",
+      "before_source_spans": [
+        {
+          "pdf_page": 179,
+          "line_start": 22,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Setiap Orang yang dinyatakan dalam keadaan tidak mampu atau jika yang bersangkutan bukan Pengusaha, dinyatakan pailit atau berdasarkan putusan pengadilan diizinkan melepaskan harta bendanya, secara curang mengurangi hak dari krediturnya dengan mengarang-ngarang utang, menyembunyikan pendapatan, menarik Barang dari harta bendanya, atau melepaskan Barang dengan cuma-cuma maupun dengan nyata-nyata di bawah harganya, atau pada waktu ketidakmampuannya, pelepasan harta bendanya atau kepailitannya, atau pada waktu mengetahui bahwa salah satu dari keadaan tersebut tidak dapat dicegah lagi, menguntungkan salah seorang krediturnya dengan cara apa pun juga, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori VI.",
+      "verified_pdf_pages": [
+        179
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 179,
+          "line_start": 22,
+          "line_end": 36
+        }
+      ],
+      "source_image_pages": [
+        179
+      ],
+      "finding": "Visual p.179 confirms “krediturnya” (OCR had “kreditumya”) and the full penalty sentence; following section heading excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-516",
+      "before_text_sha256": "38ca746925033ef4a0795da1ec15f85ce779f5bf34d8a358735d299eb096fa55",
+      "before_source_spans": [
+        {
+          "pdf_page": 179,
+          "line_start": 40,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 180,
+          "line_start": 1,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Pengurus atau komisaris suatu Korporasi yang dinyatakan pailit atau yang diperintahkan melakukan pemberesan perusahaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori VI, jika:\na. memudahkan atau mengizinkan dilakukannya perbuatan yang bertentangan dengan anggaran dasarnya yang mengakibatkan kerugian Korporasi;\nb. dengan maksud menangguhkan kepailitan atau pemberesan perusahaan, memudahkan atau mengizinkan meminjam uang dengan syarat yang memberatkan, padahal diketahui bahwa keadaan pailit atau pemberesan perusahaan tersebut tidak dapat dicegah; atau\nc. tidak memenuhi kewajiban untuk pencatatan sebagaimana ditentukan dalam ketentuan peraturan perundang-undangan atau tidak dapat memperlihatkan catatan dalam keadaan yang sebenarnya.",
+      "verified_pdf_pages": [
+        179,
+        180
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 179,
+          "line_start": 40,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 180,
+          "line_start": 4,
+          "line_end": 17
+        }
+      ],
+      "source_image_pages": [
+        179,
+        180
+      ],
+      "finding": "Visual pp.179–180 confirms the complete lead-in and clauses a–c; omitted continuation teaser and page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-518",
+      "before_text_sha256": "ede990d4fbcdab2f76bf1ffa147329b63b189b4f8cee4ce776bf3ea96f870657",
+      "before_source_spans": [
+        {
+          "pdf_page": 180,
+          "line_start": 28,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Pengurus atau komisaris Korporasi di luar ketentuan sebagaimana dimaksud dalam Pasal 516, yang membantu atau mengizinkan perbuatan yang bertentangan dengan anggaran dasar yang mengakibatkan Korporasi tersebut tidak dapat memenuhi kewajibannya atau harus dibubarkan, dipidana dengan pidana denda paling banyak kategori VI.",
+      "verified_pdf_pages": [
+        180
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 180,
+          "line_start": 28,
+          "line_end": 35
+        }
+      ],
+      "source_image_pages": [
+        180
+      ],
+      "finding": "Visual p.180 confirms wording and maximum fine; following section heading excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-520",
+      "before_text_sha256": "7ad4158e414800046f3c015d3c04d2c242a41eff80cc419a0f116146d14f694b",
+      "before_source_spans": [
+        {
+          "pdf_page": 181,
+          "line_start": 17,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 182,
+          "line_start": 1,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang:\na. menarik sebagian atau seluruh Barang miliknya atau Barang milik orang lain untuk keperluan pemiliknya, dari orang lain yang mempunyai hak gadai, hak menahan, hak pungut hasil, atau hak pakai atas Barang tersebut;\nb. menarik sebagian atau seluruh Barang miliknya atau Barang milik orang lain untuk keperluan pemiliknya, dari perjanjian utang hak atas tanggungan atas Barang tersebut, dengan merugikan orang yang berpiutang hak atas tanggungan tersebut;\nc. menarik sebagian atau seluruh Barang yang olehnya dibebani ikatan panen, atau untuk yang memberi ikatan menarik suatu Barang yang oleh orang lain dibebani ikatan panen dengan merugikan pemegang ikatan tersebut; atau\nd. menarik sebagian atau seluruh Barang miliknya atau untuk keperluan pemilik dari ikatan kredit atas Barang tersebut dengan merugikan pemegang kredit.\n(2) Ketentuan pidana sebagaimana dimaksud dalam Pasal 481 berlaku juga bagi Tindak Pidana sebagaimana dimaksud pada ayat (1).",
+      "verified_pdf_pages": [
+        181
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 181,
+          "line_start": 17,
+          "line_end": 43
+        }
+      ],
+      "source_image_pages": [
+        181
+      ],
+      "finding": "Visual p.181 confirms ayat (1), clauses a–d, and ayat (2); OCR ayat label and cross-reference spacing normalized from the printed source."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-521",
+      "before_text_sha256": "730a6e3034389f9824e61005dcab61a11ac12eb3adf5bb3cb5a92d852eea34a4",
+      "before_source_spans": [
+        {
+          "pdf_page": 182,
+          "line_start": 11,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang secara melawan hukum merusak, menghancurkan, membuat tidak dapat dipakai, atau menghilangkan Barang yang gedung atau seluruhnya milik orang lain, dipidana dengan pidana penjara paling lama 2 (dua) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV.\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan kerugian yang nilainya tidak lebih dari Rp500.000,00 (lima ratus ribu rupiah), pelaku Tindak Pidana dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        182
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 182,
+          "line_start": 11,
+          "line_end": 23
+        }
+      ],
+      "source_image_pages": [
+        182
+      ],
+      "finding": "Visual p.182 confirms both ayat and sanction. The supplied PDF visibly prints “Barang yang gedung atau seluruhnya”; preserved that source wording verbatim as rendered and flagged it as a source-level anomaly, not silently corrected."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-523",
+      "before_text_sha256": "e6396f6cde7b291f84b3a1b12eb949e678c9512f8656de28d2d98319d508cffe",
+      "before_source_spans": [
+        {
+          "pdf_page": 182,
+          "line_start": 35,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 183,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum menghancurkan atau membuat tidak dapat dipakai bangunan gedung untuk sarana, prasarana, dan/atau fasilitas pelayanan publik, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.",
+      "verified_pdf_pages": [
+        182
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 182,
+          "line_start": 35,
+          "line_end": 40
+        }
+      ],
+      "source_image_pages": [
+        182
+      ],
+      "finding": "Zoomed visual p.182 confirms the printed word “menghancurkan” omitted by the text layer; the unit ends on p.182 before the Pasal 524 teaser."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-525",
+      "before_text_sha256": "a4916a2b695f655e8233e97222e46a852195a01c7ff080b1a5040021ea24fed9",
+      "before_source_spans": [
+        {
+          "pdf_page": 183,
+          "line_start": 11,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum menghancurkan atau membuat tidak dapat dipakai bangunan gedung, Kapal, kereta api, atau alat transportasi massal lain yang sebagian atau seluruhnya milik orang lain, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.",
+      "verified_pdf_pages": [
+        183
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 183,
+          "line_start": 11,
+          "line_end": 17
+        }
+      ],
+      "source_image_pages": [
+        183
+      ],
+      "finding": "Zoomed visual p.183 confirms “menghancurkan” omitted by the text layer; complete sanction and boundary confirmed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-526",
+      "before_text_sha256": "3e7357a27cfe3609622cf1deb3e86d5e0f7de44d11e8c2f72bfe9a9fbd4b01ea",
+      "before_source_spans": [
+        {
+          "pdf_page": 183,
+          "line_start": 18,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Ketentuan sebagaimana dimaksud dalam Pasal 481 berlaku juga bagi Tindak Pidana sebagaimana dimaksud dalam Pasal 521 sampai dengan Pasal 525.",
+      "verified_pdf_pages": [
+        183
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 183,
+          "line_start": 18,
+          "line_end": 21
+        }
+      ],
+      "source_image_pages": [
+        183
+      ],
+      "finding": "Visual p.183 confirms the complete cross-reference sentence; next BAB heading excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-528",
+      "before_text_sha256": "842a8e7114810e07f7d5513ad444a88b5d459a6104dedbb6d36d70a985fa5682",
+      "before_source_spans": [
+        {
+          "pdf_page": 183,
+          "line_start": 36,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 184,
+          "line_start": 1,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "(1) Pejabat sipil yang meminta bantuan Tentara Nasional Indonesia atau Kepolisian Negara Republik Indonesia untuk melawan pelaksanaan peraturan perundang-undangan atau perintah yang sah dari Pejabat yang berwenang, putusan pengadilan, atau Surat perintah pengadilan, dipidana dengan pidana penjara paling lama 5 (lima) tahun.\n(2) Jika pelaksanaan peraturan perundang-undangan atau perintah yang sah dari Pejabat yang berwenang, putusan pengadilan, atau Surat perintah pengadilan terhalang karena permintaan sebagaimana dimaksud pada ayat (1), Pejabat sipil tersebut dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.",
+      "verified_pdf_pages": [
+        183,
+        184
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 183,
+          "line_start": 36,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 184,
+          "line_start": 4,
+          "line_end": 9
+        }
+      ],
+      "source_image_pages": [
+        183,
+        184
+      ],
+      "finding": "Visual pp.183–184 confirms both ayat; repaired OCR labels “(21)”/“(l)” and the number word “tujuh”; teaser dots excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-531",
+      "before_text_sha256": "c0a7be284fab305738221b8408293316d8ac83ed18a11c02e62e90bc6ab53870",
+      "before_source_spans": [
+        {
+          "pdf_page": 184,
+          "line_start": 36,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 185,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "(1) Pejabat yang ditugaskan menjaga orang yang ditahan menurut perintah Pejabat yang berwenang atau putusan atau penetapan pengadilan, membiarkan orang tersebut melarikan diri, melepaskan orang tersebut, atau menolong orang tersebut pada waktu dilepaskan atau melepaskan diri, dipidana dengan pidana penjara paling lama 4 (empat) tahun.\n(2) Pejabat sebagaimana dimaksud pada ayat (1) yang karena kealpaannya mengakibatkan orang yang ditahan melarikan diri, dipidana dengan pidana penjara paling lama 1 (satu) tahun.",
+      "verified_pdf_pages": [
+        184,
+        185
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 184,
+          "line_start": 36,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 185,
+          "line_start": 3,
+          "line_end": 6
+        }
+      ],
+      "source_image_pages": [
+        184,
+        185
+      ],
+      "finding": "Visual pp.184–185 confirms both ayat; repaired OCR ayat (2) label and joined the continuation without footer/header contamination."
+    }
+  ]
+}

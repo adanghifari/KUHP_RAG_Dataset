@@ -1,0 +1,663 @@
+{
+  "batch_id": "session01-ord317-339-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:48:00+07:00",
+  "review_method": "Archived Sesi 1 drafts document a single-pass direct visual source review with candidate text visible. This batch carries forward that reviewed transcription and image evidence. Current preparation performs conservative locator alignment to PyMuPDF page lines and excludes low-confidence/stale rows. It is not a blind re-transcription or an independent second review; no legal-effect review was performed.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session01_ord317-339_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 123,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p123-200dpi.png",
+      "image_sha256": "ca7b79fbc61ac32fcc2c2483b4fcd922ef4bacaf98fcd48b3e7819b7f542106f"
+    },
+    {
+      "pdf_page": 124,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p124-200dpi.png",
+      "image_sha256": "226a7f2211bec0fbc2a2f02687809d7306b8d7774e419efd2383b70497429f83"
+    },
+    {
+      "pdf_page": 126,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p126-200dpi.png",
+      "image_sha256": "38d1af39515505918f6e6df3f5ae8dbeed08d00063aa1798fcecd4190121098b"
+    },
+    {
+      "pdf_page": 127,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p127-200dpi.png",
+      "image_sha256": "df1e1ef9bded44409ec0029b1c305a0e7abb62d147a6a01bc608410bf859997a"
+    },
+    {
+      "pdf_page": 128,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p128-200dpi.png",
+      "image_sha256": "6aa0c9f179aad11a277f0793f246a9d9bfba42aef24ce9fdcad3a58016c470d3"
+    },
+    {
+      "pdf_page": 129,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p129-200dpi.png",
+      "image_sha256": "20eee455706865bd0c96a464691fc1fccc3ef770e14a8a0ccaa4597bdedb6930"
+    },
+    {
+      "pdf_page": 130,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p130-200dpi.png",
+      "image_sha256": "3ee4bc17ca5465d398c15b2a4e7da701bab49c34ad669c9b9fb84cd0dae3ff92"
+    },
+    {
+      "pdf_page": 131,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p131-200dpi.png",
+      "image_sha256": "3670c0243d0cad0f60b58ca0e1a16a1f7d2be30063cb62e62c1f519d31594e08"
+    },
+    {
+      "pdf_page": 132,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p132-200dpi.png",
+      "image_sha256": "77ab883f6f09a20278a1a2fb5006e2381f7723ffabefe2b2985ec39c2b25b8b2"
+    },
+    {
+      "pdf_page": 133,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p133-200dpi.png",
+      "image_sha256": "0b1e426dbaf40ac6c90e1b63c6684888002947215f2b51b4b20425b7076c6125"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-365",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        123,
+        124
+      ],
+      "expected_before_text_sha256": "eee3f47263d615d881b8c00965dd4c7020bac35777bd26a8d5c0028a860bdacf",
+      "verified_pdf_pages": [
+        123
+      ],
+      "image_pages": [
+        123
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 123,
+          "line_start": 35,
+          "line_end": 44
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang merusak, menghancurkan, membuat tidak dapat dipakai lagi, atau menghilangkan: a. Barang yang digunakan untuk meyakinkan atau dijadikan bukti bagi Pejabat yang berwenang; atau b. akta, Surat atau register yang secara tetap atau untuk sementara waktu disimpan atas perintah Pejabat yang berwenang atau yang diserahkan kepada Pejabat atau kepada orang lain untuk kepentingan jabatan umum.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 365 lengkap pada p.123. Fragmen halaman/penanda Pasal 366 yang tercantum di teks kandidat dihapus dari unit ini; scope dipersempit dari [123,124] ke [123]. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-366",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        124
+      ],
+      "expected_before_text_sha256": "73b1e9d4d0fe8b5edd4351976172b6489bf4fccdbc8fd7423413e807547b0c09",
+      "verified_pdf_pages": [
+        124
+      ],
+      "image_pages": [
+        124
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 124,
+          "line_start": 4,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum berbuat sesuatu sehingga Surat atau Barang tidak sampai ke alamat, membuka atau merusak Surat atau Barang lain yang telah diserahkan kepada penyelenggara pos, telah dimasukkan ke dalam kotak pos, atau diserahkan kepada pengantar Surat, dipidana dengan pidana penjara paling lama 1 (satu) tahun 9 (sembilan) Bulan atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 366 dicocokkan pada p.124; fragmen penanda halaman dan OCR yang ikut ke akhir kandidat dibuang. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-367",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        124
+      ],
+      "expected_before_text_sha256": "a21e96af3db7e09caab5c85033710756c14e5abdc8b464bb770a91264763986f",
+      "verified_pdf_pages": [
+        124
+      ],
+      "image_pages": [
+        124
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 124,
+          "line_start": 13,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan perbuatan sebagaimana dimaksud dalam Pasal 289 dan Pasal 364 sampai dengan Pasal 366 Masuk ke tempat terjadinya Tindak Pidana atau dapat mencapai benda tersebut dengan cara membongkar, merusak, Memanjat, memakai Anak Kunci Palsu, berdasarkan perintah palsu atau karena memakai pakaian dinas palsu, dipidana paling lama 2 (dua) kali lipat dari pidana yang diancamkan.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 367 lengkap pada p.124. Wording tercetak “Pasal 366 Masuk ke tempat ...” dipertahankan sesuai sumber, tanpa koreksi editorial. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-368",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        124
+      ],
+      "expected_before_text_sha256": "50a7ed00f87c0e9e395e04bbeea8d4a4c602f4613a59306a19da66a12e79d0dc",
+      "verified_pdf_pages": [
+        124
+      ],
+      "image_pages": [
+        124
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 124,
+          "line_start": 26,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Setiap Orang yang dalam masa damai, dengan salah satu cara sebagaimana dimaksud dalam Pasal 20 huruf b menganjurkan anggota Tentara Nasional Indonesia yang sedang dalam dinas aktif untuk melarikan diri atau dengan salah satu cara sebagaimana dimaksud dalam Pasal 21 ayat (1) memudahkan pelarian, dipidana dengan pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 368 lengkap pada p.124; OCR kategori denda “IL” dipastikan sebagai kategori II dari citra. Locator alignment audit matched 0.983 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-373",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        126
+      ],
+      "expected_before_text_sha256": "3ac30aead9e17b886823e76f6ec7fb31405569418169e1f60a18686ef7d8580e",
+      "verified_pdf_pages": [
+        126
+      ],
+      "image_pages": [
+        126
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 126,
+          "line_start": 8,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang berdasarkan ketentuan peraturan perundang-undangan harus memberikan keterangan di atas sumpah atau keterangan tersebut menimbulkan akibat hukum, memberikan keterangan palsu di atas sumpah, baik dengan lisan maupun tulisan, yang dilakukan sendiri atau oleh kuasanya yang khusus ditunjuk untuk itu, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Disamakan dengan sumpah sebagaimana dimaksud pada ayat (1) adalah janji atau pernyataan yang menguatkan yang diharuskan berdasarkan ketentuan peraturan perundang-undangan atau yang menjadi pengganti sumpah. (3) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 373 lengkap pada p.126; angka huruf tujuh serta kata “dijatuhi” dipulihkan dari citra; judul Bab XI di luar pasal dikeluarkan. Locator alignment audit matched 0.982 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-374",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        126
+      ],
+      "expected_before_text_sha256": "fd3ef2b5bce8f8ca59e1c613d053d0d728233f1235aeb655c8c63609a1ac5309",
+      "verified_pdf_pages": [
+        126
+      ],
+      "image_pages": [
+        126
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 126,
+          "line_start": 30,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Setiap Orang yang memalsu mata uang atau uang kertas yang dikeluarkan oleh negara, dengan maksud untuk mengedarkan atau meminta mengedarkan sebagai uang asli dan tidak dipalsu, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VII.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 374 dicocokkan pada p.126; isi sesuai kandidat dan selesai sebelum Pasal 375. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-375",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        126,
+        127
+      ],
+      "expected_before_text_sha256": "509c32f9f5c16ace6e5492623cd8263735803728c457fd6eff936308b1bfc549",
+      "verified_pdf_pages": [
+        126,
+        127
+      ],
+      "image_pages": [
+        126,
+        127
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 126,
+          "line_start": 38,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 127,
+          "line_start": 4,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyimpan secara fisik dengan cara apa pun yang diketahuinya merupakan mata uang palsu sebagaimana dimaksud dalam Pasal 374, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun dan pidana denda paling banyak kategori VII. (2) Setiap Orang yang mengedarkan dan/atau membelanjakan mata uang yang diketahuinya palsu sebagaimana dimaksud dalam Pasal 374, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan pidana denda paling banyak kategori VIII. (3) Setiap Orang yang membawa atau memasukkan mata uang ke dalam dan/atau ke luar wilayah Negara Kesatuan Republik Indonesia sebagaimana dimaksud dalam Pasal 374, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun dan pidana denda paling banyak kategori VIII.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 375 berlanjut dari p.126 ke p.127. Nomor ayat (2)/(3), angka 10, frasa “secara fisik”, dan kata hubung “dan/atau” dicocokkan ke citra. Locator alignment audit matched 0.974 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-376",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        127
+      ],
+      "expected_before_text_sha256": "8a619cfc913751eca604785577aca9bcd3925eaba11e8499cdea64de0949748a",
+      "verified_pdf_pages": [
+        127
+      ],
+      "image_pages": [
+        127
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 127,
+          "line_start": 17,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Setiap Orang yang mengurangi nilai mata uang dengan maksud untuk mengedarkan atau meminta mengedarkan mata uang yang dikurangi nilainya dipidana karena merusak mata uang, dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori VI.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 376 lengkap pada p.127; isi dan kategori VI sesuai citra. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-377",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        127
+      ],
+      "expected_before_text_sha256": "f22f30508d990f8c8a956cec115d9307a75b97964f7d6d31970228d7c5f57826",
+      "verified_pdf_pages": [
+        127
+      ],
+      "image_pages": [
+        127
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 127,
+          "line_start": 24,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI, Setiap Orang yang: a. mengedarkan mata uang yang nilainya dikurangi atau mengedarkan mata uang yang pada waktu diterimanya diketahui bahwa mata uang tersebut rusak sebagai mata uang yang tidak rusak; atau b. menyimpan, memasukkan ke wilayah Negara Kesatuan Republik Indonesia mata uang sebagaimana dimaksud dalam huruf a, dengan maksud mengedarkan atau meminta mengedarkan sebagai mata uang yang tidak rusak.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 377 lengkap pada p.127. Kategori denda dibaca VI; frasa huruf a yang rusak pada OCR diperiksa pada 400 dpi dan terbaca “mata uang tersebut rusak sebagai mata uang yang tidak rusak”. Locator alignment audit matched 0.947 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-378",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        127,
+        128
+      ],
+      "expected_before_text_sha256": "6495968cc78e9c3670043f31e51254891c58a1a67d0fbc7903980d0eaac9f58f",
+      "verified_pdf_pages": [
+        127
+      ],
+      "image_pages": [
+        127
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 127,
+          "line_start": 38,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Setiap Orang yang menerima mata uang atau uang kertas yang dikeluarkan oleh negara yang kemudian diketahui tidak asli, dipalsu atau dirusak, namun tetap mengedarkannya, kecuali yang ditentukan dalam Pasal 375 dan Pasal 377, dipidana dengan pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 378 lengkap pada p.127; p.128 hanya memuat penanda kelanjutan Pasal 379, sehingga scope dipersempit ke p.127. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-379",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        128
+      ],
+      "expected_before_text_sha256": "583dc518ce157d679deffa1e1542e6905a187c9f35ea24205720eca05cc7d8e6",
+      "verified_pdf_pages": [
+        128
+      ],
+      "image_pages": [
+        128
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 128,
+          "line_start": 6,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Setiap Orang yang menjual, membeli, mendistribusikan, membuat, atau mempunyai persediaan bahan atau benda yang diketahuinya digunakan atau akan digunakan untuk memalsu atau mengurangi nilai mata uang atau untuk memalsu uang kertas yang dikeluarkan oleh negara, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 379 lengkap pada p.128; teks OCR sesuai sumber setelah pembersihan whitespace. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-380",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        128
+      ],
+      "expected_before_text_sha256": "759fe6e6d2dc999a92fdcc1814a0ea993cc0f35ad6db0f00e33742c146658a30",
+      "verified_pdf_pages": [
+        128
+      ],
+      "image_pages": [
+        128
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 128,
+          "line_start": 15,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang tanpa izin Pejabat yang berwenang menyimpan atau memasukkan ke wilayah Negara Kesatuan Republik Indonesia keping atau lembaran perak, baik yang ada cap maupun tidak, atau yang setelah dikerjakan sedikit dapat dianggap sebagai mata uang, padahal tidak digunakan sebagai perhiasan atau tanda peringatan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III. (2) Setiap Orang yang membuat, mengedarkan, atau menyediakan untuk dijual atau diedarkan, atau membawa Masuk ke wilayah Negara Kesatuan Republik Indonesia Barang cetakan, potongan logam atau benda lain yang menyerupai uang kertas atau mata uang, atau yang menyerupai emas atau perak yang memakai cap negara, menyerupai meterai, atau pos segel, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 380 lengkap pada p.128. Frasa “setelah dikerjakan sedikit”, nomor ayat (1)/(2), angka satu, dan kategori denda III dipastikan dari citra 400 dpi; kapitalisasi “Masuk” mengikuti sumber. Locator alignment audit matched 0.967 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-381",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        128,
+        129
+      ],
+      "expected_before_text_sha256": "0df797d6bbdd3f6352d08fa86062817690753a486d450ebd8ab5846bc68b8bf3",
+      "verified_pdf_pages": [
+        128
+      ],
+      "image_pages": [
+        128
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 128,
+          "line_start": 34,
+          "line_end": 46
+        }
+      ],
+      "verified_text": "(1) Setiap Orang sebagaimana dimaksud dalam Pasal 374 sampai dengan Pasal 377 dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d. (2) Mata uang yang palsu, dipalsu atau dirusak, uang kertas negara yang palsu atau dipalsu, bahan atau benda yang menurut sifatnya digunakan untuk meniru, memalsu, atau mengurangi nilai mata uang atau uang kertas yang digunakan untuk melakukan Tindak Pidana atau menjadi pokok dalam Tindak Pidana sebagaimana dimaksud pada ayat (1), dirampas untuk negara atau dirampas untuk dimusnahkan.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 381 lengkap pada p.128; nomor ayat (2) dipulihkan, heading Bab XII di luar pasal dikeluarkan, dan scope dipersempit ke p.128. Locator alignment audit matched 0.989 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-382",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        129
+      ],
+      "expected_before_text_sha256": "90db3d701d63de5d9e7eb9bd8ebd001ad8c2a41e965f29e691935e77912bb1e5",
+      "verified_pdf_pages": [
+        129
+      ],
+      "image_pages": [
+        129
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 129,
+          "line_start": 10,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. meniru atau memalsu meterai yang dikeluarkan oleh Pemerintah Republik Indonesia dengan maksud untuk memakai atau meminta orang lain memakai meterai tersebut sebagai meterai asli, tidak dipalsu, atau sah; atau b. dengan maksud yang sama sebagaimana dimaksud dalam huruf a, membuat meterai dengan menggunakan cap asli secara melawan hukum.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 382 lengkap pada p.129; teks huruf b dipulihkan dengan frasa “yang sama sebagaimana dimaksud dalam huruf a”. Locator alignment audit matched 0.985 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-383",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        129,
+        130
+      ],
+      "expected_before_text_sha256": "d2f70b283569e29255e85844490bc647d757f8db98ff16f64015a5150e03527a",
+      "verified_pdf_pages": [
+        129
+      ],
+      "image_pages": [
+        129
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 129,
+          "line_start": 23,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang: a. menghilangkan tanda yang gunanya untuk menunjukkan suatu meterai tidak dapat dipakai lagi pada meterai Pemerintah Republik Indonesia yang telah dipakai dengan maksud untuk memakai atau meminta orang lain memakainya seolah-olah meterai tersebut belum dipakai; b. dengan maksud yang sama sebagaimana dimaksud dalam huruf a, menghilangkan tanda tangan, ciri, atau tanda saat dipakainya meterai Pemerintah Republik Indonesia yang telah dipakai sesuai dengan ketentuan peraturan perundang-undangan harus dibubuhkan di atas atau pada meterai tersebut; atau c. memakai, menjual, menawarkan, menyerahkan, mempunyai persediaan untuk dijual, atau memasukkan ke wilayah Negara Kesatuan Republik Indonesia meterai yang tandanya, tanda tangannya, ciri, atau tanggal dipakainya dihilangkan, seolah-olah meterai tersebut belum dipakai.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 383 lengkap pada p.129. Awal huruf a yang hilang pada OCR dipulihkan menjadi “menghilangkan tanda”; teks huruf b/c dan heading Bagian Kedua dipisahkan sesuai citra, dan scope dipersempit ke p.129. Locator alignment audit matched 0.984 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-384",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        130
+      ],
+      "expected_before_text_sha256": "cd17e9a6ad7cbd31a782330ad8604fb9c8b1c8fb6944504540703bad7ea12d6a",
+      "verified_pdf_pages": [
+        130
+      ],
+      "image_pages": [
+        130
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 130,
+          "line_start": 7,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membubuhi Barang emas atau perak dengan cap negara yang palsu menurut Undang-Undang atau memalsu cap negara dengan maksud untuk memakai atau meminta orang lain memakai, seolah-olah cap tersebut asli atau tidak dipalsu; b. membubuhkan cap negara pada Barang emas atau perak dengan menggunakan cap asli secara melawan hukum dengan maksud untuk memakai atau meminta orang lain memakai; atau c. memberi, menambah atau memindahkan cap negara yang asli menurut Undang-Undang pada Barang emas atau perak yang lain daripada yang semula dibubuhi cap, dengan maksud untuk memakai atau meminta orang lain memakai, seolah-olah cap tersebut sejak semula sudah ada pada Barang emas atau perak. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf c.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 384 lengkap pada p.130; kata-kata OCR rusak pada huruf a/b/c dan nomor ayat (2) dicocokkan ke citra. Locator alignment audit matched 0.954 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-385",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        130,
+        131
+      ],
+      "expected_before_text_sha256": "fc73c1668d1167995e1062acfcdc6adf177c0ef56408e7b21ab760868546fcb8",
+      "verified_pdf_pages": [
+        130,
+        131
+      ],
+      "image_pages": [
+        130,
+        131
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 130,
+          "line_start": 33,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 131,
+          "line_start": 4,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membubuhi Barang yang wajib ditera atau atas permintaan yang berkepentingan diizinkan untuk ditera atau ditera lagi dengan tanda tera Republik Indonesia yang palsu; b. memalsu tanda tera asli dengan maksud untuk memakai atau meminta orang lain memakai Barang tersebut seolah-olah tanda teranya asli atau tidak dipalsu; c. secara melawan hukum membubuhi tanda tera pada Barang sebagaimana dimaksud dalam huruf a dengan cap yang asli dengan maksud yang sama sebagaimana dimaksud dalam huruf b; atau d. memberi, menambah, atau memindahkan tanda tera Republik Indonesia yang asli pada Barang lain dari yang semula dibubuhi tanda tera tersebut, dengan maksud memakai atau meminta orang lain memakai seolah-olah tanda tera tersebut sejak semula sudah ada pada Barang tersebut. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf c.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 385 berlanjut dari p.130 ke p.131. Kata “cap yang asli”, huruf c/d, dan nomor ayat (2) dipulihkan; fragmen halaman dikeluarkan. Locator alignment audit matched 0.975 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-386",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        131
+      ],
+      "expected_before_text_sha256": "5ce6501359c7ac36ac68be095fc75960ef3a2c0c413e72439dd5fd2a1fb90935",
+      "verified_pdf_pages": [
+        131
+      ],
+      "image_pages": [
+        131
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 131,
+          "line_start": 21,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV, Setiap Orang yang: a. memalsu ukuran, takaran, anak timbangan, atau timbangan setelah dibubuhi tanda tera, dengan maksud untuk memakai atau meminta orang lain memakai seolah-olah asli atau tidak dipalsu; atau b. memakai ukuran, takaran, anak timbangan, atau timbangan yang dipalsu, seolah-olah asli atau tidak dipalsu. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf c.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 386 lengkap pada p.131. OCR menduplikasi (1) dan merusak label ayat (2); citra menegaskan label (2). Locator alignment audit matched 0.978 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-387",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        131,
+        132
+      ],
+      "expected_before_text_sha256": "505edd425a70e1823659f8a82d104e93878caddbba5e9a790cd523bbc4e39a19",
+      "verified_pdf_pages": [
+        131,
+        132
+      ],
+      "image_pages": [
+        131,
+        132
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 131,
+          "line_start": 38,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 132,
+          "line_start": 5,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang: a. menghilangkan tanda batal pada Barang yang ditera, dengan maksud hendak memakai Barang tersebut seolah-olah masih dapat dipakai; atau b. memakai, menjual, menawarkan, menyerahkan atau mempunyai persediaan untuk dijual, suatu Barang yang dihilangkan tanda batal seolah-olah Barang tersebut masih dapat dipakai. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf c.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 387 berlanjut dari p.131 ke p.132. Huruf b dan nomor ayat (2) dicocokkan ke citra; artefak OCR “d[i]ual” dipulihkan menjadi “dijual”. Locator alignment audit matched 0.977 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-388",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        132,
+        133
+      ],
+      "expected_before_text_sha256": "4518b39d60e761c35014bcd24dc7c05c9e4ad941f40cb8cabf9628d73c233248",
+      "verified_pdf_pages": [
+        132
+      ],
+      "image_pages": [
+        132
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 132,
+          "line_start": 15,
+          "line_end": 44
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membubuhi cap atau tanda lain selain sebagaimana dimaksud dalam Pasal 384 dan Pasal 385, sesuai dengan ketentuan peraturan perundang-undangan harus atau boleh dibubuhkan pada Barang atau bungkusnya secara palsu atau memalsukan cap atau tanda lain yang asli dengan maksud untuk memakai atau meminta orang lain memakai Barang tersebut seolah-olah cap atau tanda lain tersebut asli atau tidak dipalsu; b. membubuhi cap atau tanda lain pada Barang atau bungkusnya dengan memakai cap yang asli secara melawan hukum dengan maksud untuk memakai atau meminta orang lain memakai Barang tersebut; atau c. memakai cap atau tanda lain asli untuk Barang atau bungkusnya, padahal cap atau tanda lain tersebut bukan untuk Barang atau bungkus tersebut, dengan maksud untuk memakainya seolah-olah cap atau tanda lain tersebut ditentukan untuk Barang itu. (2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pembayaran ganti kerugian sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf d. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1), tidak dituntut kecuali atas dasar pengaduan pihak yang mereknya dipalsukan.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 388 lengkap pada p.132. Nomor ayat, rujukan, kata “dimaksud”, huruf d, dan kapitalisasi diperiksa; heading Bagian Ketiga pada akhir halaman dikeluarkan dan scope dipersempit ke p.132. Locator alignment audit matched 0.974 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-389",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        133
+      ],
+      "expected_before_text_sha256": "d30c7716fe5a0242974098c33b21f9e594ecd33ff44010179030ba0452180438",
+      "verified_pdf_pages": [
+        133
+      ],
+      "image_pages": [
+        133
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 133,
+          "line_start": 8,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana sebagaimana dimaksud dalam Pasal 382, Pasal 384, Pasal 385, dan Pasal 388 menurut perbedaan yang ditentukan dalam pasal-pasal tersebut, Setiap Orang yang memakai, menjual, menawarkan, menyerahkan, mempunyai persediaan untuk dijual atau memasukkan ke wilayah Negara Kesatuan Republik Indonesia: a. meterai, cap, atau tanda yang tidak asli, dipalsu atau dibuat secara melawan hukum seolah-olah asli, tidak dipalsu, dan dibuat secara tidak melawan hukum; atau b. Barang yang dibubuhi meterai, cap, atau tanda sebagaimana dimaksud dalam huruf a, seolah-olah Barang tersebut asli, tidak dipalsu dan dibuat secara tidak melawan hukum.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 389 lengkap pada p.133; heading Bagian Ketiga berada sebelum pasal dan tidak masuk teks unit. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-390",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        133
+      ],
+      "expected_before_text_sha256": "f6a6828c3a75016eabc8a2f17729030e1979c6eeaf40d97dbbe17c083fb1458c",
+      "verified_pdf_pages": [
+        133
+      ],
+      "image_pages": [
+        133
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 133,
+          "line_start": 22,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyimpan bahan atau benda yang diketahui digunakan atau akan digunakan untuk melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 382, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (2) Bahan atau benda sebagaimana dimaksud pada ayat (1) dirampas untuk negara atau dirampas untuk dimusnahkan.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 390 lengkap pada p.133. Heading salah baca “Pasal 39O” serta nomor ayat (2) dibuktikan dari citra; heading Bab XIII setelah pasal dikeluarkan. Locator alignment audit matched 0.947 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    }
+  ]
+}

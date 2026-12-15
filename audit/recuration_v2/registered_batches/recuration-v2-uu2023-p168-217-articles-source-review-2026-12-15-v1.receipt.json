@@ -1,0 +1,35 @@
+{
+  "batch_id": "recuration-v2-uu2023-p168-217-articles-source-review-2026-12-15-v1",
+  "batch_sha256": "883fd7d71e594dd7ae2776dc142d33eb7e22fa2a9229c555d96f4736a0b76838",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages168_217_articles_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-481",
+    "UU-1-2023:pasal-491",
+    "UU-1-2023:pasal-499",
+    "UU-1-2023:pasal-533",
+    "UU-1-2023:pasal-536",
+    "UU-1-2023:pasal-539",
+    "UU-1-2023:pasal-540",
+    "UU-1-2023:pasal-541",
+    "UU-1-2023:pasal-548",
+    "UU-1-2023:pasal-552",
+    "UU-1-2023:pasal-553",
+    "UU-1-2023:pasal-554",
+    "UU-1-2023:pasal-578",
+    "UU-1-2023:pasal-579",
+    "UU-1-2023:pasal-580",
+    "UU-1-2023:pasal-591",
+    "UU-1-2023:pasal-608",
+    "UU-1-2023:pasal-609",
+    "UU-1-2023:pasal-615",
+    "UU-1-2023:pasal-619"
+  ],
+  "unit_count": 20,
+  "scope_sha256_after_registration": "2b9ebbdcc5d2abd682b333d3ad0a9dcbef5e0c5f32416614c4e8a9bf701a7baa",
+  "status_counts_after_registration": {
+    "verified_source": 1740,
+    "needs_review": 19
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

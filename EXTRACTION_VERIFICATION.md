@@ -1,5 +1,7 @@
 # Panduan verifikasi hasil ekstraksi PDF KUHP
 
+> **Catatan status:** isi dokumen ini mencatat protokol dan checkpoint diagnostik `full_corpus_v1` pada 13–14 Desember 2026. Status queue dan rencana di bawahnya adalah historis, bukan langkah aktif setelah snapshot RAG v2. Untuk snapshot saat ini, gunakan [PROJECT_GUIDE.md](PROJECT_GUIDE.md), [paket v2](data/rag/v2/README.md), dan [NEXT_TASKS.md](NEXT_TASKS.md). Koreksi Pasal 477 terkini ada di `audit/recuration_v2/rag_snapshot_v2/manual_visual_corrections.jsonl`.
+
 Dokumen ini menetapkan alur untuk memeriksa teks dua PDF sumber sebelum dipakai sebagai korpus RAG. Metode utama membandingkan text layer PyMuPDF dengan OCR Tesseract `ind` pada gambar halaman; setiap selisih bermakna dan sampel hasil sama ditelusuri ke citra PDF. Kesamaan mesin bukan bukti bahwa teks pasti benar.
 
 **Status terbaru 14 Desember 2026:** diagnostik full-corpus mencakup 1.758 unit pada 403 halaman tanpa kegagalan OCR. Perbandingan hanya mengurangi antrean 0,86% (927 menjadi 919), di bawah gate pra-evaluasi 25%; `machine_agreement` tetap kandidat triase dan tidak ada promosi.

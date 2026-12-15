@@ -1,8 +1,8 @@
 {
   "validator": "validate_full_corpus_audit.py",
-  "validator_sha256": "1ed435575a743d5755fa3b640486c30f52d49d3b68cfa99603a06a23c4511195",
+  "validator_sha256": "aedc63320f6a10dd43aed1b19b832508e42648a3d44759d435834cd5dce545c1",
   "run_id": "2026-12-14_full-corpus-diagnostic-v1",
-  "generated_at_asia_jakarta": "2026-12-14T15:07:06+07:00",
+  "generated_at_asia_jakarta": "2026-12-15T15:05:41+07:00",
   "audit_consistency": "PASS",
   "rag_acceptance": "NOT_PASSED",
   "interpretation": "Artifact and ledger consistency only; this does not establish legal correctness or corpus-wide OCR accuracy. The preregistered acceptance gate remains failed and no record is promoted.",
@@ -14,11 +14,11 @@
       "explanation": 1079
     },
     "status_counts": {
-      "verified_source": 412,
+      "verified_source": 1581,
       "machine_agreement": 0,
-      "needs_review": 1346
+      "needs_review": 177
     },
-    "source_review_records": 373,
+    "source_review_records": 1545,
     "source_review_method_addenda": 1,
     "open_source_review_holds": 12,
     "comparison_rows": 3516,
@@ -48,23 +48,19 @@
       "ordinary_text -> ordinary_text": 393
     },
     "needs_review_by_candidate_class": {
-      "critical_text": 383,
-      "machine_agreement": 614,
-      "ordinary_text": 334,
-      "missing_or_boundary": 15
+      "critical_text": 84,
+      "machine_agreement": 43,
+      "ordinary_text": 38,
+      "missing_or_boundary": 12
     },
     "needs_review_by_kind_and_candidate_class": {
-      "amendment_item/critical_text": 41,
-      "amendment_item/machine_agreement": 9,
-      "amendment_item/missing_or_boundary": 1,
-      "amendment_item/ordinary_text": 4,
-      "article/critical_text": 282,
-      "article/machine_agreement": 162,
-      "article/ordinary_text": 114,
-      "explanation/critical_text": 60,
-      "explanation/machine_agreement": 443,
-      "explanation/missing_or_boundary": 14,
-      "explanation/ordinary_text": 216
+      "article/critical_text": 78,
+      "article/machine_agreement": 41,
+      "article/ordinary_text": 26,
+      "explanation/critical_text": 6,
+      "explanation/machine_agreement": 2,
+      "explanation/missing_or_boundary": 12,
+      "explanation/ordinary_text": 12
     },
     "candidate_boundary_reasons": {
       "ValueError: Printed page marker missing; dynamic body boundary unresolved": 40,
@@ -176,7 +172,7 @@
       "expected": 0
     },
     {
-      "name": "source-review evidence matches PDF, image, and ledger text",
+      "name": "source-review evidence matches PDF, image, and ledger text or valid retraction",
       "status": "PASS",
       "observed": [],
       "expected": []
@@ -205,6 +201,32 @@
       "expected": {
         "unique_hold_ids": 12,
         "all_statuses_unchanged": true
+      }
+    },
+    {
+      "name": "source-review retractions reconcile with immutable review, hold, and restored ledger",
+      "status": "PASS",
+      "observed": {
+        "records": 3,
+        "unique_units": 3,
+        "issues": []
+      },
+      "expected": {
+        "records": 3,
+        "all_events_reconcile": true
+      }
+    },
+    {
+      "name": "legacy batch artifact hash reconciliations are explicit and semantically complete",
+      "status": "PASS",
+      "observed": {
+        "records": 3,
+        "valid_records": 3,
+        "issues": []
+      },
+      "expected": {
+        "records": 3,
+        "all_records_valid": true
       }
     },
     {
@@ -255,14 +277,14 @@
       "name": "current terminal/review status counts",
       "status": "PASS",
       "observed": {
-        "verified_source": 412,
+        "verified_source": 1581,
         "machine_agreement": 0,
-        "needs_review": 1346
+        "needs_review": 177
       },
       "expected": {
-        "verified_source": 412,
+        "verified_source": 1581,
         "machine_agreement": 0,
-        "needs_review": 1346
+        "needs_review": 177
       }
     },
     {
@@ -306,9 +328,9 @@
       "status": "PASS",
       "observed": {
         "ordinary_text": 393,
+        "machine_agreement": 831,
         "critical_text": 418,
-        "missing_or_boundary": 116,
-        "machine_agreement": 831
+        "missing_or_boundary": 116
       },
       "expected": {
         "critical_text": 418,
@@ -328,9 +350,9 @@
       "status": "PASS",
       "observed": {
         "ordinary_text": 397,
+        "machine_agreement": 839,
         "critical_text": 423,
-        "missing_or_boundary": 99,
-        "machine_agreement": 839
+        "missing_or_boundary": 99
       },
       "expected": {
         "critical_text": 423,
@@ -477,18 +499,24 @@
       "expected": []
     },
     {
-      "name": "review queue and source-review manifest hashes",
+      "name": "review queue and source-review/retraction manifest hashes",
       "status": "PASS",
       "observed": {
-        "queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
-        "source_reviews_sha256": "be28c92c0f4d0c41c7a81166741b18ef55d8c488a6e69439903e694157659acb",
-        "source_review_records": 373,
+        "queue_sha256": "74fa529bfcbb9cfc5f640f5faf5031e499730ab15002f8a6049ee7400618c07b",
+        "source_reviews_sha256": "bfbaf62c34059ec739679fdca82cf0ddc24a7586839405c4ccccd1d220fbcf0c",
+        "source_review_records": 1545,
+        "retraction_sha256": "10a7c4618753657df7b58290b08b4dd952110487259b6d18df8c469280a5b8de",
+        "retraction_records": 3,
+        "active_source_reviews": 1542,
         "promotion": false
       },
       "expected": {
-        "queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
-        "source_reviews_sha256": "be28c92c0f4d0c41c7a81166741b18ef55d8c488a6e69439903e694157659acb",
-        "source_review_records": 373,
+        "queue_sha256": "74fa529bfcbb9cfc5f640f5faf5031e499730ab15002f8a6049ee7400618c07b",
+        "source_reviews_sha256": "bfbaf62c34059ec739679fdca82cf0ddc24a7586839405c4ccccd1d220fbcf0c",
+        "source_review_records": 1545,
+        "retraction_sha256": "10a7c4618753657df7b58290b08b4dd952110487259b6d18df8c469280a5b8de",
+        "retraction_records": 3,
+        "active_source_reviews": 1542,
         "promotion": false
       }
     },
@@ -496,12 +524,14 @@
       "name": "queue snapshot manifests discovered",
       "status": "PASS",
       "observed": {
-        "snapshots": 48,
-        "source_review_ids_unique": true
+        "snapshots": 65,
+        "source_review_ids_unique": true,
+        "retraction_ids_unique": true
       },
       "expected": {
         "snapshots_at_least": 1,
-        "source_review_ids_unique": true
+        "source_review_ids_unique": true,
+        "retraction_ids_unique": true
       }
     },
     {
@@ -511,24 +541,29 @@
         "rows": 1533,
         "unique_ids": 1533,
         "source_review_records": 186,
+        "active_source_review_records": 186,
+        "effective_retractions": 0,
         "queue_sha256": "d5b1563fbf28abeebab896df0fe8a945019fa97e3f92b1fe4ac598b5f86f9d90",
         "status_counts": {
           "verified_source": 225,
           "needs_review": 1533
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1533,
         "unique_ids": 1533,
         "source_review_records": 186,
+        "active_source_review_records": 186,
         "queue_sha256": "d5b1563fbf28abeebab896df0fe8a945019fa97e3f92b1fe4ac598b5f86f9d90",
         "status_counts": {
           "verified_source": 225,
           "needs_review": 1533
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -538,24 +573,29 @@
         "rows": 1520,
         "unique_ids": 1520,
         "source_review_records": 199,
+        "active_source_review_records": 199,
+        "effective_retractions": 0,
         "queue_sha256": "618581342f49571bb0c62296398fb09ba6b6bed0e99f0d3534513789e2a9cc02",
         "status_counts": {
           "verified_source": 238,
           "needs_review": 1520
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1520,
         "unique_ids": 1520,
         "source_review_records": 199,
+        "active_source_review_records": 199,
         "queue_sha256": "618581342f49571bb0c62296398fb09ba6b6bed0e99f0d3534513789e2a9cc02",
         "status_counts": {
           "verified_source": 238,
           "needs_review": 1520
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -565,24 +605,29 @@
         "rows": 1571,
         "unique_ids": 1571,
         "source_review_records": 148,
+        "active_source_review_records": 148,
+        "effective_retractions": 0,
         "queue_sha256": "1d4ccfe21f3217547789753fca87ece84ec2c5b04cdc652babb8a5aba3a38991",
         "status_counts": {
           "verified_source": 187,
           "needs_review": 1571
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1571,
         "unique_ids": 1571,
         "source_review_records": 148,
+        "active_source_review_records": 148,
         "queue_sha256": "1d4ccfe21f3217547789753fca87ece84ec2c5b04cdc652babb8a5aba3a38991",
         "status_counts": {
           "verified_source": 187,
           "needs_review": 1571
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -592,24 +637,29 @@
         "rows": 1557,
         "unique_ids": 1557,
         "source_review_records": 162,
+        "active_source_review_records": 162,
+        "effective_retractions": 0,
         "queue_sha256": "8b0a86b0a5db46bce578b2a7dc5dec275467f413bbe632268b06fb6e615dc5b2",
         "status_counts": {
           "verified_source": 201,
           "needs_review": 1557
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1557,
         "unique_ids": 1557,
         "source_review_records": 162,
+        "active_source_review_records": 162,
         "queue_sha256": "8b0a86b0a5db46bce578b2a7dc5dec275467f413bbe632268b06fb6e615dc5b2",
         "status_counts": {
           "verified_source": 201,
           "needs_review": 1557
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -619,24 +669,29 @@
         "rows": 1546,
         "unique_ids": 1546,
         "source_review_records": 173,
+        "active_source_review_records": 173,
+        "effective_retractions": 0,
         "queue_sha256": "fe0215f6690266640e2ae12f1a74a30047e4415ba0cc60ee8688743c8112bb62",
         "status_counts": {
           "verified_source": 212,
           "needs_review": 1546
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1546,
         "unique_ids": 1546,
         "source_review_records": 173,
+        "active_source_review_records": 173,
         "queue_sha256": "fe0215f6690266640e2ae12f1a74a30047e4415ba0cc60ee8688743c8112bb62",
         "status_counts": {
           "verified_source": 212,
           "needs_review": 1546
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -646,24 +701,29 @@
         "rows": 1498,
         "unique_ids": 1498,
         "source_review_records": 221,
+        "active_source_review_records": 221,
+        "effective_retractions": 0,
         "queue_sha256": "302e313898e7684ca803f68d471a216b76db5ab0e451372f6fd3742033456fae",
         "status_counts": {
           "verified_source": 260,
           "needs_review": 1498
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1498,
         "unique_ids": 1498,
         "source_review_records": 221,
+        "active_source_review_records": 221,
         "queue_sha256": "302e313898e7684ca803f68d471a216b76db5ab0e451372f6fd3742033456fae",
         "status_counts": {
           "verified_source": 260,
           "needs_review": 1498
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -673,24 +733,29 @@
         "rows": 1430,
         "unique_ids": 1430,
         "source_review_records": 289,
+        "active_source_review_records": 289,
+        "effective_retractions": 0,
         "queue_sha256": "1788e8f6e7de3ebb2a7d3bd7b02e13268977c09d2f39c546e9b331f8fee2d12d",
         "status_counts": {
           "verified_source": 328,
           "needs_review": 1430
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1430,
         "unique_ids": 1430,
         "source_review_records": 289,
+        "active_source_review_records": 289,
         "queue_sha256": "1788e8f6e7de3ebb2a7d3bd7b02e13268977c09d2f39c546e9b331f8fee2d12d",
         "status_counts": {
           "verified_source": 328,
           "needs_review": 1430
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -700,24 +765,29 @@
         "rows": 1407,
         "unique_ids": 1407,
         "source_review_records": 312,
+        "active_source_review_records": 312,
+        "effective_retractions": 0,
         "queue_sha256": "0ab58c834a366392af94a2eb614090d69cbd0c2ca7400b17fc76633eaa9ae45f",
         "status_counts": {
           "verified_source": 351,
           "needs_review": 1407
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1407,
         "unique_ids": 1407,
         "source_review_records": 312,
+        "active_source_review_records": 312,
         "queue_sha256": "0ab58c834a366392af94a2eb614090d69cbd0c2ca7400b17fc76633eaa9ae45f",
         "status_counts": {
           "verified_source": 351,
           "needs_review": 1407
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -727,24 +797,29 @@
         "rows": 1418,
         "unique_ids": 1418,
         "source_review_records": 301,
+        "active_source_review_records": 301,
+        "effective_retractions": 0,
         "queue_sha256": "785123e304b5e9a6486950435e2746ba3f7605e2ca07e4f3d9bee8dceae5c2c8",
         "status_counts": {
           "verified_source": 340,
           "needs_review": 1418
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1418,
         "unique_ids": 1418,
         "source_review_records": 301,
+        "active_source_review_records": 301,
         "queue_sha256": "785123e304b5e9a6486950435e2746ba3f7605e2ca07e4f3d9bee8dceae5c2c8",
         "status_counts": {
           "verified_source": 340,
           "needs_review": 1418
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -754,24 +829,29 @@
         "rows": 1395,
         "unique_ids": 1395,
         "source_review_records": 324,
+        "active_source_review_records": 324,
+        "effective_retractions": 0,
         "queue_sha256": "48efb6edea6eb67a27c132413c2ffaa9090de7ad0d3264a8261189f46bd06d29",
         "status_counts": {
           "verified_source": 363,
           "needs_review": 1395
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1395,
         "unique_ids": 1395,
         "source_review_records": 324,
+        "active_source_review_records": 324,
         "queue_sha256": "48efb6edea6eb67a27c132413c2ffaa9090de7ad0d3264a8261189f46bd06d29",
         "status_counts": {
           "verified_source": 363,
           "needs_review": 1395
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -781,24 +861,29 @@
         "rows": 1383,
         "unique_ids": 1383,
         "source_review_records": 336,
+        "active_source_review_records": 336,
+        "effective_retractions": 0,
         "queue_sha256": "af22414cb149690c3cdf76456485a11017e62937ec6e4e6f153f90ccd9cdc460",
         "status_counts": {
           "verified_source": 375,
           "needs_review": 1383
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1383,
         "unique_ids": 1383,
         "source_review_records": 336,
+        "active_source_review_records": 336,
         "queue_sha256": "af22414cb149690c3cdf76456485a11017e62937ec6e4e6f153f90ccd9cdc460",
         "status_counts": {
           "verified_source": 375,
           "needs_review": 1383
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -808,24 +893,29 @@
         "rows": 1371,
         "unique_ids": 1371,
         "source_review_records": 348,
+        "active_source_review_records": 348,
+        "effective_retractions": 0,
         "queue_sha256": "f2a388c21ba4ddccfe39ce8a8e732376908631e5b72aaea5e9913ab2cd796ece",
         "status_counts": {
           "verified_source": 387,
           "needs_review": 1371
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1371,
         "unique_ids": 1371,
         "source_review_records": 348,
+        "active_source_review_records": 348,
         "queue_sha256": "f2a388c21ba4ddccfe39ce8a8e732376908631e5b72aaea5e9913ab2cd796ece",
         "status_counts": {
           "verified_source": 387,
           "needs_review": 1371
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -835,24 +925,29 @@
         "rows": 1359,
         "unique_ids": 1359,
         "source_review_records": 360,
+        "active_source_review_records": 360,
+        "effective_retractions": 0,
         "queue_sha256": "688c8185fb6b82bc86f3685685ac3d9c260b753f151ebab61019a8f956667790",
         "status_counts": {
           "verified_source": 399,
           "needs_review": 1359
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1359,
         "unique_ids": 1359,
         "source_review_records": 360,
+        "active_source_review_records": 360,
         "queue_sha256": "688c8185fb6b82bc86f3685685ac3d9c260b753f151ebab61019a8f956667790",
         "status_counts": {
           "verified_source": 399,
           "needs_review": 1359
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -862,24 +957,29 @@
         "rows": 1346,
         "unique_ids": 1346,
         "source_review_records": 373,
+        "active_source_review_records": 373,
+        "effective_retractions": 0,
         "queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
         "status_counts": {
           "verified_source": 412,
           "needs_review": 1346
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1346,
         "unique_ids": 1346,
         "source_review_records": 373,
+        "active_source_review_records": 373,
         "queue_sha256": "83a5929755c85e40912c2e3e521f5af0cdcfe1c7b2091fdd1459bb851f27500c",
         "status_counts": {
           "verified_source": 412,
           "needs_review": 1346
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -889,24 +989,29 @@
         "rows": 1585,
         "unique_ids": 1585,
         "source_review_records": 134,
+        "active_source_review_records": 134,
+        "effective_retractions": 0,
         "queue_sha256": "b40655111c651a09efbca8db782dbf967a66a25a66d90e0b4f6ca394fb079182",
         "status_counts": {
           "verified_source": 173,
           "needs_review": 1585
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1585,
         "unique_ids": 1585,
         "source_review_records": 134,
+        "active_source_review_records": 134,
         "queue_sha256": "b40655111c651a09efbca8db782dbf967a66a25a66d90e0b4f6ca394fb079182",
         "status_counts": {
           "verified_source": 173,
           "needs_review": 1585
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -916,24 +1021,29 @@
         "rows": 1595,
         "unique_ids": 1595,
         "source_review_records": 124,
+        "active_source_review_records": 124,
+        "effective_retractions": 0,
         "queue_sha256": "5489befd91f3b0b0f2f8afc85b3e4d762aa325573e7acf8bd9b0fcdb3f7e56f6",
         "status_counts": {
           "verified_source": 163,
           "needs_review": 1595
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1595,
         "unique_ids": 1595,
         "source_review_records": 124,
+        "active_source_review_records": 124,
         "queue_sha256": "5489befd91f3b0b0f2f8afc85b3e4d762aa325573e7acf8bd9b0fcdb3f7e56f6",
         "status_counts": {
           "verified_source": 163,
           "needs_review": 1595
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -943,24 +1053,29 @@
         "rows": 1600,
         "unique_ids": 1600,
         "source_review_records": 119,
+        "active_source_review_records": 119,
+        "effective_retractions": 0,
         "queue_sha256": "22e41751674d5ff7755437e17b0ffbf55ff3f5cc0113a516ac8e50125cc5eb68",
         "status_counts": {
           "verified_source": 158,
           "needs_review": 1600
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1600,
         "unique_ids": 1600,
         "source_review_records": 119,
+        "active_source_review_records": 119,
         "queue_sha256": "22e41751674d5ff7755437e17b0ffbf55ff3f5cc0113a516ac8e50125cc5eb68",
         "status_counts": {
           "verified_source": 158,
           "needs_review": 1600
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -970,24 +1085,29 @@
         "rows": 1475,
         "unique_ids": 1475,
         "source_review_records": 244,
+        "active_source_review_records": 244,
+        "effective_retractions": 0,
         "queue_sha256": "4fed29133508a9371d47b03377da50c73724b2919805460c96eb1e4c484a9af5",
         "status_counts": {
           "verified_source": 283,
           "needs_review": 1475
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1475,
         "unique_ids": 1475,
         "source_review_records": 244,
+        "active_source_review_records": 244,
         "queue_sha256": "4fed29133508a9371d47b03377da50c73724b2919805460c96eb1e4c484a9af5",
         "status_counts": {
           "verified_source": 283,
           "needs_review": 1475
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -997,24 +1117,29 @@
         "rows": 1440,
         "unique_ids": 1440,
         "source_review_records": 279,
+        "active_source_review_records": 279,
+        "effective_retractions": 0,
         "queue_sha256": "c50eb6599e41372d3451403e33973f8056423077448a19b816b6cdfbe5c2eaed",
         "status_counts": {
           "verified_source": 318,
           "needs_review": 1440
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1440,
         "unique_ids": 1440,
         "source_review_records": 279,
+        "active_source_review_records": 279,
         "queue_sha256": "c50eb6599e41372d3451403e33973f8056423077448a19b816b6cdfbe5c2eaed",
         "status_counts": {
           "verified_source": 318,
           "needs_review": 1440
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1024,24 +1149,29 @@
         "rows": 1716,
         "unique_ids": 1716,
         "source_review_records": 3,
+        "active_source_review_records": 3,
+        "effective_retractions": 0,
         "queue_sha256": "1c8a0cd23d4a22699b599e8f661272e22f21604997f375c6e4d4b2d2dcd84add",
         "status_counts": {
           "verified_source": 42,
           "needs_review": 1716
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1716,
         "unique_ids": 1716,
         "source_review_records": 3,
+        "active_source_review_records": 3,
         "queue_sha256": "1c8a0cd23d4a22699b599e8f661272e22f21604997f375c6e4d4b2d2dcd84add",
         "status_counts": {
           "verified_source": 42,
           "needs_review": 1716
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1051,24 +1181,29 @@
         "rows": 1718,
         "unique_ids": 1718,
         "source_review_records": 1,
+        "active_source_review_records": 1,
+        "effective_retractions": 0,
         "queue_sha256": "f39ac2721aa2e8514442c5faa0a5bf0856de62ebdd6c0d9e6ccd3e74660eb5ed",
         "status_counts": {
           "verified_source": 40,
           "needs_review": 1718
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1718,
         "unique_ids": 1718,
         "source_review_records": 1,
+        "active_source_review_records": 1,
         "queue_sha256": "f39ac2721aa2e8514442c5faa0a5bf0856de62ebdd6c0d9e6ccd3e74660eb5ed",
         "status_counts": {
           "verified_source": 40,
           "needs_review": 1718
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1078,24 +1213,29 @@
         "rows": 1715,
         "unique_ids": 1715,
         "source_review_records": 4,
+        "active_source_review_records": 4,
+        "effective_retractions": 0,
         "queue_sha256": "842f8e9c3040f07f1551ed5635c9c3b0852bbfa45bda89684f8d19b12ad9966b",
         "status_counts": {
           "verified_source": 43,
           "needs_review": 1715
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1715,
         "unique_ids": 1715,
         "source_review_records": 4,
+        "active_source_review_records": 4,
         "queue_sha256": "842f8e9c3040f07f1551ed5635c9c3b0852bbfa45bda89684f8d19b12ad9966b",
         "status_counts": {
           "verified_source": 43,
           "needs_review": 1715
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1105,24 +1245,29 @@
         "rows": 1714,
         "unique_ids": 1714,
         "source_review_records": 5,
+        "active_source_review_records": 5,
+        "effective_retractions": 0,
         "queue_sha256": "09b119cd09bb8f14afe6bc012ac75a599cb49b3a2ac90bfcfc825c459fafa9f4",
         "status_counts": {
           "verified_source": 44,
           "needs_review": 1714
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1714,
         "unique_ids": 1714,
         "source_review_records": 5,
+        "active_source_review_records": 5,
         "queue_sha256": "09b119cd09bb8f14afe6bc012ac75a599cb49b3a2ac90bfcfc825c459fafa9f4",
         "status_counts": {
           "verified_source": 44,
           "needs_review": 1714
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1132,24 +1277,29 @@
         "rows": 1712,
         "unique_ids": 1712,
         "source_review_records": 7,
+        "active_source_review_records": 7,
+        "effective_retractions": 0,
         "queue_sha256": "29ab45d8e2a42b449453f3c0f8a5fccea64e35b7b2e183e6cb14e9dd80ee976a",
         "status_counts": {
           "verified_source": 46,
           "needs_review": 1712
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1712,
         "unique_ids": 1712,
         "source_review_records": 7,
+        "active_source_review_records": 7,
         "queue_sha256": "29ab45d8e2a42b449453f3c0f8a5fccea64e35b7b2e183e6cb14e9dd80ee976a",
         "status_counts": {
           "verified_source": 46,
           "needs_review": 1712
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1159,24 +1309,29 @@
         "rows": 1710,
         "unique_ids": 1710,
         "source_review_records": 9,
+        "active_source_review_records": 9,
+        "effective_retractions": 0,
         "queue_sha256": "79c3f107b33017b38fe1db7a6617539ff4250d51ad648d70dad5ea48bd5c8f3c",
         "status_counts": {
           "verified_source": 48,
           "needs_review": 1710
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1710,
         "unique_ids": 1710,
         "source_review_records": 9,
+        "active_source_review_records": 9,
         "queue_sha256": "79c3f107b33017b38fe1db7a6617539ff4250d51ad648d70dad5ea48bd5c8f3c",
         "status_counts": {
           "verified_source": 48,
           "needs_review": 1710
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1186,24 +1341,29 @@
         "rows": 1707,
         "unique_ids": 1707,
         "source_review_records": 12,
+        "active_source_review_records": 12,
+        "effective_retractions": 0,
         "queue_sha256": "e3e9a2f69949b85b9a549ecad1a46211969e1404563ebacff1005dc426ef29c9",
         "status_counts": {
           "verified_source": 51,
           "needs_review": 1707
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1707,
         "unique_ids": 1707,
         "source_review_records": 12,
+        "active_source_review_records": 12,
         "queue_sha256": "e3e9a2f69949b85b9a549ecad1a46211969e1404563ebacff1005dc426ef29c9",
         "status_counts": {
           "verified_source": 51,
           "needs_review": 1707
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1213,24 +1373,29 @@
         "rows": 1704,
         "unique_ids": 1704,
         "source_review_records": 15,
+        "active_source_review_records": 15,
+        "effective_retractions": 0,
         "queue_sha256": "ffe19b9cf6a825223ab3629d44803eb6ab75c72c74a4cb96bcb27e9662ed9624",
         "status_counts": {
           "verified_source": 54,
           "needs_review": 1704
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1704,
         "unique_ids": 1704,
         "source_review_records": 15,
+        "active_source_review_records": 15,
         "queue_sha256": "ffe19b9cf6a825223ab3629d44803eb6ab75c72c74a4cb96bcb27e9662ed9624",
         "status_counts": {
           "verified_source": 54,
           "needs_review": 1704
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1240,24 +1405,29 @@
         "rows": 1698,
         "unique_ids": 1698,
         "source_review_records": 21,
+        "active_source_review_records": 21,
+        "effective_retractions": 0,
         "queue_sha256": "2dc3ec5f421e7d84ce0996a1fbd9562375779a574d88df828593b2d19f765fc8",
         "status_counts": {
           "verified_source": 60,
           "needs_review": 1698
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1698,
         "unique_ids": 1698,
         "source_review_records": 21,
+        "active_source_review_records": 21,
         "queue_sha256": "2dc3ec5f421e7d84ce0996a1fbd9562375779a574d88df828593b2d19f765fc8",
         "status_counts": {
           "verified_source": 60,
           "needs_review": 1698
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1267,24 +1437,29 @@
         "rows": 1686,
         "unique_ids": 1686,
         "source_review_records": 33,
+        "active_source_review_records": 33,
+        "effective_retractions": 0,
         "queue_sha256": "23d56760007199e5f6c1e01a55fccc92fa11b8c0bf0f451fd95437cf9b3fe20a",
         "status_counts": {
           "verified_source": 72,
           "needs_review": 1686
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1686,
         "unique_ids": 1686,
         "source_review_records": 33,
+        "active_source_review_records": 33,
         "queue_sha256": "23d56760007199e5f6c1e01a55fccc92fa11b8c0bf0f451fd95437cf9b3fe20a",
         "status_counts": {
           "verified_source": 72,
           "needs_review": 1686
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1294,24 +1469,29 @@
         "rows": 1694,
         "unique_ids": 1694,
         "source_review_records": 25,
+        "active_source_review_records": 25,
+        "effective_retractions": 0,
         "queue_sha256": "976e92d4ab605958bf7ef319ae85d65163b38ed4fac358ebee7f095d82c22e92",
         "status_counts": {
           "verified_source": 64,
           "needs_review": 1694
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1694,
         "unique_ids": 1694,
         "source_review_records": 25,
+        "active_source_review_records": 25,
         "queue_sha256": "976e92d4ab605958bf7ef319ae85d65163b38ed4fac358ebee7f095d82c22e92",
         "status_counts": {
           "verified_source": 64,
           "needs_review": 1694
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1321,24 +1501,29 @@
         "rows": 1690,
         "unique_ids": 1690,
         "source_review_records": 29,
+        "active_source_review_records": 29,
+        "effective_retractions": 0,
         "queue_sha256": "042b9793ac9fd0c9c02abd678c5150720b30bb07361250d079ea76ec953f5ac3",
         "status_counts": {
           "verified_source": 68,
           "needs_review": 1690
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1690,
         "unique_ids": 1690,
         "source_review_records": 29,
+        "active_source_review_records": 29,
         "queue_sha256": "042b9793ac9fd0c9c02abd678c5150720b30bb07361250d079ea76ec953f5ac3",
         "status_counts": {
           "verified_source": 68,
           "needs_review": 1690
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1348,24 +1533,29 @@
         "rows": 1675,
         "unique_ids": 1675,
         "source_review_records": 44,
+        "active_source_review_records": 44,
+        "effective_retractions": 0,
         "queue_sha256": "4dee5a849938b52828a4727afe4b9c6532ad702a9f43b58eda4dcb9290615397",
         "status_counts": {
           "verified_source": 83,
           "needs_review": 1675
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1675,
         "unique_ids": 1675,
         "source_review_records": 44,
+        "active_source_review_records": 44,
         "queue_sha256": "4dee5a849938b52828a4727afe4b9c6532ad702a9f43b58eda4dcb9290615397",
         "status_counts": {
           "verified_source": 83,
           "needs_review": 1675
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1375,24 +1565,29 @@
         "rows": 1665,
         "unique_ids": 1665,
         "source_review_records": 54,
+        "active_source_review_records": 54,
+        "effective_retractions": 0,
         "queue_sha256": "39882557aac9d18f952e58add317afdad5df42ab37e36b80bec8cf1da7b29c3a",
         "status_counts": {
           "verified_source": 93,
           "needs_review": 1665
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1665,
         "unique_ids": 1665,
         "source_review_records": 54,
+        "active_source_review_records": 54,
         "queue_sha256": "39882557aac9d18f952e58add317afdad5df42ab37e36b80bec8cf1da7b29c3a",
         "status_counts": {
           "verified_source": 93,
           "needs_review": 1665
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1402,24 +1597,29 @@
         "rows": 1614,
         "unique_ids": 1614,
         "source_review_records": 105,
+        "active_source_review_records": 105,
+        "effective_retractions": 0,
         "queue_sha256": "90ff2aca36a11f41e18f6d2877fdbc0df04463641f3ae7685039bcd24d8becbd",
         "status_counts": {
           "verified_source": 144,
           "needs_review": 1614
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1614,
         "unique_ids": 1614,
         "source_review_records": 105,
+        "active_source_review_records": 105,
         "queue_sha256": "90ff2aca36a11f41e18f6d2877fdbc0df04463641f3ae7685039bcd24d8becbd",
         "status_counts": {
           "verified_source": 144,
           "needs_review": 1614
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1429,24 +1629,29 @@
         "rows": 1601,
         "unique_ids": 1601,
         "source_review_records": 118,
+        "active_source_review_records": 118,
+        "effective_retractions": 0,
         "queue_sha256": "4f41c3241cf3ab8e901d810c260cb614f32a9f02524bf738095a2b43b205086f",
         "status_counts": {
           "verified_source": 157,
           "needs_review": 1601
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1601,
         "unique_ids": 1601,
         "source_review_records": 118,
+        "active_source_review_records": 118,
         "queue_sha256": "4f41c3241cf3ab8e901d810c260cb614f32a9f02524bf738095a2b43b205086f",
         "status_counts": {
           "verified_source": 157,
           "needs_review": 1601
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1456,24 +1661,29 @@
         "rows": 1625,
         "unique_ids": 1625,
         "source_review_records": 94,
+        "active_source_review_records": 94,
+        "effective_retractions": 0,
         "queue_sha256": "23a9c1103a58bcdfcd4b618176fcc1373dd1c1e5e28dcae2d3af97d1e1c18522",
         "status_counts": {
           "verified_source": 133,
           "needs_review": 1625
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1625,
         "unique_ids": 1625,
         "source_review_records": 94,
+        "active_source_review_records": 94,
         "queue_sha256": "23a9c1103a58bcdfcd4b618176fcc1373dd1c1e5e28dcae2d3af97d1e1c18522",
         "status_counts": {
           "verified_source": 133,
           "needs_review": 1625
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1483,24 +1693,29 @@
         "rows": 1607,
         "unique_ids": 1607,
         "source_review_records": 112,
+        "active_source_review_records": 112,
+        "effective_retractions": 0,
         "queue_sha256": "73e994aed75463f0d1c43ad1f39ace6a8122fe8f03f3b0a30f8dd075ceb6336a",
         "status_counts": {
           "verified_source": 151,
           "needs_review": 1607
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1607,
         "unique_ids": 1607,
         "source_review_records": 112,
+        "active_source_review_records": 112,
         "queue_sha256": "73e994aed75463f0d1c43ad1f39ace6a8122fe8f03f3b0a30f8dd075ceb6336a",
         "status_counts": {
           "verified_source": 151,
           "needs_review": 1607
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1510,24 +1725,29 @@
         "rows": 1621,
         "unique_ids": 1621,
         "source_review_records": 98,
+        "active_source_review_records": 98,
+        "effective_retractions": 0,
         "queue_sha256": "e1fbf41af40629e552dc6897e81bbdf9ab801f9b1233c6e732373a8239e0cd32",
         "status_counts": {
           "verified_source": 137,
           "needs_review": 1621
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1621,
         "unique_ids": 1621,
         "source_review_records": 98,
+        "active_source_review_records": 98,
         "queue_sha256": "e1fbf41af40629e552dc6897e81bbdf9ab801f9b1233c6e732373a8239e0cd32",
         "status_counts": {
           "verified_source": 137,
           "needs_review": 1621
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1537,24 +1757,29 @@
         "rows": 1605,
         "unique_ids": 1605,
         "source_review_records": 114,
+        "active_source_review_records": 114,
+        "effective_retractions": 0,
         "queue_sha256": "7ec3547eae4b95662937801e7bb0e323f9c6c5b1b3f01a4028d8b7e4aa98f0e0",
         "status_counts": {
           "verified_source": 153,
           "needs_review": 1605
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1605,
         "unique_ids": 1605,
         "source_review_records": 114,
+        "active_source_review_records": 114,
         "queue_sha256": "7ec3547eae4b95662937801e7bb0e323f9c6c5b1b3f01a4028d8b7e4aa98f0e0",
         "status_counts": {
           "verified_source": 153,
           "needs_review": 1605
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1564,24 +1789,29 @@
         "rows": 1618,
         "unique_ids": 1618,
         "source_review_records": 101,
+        "active_source_review_records": 101,
+        "effective_retractions": 0,
         "queue_sha256": "5e7c92d849630a20941c393d7f0ed240e9c255db93a8537c61104ff060cdc741",
         "status_counts": {
           "verified_source": 140,
           "needs_review": 1618
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1618,
         "unique_ids": 1618,
         "source_review_records": 101,
+        "active_source_review_records": 101,
         "queue_sha256": "5e7c92d849630a20941c393d7f0ed240e9c255db93a8537c61104ff060cdc741",
         "status_counts": {
           "verified_source": 140,
           "needs_review": 1618
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1591,24 +1821,29 @@
         "rows": 1611,
         "unique_ids": 1611,
         "source_review_records": 108,
+        "active_source_review_records": 108,
+        "effective_retractions": 0,
         "queue_sha256": "56903360fd182d0264c2e7f1d7dda4faee75275f453e2f988d1f0e4c3e0be86d",
         "status_counts": {
           "verified_source": 147,
           "needs_review": 1611
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1611,
         "unique_ids": 1611,
         "source_review_records": 108,
+        "active_source_review_records": 108,
         "queue_sha256": "56903360fd182d0264c2e7f1d7dda4faee75275f453e2f988d1f0e4c3e0be86d",
         "status_counts": {
           "verified_source": 147,
           "needs_review": 1611
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1618,24 +1853,29 @@
         "rows": 1647,
         "unique_ids": 1647,
         "source_review_records": 72,
+        "active_source_review_records": 72,
+        "effective_retractions": 0,
         "queue_sha256": "8f25e480775a7683d3a5fda94d5e54d66a57eb7bbcb72beefafd7a372bc46d35",
         "status_counts": {
           "verified_source": 111,
           "needs_review": 1647
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1647,
         "unique_ids": 1647,
         "source_review_records": 72,
+        "active_source_review_records": 72,
         "queue_sha256": "8f25e480775a7683d3a5fda94d5e54d66a57eb7bbcb72beefafd7a372bc46d35",
         "status_counts": {
           "verified_source": 111,
           "needs_review": 1647
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1645,24 +1885,29 @@
         "rows": 1645,
         "unique_ids": 1645,
         "source_review_records": 74,
+        "active_source_review_records": 74,
+        "effective_retractions": 0,
         "queue_sha256": "44b2755318e5156a4b88fcf2b8077c7bbe96e697511338104cfe58d99baff593",
         "status_counts": {
           "verified_source": 113,
           "needs_review": 1645
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1645,
         "unique_ids": 1645,
         "source_review_records": 74,
+        "active_source_review_records": 74,
         "queue_sha256": "44b2755318e5156a4b88fcf2b8077c7bbe96e697511338104cfe58d99baff593",
         "status_counts": {
           "verified_source": 113,
           "needs_review": 1645
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1672,24 +1917,29 @@
         "rows": 1654,
         "unique_ids": 1654,
         "source_review_records": 65,
+        "active_source_review_records": 65,
+        "effective_retractions": 0,
         "queue_sha256": "c6eaa98fcd82ddc73aff35da4af2537f8b11834ea4a88e63cc1355d6b4085a0a",
         "status_counts": {
           "verified_source": 104,
           "needs_review": 1654
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1654,
         "unique_ids": 1654,
         "source_review_records": 65,
+        "active_source_review_records": 65,
         "queue_sha256": "c6eaa98fcd82ddc73aff35da4af2537f8b11834ea4a88e63cc1355d6b4085a0a",
         "status_counts": {
           "verified_source": 104,
           "needs_review": 1654
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1699,24 +1949,29 @@
         "rows": 1639,
         "unique_ids": 1639,
         "source_review_records": 80,
+        "active_source_review_records": 80,
+        "effective_retractions": 0,
         "queue_sha256": "44e98dd46a29a1b7927968ec251b323d94032386a5adc673147e348100cb3ddc",
         "status_counts": {
           "verified_source": 119,
           "needs_review": 1639
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1639,
         "unique_ids": 1639,
         "source_review_records": 80,
+        "active_source_review_records": 80,
         "queue_sha256": "44e98dd46a29a1b7927968ec251b323d94032386a5adc673147e348100cb3ddc",
         "status_counts": {
           "verified_source": 119,
           "needs_review": 1639
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1726,24 +1981,573 @@
         "rows": 1632,
         "unique_ids": 1632,
         "source_review_records": 87,
+        "active_source_review_records": 87,
+        "effective_retractions": 0,
         "queue_sha256": "a44377d8724d80a3abed84269863c4c8386bdcfd50215de49262c1804f550d99",
         "status_counts": {
           "verified_source": 126,
           "needs_review": 1632
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1632,
         "unique_ids": 1632,
         "source_review_records": 87,
+        "active_source_review_records": 87,
         "queue_sha256": "a44377d8724d80a3abed84269863c4c8386bdcfd50215de49262c1804f550d99",
         "status_counts": {
           "verified_source": 126,
           "needs_review": 1632
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord017-066_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 489,
+        "unique_ids": 489,
+        "source_review_records": 1233,
+        "active_source_review_records": 1230,
+        "effective_retractions": 3,
+        "queue_sha256": "eefe30410cf0e684c0a2db9ba485a383f250fe97016e3857e55de7ef01716d20",
+        "status_counts": {
+          "verified_source": 1269,
+          "needs_review": 489
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 489,
+        "unique_ids": 489,
+        "source_review_records": 1233,
+        "active_source_review_records": 1230,
+        "queue_sha256": "eefe30410cf0e684c0a2db9ba485a383f250fe97016e3857e55de7ef01716d20",
+        "status_counts": {
+          "verified_source": 1269,
+          "needs_review": 489
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord067-116_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 449,
+        "unique_ids": 449,
+        "source_review_records": 1273,
+        "active_source_review_records": 1270,
+        "effective_retractions": 3,
+        "queue_sha256": "562c918784efb7ec04c8eb9b83497e24b183ab7893b20e40628b6ad37c495f6c",
+        "status_counts": {
+          "verified_source": 1309,
+          "needs_review": 449
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 449,
+        "unique_ids": 449,
+        "source_review_records": 1273,
+        "active_source_review_records": 1270,
+        "queue_sha256": "562c918784efb7ec04c8eb9b83497e24b183ab7893b20e40628b6ad37c495f6c",
+        "status_counts": {
+          "verified_source": 1309,
+          "needs_review": 449
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord117-166_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 412,
+        "unique_ids": 412,
+        "source_review_records": 1310,
+        "active_source_review_records": 1307,
+        "effective_retractions": 3,
+        "queue_sha256": "1c6a18d9a88f37818be8dd320c01c4351aa26c703342c68420bca4fbc1a0aec6",
+        "status_counts": {
+          "verified_source": 1346,
+          "needs_review": 412
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 412,
+        "unique_ids": 412,
+        "source_review_records": 1310,
+        "active_source_review_records": 1307,
+        "queue_sha256": "1c6a18d9a88f37818be8dd320c01c4351aa26c703342c68420bca4fbc1a0aec6",
+        "status_counts": {
+          "verified_source": 1346,
+          "needs_review": 412
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord167-216_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 365,
+        "unique_ids": 365,
+        "source_review_records": 1357,
+        "active_source_review_records": 1354,
+        "effective_retractions": 3,
+        "queue_sha256": "f8fcda9d691f72e102e5535d256dd2ed02a9dcee6cd6eaa59d1e5cf3cb3b1677",
+        "status_counts": {
+          "verified_source": 1393,
+          "needs_review": 365
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 365,
+        "unique_ids": 365,
+        "source_review_records": 1357,
+        "active_source_review_records": 1354,
+        "queue_sha256": "f8fcda9d691f72e102e5535d256dd2ed02a9dcee6cd6eaa59d1e5cf3cb3b1677",
+        "status_counts": {
+          "verified_source": 1393,
+          "needs_review": 365
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord217-266_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 318,
+        "unique_ids": 318,
+        "source_review_records": 1404,
+        "active_source_review_records": 1401,
+        "effective_retractions": 3,
+        "queue_sha256": "30f2459fd8e6e56db6aa166c8df301c608f09739e4053496b15e50e5c8be4318",
+        "status_counts": {
+          "verified_source": 1440,
+          "needs_review": 318
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 318,
+        "unique_ids": 318,
+        "source_review_records": 1404,
+        "active_source_review_records": 1401,
+        "queue_sha256": "30f2459fd8e6e56db6aa166c8df301c608f09739e4053496b15e50e5c8be4318",
+        "status_counts": {
+          "verified_source": 1440,
+          "needs_review": 318
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord267-316_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 272,
+        "unique_ids": 272,
+        "source_review_records": 1450,
+        "active_source_review_records": 1447,
+        "effective_retractions": 3,
+        "queue_sha256": "474e94f3d2ca2ac8077e75c9beffbed73ce4c6759ee50d7e725523478d4ccce8",
+        "status_counts": {
+          "verified_source": 1486,
+          "needs_review": 272
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 272,
+        "unique_ids": 272,
+        "source_review_records": 1450,
+        "active_source_review_records": 1447,
+        "queue_sha256": "474e94f3d2ca2ac8077e75c9beffbed73ce4c6759ee50d7e725523478d4ccce8",
+        "status_counts": {
+          "verified_source": 1486,
+          "needs_review": 272
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_ord317-339_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 250,
+        "unique_ids": 250,
+        "source_review_records": 1472,
+        "active_source_review_records": 1469,
+        "effective_retractions": 3,
+        "queue_sha256": "f02ae30cd5d6e1caf609d3e525968035ac538c0c70543a4e23f436474d3a5860",
+        "status_counts": {
+          "verified_source": 1508,
+          "needs_review": 250
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 250,
+        "unique_ids": 250,
+        "source_review_records": 1472,
+        "active_source_review_records": 1469,
+        "queue_sha256": "f02ae30cd5d6e1caf609d3e525968035ac538c0c70543a4e23f436474d3a5860",
+        "status_counts": {
+          "verified_source": 1508,
+          "needs_review": 250
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_pasals5-7_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 547,
+        "unique_ids": 547,
+        "source_review_records": 1175,
+        "active_source_review_records": 1172,
+        "effective_retractions": 3,
+        "queue_sha256": "53bc23a27cd87aa5a3ba35791fff71114dabf630fcfad3e71975190eedd2efa4",
+        "status_counts": {
+          "verified_source": 1211,
+          "needs_review": 547
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 547,
+        "unique_ids": 547,
+        "source_review_records": 1175,
+        "active_source_review_records": 1172,
+        "queue_sha256": "53bc23a27cd87aa5a3ba35791fff71114dabf630fcfad3e71975190eedd2efa4",
+        "status_counts": {
+          "verified_source": 1211,
+          "needs_review": 547
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session01_pasals8-20_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 534,
+        "unique_ids": 534,
+        "source_review_records": 1188,
+        "active_source_review_records": 1185,
+        "effective_retractions": 3,
+        "queue_sha256": "44f377bda147210177f53737645b0d760c74c8e620bd519d29876a6b47e8c9a5",
+        "status_counts": {
+          "verified_source": 1224,
+          "needs_review": 534
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 534,
+        "unique_ids": 534,
+        "source_review_records": 1188,
+        "active_source_review_records": 1185,
+        "queue_sha256": "44f377bda147210177f53737645b0d760c74c8e620bd519d29876a6b47e8c9a5",
+        "status_counts": {
+          "verified_source": 1224,
+          "needs_review": 534
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session02_contextual_manual_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 177,
+        "unique_ids": 177,
+        "source_review_records": 1545,
+        "active_source_review_records": 1542,
+        "effective_retractions": 3,
+        "queue_sha256": "74fa529bfcbb9cfc5f640f5faf5031e499730ab15002f8a6049ee7400618c07b",
+        "status_counts": {
+          "verified_source": 1581,
+          "needs_review": 177
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 177,
+        "unique_ids": 177,
+        "source_review_records": 1545,
+        "active_source_review_records": 1542,
+        "queue_sha256": "74fa529bfcbb9cfc5f640f5faf5031e499730ab15002f8a6049ee7400618c07b",
+        "status_counts": {
+          "verified_source": 1581,
+          "needs_review": 177
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session02_exact_patches_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 185,
+        "unique_ids": 185,
+        "source_review_records": 1537,
+        "active_source_review_records": 1534,
+        "effective_retractions": 3,
+        "queue_sha256": "b1ec53cfde184020d00c7fed786d7620f0821c4bc3ff2f654c214184f9331a25",
+        "status_counts": {
+          "verified_source": 1573,
+          "needs_review": 185
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 185,
+        "unique_ids": 185,
+        "source_review_records": 1537,
+        "active_source_review_records": 1534,
+        "queue_sha256": "b1ec53cfde184020d00c7fed786d7620f0821c4bc3ff2f654c214184f9331a25",
+        "status_counts": {
+          "verified_source": 1573,
+          "needs_review": 185
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session02_partial_137_candidate_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 1209,
+        "unique_ids": 1209,
+        "source_review_records": 510,
+        "active_source_review_records": 510,
+        "effective_retractions": 0,
+        "queue_sha256": "ded44dcaac94ed2d3c80c5a553e5120ebedeaa099ddac54ba71703dbc7d837ef",
+        "status_counts": {
+          "verified_source": 549,
+          "needs_review": 1209
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 1209,
+        "unique_ids": 1209,
+        "source_review_records": 510,
+        "active_source_review_records": 510,
+        "queue_sha256": "ded44dcaac94ed2d3c80c5a553e5120ebedeaa099ddac54ba71703dbc7d837ef",
+        "status_counts": {
+          "verified_source": 549,
+          "needs_review": 1209
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session02_pasal392_2026-12-15_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 550,
+        "unique_ids": 550,
+        "source_review_records": 1172,
+        "active_source_review_records": 1169,
+        "effective_retractions": 3,
+        "queue_sha256": "9eb05207863fbef4fb53181fbba85a24f3d41779a428909f257882fe69fbbb59",
+        "status_counts": {
+          "verified_source": 1208,
+          "needs_review": 550
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 550,
+        "unique_ids": 550,
+        "source_review_records": 1172,
+        "active_source_review_records": 1169,
+        "queue_sha256": "9eb05207863fbef4fb53181fbba85a24f3d41779a428909f257882fe69fbbb59",
+        "status_counts": {
+          "verified_source": 1208,
+          "needs_review": 550
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session03_partial_327_candidate_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 882,
+        "unique_ids": 882,
+        "source_review_records": 837,
+        "active_source_review_records": 837,
+        "effective_retractions": 0,
+        "queue_sha256": "d37867cffc6e55e55ef88722b2d1821be7b987885b22c02b5455d5cbb0125837",
+        "status_counts": {
+          "verified_source": 876,
+          "needs_review": 882
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 882,
+        "unique_ids": 882,
+        "source_review_records": 837,
+        "active_source_review_records": 837,
+        "queue_sha256": "d37867cffc6e55e55ef88722b2d1821be7b987885b22c02b5455d5cbb0125837",
+        "status_counts": {
+          "verified_source": 876,
+          "needs_review": 882
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session04_uu2023_partial_169_candidate_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 713,
+        "unique_ids": 713,
+        "source_review_records": 1006,
+        "active_source_review_records": 1006,
+        "effective_retractions": 0,
+        "queue_sha256": "3518c0120d3e30281b769a276b53eb2a20e9ea9379cf892a7f86292dc799a33e",
+        "status_counts": {
+          "verified_source": 1045,
+          "needs_review": 713
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 713,
+        "unique_ids": 713,
+        "source_review_records": 1006,
+        "active_source_review_records": 1006,
+        "queue_sha256": "3518c0120d3e30281b769a276b53eb2a20e9ea9379cf892a7f86292dc799a33e",
+        "status_counts": {
+          "verified_source": 1045,
+          "needs_review": 713
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session04_uu2026_hold_retractions_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 551,
+        "unique_ids": 551,
+        "source_review_records": 1171,
+        "active_source_review_records": 1168,
+        "effective_retractions": 3,
+        "queue_sha256": "409bf36738a5edb2c5d20e532939375f170ab7d1fb256f8d086e29994313feeb",
+        "status_counts": {
+          "verified_source": 1207,
+          "needs_review": 551
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 551,
+        "unique_ids": 551,
+        "source_review_records": 1171,
+        "active_source_review_records": 1168,
+        "queue_sha256": "409bf36738a5edb2c5d20e532939375f170ab7d1fb256f8d086e29994313feeb",
+        "status_counts": {
+          "verified_source": 1207,
+          "needs_review": 551
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
+      }
+    },
+    {
+      "name": "historical queue snapshot reconciles: review_queue_after_session04_uu2026_partial_165_candidate_v1.jsonl",
+      "status": "PASS",
+      "observed": {
+        "rows": 548,
+        "unique_ids": 548,
+        "source_review_records": 1171,
+        "active_source_review_records": 1171,
+        "effective_retractions": 0,
+        "queue_sha256": "b7eae4345e0872fcf0f335821ddf795f06f3faee228ec1c118e26707250379c5",
+        "status_counts": {
+          "verified_source": 1210,
+          "needs_review": 548
+        },
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
+      },
+      "expected": {
+        "rows": 548,
+        "unique_ids": 548,
+        "source_review_records": 1171,
+        "active_source_review_records": 1171,
+        "queue_sha256": "b7eae4345e0872fcf0f335821ddf795f06f3faee228ec1c118e26707250379c5",
+        "status_counts": {
+          "verified_source": 1210,
+          "needs_review": 548
+        },
+        "status_promotion_performed": false,
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1753,24 +2557,29 @@
         "rows": 1654,
         "unique_ids": 1654,
         "source_review_records": 65,
+        "active_source_review_records": 65,
+        "effective_retractions": 0,
         "queue_sha256": "c6eaa98fcd82ddc73aff35da4af2537f8b11834ea4a88e63cc1355d6b4085a0a",
         "status_counts": {
           "verified_source": 104,
           "needs_review": 1654
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1654,
         "unique_ids": 1654,
         "source_review_records": 65,
+        "active_source_review_records": 65,
         "queue_sha256": "c6eaa98fcd82ddc73aff35da4af2537f8b11834ea4a88e63cc1355d6b4085a0a",
         "status_counts": {
           "verified_source": 104,
           "needs_review": 1654
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1780,24 +2589,29 @@
         "rows": 1719,
         "unique_ids": 1719,
         "source_review_records": 0,
+        "active_source_review_records": 0,
+        "effective_retractions": 0,
         "queue_sha256": "ef374279b3eb03766f8f24654aa8d2dbef30bb29e3d47f824fa175c5c23c8723",
         "status_counts": {
           "verified_source": 39,
           "needs_review": 1719
         },
-        "classes_reconcile": true
+        "classes_reconcile": true,
+        "retraction_meta_reconcile": true
       },
       "expected": {
         "rows": 1719,
         "unique_ids": 1719,
         "source_review_records": 0,
+        "active_source_review_records": 0,
         "queue_sha256": "ef374279b3eb03766f8f24654aa8d2dbef30bb29e3d47f824fa175c5c23c8723",
         "status_counts": {
           "verified_source": 39,
           "needs_review": 1719
         },
         "status_promotion_performed": false,
-        "candidate_classes_reconcile": true
+        "candidate_classes_reconcile": true,
+        "retraction_metadata_reconciles": true
       }
     },
     {
@@ -1818,30 +2632,30 @@
       "name": "review queue covers each needs_review ID exactly once",
       "status": "PASS",
       "observed": {
-        "rows": 1346,
-        "unique_ids": 1346,
-        "matched_scope_ids": 1346
+        "rows": 177,
+        "unique_ids": 177,
+        "matched_scope_ids": 177
       },
       "expected": {
-        "rows": 1346,
-        "unique_ids": 1346,
-        "matched_scope_ids": 1346
+        "rows": 177,
+        "unique_ids": 177,
+        "matched_scope_ids": 177
       }
     },
     {
       "name": "review queue class counts reconcile",
       "status": "PASS",
       "observed": {
-        "missing_or_boundary": 15,
-        "critical_text": 383,
-        "ordinary_text": 334,
-        "machine_agreement": 614
+        "missing_or_boundary": 12,
+        "critical_text": 84,
+        "ordinary_text": 38,
+        "machine_agreement": 43
       },
       "expected": {
-        "critical_text": 383,
-        "machine_agreement": 614,
-        "ordinary_text": 334,
-        "missing_or_boundary": 15
+        "critical_text": 84,
+        "machine_agreement": 43,
+        "ordinary_text": 38,
+        "missing_or_boundary": 12
       }
     }
   ]

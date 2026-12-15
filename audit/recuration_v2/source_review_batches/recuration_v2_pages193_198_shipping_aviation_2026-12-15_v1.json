@@ -1,0 +1,382 @@
+{
+  "batch_id": "recuration-v2-uu2023-p193-198-shipping-and-aviation-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi, plus 400 dpi zoom for fine text. Inspected complete wording, ayat labels, sanctions, page boundaries, and adjacent headings. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 193,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-193.png",
+      "sha256": "fde191a4ba4adc13e01b864ed45a24b760fb2fe6ea3c8e85a2521781c08ccff1",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 194,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-194.png",
+      "sha256": "806c4dac28f8085b9a778f0f59a8b022364cd65159bec1fa772bcfabc7ddb017",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 195,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-195.png",
+      "sha256": "dff4a3bcd8559b520cca28795f6e21ba5141cde314ace8a33dcb173ed8ce63b1",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 196,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-196.png",
+      "sha256": "58706539c9b1e6c7134cf013e32f1f8160cd25ed0219597bc784b8d3707f722f",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 197,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-197.png",
+      "sha256": "afc0c9b45a778ce3b747052f3c6d92668fb9e245be98fb72648c3f9aeb6d3e4e",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 198,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-198.png",
+      "sha256": "f4b729a52326d59d595bd90c661668e8d497e701ba977b92edaa942ba2d74957",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 195,
+      "path": "audit/recuration_v2/source_review_images/crop-p195-566-195.png",
+      "sha256": "94793ba225fd816463b7a906e0061adfd4cf60ea7dba859bddecc7aea38168f4",
+      "role": "zoom"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-557",
+      "before_text_sha256": "98bc0c60a10bd274a3146c18f43c81cc70c17c41f8bfefaf2e8d987af21a56cd",
+      "before_source_spans": [
+        {
+          "pdf_page": 193,
+          "line_start": 5,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Jika Setiap Orang sebagaimana dimaksud dalam Pasal 547 dan Pasal 553 sampai dengan Pasal 556 berpangkat perwira Kapal, pidananya dapat ditambah 1/3 (satu per tiga).",
+      "verified_pdf_pages": [
+        193
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 193,
+          "line_start": 5,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        193
+      ],
+      "finding": "Visual review of p.193 confirms the complete sentence and cross-references. Excluded the following section heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-558",
+      "before_text_sha256": "9bdda081fd6813022bdf896468aa6863c623552c3a8f4b6254b753d0e80e78bd",
+      "before_source_spans": [
+        {
+          "pdf_page": 193,
+          "line_start": 14,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun, Nakhoda Kapal Indonesia yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum atau untuk menyembunyikan keuntungan dengan cara:\na. menjual Kapal;\nb. membebani dengan jaminan fidusia, hipotek atau menggadaikan Kapal atau perlengkapannya;\nc. menjual atau menggadaikan Barang muatan atau perbekalan Kapalnya; atau\nd. memperhitungkan kerugian atau pengeluaran yang tidak sebenarnya.",
+      "verified_pdf_pages": [
+        193
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 193,
+          "line_start": 14,
+          "line_end": 26
+        }
+      ],
+      "source_image_pages": [
+        193
+      ],
+      "finding": "Visual review of p.193 confirms the chapeau and letters a–d. Removed an OCR punctuation artifact after “cara:” and excluded the article heading and surrounding section furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-560",
+      "before_text_sha256": "0c21c9f4ba4d28f80cd1e045d8b535a6dd356d4ffbe1cde041693243529efa91",
+      "before_source_spans": [
+        {
+          "pdf_page": 193,
+          "line_start": 35,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 194,
+          "line_start": 1,
+          "line_end": 3
+        }
+      ],
+      "verified_text": "Setiap Orang yang atas biaya sendiri atau atas biaya orang lain secara langsung atau tidak langsung turut melaksanakan penyewaan, pemuatan, atau pengasuransian Kapal, padahal diketahui bahwa Kapal tersebut akan digunakan atau diperuntukkan untuk digunakan untuk maksud sebagaimana dimaksud dalam Pasal 542 dan Pasal 543, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+      "verified_pdf_pages": [
+        193
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 193,
+          "line_start": 35,
+          "line_end": 43
+        }
+      ],
+      "source_image_pages": [
+        193
+      ],
+      "finding": "Visual review of p.193 confirms the full sentence and 10-year maximum. Excluded the Pasal 561 continuation cue, page-194 header, and page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-564",
+      "before_text_sha256": "b618d9480eb614c18e6c2a1f12318a6e3a784dd7228b803b5f7323727c2b18a4",
+      "before_source_spans": [
+        {
+          "pdf_page": 194,
+          "line_start": 36,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 195,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "Nakhoda Kapal Indonesia yang tidak dalam keadaan terpaksa atau bertentangan dengan hukum yang berlaku baginya membuang Barang muatan Kapalnya, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III.",
+      "verified_pdf_pages": [
+        194
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 194,
+          "line_start": 36,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        194
+      ],
+      "finding": "Visual review of p.194 confirms the complete sentence and category III fine. Corrected OCR “terpalsa” to the printed “terpaksa”; excluded Pasal 565 cue and p.195 furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-566",
+      "before_text_sha256": "773cbad7e3a0ed0aa213e36cebbc430e5f4a6891a7c3bf79c6d5bffe1537d566",
+      "before_source_spans": [
+        {
+          "pdf_page": 195,
+          "line_start": 10,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Nakhoda yang Kapalnya memakai tanda yang menimbulkan kesan seolah olah Kapal tersebut adalah Kapal perang Indonesia atau Kapal pemerintah selain Kapal perang yang bertugas di bidang keamanan dan ketertiban di laut atau Kapal pandu yang bekerja di perairan Indonesia, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "verified_pdf_pages": [
+        195
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 195,
+          "line_start": 10,
+          "line_end": 17
+        }
+      ],
+      "source_image_pages": [
+        195
+      ],
+      "finding": "Visual review of p.195, including a 400 dpi zoom, confirms the wording “seolah olah” as printed, the 1-year term, and category III fine. Corrected OCR “I (satu)” to “1 (satu)”."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-569",
+      "before_text_sha256": "7600a741802eeebb54026c8319639236d135e79b7cd2a490d4288a5c7a1c9604",
+      "before_source_spans": [
+        {
+          "pdf_page": 195,
+          "line_start": 35,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 196,
+          "line_start": 1,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "(1) Seorang Nakhoda Kapal Indonesia yang membiarkan lari atau melepaskan tersangka, terdakwa, terpidana, atau narapidana, atau memberi bantuan ketika dilepaskan atau melepaskan diri, padahal orang itu diangkut di Kapalnya berdasarkan permintaan sesuai dengan ketentuan peraturan perundang-undangan, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.\n(2) Dalam hal Nakhoda karena kealpaannya mengakibatkan tersangka, terdakwa, terpidana, atau narapidana sebagaimana dimaksud pada ayat (1) lepas atau melarikan diri, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        195,
+        196
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 195,
+          "line_start": 35,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 196,
+          "line_start": 3,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        195,
+        196
+      ],
+      "finding": "Visual review of pp.195–196 confirms both ayat and penalties. Corrected OCR “(21)” to “(2)” and category “IL” to “II”; excluded next section heading and page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-570",
+      "before_text_sha256": "5be2585f4e6dc44f698af1b31acfa27bb7b039d0aea0712e5301710d5e5a84f5",
+      "before_source_spans": [
+        {
+          "pdf_page": 196,
+          "line_start": 13,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum menghancurkan atau merusak Barang muatan, perbekalan, atau Barang keperluan yang ada di Kapal, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        196
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 196,
+          "line_start": 13,
+          "line_end": 18
+        }
+      ],
+      "source_image_pages": [
+        196
+      ],
+      "finding": "Visual review of p.196 confirms the full sentence and category IV fine. Corrected OCR “yErng” to the printed “yang”; excluded the next section heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-571",
+      "before_text_sha256": "276112b47133b994861a1d9d1f9f68a86b3a4ff1c6a30714f662f6cc554b14d3",
+      "before_source_spans": [
+        {
+          "pdf_page": 196,
+          "line_start": 23,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Setiap Orang yang tidak dalam keadaan terpaksa tanpa hak melakukan profesi sebagai Nakhoda, juru mudi, atau juru mesin pada Kapal Indonesia, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        196
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 196,
+          "line_start": 23,
+          "line_end": 28
+        }
+      ],
+      "source_image_pages": [
+        196
+      ],
+      "finding": "Visual review of p.196 confirms the full sentence and category IV fine. Corrected OCR “I (satu)” to “1 (satu)”."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-572",
+      "before_text_sha256": "e9c8dce7995da779dd8b07fdbf1f624beeee8f4dab1c2677e99912f7d056cdc1",
+      "before_source_spans": [
+        {
+          "pdf_page": 196,
+          "line_start": 30,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 197,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa hak memakai tanda pengenal walaupun sedikit berlainan, yang pemakaiannya sesuai dengan ketentuan peraturan perundang-undangan hanya untuk Kapal rumah sakit atau sekoci dari Kapal tersebut atau untuk Kapal kecil yang digunakan untuk menolong orang sakit, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        196
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 196,
+          "line_start": 30,
+          "line_end": 37
+        }
+      ],
+      "source_image_pages": [
+        196
+      ],
+      "finding": "Visual review of p.196 confirms the complete sentence and category II fine. Excluded the following section continuation cue and p.197 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-574",
+      "before_text_sha256": "b85ec5350fa295bdffab862d6434b3c08f6c8f85ab30761027349759279209d0",
+      "before_source_spans": [
+        {
+          "pdf_page": 197,
+          "line_start": 15,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana denda paling banyak kategori IV, Setiap Orang yang:\na. menandatangani tiket perjalanan Penumpang Kapal yang dikeluarkan dengan melanggar ketentuan peraturan perundang-undangan; atau\nb. berdasarkan kewenangannya menandatangani tiket perjalanan Penumpang Kapal sebagaimana dimaksud dalam huruf a, jika tiket tersebut kemudian dikeluarkan.\n(2) Tindak Pidana sebagaimana dimaksud pada ayat (1) berlaku juga terhadap Setiap Orang yang memberikan tiket perjalanan Penumpang Kapal yang tidak sesuai dengan ketentuan perundang-undangan.",
+      "verified_pdf_pages": [
+        197
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 197,
+          "line_start": 15,
+          "line_end": 28
+        }
+      ],
+      "source_image_pages": [
+        197
+      ],
+      "finding": "Visual review of p.197 confirms both ayat, both ticket-signing conditions, and the ticket-distribution clause. Corrected OCR “(21)” to “(2)”; excluded BAB XXXII and following section headings."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-575",
+      "before_text_sha256": "61dfa25743260456323ed76fd867431e86e98816847ba8abc12340330eb180f0",
+      "before_source_spans": [
+        {
+          "pdf_page": 197,
+          "line_start": 36,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 198,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai bangunan untuk pengamanan lalu lintas udara atau menggagalkan usaha untuk pengamanan bangunan tersebut, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) menimbulkan bahaya bagi keamanan lalu lintas udara, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.\n(3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "verified_pdf_pages": [
+        197,
+        198
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 197,
+          "line_start": 36,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 198,
+          "line_start": 3,
+          "line_end": 9
+        }
+      ],
+      "source_image_pages": [
+        197,
+        198
+      ],
+      "finding": "Visual review of pp.197–198 confirms all three ayat and 7/9/15-year penalties. Corrected OCR “(tqiuh)” to “(tujuh)” and “(21)” to “(2)”; excluded the next Pasal 576 text and page furniture."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

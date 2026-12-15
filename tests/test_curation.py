@@ -21,12 +21,18 @@ class CurationTests(unittest.TestCase):
         rows=read_jsonl("audit/reviews.jsonl")
         self.assertEqual(len([r for r in rows if r.get("disposition")=="actual_heading_reassigned"]),69)
         self.assertEqual(len([r for r in rows if r.get("disposition")=="inline_reference_confirmed"]),3)
-    def test_599a_uses_amendment_context(self):
+    def test_599a_explanation_has_source_review_but_no_old_parent_mapping(self):
         rows=read_jsonl("data/curated/explanations.jsonl")
         item=next(r for r in rows if r["context"].get("article")=="599A")
+        reviews=read_jsonl("audit/full_corpus_v1/source_reviews.jsonl")
+        review=next(r for r in reviews if r["unit_id"]==item["unit_id"])
         self.assertEqual(item["parent_id"],"UU-1-2026:pasal-vii:item-47")
         self.assertIsNone(item["candidate_target_id"])
-        self.assertEqual(item["review_status"],"needs_review")
+        self.assertEqual(item["mapping_status"],"amendment_context_only")
+        self.assertEqual(item["review_status"],"verified_source")
+        self.assertEqual(review["review_status"],"verified_source")
+        self.assertEqual(review["verified_text"],"Cukup jelas.")
+        self.assertEqual(review["verified_source_spans"][0]["pdf_page"],70)
     def test_validate(self):
         self.assertEqual(validate()["crosscheck_records"],760)
 

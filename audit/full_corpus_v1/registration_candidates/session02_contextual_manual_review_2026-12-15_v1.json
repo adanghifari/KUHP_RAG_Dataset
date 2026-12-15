@@ -1,0 +1,287 @@
+{
+  "batch_id": "session02-contextual-manual-review-v1-2026-12-15",
+  "reviewed_at": "2026-12-15T15:03:43+07:00",
+  "review_method": "Manual visual review of eight explicitly listed complete units using the stored 200 dpi rendered source PDF page images; the corresponding PyMuPDF page text was used only to identify exact line spans. OCR-corrupted words, numbering, page headers, and unit boundaries were resolved against the image itself. The included spans are restricted to the actual text of each unit. This is source transcription verification only, not legal-effect review; no second reviewer participated.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session02_contextual_manual_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 141,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p141-200dpi.png",
+      "image_sha256": "a0cadf8ac6fdb7339bb767c6c724d827ae4c4bf6333afe5d7ac9c72c30fbfcb5"
+    },
+    {
+      "pdf_page": 146,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p146-200dpi.png",
+      "image_sha256": "3c49f0719e52fa6a95197408174319b87a72ba8c7eab94ab37064ff404e401ec"
+    },
+    {
+      "pdf_page": 147,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p147-200dpi.png",
+      "image_sha256": "e43c85922c06952e64728d6f85de2d31933859ff82014b5460753380dc122f3c"
+    },
+    {
+      "pdf_page": 153,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p153-200dpi.png",
+      "image_sha256": "92e99ed5ce755d681095aeb485f6c3951df514e8ea52f494141b3cb2bc73bb92"
+    },
+    {
+      "pdf_page": 160,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p160-200dpi.png",
+      "image_sha256": "a8b1b059da7662dc82a28c3ad2a3d9562f8a81c351df06f6add6842c2968deaa"
+    },
+    {
+      "pdf_page": 190,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p190-200dpi.png",
+      "image_sha256": "71a43154309443c925790e6fae857b799fe40a12d750f49ed794281d014a6b4c"
+    },
+    {
+      "pdf_page": 191,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p191-200dpi.png",
+      "image_sha256": "9b87bbde3c531888eb57b5df4e6abe0479588bb2b0119653c7ed45e8ddfdbc43"
+    },
+    {
+      "pdf_page": 242,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p242-200dpi.png",
+      "image_sha256": "ef194f1c70611d32f0b37e5212150440393c8a9019f54bb6bdae373eac237e90"
+    },
+    {
+      "pdf_page": 248,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p248-200dpi.png",
+      "image_sha256": "01ea1c3a82b287a3c292a60ee2a4cd4e2b256ce0ff28205ec664209e962badb9"
+    },
+    {
+      "pdf_page": 249,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p249-200dpi.png",
+      "image_sha256": "18bd8a48ac71dade5902d098c1afd1e9a53cec79d7b10462403f47fd15463537"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-412",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        141
+      ],
+      "expected_before_text_sha256": "503c80c4559857ec10a72725d6ef059af3305671e1bd08b05acc0f78a6fb7ea1",
+      "verified_pdf_pages": [
+        141
+      ],
+      "image_pages": [
+        141
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 141,
+          "line_start": 16,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan hidup bersama sebagai\n                        suami istri di luar perkawinan dipidana dengan pidana\n                           penjara paling lama 6 (enam) Bulan atau pidana denda\n                             paling banyak kategori II.\n                  (2) Terhadap Tindak Pidana sebagaimana dimaksud pada\n                      ayat (1) tidak dilakukan penuntutan kecuali atas\n                         pengaduan:\n                      a. suami atau istri bagi orang yang terikat perkawinan;\n                            atau\n                      b. Orang Tua atau anaknya bagi orang yang tidak\n                                  terikat perkawinan.\n                   (3) Terhadap pengaduan sebagaimana dimaksud pada\n                             ayat (2) tidak berlaku ketentuan Pasal 25, Pasal 26, dan\n                            Pasal 30.\n                   (4) Pengaduan dapat ditarik kembali selama pemeriksaan\n                              di sidang pengadilan belum dimulai.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. p141: (21 -> (2); Orang Ttra -> Orang Tua; ayat(21 -> ayat (2). The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-428",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        146,
+        147
+      ],
+      "expected_before_text_sha256": "5c7e95961b5d58458dbd8eafb73f9f74c70d7e3e1c8f842b7a6f978680dff5fc",
+      "verified_pdf_pages": [
+        146,
+        147
+      ],
+      "image_pages": [
+        146,
+        147
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 146,
+          "line_start": 37,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 147,
+          "line_start": 3,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menempatkan atau membiarkan\n                       orang dalam keadaan terlantar, sedangkan menurut\n                    hukum yang berlaku baginya atau karena persetujuan\n                            wajib memberi nafkah, merawat, atau memelihara orang\n                            tersebut, dipidana dengan pidana penjara paling lama\n                       2 (dua) tahun 6 (enam) Bulan atau pidana denda paling\n                        banyak kategori III.\n\n                  (2) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                       dilakukan oleh seorang Pejabat yang mempunyai\n                       kewajiban untuk merawat atau memelihara orang\n                              terlantar, dipidana dengan pidana penjara paling lama\n                 3 (tiga) tahun atau pidana denda paling banyak\n                             kategori III.\n                   (3) Setiap Orang sebagaimana dimaksud pada ayat (1) dan\n                            ayat (2) dipidana dengan:\n                      a. pidana penjara paling lama 5 (lima) tahun, jika\n                          perbuatan tersebut mengakibatkan Luka Berat;\n                             atau\n                      b. pidana penjara paling lama 7 (tujuh) tahun, jika\n                             perbuatan tersebut mengakibatkan mati.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. pp146-147: ayat (2) marker restored; ayal -> ayat; OCR page-header/folio artifacts removed. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-446",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        153
+      ],
+      "expected_before_text_sha256": "63b3e99b50f5a2d254142c6fddaf0296a455220e8b96247c541c745bc228bcff",
+      "verified_pdf_pages": [
+        153
+      ],
+      "image_pages": [
+        153
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 153,
+          "line_start": 10,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang secara melawan hukum merampas\n                     kemerdekaan orang atau meneruskan perampasan\n                            tersebut, dipidana dengan pidana penjara paling lama\n                       7 (tujuh) tahun.\n                  (2) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        mengakibatkan Luka Berat, dipidana dengan pidana\n                           penjara paling lama 9 (sembilan) tahun.\n                   (3) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        mengakibatkan matinya orang, dipidana dengan pidana\n                           penjara paling lama 12 (dua belas) tahun.\n                  (4) Ketentuan pidana sebagaimana dimaksud pada ayat (1),\n                         ayat (2), dan ayat (3) berlaku juga bagi orang yang\n                       memberi tempat untuk perampasan kemerdekaan atau\n                       meneruskan perampasan kemerdekaan secara melawan\n                    hukum tersebut.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. p153: tujuh and ayat markers (2)/(4) transcribed from page image. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-464",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        160,
+        161
+      ],
+      "expected_before_text_sha256": "d5871a63ede1c56a04221102b2fecdea0ec9c9c6f75f212570033f5a395dc36a",
+      "verified_pdf_pages": [
+        160
+      ],
+      "image_pages": [
+        160
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 160,
+          "line_start": 23,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan aborsi terhadap seorang\n                        perempuan:\n                       a. dengan persetujuan perempuan tersebut, dipidana\n                          dengan pidana penjara paling lama 5 (lima) tahun;\n                            atau\n                       b. tanpa persetujuan perempuan tersebut, dipidana\n                          dengan pidana penjara paling lama 12 (dua belas)\n                              tahun.\n                                                                                                                (2) Jika perbuatan sebagaimana dimaksud pada ayat\n                        huruf a mengakibatkan matinya perempuan tersebut,\n                           dipidana dengan pidana penjara paling lama 8 (delapan)\n                          tahun.\n                   (3) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        huruf b mengakibatkan matinya perempuan tersebut,\n                     dipidana dengan pidana penjara paling lama\n                         15 (lima belas) tahun.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. p160: persetujuan restored twice; malformed merged (1)/l2l marker transcribed as (2). p161 excluded: visual page contains only next-page header, no continuation of Pasal 464. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-551",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        190,
+        191
+      ],
+      "expected_before_text_sha256": "3eac2d40735b87a386d12b1eb39ef7bbb3659e62451ee4b21de71e27b28eb811",
+      "verified_pdf_pages": [
+        190,
+        191
+      ],
+      "image_pages": [
+        190,
+        191
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 190,
+          "line_start": 35,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 191,
+          "line_start": 5,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 8 (delapan)\n                     tahun, Setiap Orang yang:\n                  a. membuat atau meminta orang lain  untuk\n                      mencantumkan keterangan palsu dalam berita acara\n                        suatu keterangan Kapal tentang suatu keadaan yang\n                       kebenarannya harus dinyatakan dalam akta, dengan\n                    maksud untuk menggunakan sendiri atau menyuruh\n                       orang lain menggunakan akta tersebut seolah-olah\n                         keterangan dalam berita acara sesuai dengan yang\n                           sebenarnya jika karena penggunaan akta tersebut dapat\n                       menimbulkan kerugian; atau\nb. menggunakan akta sebagaimana dimaksud dalam\n                    huruf a seolah-olah isinya sesuai dengan yang\n                          sebenarnya jika karena penggunaan akta tersebut dapat\n                       menimbulkan kerugian.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. pp190-191: sebenarnya jika restored twice and huruf b label transcribed from continuation page. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-6",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        242
+      ],
+      "expected_before_text_sha256": "41acba786ad6991677547d6f74890c0e821ebd2d5ac918e009fce07d58c76c7b",
+      "verified_pdf_pages": [
+        242
+      ],
+      "image_pages": [
+        242
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 242,
+          "line_start": 21,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Ketentuan ini mengandung asas universal yang melindungi kepentingan\n        hukum Indonesia dan/atau kepentingan hukum negara lain. Landasan\n          pengaturan asas ini terdapat dalam konvensi internasional yang telah\n           disahkan oleh Indonesia, misalnya:\n         a. konvensi internasional mengenai uang palsu;\n         b. konvensi internasional mengenai laut bebas dan hukum laut yang di\n             dalamnya mengatur Tindak Pidana pembajakan laut;\n          c. konvensi internasional mengenai kejahatan penerbangan dan kejahatan\n              terhadap sarana atau prasarana penerbangan; atau\n         d. konvensi internasional mengenai pemberantasan peredaran gelap\n               narkotika dan psikotropika.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. p242: mengandung, internasional (both occurrences), and misalnya transcribed from page image. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-37",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        248
+      ],
+      "expected_before_text_sha256": "7e49615b1ce42586b6ba02c13bb809d642358f83c8d185b19ff35a62efac55c1",
+      "verified_pdf_pages": [
+        248
+      ],
+      "image_pages": [
+        248
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 248,
+          "line_start": 19,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Ketentuan ini ditujukan bagi Tindak Pidana yang mengandung asas\n          pertanggungjawaban mutlak (strict liability) atau pertanggungjawaban\n          pengganti (vicarious liability) yang dinyatakan secara tegas oleh Undang-\n         Undang yang bersangkutan.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. p248: pertanggungjawaban (both occurrences), strict liability, and vicarious liability transcribed; closing parentheses are present in the source image. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-40",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        249
+      ],
+      "expected_before_text_sha256": "520cb94491d2485d79f8bc57187de91ca39242298c98b5b3ae7798acc983329e",
+      "verified_pdf_pages": [
+        249
+      ],
+      "image_pages": [
+        249
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 249,
+          "line_start": 22,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Ketentuan ini mengatur tentang batas umur minimum untuk dapat dipertanggungjawabkan secara pidana bagi anak yang melakukan Tindak Pidana. Penentuan batas umur 12 (dua belas) tahun didasarkan pada pertimbangan psikologis yaitu kematangan emosional, intelektual, dan mental anak. Anak di bawah umur 12 (dua belas) tahun tidak dapat dipertanggungjawabkan secara pidana dan karena itu penanganan perkaranya dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan yang mengatur mengenai sistem peradilan pidana anak.",
+      "finding": "Manual visual transcription/correction against the rendered source page image(s) and exact stated line spans. p249: complete Pasal 40 explanation re-transcribed from rendered source image, including the words damaged by replacement-character OCR. The complete unit boundary was checked on the cited page image(s); PyMuPDF text was used only to locate lines. No second reviewer or legal-effect review was performed."
+    }
+  ]
+}

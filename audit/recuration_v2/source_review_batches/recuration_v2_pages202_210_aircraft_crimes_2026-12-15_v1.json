@@ -1,0 +1,463 @@
+{
+  "batch_id": "recuration-v2-uu2023-p202-210-aircraft-publications-crimes-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi and visually inspected complete text, labels, cross-page continuations, values, sanctions, and neighboring boundaries. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 202,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-202.png",
+      "sha256": "7e3d92384f633bd8810687c3436039d88ae736d3a0a4b9968e2c5ddae0477f3b",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 203,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-203.png",
+      "sha256": "1c310b0c9cd2d9b3e53d9d5054ea5369198d44477a3a435d07f2ad6d1ce2b736",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 204,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-204.png",
+      "sha256": "847a374242fcb9573d043cd7ddb589a8595a9a5c963bbdf275af911a95fe6c24",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 205,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-205.png",
+      "sha256": "e4839ca25f9a71ae5b477f9ded707533bb0f02becbec1f0ee8e3aed72717a800",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 206,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-206.png",
+      "sha256": "a4ea7fec558ee7b91921d4e3624c6de7078bb5758dd9910a7801bc6a177a7fbe",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 207,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-207.png",
+      "sha256": "7b92cd8cc14447db4cdc54c87c87ad27996cdf070a2a531f517e823ba4034741",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 208,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-208.png",
+      "sha256": "7aadfd1cd1d618b365cbae2a486ab6a44e9a96ee4d4677a9be9ec2bff5f6f88b",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 209,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-209.png",
+      "sha256": "c8bc813ea9f049089b9ed28632ce37dfa8ce5bf5fccacf4e171f75182da67b4a",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 210,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-210.png",
+      "sha256": "489b353bb5132c3c1318e252e36d900de8ab9c2f3b51e2e1a458bed6d9922117",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-587",
+      "before_text_sha256": "07192af0d84b5c1fdf763731d1f5e3a1828ba979e12794039751cb71cce81251",
+      "before_source_spans": [
+        {
+          "pdf_page": 202,
+          "line_start": 6,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum menempatkan atau menyebabkan ditempatkannya dengan cara apa pun alat atau bahan di dalam Pesawat Udara Dalam Dinas Penerbangan yang dapat menghancurkan atau mengakibatkan kerusakan Pesawat Udara tersebut sehingga tidak dapat terbang atau membahayakan keselamatan penerbangan, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+      "verified_pdf_pages": [
+        202
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 202,
+          "line_start": 6,
+          "line_end": 14
+        }
+      ],
+      "source_image_pages": [
+        202
+      ],
+      "finding": "Visual review of p.202 confirms the complete sentence. Corrected the garbled word and restored “dapat menghancurkan atau” omitted by the frozen text layer. Boundary ends before Pasal 588."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-588",
+      "before_text_sha256": "7fb8c66e123d4df16099ca298c07829d4adaa07d615c7dda05a0c24824909754",
+      "before_source_spans": [
+        {
+          "pdf_page": 202,
+          "line_start": 16,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Jika Tindak Pidana sebagaimana dimaksud dalam Pasal 586 dan Pasal 587:\na. dilakukan oleh 2 (dua) orang atau lebih secara bersama-sama dan bersekutu;\nb. sebagai kelanjutan permufakatan jahat; atau\nc. mengakibatkan Luka Berat,\npidananya dapat ditambah 1/3 (satu per tiga).\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang atau Pesawat Udara tersebut hancur, dipidana dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "verified_pdf_pages": [
+        202
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 202,
+          "line_start": 16,
+          "line_end": 28
+        }
+      ],
+      "source_image_pages": [
+        202
+      ],
+      "finding": "Visual review of p.202 confirms both ayat, letters a–c, and death/life/20-year alternatives. Corrected OCR “olel:” and “(21)” and spacing corruption in 1/3. Boundary ends before Pasal 589."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-589",
+      "before_text_sha256": "c5365be965e6625fc1a2d96572f58c8ad5aadba8e28bb88e8c6fcfb86c874773",
+      "before_source_spans": [
+        {
+          "pdf_page": 202,
+          "line_start": 30,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 203,
+          "line_start": 1,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang memberikan keterangan yang diketahuinya palsu dan perbuatan tersebut membahayakan keselamatan Pesawat Udara Dalam Penerbangan, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.\n(2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.\n(3) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "verified_pdf_pages": [
+        202
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 202,
+          "line_start": 30,
+          "line_end": 42
+        }
+      ],
+      "source_image_pages": [
+        202
+      ],
+      "finding": "Visual review of p.202 confirms all three ayat and 7/9/12-year penalties. Reconstructed the garbled ayat (2) line order and labels; excluded the next-section continuation cue and page furniture on p.203."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-590",
+      "before_text_sha256": "ca450c5aba243e03d5110510ae989bd6cf5f15e3a4b31c8a850ace751497dd25",
+      "before_source_spans": [
+        {
+          "pdf_page": 203,
+          "line_start": 7,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum atas kerugian penanggung asuransi menimbulkan kebakaran atau ledakan, kecelakaan, kehancuran, kerusakan, atau membuat tidak dapat dipakai Pesawat Udara yang dipertanggungkan terhadap bahaya tersebut atau yang muatannya atau upah yang akan diterima untuk pengangkutan muatan tersebut dipertanggungkan, atau untuk kepentingan muatan tersebut telah diterima uang tanggungan, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) terjadi pada Pesawat Udara Dalam Penerbangan, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan Penumpang Pesawat Udara yang dipertanggungkan terhadap bahaya mendapat kecelakaan dipidana dengan:\na. pidana penjara paling lama 12 (dua belas) tahun, jika mengakibatkan Luka Berat; atau\nb. pidana penjara paling lama 15 (lima belas) tahun, jika mengakibatkan matinya orang.",
+      "verified_pdf_pages": [
+        203
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 203,
+          "line_start": 7,
+          "line_end": 29
+        }
+      ],
+      "source_image_pages": [
+        203
+      ],
+      "finding": "Visual review of p.203 confirms all three ayat, aircraft-in-flight condition, and passenger injury/death alternatives. Corrected malformed ayat (1)/(2) ordering; excluded BAB XXXII and following heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-593",
+      "before_text_sha256": "215abae694b144747cf8584bdeb6fd48145e22845b8ab4f021b522159a40142f",
+      "before_source_spans": [
+        {
+          "pdf_page": 204,
+          "line_start": 29,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Jika Tindak Pidana sebagaimana dimaksud dalam Pasal 591 yang nilai Barangnya tidak lebih dari Rp500.000,00 (lima ratus ribu rupiah), dipidana karena penadahan ringan, dengan pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        204
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 204,
+          "line_start": 29,
+          "line_end": 33
+        }
+      ],
+      "source_image_pages": [
+        204
+      ],
+      "finding": "Visual review of p.204 confirms the complete sentence, threshold “Rp500.000,00”, and category II fine. Excluded the following section heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-594",
+      "before_text_sha256": "76353cfca4eaf674f282cd8d9a63a6c76243591dcdbbb0a7bf04268979080f71",
+      "before_source_spans": [
+        {
+          "pdf_page": 204,
+          "line_start": 38,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 205,
+          "line_start": 1,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Setiap Orang yang menerbitkan tulisan atau gambar yang menurut sifatnya dapat dipidana, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II, jika:\na. orang yang meminta menerbitkan tulisan atau gambar tidak diketahui atau pada teguran pertama setelah dimulai penuntutan tidak diberitahukan; atau\nb. penerbit mengetahui atau patut menduga bahwa orang yang meminta menerbitkan pada saat penerbitan, tidak dapat dituntut atau menetap di luar negeri.",
+      "verified_pdf_pages": [
+        204,
+        205
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 204,
+          "line_start": 38,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 205,
+          "line_start": 4,
+          "line_end": 9
+        }
+      ],
+      "source_image_pages": [
+        204,
+        205
+      ],
+      "finding": "Visual review of pp.204–205 confirms the introduction and both conditions. Excluded the p.204 continuation cue and page furniture; retained only text lines on p.205."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-596",
+      "before_text_sha256": "e137400851a28e3b75bd8be27a4ed89f82a828df791151cce2459daa2800c0b5",
+      "before_source_spans": [
+        {
+          "pdf_page": 205,
+          "line_start": 23,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Jika sifat tulisan atau gambar sebagaimana dimaksud dalam Pasal 594 dan Pasal 595 merupakan Tindak Pidana yang hanya dapat dituntut atas pengaduan, penerbit atau pencetak hanya dapat dituntut atas pengaduan dari orang yang terkena Tindak Pidana tersebut.",
+      "verified_pdf_pages": [
+        205
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 205,
+          "line_start": 23,
+          "line_end": 28
+        }
+      ],
+      "source_image_pages": [
+        205
+      ],
+      "finding": "Visual review of p.205 confirms the full sentence and complaint condition. Excluded the next BAB XXXIV heading from the article text."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-597",
+      "before_text_sha256": "f163ec2fd7f67a5e78cafea23689612b2880ec997d87d06d13f9c3189f6cbae3",
+      "before_source_spans": [
+        {
+          "pdf_page": 205,
+          "line_start": 33,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 206,
+          "line_start": 1,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan perbuatan yang menurut hukum yang hidup dalam masyarakat dinyatakan sebagai perbuatan yang dilarang, diancam dengan pidana.\n(2) Pidana sebagaimana dimaksud pada ayat (1) berupa pemenuhan kewajiban adat sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf f.",
+      "verified_pdf_pages": [
+        205
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 205,
+          "line_start": 33,
+          "line_end": 40
+        }
+      ],
+      "source_image_pages": [
+        205
+      ],
+      "finding": "Visual review of p.205 confirms both ayat and cross-reference. Corrected OCR “(21)” to “(2)” and excluded the BAB XXXV continuation cue and page-206 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-599",
+      "before_text_sha256": "5069d1074b3bb0c66bfc43241a680d35e985a07f4595b9b0fc1d3d655c9cf956",
+      "before_source_spans": [
+        {
+          "pdf_page": 206,
+          "line_start": 30,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 207,
+          "line_start": 1,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Dipidana karena Tindak Pidana terhadap kemanusiaan, Setiap Orang yang melakukan salah satu perbuatan sebagai bagian dari serangan yang meluas atau sistematis yang diketahuinya bahwa serangan tersebut ditujukan terhadap penduduk sipil, berupa:\na. pembunuhan, pemusnahan, pengusiran atau pemindahan penduduk secara paksa, perampasan kemerdekaan atau perampasan kebebasan fisik lain yang melanggar aturan dasar hukum internasional, atau kejahatan apartheid, dengan pidana mati, pidana penjara seumur hidup, atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun;\nb. perbudakan, penyiksaan, atau perbuatan tidak manusiawi lainnya yang sama sifatnya yang ditujukan untuk menimbulkan penderitaan yang berat atau luka yang serius pada tubuh atau kesehatan fisik dan mental, dengan pidana paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun;\nc. persekusi terhadap kelompok atau perkumpulan atas dasar politik, ras, kebangsaan, etnis, budaya, agama, kepercayaan, jenis kelamin, atau persekusi dengan alasan diskriminatif lain yang telah diakui secara universal sebagai hal yang dilarang menurut hukum internasional, dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun; atau\nd. perkosaan, perbudakan seksual, pelacuran secara paksa, pemaksaan kehamilan, pemandulan atau sterilisasi secara paksa, atau bentuk-bentuk Kekerasan seksual lain yang setara, atau penghilangan orang secara paksa, dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun.",
+      "verified_pdf_pages": [
+        206,
+        207
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 206,
+          "line_start": 30,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 207,
+          "line_start": 2,
+          "line_end": 21
+        }
+      ],
+      "source_image_pages": [
+        206,
+        207
+      ],
+      "finding": "Visual review of pp.206–207 confirms the chapeau and letters a–d, including all penalty ranges. Corrected broken “bagian” and “penghilangan”; excluded page furniture and the next section heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-600",
+      "before_text_sha256": "5584be8c7f7077e73e89e92a38cd4f10f8b8ff8f548c8e175478782cd1089587",
+      "before_source_spans": [
+        {
+          "pdf_page": 207,
+          "line_start": 26,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 208,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "Setiap Orang yang menggunakan Kekerasan atau Ancaman Kekerasan yang menimbulkan suasana teror atau rasa takut terhadap orang secara meluas, menimbulkan Korban yang bersifat massal dengan cara merampas kemerdekaan atau hilangnya nyawa dan harta benda orang lain, atau mengakibatkan kerusakan atau kehancuran terhadap objek vital yang strategis, lingkungan hidup, fasilitas publik, atau fasilitas internasional, dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati.",
+      "verified_pdf_pages": [
+        207
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 207,
+          "line_start": 26,
+          "line_end": 36
+        }
+      ],
+      "source_image_pages": [
+        207
+      ],
+      "finding": "Visual review of p.207 confirms the full sentence and penalty alternatives. Corrected OCR “orErng” and “mengalibatkan”; excluded the Pasal 601 continuation cue and p.208 page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-603",
+      "before_text_sha256": "52830dc62e480ca514103c75f477cf177bc8e604678ec044b0fc9aa6b2162e8d",
+      "before_source_spans": [
+        {
+          "pdf_page": 208,
+          "line_start": 31,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 209,
+          "line_start": 1,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum melakukan perbuatan memperkaya diri sendiri, orang lain, atau Korporasi yang merugikan keuangan negara atau perekonomian negara, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 2 (dua) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori VI.",
+      "verified_pdf_pages": [
+        208
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 208,
+          "line_start": 31,
+          "line_end": 39
+        }
+      ],
+      "source_image_pages": [
+        208
+      ],
+      "finding": "Visual review of p.208 confirms the complete sentence and penalty ranges. Corrected OCR “menrgikan” to the clearly printed “merugikan”; excluded the Pasal 604 continuation cue and p.209 page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-605",
+      "before_text_sha256": "e6c1a23c48a1d768103b1f0e43af7dc6398697e3be5211d8a83bf0aec8032712",
+      "before_source_spans": [
+        {
+          "pdf_page": 209,
+          "line_start": 21,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V, Setiap Orang yang:\na. memberi atau menjanjikan sesuatu kepada pegawai negeri atau penyelenggara negara dengan maksud supaya pegawai negeri atau penyelenggara negara tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya, yang bertentangan dengan kewajibannya; atau\nb. memberi sesuatu kepada pegawai negeri atau penyelenggara negara karena atau berhubungan dengan sesuatu yang bertentangan dengan kewajiban, yang dilakukan atau tidak dilakukan dalam jabatannya.\n(2) Pegawai negeri atau penyelenggara negara yang menerima pemberian atau janji sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 6 (enam) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V.",
+      "verified_pdf_pages": [
+        209
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 209,
+          "line_start": 21,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        209
+      ],
+      "finding": "Visual review of p.209 confirms both ayat, all conditions, and penalty ranges. Corrected line-order and OCR spacing “kewaj ibannya”; excluded the following Pasal 606 heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-606",
+      "before_text_sha256": "e2790a7001f7f68e1aa0bf1d405aeb71fe1b556ae749c9c25cf3e5aec16dceac",
+      "before_source_spans": [
+        {
+          "pdf_page": 209,
+          "line_start": 42,
+          "line_end": 53
+        },
+        {
+          "pdf_page": 210,
+          "line_start": 1,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang memberikan hadiah atau janji kepada pegawai negeri atau penyelenggara negara dengan mengingat kekuasaan atau wewenang yang melekat pada jabatan atau kedudukannya, atau oleh pemberi hadiah atau janji dianggap melekat pada jabatan atau kedudukan tersebut, dipidana dengan pidana penjara paling lama 3 (tiga) tahun dan pidana denda paling banyak kategori IV.\n(2) Pegawai negeri atau penyelenggara negara yang menerima hadiah atau janji sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 4 (empat) tahun dan pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        209,
+        210
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 209,
+          "line_start": 42,
+          "line_end": 50
+        },
+        {
+          "pdf_page": 210,
+          "line_start": 3,
+          "line_end": 7
+        }
+      ],
+      "source_image_pages": [
+        209,
+        210
+      ],
+      "finding": "Visual review of pp.209–210 confirms both ayat and the separate penalties for giver and recipient. Corrected OCR “(21)” to “(2)”; excluded the following money-laundering section heading."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

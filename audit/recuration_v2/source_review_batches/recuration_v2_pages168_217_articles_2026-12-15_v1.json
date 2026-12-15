@@ -1,0 +1,785 @@
+{
+  "batch_id": "recuration-v2-uu2023-p168-217-articles-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered page image review at 200 dpi; complete article wording, OCR-sensitive wording, article/paragraph labels, and neighboring boundaries were inspected. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 168,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-168.png",
+      "sha256": "e22ccf1ce4641cba4ce8b7f4d9fc329632f839c867ea40377b3e8ed3c2c306f3",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 169,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-169.png",
+      "sha256": "aaef0d9e0623b91ceb90db38c52e50792c5f1689d1b909317486322609adc3ab",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 171,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-171.png",
+      "sha256": "9724565e1131d7e2235de9d26eb36a8bf839c3e180608831184ebaa636899533",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 172,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-172.png",
+      "sha256": "a1f4b99adb847df257ac9c747865b7b250c285d747ae9f563a34838d3502ebfe",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 173,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-173.png",
+      "sha256": "9b97cb3c10ca64b5d6494ef56e367bbdd0a044d459e45ead8d0e6f2f8d2a25aa",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 174,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-174.png",
+      "sha256": "c3104fd9621e57b8c1b666fc20cf1705f9f3461ef5bdc83ce59b63996c58729d",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 185,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-185.png",
+      "sha256": "8683aa5465797e1ff0bd99ec9548393b30d3117dba6ce9d304c5ac444119841e",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 186,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-186.png",
+      "sha256": "4777888d07a6f8de8f6fefc57af4ed8aec9adc63b7ffae93bfe4af466c25d44c",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 187,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-187.png",
+      "sha256": "b3b2b116f94d15d17de1e380f49d8b808da77c19c4ae0549340ae15a98d32736",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 188,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-188.png",
+      "sha256": "47fa4d3671299c53c877b5c7f21098ca4559da530afdec8be7e17afc8e64df61",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 190,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-190.png",
+      "sha256": "004891daeb5b761965ed36a0bf2dd173fd8cd2792e974ac5735ac38c220ce35a",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 191,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-191.png",
+      "sha256": "71675b2f272ba1a716d2239bbe3531b65e426f83bfbcaab9c714e81004086692",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 192,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-192.png",
+      "sha256": "576235755fe8a574a3c328361334a2b33373b2e1c0fe0ac042a6e1493fe2687a",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 199,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-199.png",
+      "sha256": "7674c5fc79e6c821f601b8b3cee87129b3d37c9110efada0f72d65b353506785",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 200,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-200.png",
+      "sha256": "de4323892144b88576900c0acbb369904264c6f0fdff07195a6106aeee028021",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 203,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-203.png",
+      "sha256": "1c310b0c9cd2d9b3e53d9d5054ea5369198d44477a3a435d07f2ad6d1ce2b736",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 204,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-204.png",
+      "sha256": "847a374242fcb9573d043cd7ddb589a8595a9a5c963bbdf275af911a95fe6c24",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 211,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-211.png",
+      "sha256": "e3889a4c0548e7a7a1112d820dc8714cbe84c9c96b1b5406d457c121b18fac91",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 212,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-212.png",
+      "sha256": "502fdf8c21ce8fa18332f525ed12d79825abdd11e6f11c4e06aa29b42c13f4fc",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 213,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-213.png",
+      "sha256": "3863a0d6f800c4e518a10fe364ba20355701dc4f8e0c829fdd2808975a290155",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 215,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-215.png",
+      "sha256": "313f7228d5e68c16b6ce1209617074645a37b0bbcf9107e6439f0da17e6ab711",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 216,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-216.png",
+      "sha256": "91552d8fc9602bd97bf33e1e98bb527a75270aa48cd5886743ff3670d263ad34",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 217,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-217.png",
+      "sha256": "52179471f065ae4569f601dc513b08730d3baf36189b4d3be541613b56644123",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-481",
+      "before_text_sha256": "8b0901462c1d8f82206784f41360d8e677ade4ac367515af23f9c7da36bcd749",
+      "before_source_spans": [
+        {
+          "pdf_page": 168,
+          "line_start": 37,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 169,
+          "line_start": 1,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Penuntutan pidana tidak dilakukan jika yang melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 476 sampai dengan Pasal 479 merupakan suami atau istri Korban Tindak Pidana yang tidak terpisah meja dan tempat tidur atau tidak terpisah Harta Kekayaan. (2) Penuntutan pidana hanya dapat dilakukan atas pengaduan Korban jika pelaku sebagaimana dimaksud pada ayat (1) merupakan suami atau istri Korban Tindak Pidana yang terpisah meja dan tempat tidur atau terpisah Harta Kekayaan, atau merupakan keluarga sedarah atau semenda baik dalam garis lurus maupun dalam garis menyamping sampai derajat kedua. (3) Dalam masyarakat yang menggunakan sistem matriarkat, pengaduan dapat juga dilakukan oleh orang lain yang menjalankan Kekuasaan Ayah.",
+      "verified_pdf_pages": [
+        168,
+        169
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 168,
+          "line_start": 37,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 169,
+          "line_start": 4,
+          "line_end": 13
+        }
+      ],
+      "source_image_pages": [
+        168,
+        169
+      ],
+      "finding": "UU-1-2023:pasal-481 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-491",
+      "before_text_sha256": "54c7b5dee231bd30d72c703cbf7118cf2e930ac1538d29ed6a73cfe0ffb89b86",
+      "before_source_spans": [
+        {
+          "pdf_page": 171,
+          "line_start": 30,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 172,
+          "line_start": 1,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "(1) Setiap Orang sebagaimana dimaksud dalam Pasal 486, Pasal 488, atau Pasal 489, dapat dijatuhi pidana tambahan berupa pengumuman putusan hakim sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf c dan pencabutan hak satu atau lebih sebagaimana dimaksud dalam Pasal 86. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam menjalankan profesinya, pelaku dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.",
+      "verified_pdf_pages": [
+        171
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 171,
+          "line_start": 30,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        171,
+        172
+      ],
+      "finding": "UU-1-2023:pasal-491 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-499",
+      "before_text_sha256": "1a518af5764c3333a6de62d92078994795d834e68c150227293b2ca726fc54a0",
+      "before_source_spans": [
+        {
+          "pdf_page": 173,
+          "line_start": 28,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 174,
+          "line_start": 1,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang dengan maksud menguntungkan diri sendiri atau orang lain secara melawan hukum merugikan penanggung asuransi atau orang yang dengan sah memegang Surat penanggungan Barang di kendaraan angkutan, dengan: a. membakar atau menyebabkan ledakan suatu Barang yang Masuk asuransi kebakaran sehingga tidak dapat dipakai lagi; b. menenggelamkan, mendamparkan, merusak, menghancurkan, atau membuat sehingga tidak dapat dipakai lagi Kapal yang diasuransikan atau yang muatannya diasuransikan atau yang upah pengangkutannya yang akan dibayar telah diasuransikan atau yang untuk melengkapi Kapal tersebut telah diberikan uang pinjaman atas tanggungan Kapal tersebut; atau c. merusak, menghancurkan, atau membuat sehingga tidak dapat dipakai lagi kendaraan yang diasuransikan atau yang muatannya diasuransikan atau yang upah pengangkutannya yang akan dibayar telah diasuransikan atau yang untuk melengkapi kendaraan tersebut telah diberikan uang pinjaman atas tanggungan kendaraan tersebut.",
+      "verified_pdf_pages": [
+        173,
+        174
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 173,
+          "line_start": 28,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 174,
+          "line_start": 4,
+          "line_end": 10
+        }
+      ],
+      "source_image_pages": [
+        173,
+        174
+      ],
+      "finding": "UU-1-2023:pasal-499 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-533",
+      "before_text_sha256": "48927b0f45eb310b1e911a6da087778e09029c93e2366ad22187e6a32696b7b8",
+      "before_source_spans": [
+        {
+          "pdf_page": 185,
+          "line_start": 26,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 186,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "Kepala Lembaga Pemasyarakatan, Kepala Rumah Tahanan Negara, Kepala Lembaga Pembinaan Khusus Anak, Kepala Lembaga Penempatan Anak Sementara, atau Kepala Rumah Sakit Jiwa yang menolak permintaan yang sah dari Pejabat yang berwenang agar menunjukkan orang, memperlihatkan daftar tentang data orang yang dimasukkan ke dalam tempat tersebut memperlihatkan putusan atau penetapan pengadilan, atau memperlihatkan Surat lain yang berdasarkan ketentuan peraturan perundang-undangan harus dipenuhi untuk memasukkan orang ke tempat tersebut, dipidana dengan pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan.",
+      "verified_pdf_pages": [
+        185
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 185,
+          "line_start": 26,
+          "line_end": 38
+        }
+      ],
+      "source_image_pages": [
+        185,
+        186
+      ],
+      "finding": "UU-1-2023:pasal-533 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-536",
+      "before_text_sha256": "80efdc320710e04010fb54fe3349799662bcb00b32b6ddc580cb1b71efb878c4",
+      "before_source_spans": [
+        {
+          "pdf_page": 186,
+          "line_start": 35,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 187,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, Pejabat yang: a. melampaui kewenangannya meminta orang memperlihatkan kepadanya atau merampas Surat, kartu pos, Barang, atau paket yang dipercayakan kepada suatu lembaga pengangkutan atau jasa pengiriman umum; atau b. melampaui kewenangannya meminta penyelenggara sistem elektronik memberikan dokumen dan Informasi Elektronik mengenai komunikasi yang terjadi melalui jejaring sistem elektronik tersebut.",
+      "verified_pdf_pages": [
+        186,
+        187
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 186,
+          "line_start": 35,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 187,
+          "line_start": 3,
+          "line_end": 6
+        }
+      ],
+      "source_image_pages": [
+        186,
+        187,
+        188
+      ],
+      "finding": "UU-1-2023:pasal-536 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-539",
+      "before_text_sha256": "89475c2ee1ee75460ea749c2f56d514fe8c9e7aac86d0f44208fd428788f88b6",
+      "before_source_spans": [
+        {
+          "pdf_page": 187,
+          "line_start": 31,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 188,
+          "line_start": 1,
+          "line_end": 2
+        }
+      ],
+      "verified_text": "(1) Pejabat yang berwenang yang melangsungkan perkawinan seseorang, padahal mengetahui bahwa perkawinan yang ada pada waktu itu menjadi halangan yang sah baginya untuk kawin lagi dipidana dengan pidana penjara paling lama 4 (empat) tahun 6 (enam) Bulan. (2) Pejabat yang berwenang yang melangsungkan perkawinan seseorang, padahal mengetahui bahwa perkawinan tersebut ada halangan yang sah selain halangan sebagaimana dimaksud pada ayat (1) dipidana dengan pidana penjara paling lama 5 (lima) tahun.",
+      "verified_pdf_pages": [
+        187
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 187,
+          "line_start": 31,
+          "line_end": 42
+        }
+      ],
+      "source_image_pages": [
+        187,
+        188
+      ],
+      "finding": "UU-1-2023:pasal-539 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-540",
+      "before_text_sha256": "d4a1e06a3dda2a58edbd87d272711fc36da1fa1228f09b7fa9da7321a9e92ba5",
+      "before_source_spans": [
+        {
+          "pdf_page": 188,
+          "line_start": 3,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Pejabat yang berwenang yang mengeluarkan salinan atau petikan putusan pengadilan sebelum putusan ditandatangani sebagaimana mestinya, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "verified_pdf_pages": [
+        188
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 188,
+          "line_start": 3,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        188
+      ],
+      "finding": "UU-1-2023:pasal-540 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-541",
+      "before_text_sha256": "87afb14d1163e7675dae11a95a8878e41f63cc857c3e37cc8c78a5930ef6138e",
+      "before_source_spans": [
+        {
+          "pdf_page": 188,
+          "line_start": 10,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Mantan Pejabat yang tanpa izin Pejabat yang berwenang menahan Surat dinas yang ada padanya, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        188
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 188,
+          "line_start": 10,
+          "line_end": 14
+        }
+      ],
+      "source_image_pages": [
+        188
+      ],
+      "finding": "UU-1-2023:pasal-541 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-548",
+      "before_text_sha256": "e81a06a12f649433f53ca8f4b60249acb1e02e92a57259f92290ec65c937e3e0",
+      "before_source_spans": [
+        {
+          "pdf_page": 190,
+          "line_start": 10,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Nakhoda Kapal Indonesia yang mengambil alih atau menarik Kapal dari pemiliknya atau dari Pengusaha yang memiliki dan memakai Kapal tersebut untuk keuntungan diri sendiri, dipidana dengan pidana penjara paling lama 8 (delapan) tahun.",
+      "verified_pdf_pages": [
+        190
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 190,
+          "line_start": 10,
+          "line_end": 15
+        }
+      ],
+      "source_image_pages": [
+        190
+      ],
+      "finding": "UU-1-2023:pasal-548 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-552",
+      "before_text_sha256": "dbcad4939e827296f3c4d56f1b13b1eb9481e039a88f4448ebbae8704807e9d8",
+      "before_source_spans": [
+        {
+          "pdf_page": 191,
+          "line_start": 10,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Nakhoda yang dengan maksud menguntungkan diri sendiri atau orang lain, membuat atau memberikan laporan palsu tentang kecelakaan Kapal yang dipimpinnya atau Kapal lain, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        191
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 191,
+          "line_start": 10,
+          "line_end": 15
+        }
+      ],
+      "source_image_pages": [
+        191,
+        192
+      ],
+      "finding": "UU-1-2023:pasal-552 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-553",
+      "before_text_sha256": "e50a979d309ccedc30c1cde4158de51fc1fd69d2006fd6dd2bbc4ed8522b5a12",
+      "before_source_spans": [
+        {
+          "pdf_page": 191,
+          "line_start": 20,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 192,
+          "line_start": 1,
+          "line_end": 3
+        }
+      ],
+      "verified_text": "(1) Dipidana karena penyerangan di Kapal dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori III: a. Penumpang Kapal Indonesia yang di atas Kapal menyerang atau melawan Nakhoda dengan Kekerasan atau Ancaman Kekerasan dengan maksud merampas kebebasannya untuk bergerak; atau b. Anak Buah Kapal Indonesia yang di atas Kapal atau dalam menjalankan profesinya melakukan perbuatan sebagaimana dimaksud dalam huruf a terhadap orang yang lebih tinggi pangkatnya. (2) Perbuatan sebagaimana dimaksud pada ayat (1) dipidana dengan: a. pidana penjara paling lama 5 (lima) tahun, jika perbuatan tersebut atau perbuatan lain yang menyertainya mengakibatkan luka; b. pidana penjara paling lama 7 (tujuh) tahun, jika mengakibatkan Luka Berat; atau c. pidana penjara paling lama 9 (sembilan) tahun, jika mengakibatkan matinya orang.",
+      "verified_pdf_pages": [
+        191
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 191,
+          "line_start": 20,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        191,
+        192
+      ],
+      "finding": "UU-1-2023:pasal-553 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-554",
+      "before_text_sha256": "7e1ab2967b491c01d8c815dac632a45b7b96b42ef557335b48e1da2aa022f63a",
+      "before_source_spans": [
+        {
+          "pdf_page": 192,
+          "line_start": 4,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "(1) Dalam hal perbuatan sebagaimana dimaksud dalam Pasal 553 ayat (1) dilakukan oleh 2 (dua) orang atau lebih dengan bersekutu atau bersama-sama, dipidana karena pemberontakan di Kapal, dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Perbuatan sebagaimana dimaksud pada ayat (1) dipidana dengan: a. pidana penjara paling lama 9 (sembilan) tahun, jika perbuatan tersebut atau perbuatan lain yang menyertainya mengakibatkan luka; b. pidana penjara paling lama 12 (dua belas) tahun, jika mengakibatkan Luka Berat; atau c. pidana penjara paling lama 15 (lima belas) tahun, jika mengakibatkan matinya orang.",
+      "verified_pdf_pages": [
+        192
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 192,
+          "line_start": 4,
+          "line_end": 18
+        }
+      ],
+      "source_image_pages": [
+        192
+      ],
+      "finding": "UU-1-2023:pasal-554 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-578",
+      "before_text_sha256": "cb1c8c268fdb2193ff3f291b725e76931b2bf5694f34473dc8ebdbed2037c01d",
+      "before_source_spans": [
+        {
+          "pdf_page": 199,
+          "line_start": 5,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang karena kealpaannya mengakibatkan tanda atau alat untuk pengamanan penerbangan rusak, hancur, terambil atau pindah, atau mengakibatkan tidak dapat bekerja atau mengakibatkan terpasangnya tanda atau alat untuk pengamanan penerbangan yang keliru, dipidana dengan pidana penjara paling lama 2 (dua) tahun. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan bahaya bagi penerbangan, dipidana dengan pidana penjara paling lama 5 (lima) tahun. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan kecelakaan Pesawat Udara, dipidana dengan pidana penjara paling lama 6 (enam) tahun. (4) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.",
+      "verified_pdf_pages": [
+        199
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 199,
+          "line_start": 5,
+          "line_end": 23
+        }
+      ],
+      "source_image_pages": [
+        199,
+        200
+      ],
+      "finding": "UU-1-2023:pasal-578 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-579",
+      "before_text_sha256": "3e34ee986b82512bad95f1a3b31a10a179fa7d9ce6c6fd35c04a3c647adc1878",
+      "before_source_spans": [
+        {
+          "pdf_page": 199,
+          "line_start": 28,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 200,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "(1) Dipidana karena melakukan pembajakan di udara dengan pidana penjara paling lama 12 (dua belas) tahun, Setiap Orang yang: a. merampas atau mempertahankan perampasan; atau b. secara melawan hukum menguasai atau mengendalikan, Pesawat Udara Dalam Penerbangan. (2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) dengan Kekerasan, Ancaman Kekerasan, atau ancaman dalam bentuk lainnya, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "verified_pdf_pages": [
+        199
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 199,
+          "line_start": 28,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        199,
+        200
+      ],
+      "finding": "UU-1-2023:pasal-579 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-580",
+      "before_text_sha256": "adf189d77617e05501af78f8d568cfe83f1528e75900d38dac5fe310d2c0f95c",
+      "before_source_spans": [
+        {
+          "pdf_page": 200,
+          "line_start": 5,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 15 (lima belas) tahun, jika Tindak Pidana sebagaimana dimaksud dalam Pasal 579: a. dilakukan oleh 2 (dua) orang atau lebih secara bersekutu dan bersama-sama; b. sebagai kelanjutan permufakatan jahat; c. dilakukan dengan perencanaan; d. mengakibatkan Luka Berat; e. mengakibatkan kerusakan pada Pesawat Udara yang dapat membahayakan penerbangan; atau f. dilakukan dengan maksud untuk merampas kemerdekaan atau meneruskan merampas kemerdekaan seseorang. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang atau hancurnya Pesawat Udara tersebut, dipidana dengan penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "verified_pdf_pages": [
+        200
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 200,
+          "line_start": 5,
+          "line_end": 23
+        }
+      ],
+      "source_image_pages": [
+        200
+      ],
+      "finding": "UU-1-2023:pasal-580 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-591",
+      "before_text_sha256": "331070ea2753ff18c0d728857aa8382ffa23a964a073bbd1e40774ea8f5a421e",
+      "before_source_spans": [
+        {
+          "pdf_page": 203,
+          "line_start": 37,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 204,
+          "line_start": 1,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "Dipidana karena penadahan dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. membeli, menawarkan, menyewa, menukarkan, menerima jaminan atau gadai, menerima hadiah atau untuk menarik keuntungan, menjual, menyewakan, menukarkan, menggadaikan, mengangkut, menyimpan atau menyembunyikan suatu benda yang diketahui atau patut diduga bahwa benda tersebut diperoleh dari Tindak Pidana; atau b. menarik keuntungan dari hasil suatu benda, yang diketahui atau patut diduga bahwa benda tersebut diperoleh dari Tindak Pidana.",
+      "verified_pdf_pages": [
+        203,
+        204
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 203,
+          "line_start": 37,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 204,
+          "line_start": 5,
+          "line_end": 14
+        }
+      ],
+      "source_image_pages": [
+        203,
+        204
+      ],
+      "finding": "UU-1-2023:pasal-591 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-608",
+      "before_text_sha256": "afb39babe71f87d3828232591e9526f4202b1f98c3222fd9f491cac565347d00",
+      "before_source_spans": [
+        {
+          "pdf_page": 211,
+          "line_start": 35,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 212,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Ketentuan sebagaimana dimaksud dalam Pasal 607 ayat (1) huruf c tidak berlaku bagi pihak pelapor yang melaksanakan kewajiban pelaporan sebagaimana diatur dalam Undang-Undang tentang Pencegahan dan Pemberantasan Tindak Pidana Pencucian Uang.",
+      "verified_pdf_pages": [
+        211
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 211,
+          "line_start": 35,
+          "line_end": 40
+        }
+      ],
+      "source_image_pages": [
+        211,
+        212
+      ],
+      "finding": "UU-1-2023:pasal-608 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-609",
+      "before_text_sha256": "b70833eb2e7bf7bd9540033bfcb3d14e4362ab146f24da0dad688dd446038695",
+      "before_source_spans": [
+        {
+          "pdf_page": 212,
+          "line_start": 8,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 213,
+          "line_start": 1,
+          "line_end": 3
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang tanpa hak memiliki, menyimpan, menguasai, atau menyediakan: a. Narkotika Golongan I bukan tanaman, dipidana dengan pidana penjara paling singkat 4 (empat) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VI; b. Narkotika Golongan II, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VI; dan c. Narkotika Golongan III, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VI. (2) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) dilakukan terhadap: a. Narkotika Golongan I bukan tanaman yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara seumur hidup atau pidana penjara paling singkat 5 (lima) tahun dan paling lama 20 (dua puluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; b. Narkotika Golongan II yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI; dan c. Narkotika Golongan III yang beratnya melebihi 5 (lima) gram dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 10 (sepuluh) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VI.",
+      "verified_pdf_pages": [
+        212
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 212,
+          "line_start": 8,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        212,
+        213
+      ],
+      "finding": "UU-1-2023:pasal-609 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-615",
+      "before_text_sha256": "9b61f5902f5ff1bbf5cc05a871069aca01affecd5abd47461fcaa5a6e0311946",
+      "before_source_spans": [
+        {
+          "pdf_page": 215,
+          "line_start": 32,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 216,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "(1) Pada saat Undang-Undang ini mulai berlaku, pidana kurungan dalam Undang-Undang lain di luar Undang-Undang ini dan Peraturan Daerah diganti menjadi pidana denda dengan ketentuan: a. pidana kurungan kurang dari 6 (enam) Bulan diganti dengan pidana denda paling banyak kategori I; dan b. pidana kurungan 6 (enam) Bulan atau lebih diganti dengan pidana denda paling banyak kategori II. (2) Dalam hal pidana denda yang diancamkan secara alternatif dengan pidana kurungan sebagaimana dimaksud pada ayat (1) melebihi kategori II, tetap berlaku ketentuan dalam peraturan perundang-undangan tersebut.",
+      "verified_pdf_pages": [
+        215,
+        216
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 215,
+          "line_start": 32,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 216,
+          "line_start": 4,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        215,
+        216,
+        217
+      ],
+      "finding": "UU-1-2023:pasal-615 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-619",
+      "before_text_sha256": "e35fea8835d671f45987fcbce91d266cb26a26ee7a1da707326345a22750fedf",
+      "before_source_spans": [
+        {
+          "pdf_page": 216,
+          "line_start": 37,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 217,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Pada saat Undang-Undang ini mulai berlaku, pidana tutupan tetap dilaksanakan berdasarkan Undang-Undang Nomor 20 Tahun 1946 tentang Hukuman Tutupan sampai dibentuknya Undang-Undang mengenai pidana tutupan yang baru.",
+      "verified_pdf_pages": [
+        216
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 216,
+          "line_start": 37,
+          "line_end": 42
+        }
+      ],
+      "source_image_pages": [
+        216,
+        217
+      ],
+      "finding": "UU-1-2023:pasal-619 dicocokkan langsung dengan gambar PDF sumber pada 200 dpi; rentang dibatasi pada teks pasal lengkap dan berhenti sebelum penanda/pasal berikutnya."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

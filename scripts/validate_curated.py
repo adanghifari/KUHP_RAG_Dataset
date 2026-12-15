@@ -23,6 +23,11 @@ def validate():
     source_reviews=read_jsonl("audit/full_corpus_v1/source_reviews.jsonl") if source_review_path.exists() else []
     source_reviews_by_unit={r["unit_id"]:r for r in source_reviews if r.get("unit_kind")=="explanation"}
     require(len(source_reviews_by_unit)==sum(r.get("unit_kind")=="explanation" for r in source_reviews),"Duplicate explanation source-review record")
+    retractions_path=ROOT/"audit/full_corpus_v1/source_review_retractions.jsonl"
+    retractions=read_jsonl("audit/full_corpus_v1/source_review_retractions.jsonl") if retractions_path.exists() else []
+    retractions_by_unit={r["unit_id"]:r for r in retractions}
+    require(len(retractions_by_unit)==len(retractions),"Duplicate source-review retraction unit")
+    require(set(retractions_by_unit).issubset({r["unit_id"] for r in source_reviews}),"Retraction references missing source-review record")
     locator_addenda_path=ROOT/"audit/full_corpus_v1/source_review_locator_addenda.jsonl"
     locator_addenda=read_jsonl("audit/full_corpus_v1/source_review_locator_addenda.jsonl") if locator_addenda_path.exists() else []
     locator_addenda_by_unit={a["unit_id"]:a for a in locator_addenda}
@@ -95,18 +100,32 @@ def validate():
         raw_span_text="\n".join(source_lines).strip()
         source_review=source_reviews_by_unit.get(e["unit_id"])
         if source_review:
-            # Visual corrections may differ from the PDF text layer. Require an
-            # immutable source-review record that ties the correction to both
-            # the exact prior extraction and the verified image-backed text.
-            require(e["review_status"]=="verified_source",f"Source-review record without verified status: {e['unit_id']}")
+            # Visual corrections remain immutable evidence. A valid retraction
+            # restores the ledger to its pre-review status/content without
+            # deleting or rewriting that historical source-review record.
+            retraction=retractions_by_unit.get(e["unit_id"])
             require(source_review.get("review_status")=="verified_source",f"Invalid source-review status: {e['unit_id']}")
             require(source_review.get("law_id")==e["law_id"] and source_review.get("source_sha256")==e["source_sha256"],f"Source-review provenance mismatch: {e['unit_id']}")
-            require(source_review.get("pdf_pages")==e["pdf_pages"],f"Source-review page mismatch: {e['unit_id']}")
-            locator_addendum=locator_addenda_by_unit.get(e["unit_id"])
-            effective_source_spans=(locator_addendum.get("corrected_source_spans") if locator_addendum else source_review.get("verified_source_spans"))
-            require(effective_source_spans==e["source_spans"],f"Verified source spans mismatch: {e['unit_id']}")
-            require(source_review.get("verified_text")==e["text"],f"Verified source text mismatch: {e['unit_id']}")
-            require(source_review.get("verified_text_sha256")==hashlib.sha256(e["text"].encode("utf-8")).hexdigest(),f"Verified source text hash mismatch: {e['unit_id']}")
+            if retraction:
+                restored_text=retraction.get("restored_text","")
+                require(retraction.get("source_review_id")==source_review.get("review_id"),f"Retraction/source-review link mismatch: {e['unit_id']}")
+                require(retraction.get("append_only") is True and retraction.get("restoration_performed") is True,f"Invalid retraction event: {e['unit_id']}")
+                require(retraction.get("previous_review_status")=="verified_source" and retraction.get("restored_review_status")=="needs_review",f"Invalid retraction statuses: {e['unit_id']}")
+                require(e["review_status"]==retraction.get("restored_review_status"),f"Retraction status not restored: {e['unit_id']}")
+                require(e["text"]==restored_text and retraction.get("restored_text_sha256")==hashlib.sha256(restored_text.encode("utf-8")).hexdigest(),f"Retraction text/hash mismatch: {e['unit_id']}")
+                require(e["pdf_pages"]==retraction.get("restored_pdf_pages") and e["source_spans"]==retraction.get("restored_source_spans"),f"Retraction locator not restored: {e['unit_id']}")
+                require(source_review.get("pdf_pages")==retraction.get("previous_pdf_pages"),f"Retraction prior page evidence mismatch: {e['unit_id']}")
+                require(source_review.get("verified_source_spans")==retraction.get("previous_source_spans"),f"Retraction prior locator evidence mismatch: {e['unit_id']}")
+                require(source_review.get("verified_text")==e["text"],f"Restored text differs from historical source-review text: {e['unit_id']}")
+                effective_source_spans=retraction.get("restored_source_spans")
+            else:
+                require(e["review_status"]=="verified_source",f"Source-review record without verified status: {e['unit_id']}")
+                require(source_review.get("pdf_pages")==e["pdf_pages"],f"Source-review page mismatch: {e['unit_id']}")
+                locator_addendum=locator_addenda_by_unit.get(e["unit_id"])
+                effective_source_spans=(locator_addendum.get("corrected_source_spans") if locator_addendum else source_review.get("verified_source_spans"))
+                require(source_review.get("verified_text")==e["text"],f"Verified source text mismatch: {e['unit_id']}")
+                require(source_review.get("verified_text_sha256")==hashlib.sha256(e["text"].encode("utf-8")).hexdigest(),f"Verified source text hash mismatch: {e['unit_id']}")
+            require(effective_source_spans==e["source_spans"],f"Verified/restored source spans mismatch: {e['unit_id']}")
             before_spans=source_review.get("before_source_spans",[])
             before_lines=[]
             for span in before_spans:
@@ -150,7 +169,7 @@ def validate():
         "normative_unit_types":dict(Counter(u["unit_type"] for u in normative)),
         "heading_dispositions":dict(Counter(r["disposition"] for r in heading)),
         "explanations":{law:dict(Counter(e["mapping_status"] for e in explanation if e["law_id"]==law)) for law in sources},
-        "explanation_units":len(explanation),"explanation_review_status":dict(Counter(e["review_status"] for e in explanation)), "explanation_source_reviews":len(source_reviews_by_unit), "corrections":len(corrections),
+        "explanation_units":len(explanation),"explanation_review_status":dict(Counter(e["review_status"] for e in explanation)), "explanation_source_reviews":len(source_reviews_by_unit), "retracted_explanation_source_reviews":len(set(retractions_by_unit)&set(source_reviews_by_unit)), "active_explanation_source_reviews":len(set(source_reviews_by_unit)-set(retractions_by_unit)), "corrections":len(corrections),
         "quarantine":dict(Counter(r["review_type"] for r in quarantine)),
         "crosscheck_records":len(crosschecks),
         "article_differences":sum(r.get("difference_count",0)>0 for r in crosschecks[:624]),

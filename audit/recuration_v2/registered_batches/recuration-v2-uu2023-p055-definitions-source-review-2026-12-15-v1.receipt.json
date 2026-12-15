@@ -1,0 +1,21 @@
+{
+  "batch_id": "recuration-v2-uu2023-p055-definitions-source-review-2026-12-15-v1",
+  "batch_sha256": "ea69cf00d0ffbad41fdb0053289fb3347296d12c127ca2fdad5c9c233e47aeef",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_page055_definitions_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-159",
+    "UU-1-2023:pasal-160",
+    "UU-1-2023:pasal-161",
+    "UU-1-2023:pasal-163",
+    "UU-1-2023:pasal-164",
+    "UU-1-2023:pasal-167"
+  ],
+  "unit_count": 6,
+  "scope_sha256_after_registration": "c94ae2b16ef2b846c88aca9e19d6f881e6b420198bcb731ddfb96239e21f6bab",
+  "status_counts_after_registration": {
+    "verified_source": 1601,
+    "needs_review": 158
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

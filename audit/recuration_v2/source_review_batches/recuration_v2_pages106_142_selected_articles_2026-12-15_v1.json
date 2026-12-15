@@ -1,0 +1,417 @@
+{
+  "batch_id": "recuration-v2-uu2023-p106-142-electronic-records-forgery-and-safety-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi and visually inspected complete text, labels, cross-page continuations, values, sanctions, and neighboring boundaries. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 106,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-106.png",
+      "sha256": "abb2cf9d10b92d7b815704427382847a916c4195d508f6890c4a5c1339e80389",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 107,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-107.png",
+      "sha256": "be84b9572751887e72ed567a1e97cd1713c841c86d3e158e1930f35c21451696",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 111,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-111.png",
+      "sha256": "44e3b2e72fc5445e671b68c50f888e7aafcb63fdd6f3af8a8614a259076fc2e4",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 112,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-112.png",
+      "sha256": "29b344b5036163d32e1ddd133a9c27a9c27e07a1dd63606586957f4b6754b9bb",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 119,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-119.png",
+      "sha256": "64fda16fdcfda01cb5d27a2f7cdee8a7e7097b31fbbde8bd16357c237b0fda13",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 121,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-121.png",
+      "sha256": "d6e93e48ffa1795159b433dbd1490dbd4f64434e2767492ee4e2d32ce2cad591",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 122,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-122.png",
+      "sha256": "038e452551a088097e6ebbfcf558086fb270c7f94e3be8871cc6ac7cd70e0648",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 133,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-133.png",
+      "sha256": "0b1e426dbaf40ac6c90e1b63c6684888002947215f2b51b4b20425b7076c6125",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 134,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-134.png",
+      "sha256": "e3a1374e5c2f1384916c841d40585e049e27cf3b27db2f3f4e864289c75a7409",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 135,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-135.png",
+      "sha256": "2f005a06bd762e02d19b6bdd0dd5b3a2d4e228215c0d401601b9fc14caff3968",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 136,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-136.png",
+      "sha256": "f50108f971a4c118a04ffe2120d704380e5cc574cbc6e5de1c04ac9dc9ecaa8a",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 137,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-137.png",
+      "sha256": "d7d76b6efb581f8934432d4f4c3b6930389d068674ac69ed19de77b294fe0bc2",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 138,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-138.png",
+      "sha256": "9b2fd9dc2613a5c2ad9ce6f30a05b15769da2c2e3254fe5386594ca10dd1bef5",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 139,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-139.png",
+      "sha256": "4d6be2fcebfa06829efad019b44af4a13d4b9130ebbd96a688613ce6ebf31218",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 141,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-141.png",
+      "sha256": "07b0dd69184e977277caf595c42ab57b44fb616601910cf1c02d3ce2394c45e6",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 142,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-142.png",
+      "sha256": "5d7b34f3303e5e3839ae6813a6da2b1f351d2de193d7b02ad36e8f717d097819",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-320",
+      "before_text_sha256": "460f30a10c7f4e43c49d66ce9401ede5940389635a1be96de851893bb273711f",
+      "before_source_spans": [
+        {
+          "pdf_page": 106,
+          "line_start": 38,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 107,
+          "line_start": 1,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Setiap Orang yang karena kealpaannya mengakibatkan suatu Bangunan Listrik rusak, hancur, tidak dapat dipakai, mengakibatkan jalannya atau bekerjanya bangunan tersebut terganggu, atau usaha untuk menjaga keselamatan atau memperbaiki bangunan tersebut gagal atau sulit, dipidana dengan: a. pidana penjara paling lama 1 (satu) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III, jika perbuatan tersebut mengakibatkan rintangan atau kesulitan dalam mengalirkan listrik untuk kepentingan umum atau menimbulkan bahaya umum bagi orang atau Barang; b. pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, jika perbuatan tersebut mengakibatkan Luka Berat; atau c. pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V, jika perbuatan tersebut mengakibatkan matinya orang.",
+      "verified_pdf_pages": [
+        106,
+        107
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 106,
+          "line_start": 38,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 107,
+          "line_start": 3,
+          "line_end": 14
+        }
+      ],
+      "source_image_pages": [
+        106,
+        107
+      ],
+      "finding": "Visually verified across pp.106–107. Corrected OCR digit I to 1 in the first maximum imprisonment term and restored the complete list of lettered sanctions; excluded the next paragraph heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-332",
+      "before_text_sha256": "3aff39f308affea5a2d734284c2686018118c32593d678632b138f96093a8c3c",
+      "before_source_spans": [
+        {
+          "pdf_page": 111,
+          "line_start": 32,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 112,
+          "line_start": 1,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "(1) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik milik Orang lain dengan cara apa pun, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V. (2) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau sistem elektronik dengan cara apa pun dengan tujuan untuk memperoleh Informasi Elektronik dan/atau dokumen elektronik, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun atau pidana denda paling banyak kategori V. (3) Setiap Orang dengan sengaja dan tanpa hak atau melawan hukum mengakses Komputer dan/atau Sistem Elektronik dengan cara apa pun dengan melanggar, menerobos, melampaui, atau menjebol sistem pengamanan, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori VI.",
+      "verified_pdf_pages": [
+        111,
+        112
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 111,
+          "line_start": 32,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 112,
+          "line_start": 3,
+          "line_end": 9
+        }
+      ],
+      "source_image_pages": [
+        111,
+        112
+      ],
+      "finding": "Visually verified all three ayat across pp.111–112. Corrected OCR ayat (2) label; verified the complete ayat (3) and its penalty. Excluded the following paragraph heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-350",
+      "before_text_sha256": "203ad5980ab525551653ad186d12f1f33c7748f8793c032d62e1d7b8df14118e",
+      "before_source_spans": [
+        {
+          "pdf_page": 119,
+          "line_start": 27,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Dalam hal Tindak Pidana sebagaimana dimaksud dalam Pasal 347 dilakukan secara bersama-sama dan bersekutu, pidananya dapat ditambah 1/3 (satu per tiga).",
+      "verified_pdf_pages": [
+        119
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 119,
+          "line_start": 27,
+          "line_end": 30
+        }
+      ],
+      "source_image_pages": [
+        119
+      ],
+      "finding": "Page 119 confirms the full sentence, including “bersama-sama” and “ditambah 1/3”; excluded Paragraph 2."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-359",
+      "before_text_sha256": "9fd4a71a530100d0c645bb646bf591e252d82cbdade7ad59246bff557dcdb884",
+      "before_source_spans": [
+        {
+          "pdf_page": 121,
+          "line_start": 32,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 122,
+          "line_start": 1,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, Setiap Orang yang: a. membuat dirinya atau meminta orang lain membuat dirinya tidak mampu untuk memenuhi kewajiban bela negara sebagaimana dimaksud dalam Undang-Undang; atau b. atas permintaan orang lain membuat orang lain tersebut tidak mampu memenuhi kewajiban bela negara sesuai dengan ketentuan yang diatur dalam Undang-Undang. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) huruf b mengakibatkan kematian, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "verified_pdf_pages": [
+        121,
+        122
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 121,
+          "line_start": 32,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 122,
+          "line_start": 4,
+          "line_end": 7
+        }
+      ],
+      "source_image_pages": [
+        121,
+        122
+      ],
+      "finding": "Visually verified both ayat across pp.121–122, including the death consequence in ayat (2); excluded the next paragraph heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-391",
+      "before_text_sha256": "07862ffbae79391dee9a94b4f8e50f6130ad2784b41960345c17d256fac1247a",
+      "before_source_spans": [
+        {
+          "pdf_page": 133,
+          "line_start": 35,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 134,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang membuat secara tidak benar atau memalsu Surat yang dapat menimbulkan suatu hak, perikatan atau pembebasan utang, atau yang diperuntukkan sebagai bukti dari suatu hal, dengan maksud untuk menggunakan atau meminta orang lain menggunakan seolah-olah isinya benar dan tidak palsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana karena pemalsuan Surat, dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori VI. (2) Setiap Orang yang menggunakan Surat yang isinya tidak benar atau yang dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian dipidana dengan pidana yang sama dengan ayat (1).",
+      "verified_pdf_pages": [
+        133,
+        134
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 133,
+          "line_start": 35,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 134,
+          "line_start": 4,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        133,
+        134
+      ],
+      "finding": "Visually verified both ayat across pp.133–134. Corrected OCR “menimbutkan” to “menimbulkan” and category M to VI; excluded the following chapter heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-395",
+      "before_text_sha256": "d85fbb6dceb0971ef6c71c17d94e34488dff4c8a9f6b4b0a9877755f578dc28d",
+      "before_source_spans": [
+        {
+          "pdf_page": 135,
+          "line_start": 24,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 136,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "(1) Dokter yang memberi Surat keterangan tentang keadaan kesehatan atau kematian seseorang yang tidak sesuai dengan keadaan sebenarnya, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV. (2) Jika keterangan sebagaimana dimaksud pada ayat (1) diberikan dengan maksud untuk memasukkan atau menahan seseorang ke dalam rumah sakit jiwa, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori VI. (3) Pidana sebagaimana dimaksud pada ayat (1) dan ayat (2) berlaku juga bagi Setiap Orang yang menggunakan Surat keterangan palsu tersebut seolah-olah isinya sesuai dengan yang sebenarnya.",
+      "verified_pdf_pages": [
+        135
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 135,
+          "line_start": 24,
+          "line_end": 38
+        }
+      ],
+      "source_image_pages": [
+        135,
+        136
+      ],
+      "finding": "Page 135 contains all three ayat; corrected ayat labels, the category VI OCR error, and “keterangan palsu”. Page 136 begins the next article, confirming no continuation."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-400",
+      "before_text_sha256": "3fbdd421ab7a4e810b9cfa8849fe7dd7e9ce2172beecdb7c2cba3ae7a45ffee2",
+      "before_source_spans": [
+        {
+          "pdf_page": 137,
+          "line_start": 31,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 138,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang: a. membuat secara tidak benar atau memalsu Surat keterangan seorang Pejabat yang berwenang membuat keterangan tentang hak milik atau hak lainnya atas suatu benda, dengan maksud untuk memudahkan pengalihan atau penjaminan atau untuk menyesatkan Pejabat penegak hukum tentang asal benda tersebut; atau b. menggunakan Surat keterangan sebagaimana dimaksud dalam huruf a, seolah-olah Surat tersebut benar atau tidak palsu.",
+      "verified_pdf_pages": [
+        137
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 137,
+          "line_start": 31,
+          "line_end": 44
+        }
+      ],
+      "source_image_pages": [
+        137,
+        138
+      ],
+      "finding": "Page 137 contains the entire article through huruf b and ends before the BAB XIV boundary; page 138 begins the next chapter."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-404",
+      "before_text_sha256": "6451ed36d26a96ec007e5949564bf9e64a1066ffab6fd31336f3e61ed17a6f56",
+      "before_source_spans": [
+        {
+          "pdf_page": 138,
+          "line_start": 38,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 139,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Setiap Orang yang tidak memenuhi kewajiban sesuai dengan ketentuan peraturan perundang-undangan untuk melaporkan kepada Pejabat yang berwenang tentang kelahiran, perkawinan, perceraian, atau kematian, dipidana dengan pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        138
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 138,
+          "line_start": 38,
+          "line_end": 43
+        }
+      ],
+      "source_image_pages": [
+        138,
+        139
+      ],
+      "finding": "Page 138 contains the complete sentence; p.139 begins the next article. Excluded the “Pasal 405” continuation marker."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-413",
+      "before_text_sha256": "5b1d6ef6d6d51152163ca351f8e890e9d4a2afeb7eb48f0813140600f4e0db42",
+      "before_source_spans": [
+        {
+          "pdf_page": 141,
+          "line_start": 33,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 142,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan persetubuhan dengan seseorang yang diketahuinya bahwa orang tersebut merupakan anggota keluarga batihnya, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+      "verified_pdf_pages": [
+        141
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 141,
+          "line_start": 33,
+          "line_end": 37
+        }
+      ],
+      "source_image_pages": [
+        141,
+        142
+      ],
+      "finding": "Page 141 contains the complete article and sanction; p.142 starts Bagian Kelima. Excluded the following section heading."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

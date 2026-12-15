@@ -1,0 +1,1267 @@
+{
+  "batch_id": "session01-ord067-116-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:46:04+07:00",
+  "review_method": "Archived Sesi 1 drafts document a single-pass direct visual source review with candidate text visible. This batch carries forward that reviewed transcription and image evidence. Current preparation performs conservative locator alignment to PyMuPDF page lines and excludes low-confidence/stale rows. It is not a blind re-transcription or an independent second review; no legal-effect review was performed.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session01_ord067-116_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 25,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p025-200dpi.png",
+      "image_sha256": "44ceae7442a3e05bd8f66f112f060694ddcc70b05dafae736d6666ccafe51e26"
+    },
+    {
+      "pdf_page": 26,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p026-200dpi.png",
+      "image_sha256": "7d8775878e3b4cbc4c336e524aa4c76c486d2479561e005aefdb95df1abe72f4"
+    },
+    {
+      "pdf_page": 27,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p027-200dpi.png",
+      "image_sha256": "04d09dc74ff8cba01852a8189fd6768a0d0e7655859fa0f5e338365b6445903b"
+    },
+    {
+      "pdf_page": 28,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p028-200dpi.png",
+      "image_sha256": "615baefdd7261c8f41926fc3b4fc780dffbf2e137b51a45b9901cc3ed36d6a6f"
+    },
+    {
+      "pdf_page": 29,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p029-200dpi.png",
+      "image_sha256": "52a2a96985cc85be73fda0ef24f655aff10f231d145225645929d420b6c128d3"
+    },
+    {
+      "pdf_page": 30,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p030-200dpi.png",
+      "image_sha256": "b92799b75d444740a2bde0360b8979738d9c1ece7d838fa096ebb62ba983f06b"
+    },
+    {
+      "pdf_page": 31,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p031-200dpi.png",
+      "image_sha256": "b58ee4c37612d2c21bd04879192b516f299ee4a084353ff671966b7298a79583"
+    },
+    {
+      "pdf_page": 32,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p032-200dpi.png",
+      "image_sha256": "662d8383dc4d3b6903056104190fb73dbc24837971fc28404225af4965403a9d"
+    },
+    {
+      "pdf_page": 33,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p033-200dpi.png",
+      "image_sha256": "63746eaada2de2fc5c96d00a2da70ba5ad7ea96c767548ae199be0af17cdb5f0"
+    },
+    {
+      "pdf_page": 34,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p034-200dpi.png",
+      "image_sha256": "6b38894902a1dcc1cc3a5f10a0ec6c7245b2f3fa961f9934bfde0af50959b769"
+    },
+    {
+      "pdf_page": 35,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p035-200dpi.png",
+      "image_sha256": "cf97c55b6ee9c1b09bd197a9f5ac39267404b13ea60867c64a846b80ff427c6c"
+    },
+    {
+      "pdf_page": 36,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p036-200dpi.png",
+      "image_sha256": "9af54536750161c9e5c8f5de1d9410723d601c98942e136a7f4f21f0c13e9d27"
+    },
+    {
+      "pdf_page": 37,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p037-200dpi.png",
+      "image_sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf"
+    },
+    {
+      "pdf_page": 38,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p038-200dpi.png",
+      "image_sha256": "d7198312dd1fd8699ae1db9f0ae759f6dce9849b1806d3f2f66d7fbcb2d8c17c"
+    },
+    {
+      "pdf_page": 40,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p040-200dpi.png",
+      "image_sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d"
+    },
+    {
+      "pdf_page": 41,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p041-200dpi.png",
+      "image_sha256": "cfecbcf9d9a47b6440a04f280238c6da7c28f166b0f83105d4be9897f408fa21"
+    },
+    {
+      "pdf_page": 42,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p042-200dpi.png",
+      "image_sha256": "dc9605939cbe96c9298bfc97d86a190f724e5c265e0af043f2f82d17157f3c63"
+    },
+    {
+      "pdf_page": 44,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p044-200dpi.png",
+      "image_sha256": "baadf4f9cf14df2803e1bc4ff95fc30e6f290a4db980551bcceea0daf4884ccf"
+    },
+    {
+      "pdf_page": 45,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p045-200dpi.png",
+      "image_sha256": "0986855cf66233ede391eee8cb151ecf31e8582bf7011f5e1d4d763f3270e21f"
+    },
+    {
+      "pdf_page": 47,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p047-200dpi.png",
+      "image_sha256": "899182f978cc5ad2e71030ff157493ba2b91f852e8b413c1c43774d83a5ca00c"
+    },
+    {
+      "pdf_page": 48,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p048-200dpi.png",
+      "image_sha256": "b64f09820896d7c1d7f49cc6232ada962f20d529f54b2ca581a23dbfed381808"
+    },
+    {
+      "pdf_page": 49,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p049-200dpi.png",
+      "image_sha256": "7d0ba79481891f6883f7f6566b708e241e4eaad75f27244747d427ceec703472"
+    },
+    {
+      "pdf_page": 50,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p050-200dpi.png",
+      "image_sha256": "65cd5a5aba01224f6f38c979c5dc7aaa476fd865337324e1bbeaec5c7db48117"
+    },
+    {
+      "pdf_page": 51,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p051-200dpi.png",
+      "image_sha256": "c6f78cd886a540ebfb225127e052c8862b599e967d466badc34abd7444ca7f96"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-71",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        25,
+        26
+      ],
+      "expected_before_text_sha256": "f951f0a17193211258434eed9a83ffcecafc6ce92ed426553aa5233f82e737fc",
+      "verified_pdf_pages": [
+        25,
+        26
+      ],
+      "image_pages": [
+        25,
+        26
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 25,
+          "line_start": 37,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 26,
+          "line_start": 8,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "(1) Jika seseorang melakukan Tindak Pidana yang hanya diancam dengan pidana penjara di bawah 5 (lima) tahun, sedangkan hakim berpendapat tidak perlu menjatuhkan pidana penjara setelah mempertimbangkan tujuan pemidanaan dan pedoman pemidanaan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54, orang tersebut dapat dijatuhi pidana denda.\n(2) Pidana denda sebagaimana dimaksud pada ayat (1) hanya dapat dijatuhkan jika:\na. tanpa Korban;\nb. Korban tidak mempermasalahkan; atau\nc. bukan pengulangan Tindak Pidana.\n(3) Pidana denda yang dapat dijatuhkan berdasarkan ketentuan sebagaimana dimaksud pada ayat (1) adalah pidana denda paling banyak kategori V dan pidana denda paling sedikit kategori III.\n(4) Ketentuan sebagaimana dimaksud pada ayat (2) huruf c tidak berlaku bagi orang yang pernah dijatuhi pidana penjara untuk Tindak Pidana yang dilakukan sebelum berumur 18 (delapan belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.25–26 menunjukkan Pasal 71 Ayat (1)–(4) lengkap. Ayat (1) berakhir di p.25; Ayat (2)–(4) berlanjut di p.26. p.26 juga memulai Pasal 72, yang tidak dimasukkan ke batch ini karena ID itu berada pada ordinal berikutnya. Locator alignment audit matched 0.977 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-73",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        26,
+        27
+      ],
+      "expected_before_text_sha256": "5837311487bb33e5a400841388ff07fdb3d8842968b6b15c408fe29efa18d99b",
+      "verified_pdf_pages": [
+        26,
+        27
+      ],
+      "image_pages": [
+        26,
+        27
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 26,
+          "line_start": 43,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 27,
+          "line_start": 3,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "(1) Syarat yang harus dipenuhi selama masa percobaan sebagaimana dimaksud dalam Pasal 72 ayat (3) terdiri atas:\na. syarat umum berupa narapidana tidak akan melakukan Tindak Pidana; dan\nb. syarat khusus berupa narapidana harus melakukan atau tidak melakukan perbuatan tertentu, tanpa mengurangi kemerdekaan beragama, menganut kepercayaan, dan berpolitik, kecuali ditentukan lain oleh hakim.\n(2) Syarat khusus sebagaimana dimaksud pada ayat (1) huruf b dapat diubah, dihapus, atau diadakan syarat baru yang semata-mata bertujuan untuk pembimbingan narapidana.\n(3) Narapidana yang melanggar syarat sebagaimana dimaksud pada ayat (1) dapat dicabut pembebasan bersyaratnya.\n(4) Pembebasan bersyarat sebagaimana dimaksud pada ayat (3) tidak dapat dicabut setelah melampaui 3 (tiga) Bulan terhitung sejak saat habisnya masa percobaan, kecuali dalam waktu 3 (tiga) Bulan terhitung sejak habisnya masa percobaan, narapidana dituntut karena melakukan Tindak Pidana yang dilakukan dalam masa percobaan.\n(5) Dalam hal narapidana sebagaimana dimaksud pada ayat (4) dijatuhi pidana penjara untuk waktu tertentu atau pidana denda paling sedikit kategori III, pembebasan bersyarat yang bersangkutan dicabut.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.26–27 menunjukkan Ayat (1)–(5) lengkap. Huruf b Ayat (1) berlanjut dari p.26 ke p.27; kandidat salah OCR pada rujukan Pasal 72, label ayat, dan kategori denda (citra: III). Locator alignment audit matched 0.969 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-74",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        27
+      ],
+      "expected_before_text_sha256": "37ba6c2edb85bea6845e0ea37caa322c4988f5d55fe8c059577f29b80d119a48",
+      "verified_pdf_pages": [
+        27
+      ],
+      "image_pages": [
+        27
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 27,
+          "line_start": 27,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "(1) Orang yang melakukan Tindak Pidana yang diancam dengan pidana penjara karena keadaan pribadi, perbuatannya dapat dijatuhi pidana tutupan.\n(2) Pidana tutupan sebagaimana dimaksud pada ayat (1) dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana karena terdorong oleh maksud yang patut dihormati.\n(3) Ketentuan sebagaimana dimaksud pada ayat (2) tidak berlaku, jika cara melakukan atau akibat dari Tindak Pidana tersebut sedemikian rupa sehingga terdakwa lebih tepat untuk dijatuhi pidana penjara.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.27 menunjukkan Ayat (1)–(3) lengkap. Kandidat salah OCR pada label Ayat (2) dan kata “dijatuhi”. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-75",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        27,
+        28
+      ],
+      "expected_before_text_sha256": "10ed30fe95373108d1750c7a3327226888362edb00508b15aae789d00956119d",
+      "verified_pdf_pages": [
+        27
+      ],
+      "image_pages": [
+        27
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 27,
+          "line_start": 40,
+          "line_end": 44
+        }
+      ],
+      "verified_text": "Terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara paling lama 5 (lima) tahun dapat dijatuhi pidana pengawasan dengan tetap memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54 dan Pasal 70.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.27 mengonfirmasi teks Pasal 75 lengkap. p.28 memulai Pasal 76; scope kandidat p.28 bukan bagian Pasal 75. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-76",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        28,
+        29
+      ],
+      "expected_before_text_sha256": "3a0fb5b68290ea4ff57066c7b35ef611327db3cf38abc1b1071b489efc4fa8db",
+      "verified_pdf_pages": [
+        28
+      ],
+      "image_pages": [
+        28
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 28,
+          "line_start": 4,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "(1) Pidana pengawasan sebagaimana dimaksud dalam Pasal 75 dijatuhkan paling lama sama dengan pidana penjara yang diancamkan yang tidak lebih dari 3 (tiga) tahun.\n(2) Dalam putusan pidana pengawasan ditetapkan syarat umum, berupa terpidana tidak akan melakukan Tindak Pidana lagi.\n(3) Selain syarat umum sebagaimana dimaksud pada ayat (2), dalam putusan juga dapat ditetapkan syarat khusus, berupa:\na. terpidana dalam waktu tertentu yang lebih pendek dari masa pidana pengawasan harus mengganti seluruh atau sebagian kerugian yang timbul akibat Tindak Pidana yang dilakukan; dan/atau\nb. terpidana harus melakukan atau tidak melakukan sesuatu tanpa mengurangi kemerdekaan beragama, kemerdekaan menganut kepercayaan, dan/atau kemerdekaan berpolitik.\n(4) Dalam hal terpidana melanggar syarat umum sebagaimana dimaksud pada ayat (2), terpidana wajib menjalani pidana penjara yang lamanya tidak lebih dari ancaman pidana penjara bagi Tindak Pidana itu.\n(5) Dalam hal terpidana melanggar syarat khusus tanpa alasan yang sah, jaksa berdasarkan pertimbangan pembimbing kemasyarakatan mengusulkan kepada hakim agar terpidana menjalani pidana penjara atau memperpanjang masa pengawasan yang ditentukan oleh hakim yang lamanya tidak lebih dari pidana pengawasan yang dijatuhkan.\n(6) Jaksa dapat mengusulkan pengurangan masa pengawasan kepada hakim jika selama dalam pengawasan terpidana menunjukkan kelakuan yang baik, berdasarkan pertimbangan pembimbing kemasyarakatan.\n(7) Ketentuan lebih lanjut tentang tata cara dan batas pengurangan dan perpanjangan masa pengawasan diatur dengan Peraturan Pemerintah.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.28 menunjukkan Pasal 76 Ayat (1)–(7) lengkap di satu halaman. Kandidat salah OCR pada label ayat, “kerugian”, “ancaman”, dan “dijatuhkan”, serta membawa artefak/header dari halaman berikutnya; scope dipersempit ke p.28. Locator alignment audit matched 0.962 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-78",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        29
+      ],
+      "expected_before_text_sha256": "c3c1435e6353be849664b0291ba523384bd8b8d66a9af5a98ac20b68b220f4f7",
+      "verified_pdf_pages": [
+        29
+      ],
+      "image_pages": [
+        29
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 29,
+          "line_start": 14,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "(1) Pidana denda merupakan sejumlah uang yang wajib dibayar oleh terpidana berdasarkan putusan pengadilan.\n(2) Jika tidak ditentukan minimum khusus, pidana denda ditetapkan paling sedikit Rp50.000,00 (lima puluh ribu rupiah).",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.29 mengonfirmasi dua ayat Pasal 78; kandidat salah OCR pada label Ayat (2). Locator alignment audit matched 0.969 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-80",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        29,
+        30
+      ],
+      "expected_before_text_sha256": "046ee5582b2819c4a11dfa94fb2e626e79f7e8b9a6ff3f3b353af688b5fa3935",
+      "verified_pdf_pages": [
+        29,
+        30
+      ],
+      "image_pages": [
+        29,
+        30
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 29,
+          "line_start": 41,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 30,
+          "line_start": 6,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "(1) Dalam menjatuhkan pidana denda, hakim wajib mempertimbangkan kemampuan terdakwa dengan memperhatikan penghasilan dan pengeluaran terdakwa secara nyata,\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak mengurangi penerapan minimum khusus pidana denda yang ditetapkan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.29–30 menunjukkan Pasal 80 Ayat (1)–(2) lintas halaman. Punctuation Ayat (1) dicatat sebagai koma sebagaimana tercetak; Ayat (2) berlanjut di p.30. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-81",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        30
+      ],
+      "expected_before_text_sha256": "de2e3a0a2843955ecde528ca1940709870cf2520f81186f26310ff8c4e56d9f3",
+      "verified_pdf_pages": [
+        30
+      ],
+      "image_pages": [
+        30
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 30,
+          "line_start": 11,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "(1) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan.\n(2) Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur.\n(3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan terpidana dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.30 mengonfirmasi Ayat (1)–(3) Pasal 81 lengkap. Kandidat salah OCR pada kedua label ayat pertama. Locator alignment audit matched 0.969 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-83",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        31
+      ],
+      "expected_before_text_sha256": "008c5ab5dd943c5a5931d46fe4220c76d48af54da4b78074f7ebea1d60f66b18",
+      "verified_pdf_pages": [
+        31
+      ],
+      "image_pages": [
+        31
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 31,
+          "line_start": 13,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "(1) Jika penyitaan dan pelelangan kekayaan atau pendapatan sebagaimana dimaksud dalam Pasal 81 ayat (3) tidak dapat dilakukan, pidana denda di atas kategori II yang tidak dibayar diganti dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama sebagaimana diancamkan untuk Tindak Pidana yang bersangkutan.\n(2) Ketentuan sebagaimana dimaksud dalam Pasal 82 ayat (3) berlaku juga untuk ketentuan sebagaimana dimaksud pada ayat (1) sepanjang mengenai pidana penjara pengganti.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.31 menunjukkan Pasal 83 Ayat (1)–(2) lengkap. Kandidat salah OCR pada label kedua ayat, angka 1, dan ejaan beberapa kata; isi dan batas unit mengikuti bunyi yang terlihat pada citra. Locator alignment audit matched 0.957 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-84",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        31
+      ],
+      "expected_before_text_sha256": "dc9a507110bc2c77284ec731c66e1a64d5129aaaa4802170c994ca0a0480e63b",
+      "verified_pdf_pages": [
+        31
+      ],
+      "image_pages": [
+        31
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 31,
+          "line_start": 26,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Setiap Orang yang telah berulang kali dijatuhi pidana denda untuk Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II dapat dijatuhi pidana pengawasan paling lama 6 (enam) Bulan dan pidana denda yang diperberat paling banyak 1/3 (satu per tiga).",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.31 mengonfirmasi bunyi Pasal 84. Teks kandidat sesuai pada substansi dan susunan; hanya spasi tata letak dinormalisasi. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-85",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        31,
+        32,
+        33
+      ],
+      "expected_before_text_sha256": "86821267ba9f4f17309ff67818e8630738111643e120f755cc600bc6e02e82d6",
+      "verified_pdf_pages": [
+        31,
+        32,
+        33
+      ],
+      "image_pages": [
+        31,
+        32,
+        33
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 31,
+          "line_start": 33,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 32,
+          "line_start": 3,
+          "line_end": 38
+        },
+        {
+          "pdf_page": 33,
+          "line_start": 3,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Pidana kerja sosial dapat dijatuhkan kepada terdakwa yang melakukan Tindak Pidana yang diancam dengan pidana penjara kurang dari 5 (lima) tahun dan hakim menjatuhkan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.\n(2) Dalam menjatuhkan pidana kerja sosial sebagaimana dimaksud pada ayat (1), hakim wajib mempertimbangkan:\na. pengakuan terdakwa terhadap Tindak Pidana yang dilakukan;\nb. kemampuan kerja terdakwa;\nc. persetujuan terdakwa sesudah dijelaskan mengenai tujuan dan segala hal yang berhubungan dengan pidana kerja sosial;\nd. riwayat sosial terdakwa;\ne. pelindungan keselamatan kerja terdakwa;\nf. agama, kepercayaan, dan keyakinan politik terdakwa; dan\ng. kemampuan terdakwa membayar pidana denda.\n(3) Pelaksanaan pidana kerja sosial tidak boleh dikomersialkan.\n(4) Pidana kerja sosial dijatuhkan paling singkat 8 (delapan) jam dan paling lama 240 (dua ratus empat puluh) jam.\n(5) Pidana kerja sosial dilaksanakan paling lama 8 (delapan) jam dalam 1 (satu) Hari dan dapat diangsur dalam waktu paling lama 6 (enam) Bulan dengan memperhatikan kegiatan terpidana dalam menjalankan mata pencahariannya dan/atau kegiatan lain yang bermanfaat.\n(6) Pelaksanaan pidana kerja sosial sebagaimana dimaksud pada ayat (5) dimuat dalam putusan pengadilan.\n(7) Putusan pengadilan sebagaimana dimaksud pada ayat (6) juga memuat perintah jika terpidana tanpa alasan yang sah tidak melaksanakan seluruh atau sebagian pidana kerja sosial, terpidana wajib:\na. mengulangi seluruh atau sebagian pidana kerja sosial tersebut;\nb. menjalani seluruh atau sebagian pidana penjara yang diganti dengan pidana kerja sosial tersebut; atau\nc. membayar seluruh atau sebagian pidana denda yang diganti dengan pidana kerja sosial atau menjalani pidana penjara sebagai pengganti pidana denda yang tidak dibayar.\n(8) Pengawasan terhadap pelaksanaan pidana kerja sosial dilakukan oleh jaksa dan pembimbingan dilakukan oleh pembimbing kemasyarakatan.\n(9) Putusan pengadilan mengenai pidana kerja sosial juga harus memuat:\na. lama pidana penjara atau besarnya denda yang sesungguhnya dijatuhkan oleh hakim;\nb. lama pidana kerja sosial harus dijalani, dengan mencantumkan jumlah jam per Hari dan jangka waktu penyelesaian pidana kerja sosial; dan\nc. sanksi jika terpidana tidak menjalani pidana kerja sosial yang dijatuhkan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.31–33 menunjukkan Pasal 85 Ayat (1)–(9) lengkap dan lintas tiga halaman. Kandidat merusak label Ayat (2), (4), (7), serta memuat OCR pada persetujuan, terdakwa, angka 240, sebagian, kerja, dan sesungguhnya. p.33 digunakan untuk menyelesaikan Ayat (9). Locator alignment audit matched 0.970 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-86",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        33
+      ],
+      "expected_before_text_sha256": "b92662cd84928b55431dbadda52436ea3ec5bc87ae4ac450863dbba18819281b",
+      "verified_pdf_pages": [
+        33
+      ],
+      "image_pages": [
+        33
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 33,
+          "line_start": 14,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Pidana tambahan berupa pencabutan hak tertentu sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf a dapat berupa:\na. hak memegang jabatan publik pada umumnya atau jabatan tertentu;\nb. hak menjadi anggota Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia;\nc. hak memilih dan dipilih dalam pemilihan yang diadakan sesuai dengan ketentuan peraturan perundang-undangan;\nd. hak menjadi wali, wali pengawas, pengampu, atau pengampu pengawas atas orang yang bukan Anaknya sendiri;\ne. hak menjalankan Kekuasaan Ayah, menjalankan perwalian, atau mengampu atas Anaknya sendiri;\nf. hak menjalankan profesi tertentu; dan/atau\ng. hak memperoleh pembebasan bersyarat.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.33 menunjukkan Pasal 86 lengkap dengan huruf a–g. OCR salah pada spasi/line-wrap; page scope p.33 saja. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-87",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        33,
+        34
+      ],
+      "expected_before_text_sha256": "32be9ba95e6342c5117a51a769ed82ff76a1181d7c3c2bc561f3f51e89250a81",
+      "verified_pdf_pages": [
+        33,
+        34
+      ],
+      "image_pages": [
+        33,
+        34
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 33,
+          "line_start": 33,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 34,
+          "line_start": 4,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan huruf f hanya dapat dilakukan jika pelaku dipidana karena melakukan Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih berupa:\na. Tindak Pidana terkait jabatan atau Tindak Pidana yang melanggar kewajiban khusus suatu jabatan;\nb. Tindak Pidana yang terkait dengan profesinya; atau\nc. Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan atau profesinya.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.33–34 menunjukkan Pasal 87 lengkap dan lintas halaman: huruf c dimulai di p.33 dan selesai di p.34. Kandidat OCR mengubah huruf c menjadi ‘hunrf c’ dan memotong huruf c pada batas halaman. Locator alignment audit matched 0.988 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-88",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        34
+      ],
+      "expected_before_text_sha256": "a57e6a7b4909da86f23b9a5288a019ec93cb59b119c7fc549a22a24f511d873f",
+      "verified_pdf_pages": [
+        34
+      ],
+      "image_pages": [
+        34
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 34,
+          "line_start": 9,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf d dan huruf e, hanya dapat dilakukan jika pelaku dipidana karena:\na. dengan sengaja melakukan Tindak Pidana bersama-sama dengan Anak yang berada dalam kekuasaannya; atau\nb. melakukan Tindak Pidana terhadap Anak yang berada dalam kekuasaannya.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.34 menunjukkan Pasal 88 lengkap. Tanda koma setelah ‘huruf e’ dipertahankan sesuai cetakan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-89",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        34
+      ],
+      "expected_before_text_sha256": "24317181f5547221686793293d48a139c3b31de8973cd8c6cceec0865dfa0ef1",
+      "verified_pdf_pages": [
+        34
+      ],
+      "image_pages": [
+        34
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 34,
+          "line_start": 19,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Kecuali ditentukan lain oleh Undang-Undang, pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf g hanya dapat dilakukan jika pelaku dipidana karena:\na. melakukan Tindak Pidana jabatan atau Tindak Pidana yang melanggar kewajiban khusus suatu jabatan;\nb. menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan; atau\nc. melakukan Tindak Pidana yang diancam dengan pidana penjara paling lama 15 (lima belas) tahun atau lebih.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.34 mengonfirmasi Pasal 89 Ayat/huruf a–c lengkap. Spasi tata letak dinormalisasi; bunyi dan angka 15 (lima belas) dicocokkan dengan citra. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-90",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        34,
+        35
+      ],
+      "expected_before_text_sha256": "074b71b89438f8ad73e7f5aeb082c10a3c253a0135606574ae2647f87a23e88d",
+      "verified_pdf_pages": [
+        34,
+        35
+      ],
+      "image_pages": [
+        34,
+        35
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 34,
+          "line_start": 30,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 35,
+          "line_start": 3,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "(1) Jika pidana pencabutan hak dijatuhkan, lama pencabutan wajib ditentukan jika:\na. dijatuhi pidana mati atau pidana penjara seumur hidup, pencabutan hak dilakukan untuk selamanya;\nb. dijatuhi pidana penjara, pidana tutupan, atau pidana pengawasan untuk waktu tertentu, pencabutan hak dilakukan paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun lebih lama dari pidana pokok yang dijatuhkan; atau\nc. dijatuhi pidana denda, pencabutan hak dilakukan paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf b tidak berlaku jika yang dicabut adalah hak memperoleh pembebasan bersyarat.\n(3) Pidana pencabutan hak mulai berlaku pada tanggal putusan pengadilan telah memperoleh kekuatan hukum tetap.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.34–35 menunjukkan Pasal 90 Ayat (1)–(3) lengkap dan lintas halaman. Kandidat OCR salah membaca ‘dijatuhkan’ pada huruf b; kelanjutan Ayat (2)–(3) dipastikan pada p.35. Locator alignment audit matched 0.991 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-91",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        35
+      ],
+      "expected_before_text_sha256": "00e5d546f0fcc3da6c7c885e0cdc9cb8a0cc8d08b935882cab1b7d52eaaf3214",
+      "verified_pdf_pages": [
+        35
+      ],
+      "image_pages": [
+        35
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 35,
+          "line_start": 11,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Pidana tambahan berupa perampasan Barang tertentu dan/atau tagihan sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf b yang dapat dirampas meliputi Barang tertentu dan/atau tagihan:\na. yang dipergunakan untuk mewujudkan atau mempersiapkan Tindak Pidana;\nb. yang khusus dibuat atau diperuntukkan mewujudkan Tindak Pidana;\nc. yang berhubungan dengan terwujudnya Tindak Pidana;\nd. milik terpidana atau orang lain yang diperoleh dari Tindak Pidana;\ne. dari keuntungan ekonomi yang diperoleh, baik secara langsung maupun tidak langsung dari Tindak Pidana; dan/atau\nf. yang dipergunakan untuk menghalang-halangi penyidikan, penuntutan, dan pemeriksaan di sidang pengadilan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.35 menunjukkan Pasal 91 lengkap dengan huruf a–f. Kandidat OCR merusak kata ‘perampasan’; semua huruf dan ejaan disesuaikan dengan citra. Locator alignment audit matched 0.989 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-92",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        35,
+        36
+      ],
+      "expected_before_text_sha256": "d92c644416f007c270a64c429d33f98ac09a52d5ccf4a8063d8623b1e53bd777",
+      "verified_pdf_pages": [
+        35
+      ],
+      "image_pages": [
+        35
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 35,
+          "line_start": 30,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "(1) Pidana tambahan berupa perampasan Barang tertentu sebagaimana dimaksud dalam Pasal 91 dapat dijatuhkan atas Barang yang tidak disita dengan menentukan bahwa Barang tersebut harus diserahkan atau diganti dengan sejumlah uang menurut taksiran hakim sesuai dengan harga pasar.\n(2) Dalam hal Barang yang tidak disita sebagaimana dimaksud pada ayat (1) tidak dapat diserahkan, Barang tersebut diganti dengan sejumlah uang menurut taksiran hakim sesuai dengan harga pasar.\n(3) Jika terpidana tidak mampu membayar seluruh atau sebagian harga pasar sebagaimana dimaksud pada ayat (2), diberlakukan ketentuan pidana pengganti untuk pidana denda.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.35 menunjukkan Pasal 92 Ayat (1)–(3) lengkap dan berakhir pada p.35. p.36 sudah memulai Pasal 93, sehingga p.36 dikeluarkan dari proposed_pdf_pages meskipun tercantum dalam page scope kandidat. OCR pada kata ‘tertentu’ dan label Ayat (2)–(3) diperbaiki. Locator alignment audit matched 0.966 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-93",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        36
+      ],
+      "expected_before_text_sha256": "4f6e33f073251ddadda7452069981004b731c4db6325e3db3ffe0ad11388473e",
+      "verified_pdf_pages": [
+        36
+      ],
+      "image_pages": [
+        36
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 36,
+          "line_start": 5,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Jika dalam putusan pengadilan diperintahkan supaya putusan diumumkan, harus ditetapkan cara melaksanakan pengumuman tersebut dengan biaya yang ditanggung oleh terpidana.\n(2) Jika biaya pengumuman sebagaimana dimaksud pada ayat (1) tidak dibayar oleh terpidana, diberlakukan ketentuan pidana pengganti untuk pidana denda.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.36 menunjukkan Pasal 93 Ayat (1)–(2) lengkap. OCR menyisipkan teks Ayat (2) di tengah kalimat Ayat (1); urutan dibaca langsung dari tata letak visual. Locator alignment audit matched 0.902 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-94",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        36
+      ],
+      "expected_before_text_sha256": "093b37d8c96a921fc238e38fa1f6bc739b79d119d372a9c140537d43e1181d8b",
+      "verified_pdf_pages": [
+        36
+      ],
+      "image_pages": [
+        36
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 36,
+          "line_start": 14,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "(1) Dalam putusan pengadilan dapat ditetapkan kewajiban terpidana untuk melaksanakan pembayaran ganti rugi kepada Korban atau ahli waris sebagai pidana tambahan sebagaimana dimaksud dalam Pasal 66 ayat (1) huruf d.\n(2) Jika kewajiban pembayaran ganti rugi sebagaimana dimaksud pada ayat (1) tidak dilaksanakan, diberlakukan ketentuan tentang pelaksanaan pidana denda sebagaimana dimaksud dalam Pasal 81 sampai dengan Pasal 83 secara mutatis mutandis.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.36 mengonfirmasi Pasal 94 Ayat (1)–(2) lengkap. Teks kandidat sesuai pada bunyi; spasi tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-95",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        36,
+        37
+      ],
+      "expected_before_text_sha256": "9b38c2de091c7e5b1d87e67bc5352aea7ee64799d4f52dc127af7f5ea6360290",
+      "verified_pdf_pages": [
+        36,
+        37
+      ],
+      "image_pages": [
+        36,
+        37
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 36,
+          "line_start": 26,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 37,
+          "line_start": 3,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "(1) Pidana tambahan berupa pencabutan izin dikenakan kepada pelaku dan pembantu Tindak Pidana yang melakukan Tindak Pidana yang berkaitan dengan izin yang dimiliki.\n(2) Pencabutan izin sebagaimana dimaksud pada ayat (1) dilakukan dengan mempertimbangkan:\na. keadaan yang menyertai Tindak Pidana yang dilakukan;\nb. keadaan yang menyertai pelaku dan pembantu Tindak Pidana; dan\nc. keterkaitan kepemilikan izin dengan usaha atau kegiatan yang dilakukan.\n(3) Dalam hal dijatuhi pidana penjara, pidana tutupan, atau pidana pengawasan untuk waktu tertentu, pencabutan izin dilakukan paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun lebih lama dari pidana pokok yang dijatuhkan.\n(4) Dalam hal dijatuhi pidana denda, pencabutan izin berlaku paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun.\n(5) Pidana pencabutan izin mulai berlaku pada tanggal putusan pengadilan telah memperoleh kekuatan hukum tetap.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.36–37 menunjukkan Pasal 95 Ayat (1)–(5) lengkap dan lintas halaman. Kandidat salah OCR pada label Ayat (2), Ayat (4), dan kata ‘dijatuhi’; p.37 menyelesaikan Ayat (4)–(5). Locator alignment audit matched 0.985 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-96",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        37
+      ],
+      "expected_before_text_sha256": "48b104b6e6dc8b8c1dc1117776b5b324da35d69457f38dde988b3f0b4d5cef9c",
+      "verified_pdf_pages": [
+        37
+      ],
+      "image_pages": [
+        37
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 11,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "(1) Pidana tambahan berupa pemenuhan kewajiban adat setempat diutamakan jika Tindak Pidana yang dilakukan memenuhi ketentuan sebagaimana dimaksud dalam Pasal 2 ayat (2).\n(2) Pemenuhan kewajiban adat setempat sebagaimana dimaksud pada ayat (1) dianggap sebanding dengan pidana denda kategori II.\n(3) Dalam hal kewajiban adat sebagaimana dimaksud pada ayat (1) tidak dipenuhi, pemenuhan kewajiban adat diganti dengan ganti rugi yang nilainya setara dengan pidana denda kategori II.\n(4) Dalam hal ganti rugi sebagaimana dimaksud pada ayat (3) tidak dipenuhi, ganti rugi diganti dengan pidana pengawasan atau pidana kerja sosial.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.37 menunjukkan Pasal 96 Ayat (1)–(4) lengkap. OCR menginterleaving teks Ayat (2) dan (4) pada kolom/baseline yang berbeda; label serta urutannya dipulihkan dari tata letak citra. Locator alignment audit matched 0.933 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-99",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        37,
+        38
+      ],
+      "expected_before_text_sha256": "b01d1c16c24b184a13cd65e17d3f1f8ee6d0631f71cf9dd295e9ff0061ad59f9",
+      "verified_pdf_pages": [
+        37,
+        38
+      ],
+      "image_pages": [
+        37,
+        38
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 38,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 38,
+          "line_start": 3,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "(1) Pidana mati dapat dilaksanakan setelah permohonan grasi bagi terpidana ditolak Presiden.\n(2) Pidana mati sebagaimana dimaksud pada ayat (1) tidak dilaksanakan Di Muka Umum.\n(3) Pidana mati dilaksanakan dengan menembak terpidana sampai mati oleh regu tembak atau dengan cara lain yang ditentukan dalam Undang-Undang.\n(4) Pelaksanaan pidana mati terhadap perempuan hamil, perempuan yang sedang menyusui bayinya, atau orang yang sakit jiwa ditunda sampai perempuan tersebut melahirkan, perempuan tersebut tidak lagi menyusui bayinya, atau orang yang sakit jiwa tersebut sembuh.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.37–38 menunjukkan Pasal 99 Ayat (1)–(4) lengkap. p.38 hanya diperiksa untuk kelanjutan dan batas Pasal 99; Pasal 100 dan sesudahnya tidak direview atau dimasukkan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-108",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        40
+      ],
+      "expected_before_text_sha256": "9a9b992bc2523413f5fbe04c47d49fff8cc0082c3e8944f5669f1bdf0f041f9c",
+      "verified_pdf_pages": [
+        40
+      ],
+      "image_pages": [
+        40
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 27,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Tindakan perbaikan akibat Tindak Pidana adalah upaya memulihkan atau memperbaiki kerusakan akibat Tindak Pidana menjadi seperti semula.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.40 mengonfirmasi bunyi Pasal 108 lengkap. Pemenggalan baris tata letak dinormalisasi. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-111",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        41
+      ],
+      "expected_before_text_sha256": "7a5c44e091ea86a886d78308a112f07e5e56529514d952c355a4caf5c8abb3f0",
+      "verified_pdf_pages": [
+        41
+      ],
+      "image_pages": [
+        41
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 41,
+          "line_start": 10,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana dan tindakan sebagaimana dimaksud dalam Pasal 68 sampai dengan Pasal 110 diatur dengan Peraturan Pemerintah.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.41 mengonfirmasi bunyi Pasal 111 lengkap. Kandidat juga memasukkan heading ‘Bagian Ketiga’, ‘Diversi, Tindakan, dan Pidana bagi Anak’, serta ‘Paragraf 1 Diversi’; seluruhnya berada setelah akhir Pasal 111 dan dikeluarkan dari proposed text. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-117",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        42,
+        43
+      ],
+      "expected_before_text_sha256": "d34f86d49e45ea233cd8a67b3060f332ee2dae620dec550f595575e32938f7ab",
+      "verified_pdf_pages": [
+        42
+      ],
+      "image_pages": [
+        42
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 42,
+          "line_start": 35,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Ketentuan mengenai diversi, tindakan, dan pidana sebagaimana dimaksud dalam Pasal 112 sampai dengan Pasal 116 dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.42 menunjukkan Pasal 117 berakhir pada p.42. Kandidat memasukkan heading ‘Bagian Keempat Pidana dan Tindakan bagi Korporasi’ dan mencantumkan p.43; heading bagian berikutnya bukan bagian Pasal 117, sehingga proposed page scope dikoreksi menjadi p.42 saja. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-122",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        44,
+        45
+      ],
+      "expected_before_text_sha256": "4a233c2feb41160479f8155ff19636ba3cc1c36be22b461b78d0ffcb639c767e",
+      "verified_pdf_pages": [
+        44
+      ],
+      "image_pages": [
+        44
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 44,
+          "line_start": 29,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "(1) Pidana denda wajib dibayar dalam jangka waktu tertentu yang dimuat dalam putusan pengadilan.\n(2) Putusan pengadilan sebagaimana dimaksud pada ayat (1) dapat menentukan pembayaran pidana denda dengan cara mengangsur.\n(3) Jika pidana denda sebagaimana dimaksud pada ayat (1) tidak dibayar dalam jangka waktu yang telah ditentukan, kekayaan atau pendapatan Korporasi dapat disita dan dilelang oleh jaksa untuk melunasi pidana denda yang tidak dibayar.\n(4) Dalam hal kekayaan atau pendapatan Korporasi tidak mencukupi untuk melunasi pidana denda sebagaimana dimaksud pada ayat (3), Korporasi dikenai pidana pengganti berupa pembekuan sebagian atau seluruh kegiatan usaha Korporasi.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.44 menunjukkan Pasal 122 Ayat (1)–(4) berakhir lengkap di p.44. Kandidat mencantumkan p.45 dan menambahkan heading ‘Paragraf 2 Tindakan’; p.45 berisi bagian setelah Pasal 122, sehingga proposed page scope dikoreksi menjadi p.44 saja. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-124",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        45
+      ],
+      "expected_before_text_sha256": "5fccb4a7c06515478d55c8e57f04c775ec1fb407d09c566ba57b0597ce02ae61",
+      "verified_pdf_pages": [
+        45
+      ],
+      "image_pages": [
+        45
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 45,
+          "line_start": 14,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana dan tindakan bagi Korporasi sebagaimana dimaksud dalam Pasal 118 sampai dengan Pasal 123 diatur dengan Peraturan Pemerintah.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.45 mengonfirmasi bunyi Pasal 124 lengkap. Kandidat memasukkan heading ‘Bagian Kelima Perbarengan’ setelah akhir pasal; heading bagian tersebut dikeluarkan dari proposed text. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-130",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        47
+      ],
+      "expected_before_text_sha256": "bb8df9958694b839177c970e37cfa5893e3cab305d26dca950f493fd11dc9a1b",
+      "verified_pdf_pages": [
+        47
+      ],
+      "image_pages": [
+        47
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 47,
+          "line_start": 6,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "(1) Jika terjadi perbarengan sebagaimana dimaksud dalam Pasal 127 dan Pasal 129, penjatuhan pidana tambahan dilakukan dengan ketentuan sebagai berikut:\na. pidana pencabutan hak yang sama dijadikan satu dengan ketentuan:\n1. paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun lebih lama dari pidana pokok yang dijatuhkan; atau\n2. apabila pidana pokok yang diancamkan hanya pidana denda, lama pidana paling singkat 2 (dua) tahun dan paling lama 5 (lima) tahun.\nb. pidana pencabutan hak yang berbeda dijatuhkan secara sendiri-sendiri untuk tiap Tindak Pidana tanpa dikurangi; atau\nc. pidana perampasan Barang tertentu atau pidana pengganti dijatuhkan secara sendiri-sendiri untuk tiap Tindak Pidana tanpa dikurangi.\n(2) Ketentuan mengenai lamanya pidana pengganti bagi pidana perampasan Barang tertentu sebagaimana dimaksud pada ayat (1) huruf c berlaku ketentuan pidana pengganti untuk denda.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.47 menunjukkan Pasal 130 Ayat (1)–(2) lengkap. Kandidat OCR salah pada ‘terjadi’, ‘sebagaimana’, label Ayat (2), huruf/hierarki angka, dan ‘dijatuhkan’; semua diperiksa pada citra. Locator alignment audit matched 0.954 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-131",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        47,
+        48
+      ],
+      "expected_before_text_sha256": "bb9764e8231b29c896bc4f35bad3f70d59cc845cc3267844d70dfb9f8048f0c7",
+      "verified_pdf_pages": [
+        47
+      ],
+      "image_pages": [
+        47
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 47,
+          "line_start": 30,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "(1) Jika Setiap Orang telah dijatuhi pidana dan kembali dinyatakan bersalah melakukan Tindak Pidana lain sebelum putusan pidana itu dijatuhkan, pidana yang terdahulu diperhitungkan terhadap pidana yang akan dijatuhkan dengan menggunakan aturan perbarengan sebagaimana dimaksud dalam Pasal 125 sampai dengan Pasal 130, seperti jika Tindak Pidana itu diadili secara bersama.\n(2) Jika pidana yang dijatuhkan sebagaimana dimaksud pada ayat (1) telah mencapai maksimum pidana, hakim cukup menyatakan bahwa terdakwa bersalah tanpa perlu diikuti pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.47 menunjukkan Pasal 131 Ayat (1)–(2) selesai di p.47. Kandidat memasukkan BAB IV dan heading bagian baru setelah pasal; p.48 dilampirkan hanya sebagai konteks batas dan tidak termasuk proposed page scope. Locator alignment audit matched 0.946 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-132",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        48
+      ],
+      "expected_before_text_sha256": "6fbe9190c415e8601173406256971d856019e56e69d436fa041da2947d679449",
+      "verified_pdf_pages": [
+        48
+      ],
+      "image_pages": [
+        48
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 48,
+          "line_start": 10,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Kewenangan penuntutan dinyatakan gugur jika:\na. ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap terhadap Setiap Orang atas perkara yang sama;\nb. tersangka atau terdakwa meninggal dunia;\nc. kedaluwarsa;\nd. maksimum pidana denda dibayar dengan sukarela bagi Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II;\ne. maksimum pidana denda kategori IV dibayar dengan sukarela bagi Tindak Pidana yang diancam dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III;\nf. ditariknya pengaduan bagi Tindak Pidana aduan;\ng. telah ada penyelesaian di luar proses peradilan sebagaimana diatur dalam Undang-Undang; atau\nh. diberikannya amnesti atau abolisi.\n(2) Ketentuan mengenai gugurnya kewenangan penuntutan bagi Korporasi memperhatikan ketentuan sebagaimana dimaksud dalam Pasal 121.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.48 menunjukkan Pasal 132 Ayat (1)–(2) lengkap. Label ayat dan huruf a–h diperiksa; kandidat memiliki OCR rusak pada angka 1 dan label Ayat (2). Locator alignment audit matched 0.983 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-133",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        48,
+        49
+      ],
+      "expected_before_text_sha256": "bd402f01abe043246c7fefbe0bc6ba364ed2f315ee3e5bb91f4e6be501d510ae",
+      "verified_pdf_pages": [
+        48,
+        49
+      ],
+      "image_pages": [
+        48,
+        49
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 48,
+          "line_start": 31,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 49,
+          "line_start": 8,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "(1) Pidana denda sebagaimana dimaksud dalam Pasal 132 ayat (1) huruf d dan huruf e serta biaya yang telah dikeluarkan jika penuntutan telah dimulai, dibayarkan kepada Pejabat yang berwenang dalam jangka waktu yang telah ditetapkan.\n(2) Jika diancamkan pula pidana tambahan berupa perampasan Barang atau tagihan, Barang dan/atau tagihan yang dirampas harus diserahkan atau harus dibayar menurut taksiran Pejabat sebagaimana dimaksud pada ayat (1) dalam hal Barang dan/atau tagihan tersebut sudah tidak berada dalam kekuasaan terpidana.\n(3) Jika pidana diperberat karena pengulangan, pemberatan tersebut tetap berlaku sekalipun kewenangan menuntut pidana terhadap Tindak Pidana yang dilakukan lebih dahulu gugur berdasarkan ketentuan sebagaimana dimaksud dalam Pasal 132 ayat (1) huruf d dan huruf e.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.48–49 menunjukkan Pasal 133 Ayat (1)–(3) lengkap dan lintas halaman. Ayat (3) berlanjut dari p.48 ke p.49; artefak gambar/footer dari kandidat dikeluarkan. Locator alignment audit matched 0.982 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-134",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        49
+      ],
+      "expected_before_text_sha256": "2826d50ef5e3fa8d0bfe692a6d64fdf351e3035062dbc65921f2b6f25ec9556a",
+      "verified_pdf_pages": [
+        49
+      ],
+      "image_pages": [
+        49
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 49,
+          "line_start": 16,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Seseorang tidak dapat dituntut untuk kedua kalinya dalam 1 (satu) perkara yang sama jika untuk perkara tersebut telah ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.49 mengonfirmasi bunyi Pasal 134 lengkap; batas unit berada sebelum Pasal 135. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-135",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        49
+      ],
+      "expected_before_text_sha256": "171a461ebd76a6eecbc81f7a8f47d125f0d1ce6f137f7639b2bea921c6b4f83d",
+      "verified_pdf_pages": [
+        49
+      ],
+      "image_pages": [
+        49
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 49,
+          "line_start": 22,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Jika putusan sebagaimana dimaksud dalam Pasal 134 berasal dari pengadilan luar negeri, terhadap Setiap Orang yang melakukan Tindak Pidana yang sama tidak boleh diadakan penuntutan dalam hal:\na. putusan bebas dari tuduhan atau lepas dari segala tuntutan hukum; atau\nb. putusan berupa pemidanaan dan pidananya telah dijalani seluruhnya, telah diberi ampun, atau pelaksanaan pidana tersebut kedaluwarsa.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.49 menunjukkan Pasal 135 lengkap dengan huruf a–b. Pemenggalan baris dinormalisasi dan unit dibatasi sebelum Pasal 136. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-136",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        49,
+        50
+      ],
+      "expected_before_text_sha256": "31d50dfb07466e1ba138dabb9e3a5ab0d67d4b37e3dc2c8576dae8ebed79f682",
+      "verified_pdf_pages": [
+        49,
+        50
+      ],
+      "image_pages": [
+        49,
+        50
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 49,
+          "line_start": 33,
+          "line_end": 50
+        },
+        {
+          "pdf_page": 50,
+          "line_start": 2,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "(1) Kewenangan penuntutan dinyatakan gugur karena kedaluwarsa apabila:\na. setelah melampaui waktu 3 (tiga) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 1 (satu) tahun dan/atau hanya denda paling banyak kategori III;\nb. setelah melampaui waktu 6 (enam) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 1 (satu) tahun dan paling lama 3 (tiga) tahun;\nc. setelah melampaui waktu 12 (dua belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 3 (tiga) tahun dan paling lama 7 (tujuh) tahun;\nd. setelah melampaui waktu 18 (delapan belas) tahun untuk Tindak Pidana yang diancam dengan pidana penjara di atas 7 (tujuh) tahun dan paling lama 15 (lima belas) tahun; dan\ne. setelah melampaui waktu 20 (dua puluh) tahun untuk Tindak Pidana yang diancam dengan pidana penjara paling lama 20 (dua puluh) tahun, pidana penjara seumur hidup, atau pidana mati.\n(2) Dalam hal Tindak Pidana dilakukan oleh Anak, tenggang waktu gugurnya kewenangan untuk menuntut karena kedaluwarsa sebagaimana dimaksud pada ayat (1) dikurangi menjadi 1/3 (satu per tiga).",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.49–50 menunjukkan Pasal 136 Ayat (1) huruf a–e dan Ayat (2) lengkap. Huruf e berlanjut ke p.50; kandidat OCR salah pada beberapa huruf/angka serta label Ayat (2). Locator alignment audit matched 0.983 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-137",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        50
+      ],
+      "expected_before_text_sha256": "a8b6fe77216636ae3d2adbe6b8c4bf2dc812537977df9336475cec4b4cf133d4",
+      "verified_pdf_pages": [
+        50
+      ],
+      "image_pages": [
+        50
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 50,
+          "line_start": 12,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Jangka waktu kedaluwarsa dihitung mulai keesokan hari setelah perbuatan dilakukan, kecuali bagi:\na. Tindak Pidana pemalsuan dan Tindak Pidana perusakan mata uang, kedaluwarsa dihitung mulai keesokan harinya setelah Barang yang dipalsukan atau mata uang yang dirusak digunakan; atau\nb. Tindak Pidana sebagaimana dimaksud dalam Pasal 450, Pasal 451, dan Pasal 452 kedaluwarsa dihitung mulai keesokan harinya setelah Korban Tindak Pidana dilepaskan atau mati sebagai akibat langsung dari Tindak Pidana tersebut.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.50 mengonfirmasi Pasal 137 lengkap dengan huruf a–b. Kandidat OCR salah membaca ‘Jangka waktu’ dan ‘dilakukan’; ejaan serta rujukan Pasal 450–452 dicocokkan langsung. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-138",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        50
+      ],
+      "expected_before_text_sha256": "ae3db12570a49f70e5d704af28139aafd76d0110a0820caa0431c9b269c808be",
+      "verified_pdf_pages": [
+        50
+      ],
+      "image_pages": [
+        50
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 50,
+          "line_start": 25,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "(1) Tindakan penuntutan Tindak Pidana menghentikan tenggang waktu kedaluwarsa.\n(2) Penghentian tenggang waktu kedaluwarsa sebagaimana dimaksud pada ayat (1) dihitung keesokan hari setelah tersangka atau terdakwa mengetahui atau diberitahukan mengenai penuntutan terhadap dirinya yang dilakukan sesuai dengan ketentuan peraturan perundang-undangan.\n(3) Setelah kedaluwarsa dihentikan karena tindakan penuntutan, mulai diberlakukan tenggang waktu kedaluwarsa baru.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.50 menunjukkan Pasal 138 Ayat (1)–(3) lengkap. Kandidat salah OCR pada label Ayat (1); ejaan dan urutan teks dicocokkan dengan citra. Locator alignment audit matched 0.981 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-139",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        50,
+        51
+      ],
+      "expected_before_text_sha256": "eef586b37879a3ac8d2551839d5500f07c5eac8d5227dac1befab4b3449ae3b1",
+      "verified_pdf_pages": [
+        50
+      ],
+      "image_pages": [
+        50
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 50,
+          "line_start": 38,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Apabila penuntutan dihentikan untuk sementara waktu karena ada sengketa hukum yang harus diputuskan lebih dahulu, tenggang waktu kedaluwarsa penuntutan menjadi tertunda sampai sengketa tersebut mendapatkan putusan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.50 menunjukkan Pasal 139 selesai di p.50. Kandidat memasukkan heading ‘Bagian Kedua Gugurnya Kewenangan Pelaksanaan Pidana’ dan p.51; p.51 disertakan hanya sebagai konteks batas. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-140",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        51
+      ],
+      "expected_before_text_sha256": "55e0224a64fc543fcaa2f48328fc6e4f5695954f4b5584cb90f725ea1355939a",
+      "verified_pdf_pages": [
+        51
+      ],
+      "image_pages": [
+        51
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 10,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Kewenangan pelaksanaan pidana dinyatakan gugur, jika:\na. terpidana meninggal dunia;\nb. kedaluwarsa;\nc. terpidana mendapat grasi atau amnesti; atau\nd. penyerahan untuk pelaksanaan pidana ke negara lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.51 menunjukkan Pasal 140 lengkap dengan huruf a–d. Ejaan dan tanda baca disalin sesuai citra. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-141",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        51
+      ],
+      "expected_before_text_sha256": "9ec6a6cde7d7524d310827f482dedf6fb5ba6d495de92560cec8a72395a49ab3",
+      "verified_pdf_pages": [
+        51
+      ],
+      "image_pages": [
+        51
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 51,
+          "line_start": 16,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Jika terpidana meninggal dunia, pidana perampasan Barang tertentu dan/atau tagihan yang telah disita tetap dapat dilaksanakan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.51 mengonfirmasi bunyi Pasal 141 lengkap; batas unit berada sebelum Pasal 142. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    }
+  ]
+}

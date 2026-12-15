@@ -1,0 +1,30 @@
+{
+  "batch_id": "recuration-v2-uu2023-p139-149-sexuality-neglect-defamation-source-review-2026-12-15-v1",
+  "batch_sha256": "430c76c0d3937aba9dcf40197e0e7d5876a67e37c6a647057c8173e6b91e9870",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages139_149_sexuality_neglect_defamation_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-405",
+    "UU-1-2023:pasal-407",
+    "UU-1-2023:pasal-411",
+    "UU-1-2023:pasal-415",
+    "UU-1-2023:pasal-416",
+    "UU-1-2023:pasal-418",
+    "UU-1-2023:pasal-423",
+    "UU-1-2023:pasal-424",
+    "UU-1-2023:pasal-425",
+    "UU-1-2023:pasal-426",
+    "UU-1-2023:pasal-427",
+    "UU-1-2023:pasal-429",
+    "UU-1-2023:pasal-432",
+    "UU-1-2023:pasal-433",
+    "UU-1-2023:pasal-434"
+  ],
+  "unit_count": 15,
+  "scope_sha256_after_registration": "ec33101c26f6abae2b786930ee28708b79f3d56f45d5c2e83d910c41ca347561",
+  "status_counts_after_registration": {
+    "verified_source": 1673,
+    "needs_review": 86
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

@@ -1,0 +1,23 @@
+{
+  "batch_id": "recuration-v2-uu2023-p060-092-boundary-and-ocr-source-review-2026-12-15-v1",
+  "batch_sha256": "a8625c107c5365727f8cb76d91a5e9468c9d8ce992b8950b6f1082792d60a448",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages060_092_boundary_ocr_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-190",
+    "UU-1-2023:pasal-209",
+    "UU-1-2023:pasal-223",
+    "UU-1-2023:pasal-252",
+    "UU-1-2023:pasal-264",
+    "UU-1-2023:pasal-270",
+    "UU-1-2023:pasal-271",
+    "UU-1-2023:pasal-279"
+  ],
+  "unit_count": 8,
+  "scope_sha256_after_registration": "d5acc998c43ed54b77efa0537bd056a6bbbac6323e14f385c46b3a2c1579d8a0",
+  "status_counts_after_registration": {
+    "verified_source": 1711,
+    "needs_review": 48
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

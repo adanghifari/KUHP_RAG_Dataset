@@ -1,0 +1,30 @@
+{
+  "batch_id": "recuration-v2-uu2023-explanations-p240-256-source-review-2026-12-15-v1",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_explanations_p240_256_source_review_2026-12-15_v1.json",
+  "batch_sha256": "25f957174ca47e21c34914596a32b778bccff7980ec9180feca80944fae877cf",
+  "unit_ids": [
+    "UU-1-2023:penjelasan:pasal-1:ayat-2",
+    "UU-1-2023:penjelasan:pasal-3:ayat-7",
+    "UU-1-2023:penjelasan:pasal-7",
+    "UU-1-2023:penjelasan:pasal-9",
+    "UU-1-2023:penjelasan:pasal-20:huruf-c",
+    "UU-1-2023:penjelasan:pasal-21:ayat-3",
+    "UU-1-2023:penjelasan:pasal-25:ayat-3",
+    "UU-1-2023:penjelasan:pasal-28",
+    "UU-1-2023:penjelasan:pasal-36:ayat-2",
+    "UU-1-2023:penjelasan:pasal-37:huruf-a",
+    "UU-1-2023:penjelasan:pasal-42:huruf-a",
+    "UU-1-2023:penjelasan:pasal-42:huruf-b",
+    "UU-1-2023:penjelasan:pasal-46",
+    "UU-1-2023:penjelasan:pasal-47",
+    "UU-1-2023:penjelasan:pasal-50",
+    "UU-1-2023:penjelasan:pasal-54:ayat-2",
+    "UU-1-2023:penjelasan:pasal-55",
+    "UU-1-2023:penjelasan:pasal-71:ayat-1",
+    "UU-1-2023:penjelasan:pasal-72:ayat-1"
+  ],
+  "unit_count": 19,
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "status": "registered_append_only",
+  "registered_at": "2026-12-15"
+}

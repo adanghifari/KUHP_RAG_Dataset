@@ -1,0 +1,20 @@
+{
+  "batch_id": "recuration-v2-uu2023-p162-165-assault-sexual-violence-2026-12-15-v1",
+  "batch_sha256": "bf84251fa9cd01a9d5036ee89fc9e37a17fe3f9b29db4f2913a8c4f6f9620574",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages162_165_assault_rape_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-468",
+    "UU-1-2023:pasal-469",
+    "UU-1-2023:pasal-470",
+    "UU-1-2023:pasal-472",
+    "UU-1-2023:pasal-473"
+  ],
+  "unit_count": 5,
+  "scope_sha256_after_registration": "ab00e12ac35ac4605a7ee0c834d4da51a6e730a18265f6a35c17cba4ee51e16a",
+  "status_counts_after_registration": {
+    "verified_source": 1619,
+    "needs_review": 140
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

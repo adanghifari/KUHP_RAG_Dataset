@@ -1,0 +1,1320 @@
+{
+  "batch_id": "session01-ord017-066-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:43:29+07:00",
+  "review_method": "Archived Sesi 1 drafts document a single-pass direct visual source review with candidate text visible. This batch carries forward that reviewed transcription and image evidence. Current preparation performs conservative locator alignment to PyMuPDF page lines and excludes low-confidence/stale rows. It is not a blind re-transcription or an independent second review; no legal-effect review was performed.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session01_ord017-066_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 11,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p011-200dpi.png",
+      "image_sha256": "30bc43ca10168bb04452b05715b1d66d5f043793228edec691bc412b24ccf68b"
+    },
+    {
+      "pdf_page": 12,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p012-200dpi.png",
+      "image_sha256": "2deef4d07a794be7b4eddc6cc516860678903fd01fafdf1689a94d3ad522c782"
+    },
+    {
+      "pdf_page": 13,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p013-200dpi.png",
+      "image_sha256": "531096712966c361b426abbb4c32717b3a49dd76f76e4b81e70f87d11bb3cf71"
+    },
+    {
+      "pdf_page": 14,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p014-200dpi.png",
+      "image_sha256": "d64fd1caf8b061acdfa426b0050141f77ac22a0f4b31644906b36e11ea5e2796"
+    },
+    {
+      "pdf_page": 15,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p015-200dpi.png",
+      "image_sha256": "7f40f15983fa90193f96eba24ddc55d4b5487efd9d01aad4483aaab2e8e6742a"
+    },
+    {
+      "pdf_page": 16,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p016-200dpi.png",
+      "image_sha256": "593f056d9d9b3f493cbcf0b3b150c6ccf0938070876513d40926b7ffe9a88045"
+    },
+    {
+      "pdf_page": 17,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p017-200dpi.png",
+      "image_sha256": "c3e46bf407fe05a9a03dac82e3b8cc7fe1395d35dee56d26abcb71d063064ac6"
+    },
+    {
+      "pdf_page": 18,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p018-200dpi.png",
+      "image_sha256": "e0e36b0c007c2ff70a562c34e5c929925614d48863b7446f9d603afb3a4a3b1f"
+    },
+    {
+      "pdf_page": 19,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p019-200dpi.png",
+      "image_sha256": "92a5d6b209b651f287d0212b29c84331e7bd761ee45a2cf7c40ba63dff0a1d88"
+    },
+    {
+      "pdf_page": 20,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p020-200dpi.png",
+      "image_sha256": "89ebfa161196f99b61aa3223bd36a1033e3203c24301b45810b3a15dfbe19d0f"
+    },
+    {
+      "pdf_page": 21,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p021-200dpi.png",
+      "image_sha256": "cc8395c172409d17909cb52289db12c91b9ef6838c150384e08eaec9976e586b"
+    },
+    {
+      "pdf_page": 22,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p022-200dpi.png",
+      "image_sha256": "76e92b30607ad27c613064161956a9dc0935a74cc6c8a96cdd941fe88c736a0b"
+    },
+    {
+      "pdf_page": 23,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p023-200dpi.png",
+      "image_sha256": "c8b9ea8c37421fba81e06a05464e7260622539d10f78f3571d9a916e94d32535"
+    },
+    {
+      "pdf_page": 24,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p024-200dpi.png",
+      "image_sha256": "d3cc680a36f3a8a4dd10414318c4863f92962251fd1182429e06458ca8953f52"
+    },
+    {
+      "pdf_page": 25,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p025-200dpi.png",
+      "image_sha256": "44ceae7442a3e05bd8f66f112f060694ddcc70b05dafae736d6666ccafe51e26"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-21",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        11
+      ],
+      "expected_before_text_sha256": "783a0bffa0349d5cbcca6b5c0661e47c384cc70331508403b22c08ba3b06b535",
+      "verified_pdf_pages": [
+        11
+      ],
+      "image_pages": [
+        11
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 11,
+          "line_start": 6,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "(1) Setiap Orang dipidana sebagai pembantu Tindak Pidana jika dengan sengaja:\na. memberi kesempatan, sarana, atau keterangan untuk melakukan Tindak Pidana; atau\nb. memberi bantuan pada waktu Tindak Pidana dilakukan.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku untuk pembantuan melakukan Tindak Pidana yang hanya diancam dengan pidana denda paling banyak kategori II.\n(3) Pidana untuk pembantuan melakukan Tindak Pidana paling banyak 2/3 (dua per tiga) dari maksimum ancaman pidana pokok untuk Tindak Pidana yang bersangkutan.\n(4) Pembantuan melakukan Tindak Pidana yang diancam dengan pidana mati atau pidana penjara seumur hidup, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(5) Pidana tambahan untuk pembantuan melakukan Tindak Pidana sama dengan pidana tambahan untuk Tindak Pidana yang bersangkutan.",
+      "finding": "Prior Sesi 1 visual finding(s): Kandidat memuat karakter rusak pada \"sarana\", salah baca label ayat (2) dan (4), serta angka 2/3 dan \"ancaman\" salah OCR. Bunyi terlihat lengkap pada p.11. Locator alignment audit matched 0.950 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-23",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        11,
+        12
+      ],
+      "expected_before_text_sha256": "10ee087e83a3609b49c5c9ef779d4b6229e63ead36468b42b0335b4bad1ee352",
+      "verified_pdf_pages": [
+        11,
+        12
+      ],
+      "image_pages": [
+        11,
+        12
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 11,
+          "line_start": 38,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 12,
+          "line_start": 3,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Pengulangan Tindak Pidana terjadi jika Setiap Orang:\na. melakukan Tindak Pidana kembali dalam waktu 5 (lima) tahun setelah menjalani seluruh atau sebagian pidana pokok yang dijatuhkan atau pidana pokok yang dijatuhkan telah dihapuskan; atau\nb. pada waktu melakukan Tindak Pidana, kewajiban menjalani pidana pokok yang dijatuhkan terdahulu belum kedaluwarsa.\n(2) Tindak Pidana sebagaimana dimaksud pada ayat (1) mencakup Tindak Pidana yang diancam dengan pidana minimum khusus, pidana penjara 4 (empat) tahun atau lebih, atau pidana denda paling sedikit kategori III.\n(3) Ketentuan sebagaimana dimaksud pada ayat (1) juga berlaku untuk Tindak Pidana mengenai penganiayaan.",
+      "finding": "Prior Sesi 1 visual finding(s): Kandidat salah baca label (1) dan kata \"mencakup\"; heading Paragraf 7 bukan bagian Pasal 23. Bunyi pasal berlanjut dari p.11 ke p.12. Locator alignment audit matched 0.979 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-24",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        12
+      ],
+      "expected_before_text_sha256": "7a5f8b9c4a90d97584875090721a19df337b872a4f3f3e7829eb89c4f5068c54",
+      "verified_pdf_pages": [
+        12
+      ],
+      "image_pages": [
+        12
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 12,
+          "line_start": 17,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "(1) Dalam hal tertentu, pelaku Tindak Pidana hanya dapat dituntut atas dasar pengaduan.\n(2) Tindak Pidana aduan harus ditentukan secara tegas dalam Undang-Undang.",
+      "finding": "Prior Sesi 1 visual finding(s): Label (2) pada kandidat terbaca (21); bunyi Pasal 24 lengkap pada p.12. Locator alignment audit matched 0.958 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-25",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        12,
+        13
+      ],
+      "expected_before_text_sha256": "f146b412e84cf408b82a12d16cb250a2b0c375deb37c712bf744c482f8dcd6c8",
+      "verified_pdf_pages": [
+        12
+      ],
+      "image_pages": [
+        12
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 12,
+          "line_start": 23,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "(1) Dalam hal Korban Tindak Pidana aduan belum berumur 16 (enam belas) tahun, yang berhak mengadu merupakan Orang Tua atau walinya.\n(2) Dalam hal Orang Tua atau wali sebagaimana dimaksud pada ayat (1) tidak ada atau Orang Tua atau wali itu sendiri yang harus diadukan, pengaduan dilakukan oleh keluarga sedarah dalam garis lurus.\n(3) Dalam hal keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.\n(4) Dalam hal Korban Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak memiliki Orang Tua, wali, atau keluarga sedarah dalam garis lurus ke atas ataupun menyamping sampai derajat ketiga, pengaduan dilakukan oleh diri sendiri dan/atau pendamping.",
+      "finding": "Prior Sesi 1 visual finding(s): Kandidat salah baca \"Orang Tua\", label ayat (2), dan \"derajat\"; Pasal 25 lengkap terlihat pada p.12. Usulan locator dipersempit dari p.12–13 ke p.12. Locator alignment audit matched 0.940 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-26",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        13
+      ],
+      "expected_before_text_sha256": "413a930e3e675830768a395f41b37989886eb2b6cfd4558a1acc876ac0d73d8d",
+      "verified_pdf_pages": [
+        13
+      ],
+      "image_pages": [
+        13
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_start": 5,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "(1) Dalam hal Korban Tindak Pidana aduan berada di bawah pengampuan, yang berhak mengadu merupakan pengampunya, kecuali bagi Korban Tindak Pidana aduan yang berada dalam pengampuan karena boros.\n(2) Dalam hal pengampu sebagaimana dimaksud pada ayat (1) tidak ada atau pengampu itu sendiri yang harus diadukan, pengaduan dilakukan oleh suami atau istri Korban atau keluarga sedarah dalam garis lurus.\n(3) Dalam hal suami atau istri Korban atau keluarga sedarah dalam garis lurus sebagaimana dimaksud pada ayat (2) tidak ada, pengaduan dilakukan oleh keluarga sedarah dalam garis menyamping sampai derajat ketiga.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.13 menunjukkan tiga ayat lengkap. Kandidat salah membaca label ayat (2) dan (3) sebagai (21), salah baca “harus”, dan batas unit berhenti di p.13. Locator alignment audit matched 0.967 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-27",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        13
+      ],
+      "expected_before_text_sha256": "db113b2db0e0aa6d72f384c7531aca7d76e202a4218fd84a5a5526607b4759c3",
+      "verified_pdf_pages": [
+        13
+      ],
+      "image_pages": [
+        13
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_start": 19,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Dalam hal Korban Tindak Pidana aduan meninggal dunia, pengaduan dapat dilakukan oleh Orang Tua, anak, suami, atau istri Korban, kecuali jika Korban sebelumnya secara tegas tidak menghendaki adanya penuntutan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.13 mengonfirmasi teks lengkap; kandidat salah membaca “Orang Tua”. Locator alignment audit matched 0.966 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-28",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        13
+      ],
+      "expected_before_text_sha256": "636fabd63e8cec22fb47f2433e792592acb273c86f36b43fe8cc6c03ae1121fc",
+      "verified_pdf_pages": [
+        13
+      ],
+      "image_pages": [
+        13
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_start": 25,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Pengaduan dilakukan dengan cara menyampaikan pemberitahuan dan permohonan untuk dituntut.\n(2) Pengaduan sebagaimana dimaksud pada ayat (1) diajukan secara lisan atau tertulis kepada Pejabat yang berwenang.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.13 menunjukkan Ayat (1) dan (2). Text layer mencampurkan fragmen nomor/teks sehingga label Ayat (2) perlu dibaca dari gambar. Locator alignment audit matched 0.926 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-29",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        13,
+        14
+      ],
+      "expected_before_text_sha256": "5abc5ba848c5e09a204ab18ad9ed09dd8ba844aefb9ca83c453168055f0f78e9",
+      "verified_pdf_pages": [
+        13,
+        14
+      ],
+      "image_pages": [
+        13,
+        14
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 13,
+          "line_start": 32,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 14,
+          "line_start": 3,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "(1) Pengaduan harus diajukan dalam tenggang waktu:\na. 6 (enam) Bulan terhitung sejak tanggal orang yang berhak mengadu mengetahui adanya Tindak Pidana jika yang berhak mengadu bertempat tinggal di wilayah Negara Kesatuan Republik Indonesia; atau\nb. 9 (sembilan) Bulan terhitung sejak tanggal orang yang berhak mengadu mengetahui adanya Tindak Pidana jika yang berhak mengadu bertempat tinggal di luar wilayah Negara Kesatuan Republik Indonesia.\n(2) Jika yang berhak mengadu lebih dari 1 (satu) orang, tenggang waktu sebagaimana dimaksud pada ayat (1) dihitung sejak tanggal masing-masing pengadu mengetahui adanya Tindak Pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.13–14 menunjukkan Ayat (1) huruf a–b dan kelanjutan Ayat (2). p.13 memiliki cue “(2) Jika ...” saja; bunyi Ayat (2) berada pada p.14. Header/nomor halaman dan artefak tidak termasuk teks. Locator alignment audit matched 0.989 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-30",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        14
+      ],
+      "expected_before_text_sha256": "047d4928dd5cbbd750309d49e694ccc7a38ab0f5070cfaa80d7d57d68a41f34e",
+      "verified_pdf_pages": [
+        14
+      ],
+      "image_pages": [
+        14
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "(1) Pengaduan dapat ditarik kembali oleh pengadu dalam waktu 3 (tiga) Bulan terhitung sejak tanggal pengaduan diajukan.\n(2) Pengaduan yang ditarik kembali tidak dapat diajukan lagi.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.14 menunjukkan dua ayat lengkap; kandidat mengandung salah baca label Ayat (2) dan membuntutkan heading Paragraf 8 yang bukan bagian Pasal 30. Locator alignment audit matched 0.962 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-31",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        14
+      ],
+      "expected_before_text_sha256": "9c1dfedd2212c88f79867dc2afce46c22dca7737cd1273d30f13c316c9b93417",
+      "verified_pdf_pages": [
+        14
+      ],
+      "image_pages": [
+        14
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_start": 19,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan ketentuan peraturan perundang-undangan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.14 mengonfirmasi teks dan batas Pasal 31; heading pasal berikutnya tidak tercakup. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-32",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        14
+      ],
+      "expected_before_text_sha256": "7227e03dec6d7faab6d50a584926dd9d75dc97d720383c7c8324e7be8ca5a8ff",
+      "verified_pdf_pages": [
+        14
+      ],
+      "image_pages": [
+        14
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_start": 24,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan untuk melaksanakan perintah jabatan dari Pejabat yang berwenang.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.14 mengonfirmasi bunyi Pasal 32 dan batasnya. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-34",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        14,
+        15
+      ],
+      "expected_before_text_sha256": "2463050ddc535f9962a153b2a2c7998d6f4badbae8919762645e3d5e6267730f",
+      "verified_pdf_pages": [
+        14
+      ],
+      "image_pages": [
+        14
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 14,
+          "line_start": 35,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "Setiap Orang yang terpaksa melakukan perbuatan yang dilarang tidak dipidana, jika perbuatan tersebut dilakukan karena pembelaan terhadap serangan atau ancaman serangan seketika yang melawan hukum terhadap diri sendiri atau orang lain, kehormatan dalam arti kesusilaan, atau harta benda sendiri atau orang lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.14 menunjukkan Pasal 34 lengkap. “ancarnan” pada kandidat adalah salah OCR; p.15 hanya cue Pasal 35 dan bukan bagian Pasal 34. Locator alignment audit matched 0.976 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-35",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        15
+      ],
+      "expected_before_text_sha256": "89e9003c9e545257c57f9a84cb097725a017ee398f7403c58ee23f2ff485479a",
+      "verified_pdf_pages": [
+        15
+      ],
+      "image_pages": [
+        15
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_start": 10,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Ketiadaan sifat melawan hukum dari Tindak Pidana sebagaimana dimaksud dalam Pasal 12 ayat (2) merupakan alasan pembenar.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.15 mengonfirmasi bunyi Pasal 35. Heading Bagian Kedua dan Paragraf 1 setelahnya bukan bagian pasal. Locator alignment audit matched 0.941 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-36",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        15
+      ],
+      "expected_before_text_sha256": "fe8c552bb9560e0fe435523c80f76d061b8e976f30de3b9261f72db82af022a2",
+      "verified_pdf_pages": [
+        15
+      ],
+      "image_pages": [
+        15
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_start": 21,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "(1) Setiap Orang hanya dapat dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan dengan sengaja atau karena kealpaan.\n(2) Perbuatan yang dapat dipidana merupakan Tindak Pidana yang dilakukan dengan sengaja, sedangkan Tindak Pidana yang dilakukan karena kealpaan dapat dipidana jika secara tegas ditentukan dalam peraturan perundang-undangan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.15 mengonfirmasi dua ayat lengkap. Kandidat salah membaca label Ayat (2) sebagai (21); teks berakhir pada p.15. Locator alignment audit matched 0.978 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-37",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        15
+      ],
+      "expected_before_text_sha256": "39eb126455565344e7a694047643427c0190cb347aeea7bbec88fc210c0e5f69",
+      "verified_pdf_pages": [
+        15
+      ],
+      "image_pages": [
+        15
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_start": 31,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Dalam hal ditentukan oleh Undang-Undang, Setiap Orang dapat:\na. dipidana semata-mata karena telah dipenuhinya unsur-unsur Tindak Pidana tanpa memperhatikan adanya kesalahan; atau\nb. dimintai pertanggungjawaban atas Tindak Pidana yang dilakukan oleh orang lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.15 menunjukkan dua huruf lengkap. Kandidat salah OCR pada kata “pertanggungjawaban”; pemenggalan baris “unsur-unsur” dipertahankan sebagai kata berhubung sesuai cetakan. Locator alignment audit matched 0.972 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-38",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        15
+      ],
+      "expected_before_text_sha256": "dd1b92cf82b250db64daae6268e233379d916742bde5f1c5ea4e72f60c621671",
+      "verified_pdf_pages": [
+        15
+      ],
+      "image_pages": [
+        15
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_start": 40,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental dan/atau disabilitas intelektual dapat dikurangi pidananya dan/atau dikenai tindakan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.15 mengonfirmasi bunyi Pasal 38 lengkap dan batasnya. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-39",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        15,
+        16
+      ],
+      "expected_before_text_sha256": "bbb8e9fa757a6a7267ff3e717079244b99576806d9ecec24e8ca4561ed7ddfd1",
+      "verified_pdf_pages": [
+        15
+      ],
+      "image_pages": [
+        15
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 15,
+          "line_start": 45,
+          "line_end": 49
+        }
+      ],
+      "verified_text": "Setiap Orang yang pada waktu melakukan Tindak Pidana menyandang disabilitas mental yang dalam keadaan kekambuhan akut dan disertai gambaran psikotik dan/atau disabilitas intelektual derajat sedang atau berat tidak dapat dijatuhi pidana, tetapi dapat dikenai tindakan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.15 menunjukkan Pasal 39 lengkap sampai “dikenai tindakan”. “Paragraf 2 ...” adalah cue heading berikutnya dan kandidat scope p.16 tidak diperlukan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-41",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        16
+      ],
+      "expected_before_text_sha256": "b3fff25dbdd190a49df0720856038a4af09ec133285d3821f2310853d016533b",
+      "verified_pdf_pages": [
+        16
+      ],
+      "image_pages": [
+        16
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 16,
+          "line_start": 15,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Dalam hal anak yang belum berumur 12 (dua belas) tahun melakukan atau diduga melakukan Tindak Pidana, penyidik, pembimbing kemasyarakatan, dan pekerja sosial profesional mengambil keputusan untuk:\na. menyerahkan kembali kepada Orang Tua/wali; atau\nb. mengikutsertakan dalam program pendidikan, pembinaan, dan pembimbingan di instansi pemerintah atau lembaga penyelenggaraan kesejahteraan sosial di instansi yang menangani bidang kesejahteraan sosial, baik pada tingkat pusat maupun daerah, paling lama 6 (enam) Bulan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.16 mengonfirmasi dua opsi. Kandidat salah baca “Orang Tua/wali”; seluruh butir b terbaca lengkap pada p.16. Locator alignment audit matched 0.985 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-42",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        16
+      ],
+      "expected_before_text_sha256": "820d7c9b4bee4169b804b0a57226ac8ea2bc65b2aba8dce90e06ac9a00af762d",
+      "verified_pdf_pages": [
+        16
+      ],
+      "image_pages": [
+        16
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 16,
+          "line_start": 28,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan Tindak Pidana tidak dipidana karena:\na. dipaksa oleh kekuatan yang tidak dapat ditahan; atau\nb. dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.16 mengonfirmasi dua alasan. Kandidat salah OCR pada “ancaman”. Locator alignment audit matched 0.967 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-43",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        16
+      ],
+      "expected_before_text_sha256": "2c6bdf362efc7a90e025751df74026ef92665651a6d6ad995b64f312d633474b",
+      "verified_pdf_pages": [
+        16
+      ],
+      "image_pages": [
+        16
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 16,
+          "line_start": 35,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan pembelaan terpaksa yang melampaui batas yang langsung disebabkan keguncangan jiwa yang hebat karena serangan atau ancaman serangan seketika yang melawan hukum, tidak dipidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.16 mengonfirmasi teks lengkap. Kandidat salah OCR pada “serangan”. Locator alignment audit matched 0.963 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-44",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        16,
+        17
+      ],
+      "expected_before_text_sha256": "07b9b42eec124652b3381a4b03937e4535c69304ca62171880ca58b5cf5999f5",
+      "verified_pdf_pages": [
+        16
+      ],
+      "image_pages": [
+        16
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 16,
+          "line_start": 41,
+          "line_end": 45
+        }
+      ],
+      "verified_text": "Perintah jabatan yang diberikan tanpa wewenang tidak mengakibatkan hapusnya pidana, kecuali jika orang yang diperintahkan dengan iktikad baik mengira bahwa perintah tersebut diberikan dengan wewenang dan pelaksanaannya, termasuk dalam lingkup pekerjaannya.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.16 menunjukkan Pasal 44 berakhir dengan “lingkup pekerjaannya”. p.17 memulai Paragraf 3 dan Pasal 45; heading tersebut bukan bagian Pasal 44. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-45",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        17
+      ],
+      "expected_before_text_sha256": "e48542572037ea34e77e400a6b3e08cf73ebfa1efa98c54726cc541fd7f7b608",
+      "verified_pdf_pages": [
+        17
+      ],
+      "image_pages": [
+        17
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 17,
+          "line_start": 8,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Korporasi merupakan subjek Tindak Pidana.\n(2) Korporasi sebagaimana dimaksud pada ayat (1) mencakup badan hukum yang berbentuk perseroan terbatas, yayasan, koperasi, badan usaha milik negara, badan usaha milik daerah, atau yang disamakan dengan itu, serta perkumpulan baik yang berbadan hukum maupun tidak berbadan hukum, badan usaha yang berbentuk firma, persekutuan komanditer, atau yang disamakan dengan itu sesuai dengan ketentuan peraturan perundang-undangan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.17 menunjukkan dua ayat lengkap. Kandidat mengalami tabrakan OCR pada label Ayat (2) dan salah baca “firma”; label Ayat (2) dan rujukan ayat (1) dibaca dari citra. Locator alignment audit matched 0.952 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-46",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        17
+      ],
+      "expected_before_text_sha256": "3fdd68baf3bf15b5197e37321b879b86601aff631940e9325d1a5e5db03358f1",
+      "verified_pdf_pages": [
+        17
+      ],
+      "image_pages": [
+        17
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 17,
+          "line_start": 20,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Tindak Pidana oleh Korporasi merupakan Tindak Pidana yang dilakukan oleh pengurus yang mempunyai kedudukan fungsional dalam struktur organisasi Korporasi atau orang yang berdasarkan hubungan kerja atau berdasarkan hubungan lain yang bertindak untuk dan atas nama Korporasi atau bertindak demi kepentingan Korporasi, dalam lingkup usaha atau kegiatan Korporasi tersebut, baik secara sendiri-sendiri maupun bersama-sama.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.17 mengonfirmasi teks Pasal 46 lengkap dan batasnya. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-47",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        17
+      ],
+      "expected_before_text_sha256": "e857878803d0eaac16776dfe599cdfd5d0522a9ad98459c0a2e1de2bc6929df3",
+      "verified_pdf_pages": [
+        17
+      ],
+      "image_pages": [
+        17
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 17,
+          "line_start": 30,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Selain ketentuan sebagaimana dimaksud dalam Pasal 46, Tindak Pidana oleh Korporasi dapat dilakukan oleh pemberi perintah, pemegang kendali, atau pemilik manfaat Korporasi yang berada di luar struktur organisasi, tetapi dapat mengendalikan Korporasi.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.17 mengonfirmasi teks Pasal 47 lengkap dan batasnya. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-48",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        17,
+        18
+      ],
+      "expected_before_text_sha256": "ee5f6d8713ab7966d6a816a414f7215c68c99fc0ff13b90cecae036dbab229f9",
+      "verified_pdf_pages": [
+        17,
+        18
+      ],
+      "image_pages": [
+        17,
+        18
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 17,
+          "line_start": 37,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 18,
+          "line_start": 4,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Tindak Pidana oleh Korporasi sebagaimana dimaksud dalam Pasal 46 dan Pasal 47 dapat dipertanggungjawabkan, jika:\na. termasuk dalam lingkup usaha atau kegiatan sebagaimana ditentukan dalam anggaran dasar atau ketentuan lain yang berlaku bagi Korporasi;\nb. menguntungkan Korporasi secara melawan hukum;\nc. diterima sebagai kebijakan Korporasi;\nd. Korporasi tidak melakukan langkah-langkah yang diperlukan untuk melakukan pencegahan, mencegah dampak yang lebih besar dan memastikan kepatuhan terhadap ketentuan hukum yang berlaku guna menghindari terjadinya tindak pidana; dan/atau\ne. Korporasi membiarkan terjadinya tindak pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.17–18 mengonfirmasi Pasal 48 lintas halaman. Cue “c. diterima ...” pada p.17 dilanjutkan lengkap di p.18; header halaman dikeluarkan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-49",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        18
+      ],
+      "expected_before_text_sha256": "189707eba943f1c9686b612311426d549730eef1f9a29a512cc92fced9bba522",
+      "verified_pdf_pages": [
+        18
+      ],
+      "image_pages": [
+        18
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 18,
+          "line_start": 13,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Pertanggungjawaban atas Tindak Pidana oleh Korporasi sebagaimana dimaksud dalam Pasal 48 dikenakan terhadap Korporasi, pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.18 mengonfirmasi bunyi Pasal 49. Kandidat salah OCR pada “Pertanggungjawaban”; teks selesai di p.18. Locator alignment audit matched 0.964 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-50",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        18
+      ],
+      "expected_before_text_sha256": "2549d3ffe10e36e33edf7c28965a87a6024567291366db02051af68feb27b184",
+      "verified_pdf_pages": [
+        18
+      ],
+      "image_pages": [
+        18
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 18,
+          "line_start": 20,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Alasan pembenar dan alasan pemaaf yang dapat diajukan oleh pengurus yang mempunyai kedudukan fungsional, pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi dapat juga diajukan oleh Korporasi sepanjang alasan tersebut berhubungan langsung dengan Tindak Pidana yang didakwakan kepada Korporasi.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.18 mengonfirmasi teks Pasal 50 lengkap. Heading BAB III dan bagian/paragraph berikutnya yang ikut pada kandidat bukan bagian Pasal 50. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-51",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        18,
+        19
+      ],
+      "expected_before_text_sha256": "8451bc487824fb57c7d5af54d0ed9e23a42e408a31b3a3550032c9ac9da1d7c1",
+      "verified_pdf_pages": [
+        18,
+        19
+      ],
+      "image_pages": [
+        18,
+        19
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 18,
+          "line_start": 36,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 19,
+          "line_start": 4,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Pemidanaan bertujuan:\na. mencegah dilakukannya Tindak Pidana dengan menegakkan norma hukum demi pelindungan dan pengayoman masyarakat;\nb. memasyarakatkan terpidana dengan mengadakan pembinaan dan pembimbingan agar menjadi orang yang baik dan berguna;\nc. menyelesaikan konflik yang ditimbulkan akibat Tindak Pidana, memulihkan keseimbangan, serta mendatangkan rasa aman dan damai dalam masyarakat; dan\nd. menumbuhkan rasa penyesalan dan membebaskan rasa bersalah pada terpidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.18–19 mengonfirmasi empat tujuan dan kelanjutan huruf c–d. Kandidat salah OCR pada “memasyarakatkan”, “mengadakan”, dan “aman”; cue huruf c pada p.18 menandai kelanjutan ke p.19. Locator alignment audit matched 0.950 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-53",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        19
+      ],
+      "expected_before_text_sha256": "0bd1176a8e9e3a1d459bfed814c515c6b61e878cf1d2ce78cf77dad7893f5863",
+      "verified_pdf_pages": [
+        19
+      ],
+      "image_pages": [
+        19
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 19,
+          "line_start": 19,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "(1) Dalam mengadili suatu perkara pidana, hakim wajib menegakkan hukum dan keadilan.\n(2) Jika dalam menegakkan hukum dan keadilan sebagaimana dimaksud pada ayat (1) terdapat pertentangan antara kepastian hukum dan keadilan, hakim wajib mengutamakan keadilan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.19 menunjukkan Ayat (1) dan (2) lengkap. Kandidat mengulang fragmen akhir Ayat (1) dan salah baca label Ayat (2); duplikasi artefak dikeluarkan. Locator alignment audit matched 0.914 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-54",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        19,
+        20
+      ],
+      "expected_before_text_sha256": "ea7bb346ce256b5b5f1d53d93883792e234365c5a897224bea1b8894aaef2c1f",
+      "verified_pdf_pages": [
+        19,
+        20
+      ],
+      "image_pages": [
+        19,
+        20
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 19,
+          "line_start": 26,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 20,
+          "line_start": 10,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "(1) Dalam pemidanaan wajib dipertimbangkan:\na. bentuk kesalahan pelaku Tindak Pidana;\nb. motif dan tujuan melakukan Tindak Pidana;\nc. sikap batin pelaku Tindak Pidana;\nd. Tindak Pidana dilakukan dengan direncanakan atau tidak direncanakan;\ne. cara melakukan Tindak Pidana;\nf. sikap dan tindakan pelaku sesudah melakukan Tindak Pidana;\ng. riwayat hidup, keadaan sosial, dan keadaan ekonomi pelaku Tindak Pidana;\nh. pengaruh pidana terhadap masa depan pelaku Tindak Pidana;\ni. pengaruh Tindak Pidana terhadap Korban atau keluarga Korban;\nj. pemaafan dari Korban dan/atau keluarga Korban; dan/atau\nk. nilai hukum dan keadilan yang hidup dalam masyarakat.\n(2) Ringannya perbuatan, keadaan pribadi pelaku, atau keadaan pada waktu dilakukan Tindak Pidana serta yang terjadi kemudian dapat dijadikan dasar pertimbangan untuk tidak menjatuhkan pidana atau tidak mengenakan tindakan dengan mempertimbangkan segi keadilan dan kemanusiaan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.19–20 menunjukkan Ayat (1) huruf a–k dan Ayat (2) lengkap. Kandidat salah OCR pada “pelaku” dan menggabungkan label/teks list secara rusak; daftar bernomor dan kelanjutan halaman direkonstruksi dari citra. Locator alignment audit matched 0.992 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-55",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        20
+      ],
+      "expected_before_text_sha256": "109d173e32b515671197dbb8f401f24ab794f4588b86c12dbe64a0a3c2a28983",
+      "verified_pdf_pages": [
+        20
+      ],
+      "image_pages": [
+        20
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 20,
+          "line_start": 22,
+          "line_end": 26
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan Tindak Pidana tidak dibebaskan dari pertanggungjawaban pidana berdasarkan alasan peniadaan pidana jika orang tersebut telah dengan sengaja menyebabkan terjadinya keadaan yang dapat menjadi alasan peniadaan pidana tersebut.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.20 mengonfirmasi bunyi Pasal 55. Kandidat salah OCR pada “pertanggungjawaban”. Locator alignment audit matched 0.968 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-56",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        20,
+        21
+      ],
+      "expected_before_text_sha256": "7fffd67b853b170e7ec0a8afee87fa7c144837710dfdfbb04ff0e6554a07964b",
+      "verified_pdf_pages": [
+        20
+      ],
+      "image_pages": [
+        20
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 20,
+          "line_start": 29,
+          "line_end": 46
+        }
+      ],
+      "verified_text": "Dalam pemidanaan terhadap Korporasi wajib dipertimbangkan:\na. tingkat kerugian atau dampak yang ditimbulkan;\nb. tingkat keterlibatan pengurus yang mempunyai kedudukan fungsional Korporasi dan/atau peran pemberi perintah, pemegang kendali, dan/atau pemilik manfaat Korporasi;\nc. lamanya Tindak Pidana yang telah dilakukan;\nd. frekuensi Tindak Pidana oleh Korporasi;\ne. bentuk kesalahan Tindak Pidana;\nf. keterlibatan Pejabat;\ng. nilai hukum dan keadilan yang hidup dalam masyarakat;\nh. rekam jejak Korporasi dalam melakukan usaha atau kegiatan;\ni. pengaruh pemidanaan terhadap Korporasi; dan/atau\nj. kerja sama Korporasi dalam penanganan Tindak Pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.20 menunjukkan Pasal 56 lengkap sampai huruf j. Kandidat salah OCR pada “pengurus” dan menghilangkan spasi pada “keterlibatan Pejabat”; cue Paragraf 3 di akhir p.20 bukan bagian pasal, sehingga p.21 dikeluarkan. Locator alignment audit matched 0.966 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-57",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        21
+      ],
+      "expected_before_text_sha256": "adc538fcf7675c4e6febaee81ce141ab62170685c2dc298ca6b4f25ce82ef7ee",
+      "verified_pdf_pages": [
+        21
+      ],
+      "image_pages": [
+        21
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 21,
+          "line_start": 10,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "Dalam hal Tindak Pidana diancam dengan pidana pokok secara alternatif, penjatuhan pidana pokok yang lebih ringan harus lebih diutamakan, jika hal itu dipertimbangkan telah sesuai dan dapat menunjang tercapainya tujuan pemidanaan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.21 mengonfirmasi Pasal 57 lengkap. Heading Paragraf 4 setelahnya bukan bagian pasal. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-58",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        21
+      ],
+      "expected_before_text_sha256": "c19a5610cd92657f07db0dc3ee1c5778f7360dec71327b8c2cf1a8aaed3ead3f",
+      "verified_pdf_pages": [
+        21
+      ],
+      "image_pages": [
+        21
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 21,
+          "line_start": 20,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Faktor yang memperberat pidana meliputi:\na. Pejabat yang melakukan Tindak Pidana sehingga melanggar kewajiban jabatan yang khusus atau melakukan Tindak Pidana dengan menyalahgunakan kewenangan, kesempatan, atau sarana yang diberikan kepadanya karena jabatan;\nb. penggunaan bendera kebangsaan, lagu kebangsaan, atau lambang negara Indonesia pada waktu melakukan Tindak Pidana; atau\nc. pengulangan Tindak Pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.21 mengonfirmasi teks Pasal 58, termasuk seluruh butir a–c dan tanda baca. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-59",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        21
+      ],
+      "expected_before_text_sha256": "b3a113c99b01398978c26c43b072c71014a34e185424c9a426087ab3e4900901",
+      "verified_pdf_pages": [
+        21
+      ],
+      "image_pages": [
+        21
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 21,
+          "line_start": 32,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Pemberatan sebagaimana dimaksud dalam Pasal 58 dapat ditambah paling banyak 1/3 (satu per tiga) dari maksimum ancaman pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.21 mengonfirmasi Pasal 59. Heading Paragraf 5 sesudah teks adalah heading berikutnya dan dikeluarkan dari lingkup pasal. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-60",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        21,
+        22
+      ],
+      "expected_before_text_sha256": "37a7cf03b2557fdb14e74322fbebe8de3ad14d7756f3fde0db41b9454f24f336",
+      "verified_pdf_pages": [
+        21,
+        22
+      ],
+      "image_pages": [
+        21,
+        22
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 21,
+          "line_start": 40,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 22,
+          "line_start": 2,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "(1) Pidana penjara dan pidana tutupan bagi terpidana yang sudah berada di dalam tahanan mulai berlaku pada saat putusan pengadilan telah memperoleh kekuatan hukum tetap.\n(2) Dalam hal terpidana tidak berada di dalam tahanan, pidana sebagaimana dimaksud pada ayat (1) berlaku pada saat putusan pengadilan mulai dilaksanakan.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.21–22 menunjukkan Ayat (1) dan (2) lengkap lintas halaman. Label Ayat (2) dan awalnya muncul sebagai cue di bagian bawah p.21; body berlanjut di p.22. Kandidat salah baca kedua label ayat. Locator alignment audit matched 0.979 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-61",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        22
+      ],
+      "expected_before_text_sha256": "0fd218da425c7f14b0792f7f985465d5223bcae0b7f68968bd0a1023f37c291f",
+      "verified_pdf_pages": [
+        22
+      ],
+      "image_pages": [
+        22
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 22,
+          "line_start": 7,
+          "line_end": 14
+        }
+      ],
+      "verified_text": "(1) Pidana penjara untuk waktu tertentu atau pidana denda yang dijatuhkan dikurangi seluruh atau sebagian masa penangkapan dan/atau penahanan yang telah dijalani terdakwa sebelum putusan pengadilan memperoleh kekuatan hukum tetap.\n(2) Pengurangan pidana denda sebagaimana dimaksud pada ayat (1) disepadankan dengan penghitungan pidana penjara pengganti denda.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.22 mengonfirmasi dua ayat Pasal 61 lengkap dan batasnya. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-62",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        22
+      ],
+      "expected_before_text_sha256": "10cc523668d6fe34be5275174b62e807561c0206f0e833d4c0c09852224e0e38",
+      "verified_pdf_pages": [
+        22
+      ],
+      "image_pages": [
+        22
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 22,
+          "line_start": 17,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "(1) Permohonan grasi tidak menunda pelaksanaan putusan pemidanaan bagi terpidana, kecuali dalam hal putusan pidana mati.\n(2) Ketentuan mengenai syarat dan tata cara permohonan grasi sebagaimana dimaksud pada ayat (1) diatur dalam Undang-Undang.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.22 menunjukkan dua ayat lengkap. Kandidat salah OCR pada label Ayat (2). Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-64",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        22,
+        23
+      ],
+      "expected_before_text_sha256": "8e0d0d0364f11d4118618adaa9fea4d7618496d3b175c480a03265c8d880c164",
+      "verified_pdf_pages": [
+        22
+      ],
+      "image_pages": [
+        22
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 22,
+          "line_start": 36,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "Pidana terdiri atas:\na. pidana pokok;\nb. pidana tambahan; dan\nc. pidana yang bersifat khusus untuk Tindak Pidana tertentu yang ditentukan dalam Undang-Undang.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.22 mengonfirmasi Pasal 64 lengkap di p.22. p.23 hanya memuat header halaman dan Pasal 65; scope kandidat p.23 dikeluarkan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-65",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        23
+      ],
+      "expected_before_text_sha256": "19da8188cce95bb706f66ab00bfbe678d0a142055d797371e15ddda9eae569db",
+      "verified_pdf_pages": [
+        23
+      ],
+      "image_pages": [
+        23
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 23,
+          "line_start": 5,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "(1) Pidana pokok sebagaimana dimaksud dalam Pasal 64 huruf a terdiri atas:\na. pidana penjara;\nb. pidana tutupan;\nc. pidana pengawasan;\nd. pidana denda; dan\ne. pidana kerja sosial.\n(2) Urutan pidana sebagaimana dimaksud pada ayat (1) menentukan berat atau ringannya pidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.23 mengonfirmasi dua ayat dan daftar a–e. Kandidat salah OCR pada label Ayat (2). Locator alignment audit matched 0.976 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-66",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        23
+      ],
+      "expected_before_text_sha256": "6f3e34854c986729796865b31050f8352c33c25c03d7d9a262923f40e3ee43f5",
+      "verified_pdf_pages": [
+        23
+      ],
+      "image_pages": [
+        23
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 23,
+          "line_start": 16,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "(1) Pidana tambahan sebagaimana dimaksud dalam Pasal 64 huruf b terdiri atas:\na. pencabutan hak tertentu;\nb. perampasan Barang tertentu dan/atau tagihan;\nc. pengumuman putusan hakim;\nd. pembayaran ganti rugi;\ne. pencabutan izin tertentu; dan\nf. pemenuhan kewajiban adat setempat.\n(2) Pidana tambahan sebagaimana dimaksud pada ayat (1) dapat dikenakan dalam hal penjatuhan pidana pokok saja tidak cukup untuk mencapai tujuan pemidanaan.\n(3) Pidana tambahan sebagaimana dimaksud pada ayat (1) dapat dijatuhkan 1 (satu) jenis atau lebih.\n(4) Pidana tambahan untuk percobaan dan pembantuan sama dengan pidana tambahan untuk Tindak Pidananya.\n(5) Pidana tambahan bagi anggota Tentara Nasional Indonesia yang melakukan Tindak Pidana dalam perkara koneksitas dikenakan sesuai dengan ketentuan peraturan perundang-undangan bagi Tentara Nasional Indonesia.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.23 menunjukkan Ayat (1)–(5) lengkap. Beberapa nomor ayat rusak pada text layer; kata “ganti rugi” dan “dalam” serta batas daftar dikonfirmasi dari citra. Pemenggalan “da-lam” digabung menjadi “dalam”. Locator alignment audit matched 0.949 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-67",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        23,
+        24
+      ],
+      "expected_before_text_sha256": "635c464c733456d163a738cd805e284ab05935736870091dec562c8b5ea874c7",
+      "verified_pdf_pages": [
+        23
+      ],
+      "image_pages": [
+        23
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 23,
+          "line_start": 39,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Pidana yang bersifat khusus sebagaimana dimaksud dalam Pasal 64 huruf c merupakan pidana mati yang selalu diancamkan secara alternatif.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.23 mengonfirmasi Pasal 67 lengkap. p.24 adalah halaman berikutnya dengan Pasal 68 dan bukan bagian Pasal 67. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-68",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        24
+      ],
+      "expected_before_text_sha256": "11db05389bcc36fe8f181407c21e4541512c9ca5c377a400783775c1f825d084",
+      "verified_pdf_pages": [
+        24
+      ],
+      "image_pages": [
+        24
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 24,
+          "line_start": 4,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Pidana penjara dijatuhkan untuk seumur hidup atau untuk waktu tertentu.\n(2) Pidana penjara untuk waktu tertentu dijatuhkan paling lama 15 (lima belas) tahun berturut turut atau paling singkat 1 (satu) Hari, kecuali ditentukan minimum khusus.\n(3) Dalam hal terdapat pilihan antara pidana mati dan pidana penjara seumur hidup atau terdapat pemberatan pidana atas Tindak Pidana yang dijatuhi pidana penjara 15 (lima belas) tahun, pidana penjara untuk waktu tertentu dapat dijatuhkan untuk waktu 20 (dua puluh) tahun berturut turut.\n(4) Pidana penjara untuk waktu tertentu tidak boleh dijatuhkan lebih dari 20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.24 mengonfirmasi Ayat (1)–(4). Label Ayat (1), (2), dan (4) salah terbaca pada text layer. Ejaan “berturut turut” ditranskripsikan sebagaimana tercetak; tidak dinormalisasi menjadi bentuk berhubung. Locator alignment audit matched 0.968 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-69",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        24
+      ],
+      "expected_before_text_sha256": "c5de008c5d0fbf4023f203cb2f1327b5ccef54fdbfcc019cf1c389c69899a179",
+      "verified_pdf_pages": [
+        24
+      ],
+      "image_pages": [
+        24
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 24,
+          "line_start": 20,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Jika narapidana yang menjalani pidana penjara seumur hidup telah menjalani pidana penjara paling singkat 15 (lima belas) tahun, pidana penjara seumur hidup dapat diubah menjadi pidana penjara 20 (dua puluh) tahun dengan Keputusan Presiden setelah mendapatkan pertimbangan Mahkamah Agung.\n(2) Ketentuan mengenai tata cara perubahan pidana penjara seumur hidup menjadi pidana penjara 20 (dua puluh) tahun sebagaimana dimaksud pada ayat (1) diatur dengan Peraturan Pemerintah.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.24 mengonfirmasi Ayat (1)–(2). Ayat (2) salah terbaca/tertabrak oleh artefak pada text layer; p.24 mencakup seluruh pasal. Locator alignment audit matched 0.970 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-70",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        24,
+        25
+      ],
+      "expected_before_text_sha256": "798d8e1bbb8d158182cd5770d99f31265e6e5b20f50bc684c3c8436e4cc1a465",
+      "verified_pdf_pages": [
+        24,
+        25
+      ],
+      "image_pages": [
+        24,
+        25
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 24,
+          "line_start": 32,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 25,
+          "line_start": 3,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "(1) Dengan tetap mempertimbangkan ketentuan sebagaimana dimaksud dalam Pasal 51 sampai dengan Pasal 54, pidana penjara sedapat mungkin tidak dijatuhkan jika ditemukan keadaan:\na. terdakwa adalah Anak;\nb. terdakwa berumur di atas 75 (tujuh puluh lima) tahun;\nc. terdakwa baru pertama kali melakukan Tindak Pidana;\nd. kerugian dan penderitaan Korban tidak terlalu besar;\ne. terdakwa telah membayar ganti rugi kepada Korban;\nf. terdakwa tidak menyadari bahwa Tindak Pidana yang dilakukan akan menimbulkan kerugian yang besar;\ng. Tindak Pidana terjadi karena hasutan yang sangat kuat dari orang lain;\nh. Korban Tindak Pidana mendorong atau menggerakkan terjadinya Tindak Pidana tersebut;\ni. Tindak Pidana tersebut merupakan akibat dari suatu keadaan yang tidak mungkin terulang lagi;\nj. kepribadian dan perilaku terdakwa meyakinkan bahwa ia tidak akan melakukan Tindak Pidana yang lain;\nk. pidana penjara akan menimbulkan penderitaan yang besar bagi terdakwa atau keluarganya;\nl. pembinaan di luar lembaga pemasyarakatan diperkirakan akan berhasil untuk diri terdakwa;\nm. penjatuhan pidana yang lebih ringan tidak akan mengurangi sifat berat Tindak Pidana yang dilakukan terdakwa;\nn. Tindak Pidana terjadi di kalangan keluarga; dan/atau\no. Tindak Pidana terjadi karena kealpaan.\n(2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku bagi:\na. Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih;\nb. Tindak Pidana yang diancam dengan pidana minimum khusus;\nc. Tindak Pidana tertentu yang sangat membahayakan atau merugikan masyarakat; atau\nd. Tindak Pidana yang merugikan keuangan atau perekonomian negara.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra pp.24–25 menunjukkan Pasal 70 Ayat (1) huruf a–o dan Ayat (2) huruf a–d lengkap. Kandidat salah OCR pada huruf l serta memuat halaman/batas yang perlu dibaca melintasi p.24–25. Locator alignment audit matched 0.991 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    }
+  ]
+}

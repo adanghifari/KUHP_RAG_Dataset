@@ -1,0 +1,225 @@
+{
+  "batch_id": "recuration-v2-uu2023-p037-052-adat-death-penalty-corporate-definition-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original PDF pages at 200 dpi and visually inspected complete article wording, cross-references, and article boundaries. Text transcribed from page images; PyMuPDF text-layer spans retained as locators. Single-pass source verification; no second reviewer was performed.",
+  "source_images": [
+    {
+      "pdf_page": 37,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-37.png",
+      "sha256": "47e16a36f4848cb4c2392dc6f07cc74b180e970fc0619d23e0c04878fdd71ccf",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 39,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-39.png",
+      "sha256": "a8ba9edb893480a2a7da5afa3b2b8d03e05098d03c5c4064edbbf53023bb2700",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 40,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-40.png",
+      "sha256": "5676b662c073e88893355a420781e6a0a027330a371ac8f8dc2b2e3bd8a71f9d",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 43,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-43.png",
+      "sha256": "a96ec2c80cc28b9fe0d5c53b4a81a8c32c8ef7a4382dd9b598491b44ef6a48c1",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 52,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-52.png",
+      "sha256": "3248e32b114ebc236726fc12d1e3d65485cd2ad6a5096d916ff7fb3402de863b",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-97",
+      "before_text_sha256": "904be6fdf5fc4d881dc32e33e2991518f5276857559e9c5a1133f1000dbf36fc",
+      "before_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 26,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Pidana tambahan berupa pemenuhan kewajiban adat setempat dapat dijatuhkan walaupun tidak tercantum dalam perumusan Tindak Pidana dengan tetap memperhatikan ketentuan Pasal 2 ayat (2).",
+      "verified_pdf_pages": [
+        37
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 27,
+          "line_end": 30
+        }
+      ],
+      "source_image_pages": [
+        37
+      ],
+      "finding": "The page image confirms the final cross-reference is Pasal 2 ayat (2); the text-layer label “(21” is corrected."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-98",
+      "before_text_sha256": "a72f693df358672a1133d916ee0ad4e6f2654f03d2a00a1b69434c719ac7eea7",
+      "before_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 32,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Pidana mati diancamkan secara alternatif sebagai upaya terakhir untuk mencegah dilakukannya Tindak Pidana dan mengayomi masyarakat.",
+      "verified_pdf_pages": [
+        37
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 37,
+          "line_start": 33,
+          "line_end": 35
+        }
+      ],
+      "source_image_pages": [
+        37
+      ],
+      "finding": "The complete one-sentence article is visible on p.37; next article heading excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-102",
+      "before_text_sha256": "c29f20ad29fb932d86c48c66a99935ec3c046498befcdad53aa80bac0276d41e",
+      "before_source_spans": [
+        {
+          "pdf_page": 39,
+          "line_start": 5,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Ketentuan lebih lanjut mengenai tata cara pelaksanaan pidana mati diatur dengan Undang-Undang.",
+      "verified_pdf_pages": [
+        39
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 39,
+          "line_start": 6,
+          "line_end": 7
+        }
+      ],
+      "source_image_pages": [
+        39
+      ],
+      "finding": "The complete article is visible before the Paragraf 2 heading; heading excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-107",
+      "before_text_sha256": "d0ab437aac3fedc86035138e69b76af437847fe03c26870861b5b0fa316aab3c",
+      "before_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 21,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Tindakan perawatan di lembaga dikenakan berdasarkan keadaan pribadi terdakwa serta demi kepentingan terdakwa dan masyarakat.",
+      "verified_pdf_pages": [
+        40
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 22,
+          "line_end": 24
+        }
+      ],
+      "source_image_pages": [
+        40
+      ],
+      "finding": "The complete one-sentence article is visible; adjacent article headings and text are excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-109",
+      "before_text_sha256": "f88d32a806fd6cb2c7ef9a8abe96948533f5ee435138027920a16842f84af8a7",
+      "before_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 31,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Tindakan penyerahan terdakwa kepada pemerintah atau seseorang dikenakan demi kepentingan terdakwa dan masyarakat.",
+      "verified_pdf_pages": [
+        40
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 40,
+          "line_start": 32,
+          "line_end": 34
+        }
+      ],
+      "source_image_pages": [
+        40
+      ],
+      "finding": "The complete one-sentence article is visible; following Pasal 110 is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-119",
+      "before_text_sha256": "b0a0bf152c419cc49d4f3a68c311d371076aab7653566fa84907c958a1e7a624",
+      "before_source_spans": [
+        {
+          "pdf_page": 43,
+          "line_start": 16,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Pidana pokok sebagaimana dimaksud dalam Pasal 118 huruf a adalah pidana denda.",
+      "verified_pdf_pages": [
+        43
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 43,
+          "line_start": 17,
+          "line_end": 18
+        }
+      ],
+      "source_image_pages": [
+        43
+      ],
+      "finding": "The complete article is visible between Pasal 118 and Pasal 120."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-145",
+      "before_text_sha256": "c8a24ed15c8d82b08857b2c8aaefea4ba855c94f9d4b81caf60f9f9403d1b05e",
+      "before_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 27,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Setiap Orang adalah orang perseorangan, termasuk Korporasi.",
+      "verified_pdf_pages": [
+        52
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 52,
+          "line_start": 28,
+          "line_end": 29
+        }
+      ],
+      "source_image_pages": [
+        52
+      ],
+      "finding": "The image confirms the full definition and its period before Pasal 146."
+    }
+  ]
+}

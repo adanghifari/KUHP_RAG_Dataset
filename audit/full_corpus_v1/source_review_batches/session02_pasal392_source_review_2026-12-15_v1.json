@@ -1,0 +1,43 @@
+{
+  "batch_id": "session02-pasal392-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:28:28+07:00",
+  "review_method": "Manual visual comparison of the complete Pasal 392 text and boundary against rendered source PDF page 134 at 200 dpi. The printed heading and following Pasal 393 were excluded from the verified text. The source image confirms the second paragraph begins with (2), correcting the PyMuPDF extraction reading (21). Single-pass; no second reviewer.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session02_pasal392_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 134,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p134-200dpi.png",
+      "image_sha256": "b57a016636439cc59b16026bcb03dc821ffc9c837d14325bf8551c9c336b24bd"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-392",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        134
+      ],
+      "expected_before_text_sha256": "a8db737309891a25c19619808a4941834152db831adefb34ee8396b5cac6b68b",
+      "verified_pdf_pages": [
+        134
+      ],
+      "image_pages": [
+        134
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 134,
+          "line_start": 10,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 8 (delapan) tahun, Setiap Orang yang melakukan pemalsuan Surat terhadap:\na. akta autentik;\nb. Surat utang atau sertifikat utang dari suatu negara atau bagiannya atau dari suatu lembaga umum;\nc. saham, Surat utang, sertifikat saham, sertifikat utang dari suatu perkumpulan, yayasan, perseroan atau persekutuan;\nd. talon, tanda bukti dividen atau tanda bukti bunga salah satu Surat sebagaimana dimaksud dalam huruf b dan huruf c atau tanda bukti yang dikeluarkan sebagai pengganti Surat tersebut;\ne. Surat kredit atau Surat dagang yang diperuntukkan guna diedarkan;\nf. Surat keterangan mengenai hak atas tanah; atau\ng. Surat berharga lainnya yang ditentukan dalam peraturan perundang-undangan.\n(2) Setiap Orang yang menggunakan Surat sebagaimana dimaksud pada ayat (1) yang isinya tidak benar atau dipalsu, seolah-olah benar atau tidak dipalsu, jika penggunaan Surat tersebut dapat menimbulkan kerugian, dipidana dengan pidana yang sama sebagaimana dimaksud pada ayat (1).",
+      "finding": "Full Pasal 392 text was transcribed against the rendered source image. The second subparagraph is printed as “(2)”; PyMuPDF reads it as “(21)”. The article begins at the printed Pasal 392 heading on p.134, ends after the final words of paragraph (2), and does not include the following Pasal 393 heading. The source span p.134 lines 10–34 covers the heading and complete article body."
+    }
+  ]
+}

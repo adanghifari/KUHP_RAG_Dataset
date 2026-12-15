@@ -1,0 +1,201 @@
+{
+  "batch_id": "recuration-v2-uu2023-p055-definitions-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered page image review at 200 dpi; full article wording, printed article labels, and neighboring boundaries were inspected for each unit. Context pages are cited for cross-page boundary confirmation. This is single-pass source verification, not independent legal review.",
+  "source_images": [
+    {
+      "pdf_page": 54,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-054.png",
+      "sha256": "646e709006014cbb90fe8a62b54a03ee97a545d6e3d7b2cff740b09313680adc",
+      "role": "primary_and_previous_boundary"
+    },
+    {
+      "pdf_page": 55,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-055.png",
+      "sha256": "e5fdfff4b2bff7d6be0677a1fd0d856d4ee1ea176711d2c8262b57df8efaaedb",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 56,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-056.png",
+      "sha256": "d2c821d7ce3a72b393a1a793994021e9def9c7baec89dda913c6d0e541256b5c",
+      "role": "following_boundary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-159",
+      "before_text_sha256": "75bb3e9d726c4ccb90971e89dc054239f59cce37bf4ac3f93f42f645e575b43f",
+      "before_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 48,
+          "line_end": 54
+        },
+        {
+          "pdf_page": 55,
+          "line_start": 1,
+          "line_end": 3
+        }
+      ],
+      "verified_text": "Harta Kekayaan adalah benda bergerak atau benda tidak bergerak, baik yang berwujud maupun yang tidak berwujud, yang memiliki nilai ekonomi.",
+      "verified_pdf_pages": [
+        54
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 54,
+          "line_start": 48,
+          "line_end": 51
+        }
+      ],
+      "source_image_pages": [
+        54,
+        55
+      ],
+      "finding": "PDF p.54 shows the complete definition after Pasal 159; the following Pasal 160 cue is excluded. The frozen span also included page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-160",
+      "before_text_sha256": "215fb8d4adfa864d63f4af5ba5d66a083332be0bcbf6aa42318b6cef4b9e9ef9",
+      "before_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 4,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Makar adalah niat untuk melakukan serangan yang telah diwujudkan dengan persiapan perbuatan tersebut.",
+      "verified_pdf_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 4,
+          "line_end": 6
+        }
+      ],
+      "source_image_pages": [
+        55
+      ],
+      "finding": "PDF p.55 shows Pasal 160 and its complete definition; the printed final glyph in the label is visually a zero, not the letter O."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-161",
+      "before_text_sha256": "5af4ea87e9bdc9821d82968fe3f4337fbe1f99c2b9d3a6e5971138012ffb1f75",
+      "before_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 8,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Perang adalah termasuk juga Perang saudara dengan mengangkat senjata.",
+      "verified_pdf_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 8,
+          "line_end": 10
+        }
+      ],
+      "source_image_pages": [
+        55
+      ],
+      "finding": "PDF p.55 shows Pasal 161 and its complete definition ending before Pasal 162."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-163",
+      "before_text_sha256": "d1e8b4dc22b9da5e9d1863cf4e0d50195057ac3a36b420e5ed4f65ec6075842b",
+      "before_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 18,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Musuh adalah termasuk juga pemberontak dan negara atau kekuasaan yang diperkirakan akan menjadi lawan Perang.",
+      "verified_pdf_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 18,
+          "line_end": 20
+        }
+      ],
+      "source_image_pages": [
+        55
+      ],
+      "finding": "PDF p.55 shows Pasal 163 and its complete definition ending before Pasal 164."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-164",
+      "before_text_sha256": "60d4b8bf9e7a47d08b6ebab9e697420fca5a7ea4788eb1748775fc2ef2cdc7a4",
+      "before_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 22,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Masuk adalah termasuk mengakses Komputer atau Masuk ke dalam sistem Komputer.",
+      "verified_pdf_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 22,
+          "line_end": 24
+        }
+      ],
+      "source_image_pages": [
+        55
+      ],
+      "finding": "PDF p.55 shows Pasal 164 and its complete definition ending before Pasal 165."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-167",
+      "before_text_sha256": "27c94fb802fcaa9aa7312b4a83218f31d7b128946950cc3252c99d33a7af4c49",
+      "before_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 39,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 56,
+          "line_start": 1,
+          "line_end": 3
+        }
+      ],
+      "verified_text": "Ruang adalah termasuk bentangan atau terminal Komputer yang dapat diakses dengan cara tertentu.",
+      "verified_pdf_pages": [
+        55
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 55,
+          "line_start": 39,
+          "line_end": 41
+        }
+      ],
+      "source_image_pages": [
+        55,
+        56
+      ],
+      "finding": "PDF p.55 shows the complete definition ending before the Pasal 168 continuation cue; p.56 confirms Pasal 168 starts there, so no page furniture is included."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

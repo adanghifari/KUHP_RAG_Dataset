@@ -1,4 +1,4 @@
-"""Independent integrity checks for the Task 3 candidate artifact."""
+"""Integrity checks for Task 3 mappings and the later v2 text-review evidence."""
 import json
 import unittest
 from pathlib import Path
@@ -8,7 +8,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class AmendmentArtifactTests(unittest.TestCase):
-    def test_coverage_provenance_and_no_promotion(self):
+    def test_coverage_provenance_and_registered_v2_text_reviews(self):
         manifest = json.loads((ROOT / "source_manifest.json").read_text(encoding="utf-8"))
         sources = {x["id"]: x for x in manifest["sources"]}
         rows = [json.loads(line) for line in
@@ -17,12 +17,20 @@ class AmendmentArtifactTests(unittest.TestCase):
                   (ROOT / "audit/amendment_visual_reviews_2026.jsonl").read_text(encoding="utf-8").splitlines()]
         replacements = [json.loads(line) for line in
                         (ROOT / "data/curated/explanation_changes_2026.jsonl").read_text(encoding="utf-8").splitlines()]
+        v2_text_reviews = [json.loads(line) for line in
+                           (ROOT / "audit/recuration_v2/amendment_text_review_evidence_v2.jsonl")
+                           .read_text(encoding="utf-8").splitlines()]
         self.assertEqual([x["item_number"] for x in rows], list(range(1, 56)))
         self.assertEqual([x["item_number"] for x in visual], list(range(1, 56)))
         self.assertEqual([x["item_number"] for x in replacements], [4, 39, 42, 43])
         self.assertEqual(len({x["mapping_id"] for x in rows}), 55)
-        self.assertTrue(all(x["review_status"] == "needs_review" for x in rows))
+        self.assertTrue(all(x["review_status"] == "verified_source" for x in rows))
         self.assertTrue(all(x["mapping_review_status"] == "verified_source" for x in rows))
+        self.assertEqual(len(v2_text_reviews), 55)
+        self.assertTrue(all(x["text_review_status"] == "verified_source" and
+                            x["mapping_review_status"] == "verified_source" for x in v2_text_reviews))
+        self.assertEqual({x["unit_id"] for x in v2_text_reviews},
+                         {f"UU-1-2026:pasal-vii:item-{n}" for n in range(1, 56)})
         for row in rows:
             review = visual[row["item_number"] - 1]
             self.assertEqual(row["mapping_visual_review_id"], review["review_id"])

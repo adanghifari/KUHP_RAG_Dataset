@@ -1,0 +1,417 @@
+{
+  "batch_id": "recuration-v2-uu2023-explanations-p240-256-source-review-2026-12-15-v1",
+  "source_law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct inspection of rendered source PDF)",
+  "review_method": "Visual page-by-page comparison at 200 dpi with neighboring page context; source text layer retained as an independent locator and OCR diagnostic, not treated as the transcription authority.",
+  "unit_count": 19,
+  "entries": [
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-1:ayat-2",
+      "verified_text": "Yang dimaksud dengan “analogi” adalah penafsiran dengan cara memberlakukan suatu ketentuan pidana terhadap kejadian atau peristiwa yang tidak diatur atau tidak disebutkan secara eksplisit dalam Undang-Undang dan Peraturan Daerah dengan cara menyamakan atau mengumpamakan kejadian atau peristiwa tersebut dengan kejadian atau peristiwa lain yang telah diatur dalam Undang-Undang dan Peraturan Daerah.",
+      "source_spans": [
+        {
+          "pdf_page": 240,
+          "line_start": 6,
+          "line_end": 12
+        }
+      ],
+      "visual_pages": [
+        240
+      ],
+      "heading_label": "Ayat (2)",
+      "finding": "P.240 visually confirms the full Ayat (2) explanation; transcription regularizes quote marks and whitespace while preserving the printed wording."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-3:ayat-7",
+      "verified_text": "Yang dimaksud dengan “disesuaikan dengan batas pidana” adalah hanya untuk putusan pemidanaan yang lebih berat dari ancaman pidana maksimal dalam peraturan perundang-undangan yang baru, termasuk juga penyesuaian jenis ancaman pidana yang berbeda.",
+      "source_spans": [
+        {
+          "pdf_page": 241,
+          "line_start": 12,
+          "line_end": 15
+        }
+      ],
+      "visual_pages": [
+        241
+      ],
+      "heading_label": "Ayat (7)",
+      "finding": "P.241 visually confirms the complete Ayat (7) text and its boundary before Pasal 4."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-7",
+      "verified_text": "Ketentuan ini dimaksudkan untuk mengantisipasi perkembangan adanya perjanjian antara Indonesia dan negara lain yang memungkinkan warga negara dari negara lain tersebut penuntutannya diambil alih dan diadili oleh Indonesia karena melakukan Tindak Pidana tertentu yang diatur dalam perjanjian tersebut.",
+      "source_spans": [
+        {
+          "pdf_page": 242,
+          "line_start": 34,
+          "line_end": 38
+        }
+      ],
+      "visual_pages": [
+        242
+      ],
+      "heading_label": "Pasal 7",
+      "finding": "P.242 image confirms “memungkinkan” in print; the PyMuPDF text layer omitted that word. Full paragraph ends before Pasal 8."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-9",
+      "verified_text": "Cukup jelas.",
+      "source_spans": [
+        {
+          "pdf_page": 242,
+          "line_start": 44,
+          "line_end": 44
+        }
+      ],
+      "visual_pages": [
+        242,
+        243
+      ],
+      "heading_label": "Pasal 9",
+      "finding": "P.242 prints “Cukup jelas.” under Pasal 9. P.243 begins Pasal 10; its page furniture is excluded from this unit."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-20:huruf-c",
+      "verified_text": "Yang dimaksud dengan “turut serta melakukan Tindak Pidana” adalah mereka yang bekerja sama secara sadar dan bersama-sama secara fisik melakukan Tindak Pidana, tetapi tidak semua orang yang turut serta melakukan Tindak Pidana harus memenuhi semua unsur Tindak Pidana walaupun semua diancam dengan pidana yang sama. Dalam turut serta melakukan Tindak Pidana, perbuatan masing-masing orang yang turut serta melakukan Tindak Pidana dilihat sebagai satu kesatuan.",
+      "source_spans": [
+        {
+          "pdf_page": 245,
+          "line_start": 10,
+          "line_end": 17
+        }
+      ],
+      "visual_pages": [
+        245
+      ],
+      "heading_label": "Huruf c",
+      "finding": "P.245 visually confirms the complete Huruf c explanation and that it stops before Huruf d."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-21:ayat-3",
+      "verified_text": "Cukup jelas.",
+      "source_spans": [
+        {
+          "pdf_page": 245,
+          "line_start": 41,
+          "line_end": 41
+        }
+      ],
+      "visual_pages": [
+        245,
+        246
+      ],
+      "heading_label": "Ayat (3)",
+      "finding": "P.245 prints Ayat (3), “Cukup jelas.” P.246 continues with Ayat (4); that neighboring ayat is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-25:ayat-3",
+      "verified_text": "Cukup jelas.",
+      "source_spans": [
+        {
+          "pdf_page": 246,
+          "line_start": 25,
+          "line_end": 25
+        }
+      ],
+      "visual_pages": [
+        246
+      ],
+      "heading_label": "Ayat (3)",
+      "finding": "P.246 prints “Cukup jelas.” for Ayat (3); Ayat (4) and its separate explanation are excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-28",
+      "verified_text": "Cukup jelas.",
+      "source_spans": [
+        {
+          "pdf_page": 246,
+          "line_start": 37,
+          "line_end": 37
+        }
+      ],
+      "visual_pages": [
+        246,
+        247
+      ],
+      "heading_label": "Pasal 28",
+      "finding": "P.246 prints Pasal 28, “Cukup jelas.” P.247 begins Pasal 29; page header/number is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-36:ayat-2",
+      "verified_text": "Ketentuan pada ayat ini dimaksudkan bahwa setiap Tindak Pidana dalam peraturan perundang-undangan harus selalu dianggap dilakukan dengan sengaja dan unsur kesengajaan ini harus dibuktikan pada setiap tahap pemeriksaan perkara. Bentuk lain dari sengaja biasanya dirumuskan dalam peraturan perundang-undangan menggunakan istilah “dengan maksud”, “mengetahui”, “yang diketahuinya”, “padahal diketahuinya”, atau “sedangkan ia mengetahui”.",
+      "source_spans": [
+        {
+          "pdf_page": 248,
+          "line_start": 10,
+          "line_end": 17
+        }
+      ],
+      "visual_pages": [
+        248
+      ],
+      "heading_label": "Ayat (2)",
+      "finding": "P.248 image confirms the full Ayat (2) wording; OCR character errors and word breaks are normalized from print."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-37:huruf-a",
+      "verified_text": "Ketentuan ini mengandung asas pertanggungjawaban mutlak (strict liability) yang menentukan bahwa pelaku Tindak Pidana telah dapat dipidana hanya karena telah dipenuhinya unsur-unsur Tindak Pidana dari perbuatannya.",
+      "source_spans": [
+        {
+          "pdf_page": 248,
+          "line_start": 24,
+          "line_end": 27
+        }
+      ],
+      "visual_pages": [
+        248
+      ],
+      "heading_label": "Huruf a",
+      "finding": "P.248 image confirms the complete Huruf a explanation and the Latin phrase “strict liability”."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-42:huruf-a",
+      "verified_text": "Yang dimaksud dengan “dipaksa oleh kekuatan yang tidak dapat ditahan” atau paksaan mutlak adalah keadaan yang menyebabkan pelaku tidak mempunyai pilihan lain, kecuali melakukan perbuatan tersebut. Karena keadaan yang ada pada diri pelaku maka tidak mungkin baginya untuk menolak atau memilih ketika melakukan perbuatan tersebut.",
+      "source_spans": [
+        {
+          "pdf_page": 250,
+          "line_start": 8,
+          "line_end": 12
+        }
+      ],
+      "visual_pages": [
+        250
+      ],
+      "heading_label": "Huruf a",
+      "finding": "P.250 image confirms Huruf a wording and the end before Huruf b."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-42:huruf-b",
+      "verified_text": "Yang dimaksud dengan “dipaksa oleh adanya ancaman, tekanan, atau kekuatan yang tidak dapat dihindari” atau paksaan relatif adalah: 1. ancaman, tekanan, atau kekuatan tersebut menurut akal sehat tidak dapat diharapkan bahwa ia dapat mengadakan perlawanan; dan 2. apabila kepentingan yang dikorbankan seimbang atau sedikit lebih daripada kepentingan yang diselamatkan. Tekanan kejiwaan dari luar merupakan syarat utama. Mungkin pula seseorang mengalami tekanan kejiwaan, tetapi bukan karena sesuatu yang datang dari luar, melainkan karena keberatan yang didasarkan kepada pertimbangan pikirannya sendiri. Hal yang demikian tidak merupakan alasan pemaaf yang dapat menghapuskan pidananya.",
+      "source_spans": [
+        {
+          "pdf_page": 250,
+          "line_start": 14,
+          "line_end": 24
+        }
+      ],
+      "visual_pages": [
+        250
+      ],
+      "heading_label": "Huruf b",
+      "finding": "P.250 image confirms both numbered conditions and the following paragraphs through the end of Huruf b."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-46",
+      "verified_text": "Yang dimaksud dengan “kedudukan fungsional” adalah orang tersebut mempunyai kewenangan mewakili, mengambil keputusan, dan untuk menerapkan pengawasan terhadap Korporasi tersebut, termasuk yang berkedudukan sebagai orang yang menyuruh melakukan, turut serta melakukan, menggerakkan orang lain supaya melakukan Tindak Pidana, atau membantu Tindak Pidana tersebut. Yang dimaksud dengan “hubungan lain” misalnya, kontrak kerja yang bersifat sementara.",
+      "source_spans": [
+        {
+          "pdf_page": 250,
+          "line_start": 40,
+          "line_end": 42
+        },
+        {
+          "pdf_page": 251,
+          "line_start": 3,
+          "line_end": 7
+        }
+      ],
+      "visual_pages": [
+        250,
+        251
+      ],
+      "heading_label": "Pasal 46",
+      "finding": "Pp.250–251 show one continuous Pasal 46 explanation. The p.250 teaser “berkedudukan ...” is excluded; p.251 supplies the complete phrase once. The second paragraph ends before Pasal 47."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-47",
+      "verified_text": "Yang dimaksud dengan “pemegang kendali” adalah Setiap Orang yang memiliki kekuasaan atau wewenang sebagai penentu kebijakan Korporasi atau memiliki kewenangan untuk melakukan kebijakan Korporasi tersebut tanpa harus mendapat otorisasi dari atasannya.",
+      "source_spans": [
+        {
+          "pdf_page": 251,
+          "line_start": 10,
+          "line_end": 13
+        }
+      ],
+      "visual_pages": [
+        251
+      ],
+      "heading_label": "Pasal 47",
+      "finding": "P.251 image confirms the complete Pasal 47 explanation and boundary before Pasal 48."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-50",
+      "verified_text": "Dalam hal orang perseorangan tersebut mempunyai kedudukan fungsional dalam struktur organisasi Korporasi, yang bertindak untuk dan atas nama Korporasi atau demi kepentingan Korporasi, berdasarkan hubungan kerja atau berdasarkan hubungan lain, dalam lingkup usaha Korporasi tersebut, alasan pembenar dapat diajukan atas nama Korporasi. Contoh, seorang pegawai (karyawan) perusahaan yang merusak pipa pembuangan limbah milik pemerintah untuk menyelamatkan para karyawan perusahaan.",
+      "source_spans": [
+        {
+          "pdf_page": 251,
+          "line_start": 34,
+          "line_end": 40
+        }
+      ],
+      "visual_pages": [
+        251
+      ],
+      "heading_label": "Pasal 50",
+      "finding": "P.251 image confirms the full Pasal 50 explanation including its example, ending before Pasal 51."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-54:ayat-2",
+      "verified_text": "Ketentuan pada ayat ini dikenal dengan asas rechterlijke pardon atau judicial pardon yang memberi kewenangan kepada hakim untuk memberi maaf pada seseorang yang bersalah melakukan Tindak Pidana yang sifatnya ringan. Pemberian maaf ini dicantumkan dalam putusan hakim dan tetap harus dinyatakan bahwa terdakwa terbukti melakukan Tindak Pidana yang didakwakan kepadanya.",
+      "source_spans": [
+        {
+          "pdf_page": 252,
+          "line_start": 32,
+          "line_end": 37
+        }
+      ],
+      "visual_pages": [
+        252
+      ],
+      "heading_label": "Ayat (2)",
+      "finding": "P.252 image confirms the Ayat (2) text, spelling “rechterlijke pardon”, and ending before Pasal 55."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-55",
+      "verified_text": "Yang dimaksud dengan “sengaja menyebabkan terjadinya keadaan yang dapat menjadi alasan peniadaan pidana” adalah bahwa pelaku dengan sengaja mengondisikan dirinya atau suatu keadaan tertentu dengan maksud agar dapat dibebaskan dari pertanggungjawaban pidana karena alasan pembenar atau alasan pemaaf.",
+      "source_spans": [
+        {
+          "pdf_page": 252,
+          "line_start": 39,
+          "line_end": 43
+        }
+      ],
+      "visual_pages": [
+        252,
+        253
+      ],
+      "heading_label": "Pasal 55",
+      "finding": "P.252 contains the full Pasal 55 paragraph through “alasan pemaaf.” P.253 starts Pasal 56; its header/page number is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-71:ayat-1",
+      "verified_text": "Ketentuan ini dimaksudkan untuk mengatasi sifat kaku dari perumusan pidana yang bersifat tunggal yang seolah-olah mengharuskan hakim untuk hanya menjatuhkan pidana penjara. Di samping itu, hal tersebut dimaksudkan pula untuk menghindari penjatuhan pidana penjara yang pendek.",
+      "source_spans": [
+        {
+          "pdf_page": 255,
+          "line_start": 36,
+          "line_end": 40
+        }
+      ],
+      "visual_pages": [
+        255,
+        256
+      ],
+      "heading_label": "Ayat (1)",
+      "finding": "P.255 contains all of Pasal 71 Ayat (1); p.256 begins Ayat (2) and is used only to confirm the boundary."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-72:ayat-1",
+      "verified_text": "Ketentuan ini memuat pembebasan bersyarat bagi narapidana yang menjalani pidana penjara. Dalam ketentuan ini, narapidana yang diberikan pembebasan bersyarat hanya narapidana yang masa pidananya paling singkat 1 (satu) tahun dan setelah narapidana menjalani pidana penjara paling singkat 9 (sembilan) Bulan di lembaga pemasyarakatan dan berkelakuan baik. Pembebasan bersyarat diberikan dengan harapan narapidana dapat dibina sedemikian rupa untuk berintegrasi kembali dengan masyarakat. Oleh karena itu, selama menjalani pidana dalam lembaga pemasyarakatan, setiap narapidana harus dipantau perkembangan hasil pembinaan terhadap dirinya. Pembebasan bersyarat harus dipandang sebagai usaha pembinaan dan bukan sebagai hadiah karena berkelakuan baik.",
+      "source_spans": [
+        {
+          "pdf_page": 256,
+          "line_start": 19,
+          "line_end": 30
+        }
+      ],
+      "visual_pages": [
+        256
+      ],
+      "heading_label": "Ayat (1)",
+      "finding": "P.256 image confirms the full Ayat (1) explanation; OCR uses a letter-like glyph for digit 1, normalized to the visibly printed numeral."
+    }
+  ],
+  "source_images": [
+    {
+      "pdf_page": 240,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p240-200dpi.png",
+      "sha256": "f771144b94334b2302ca0792ddf3a5b4de4d73ae600d5c0ae43201c262c01b44",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 241,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p241-200dpi.png",
+      "sha256": "37b82d08eebccb27988b250374a0b31deb92cbf7c45f50eef4ec31bf3209645c",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 242,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p242-200dpi.png",
+      "sha256": "893f30308a9679c432050c0a04e7ee76130ced7544b4315caa28a4d637811037",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 243,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p243-200dpi.png",
+      "sha256": "09cd99a82e77cbf8394ef7612a02ca073e7ff4e67cd1255445cb6cd56730001d",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 245,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p245-200dpi.png",
+      "sha256": "12819d9ced2935c5a0304a0811b1d1569f2aec4b045a45e337a9cd2b7974cc90",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 246,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p246-200dpi.png",
+      "sha256": "d47f9634c81f9d73336270d57eef92f1f1ff4435072b0545fb6864716d6e3784",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 247,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p247-200dpi.png",
+      "sha256": "9d466e8398516879ffabf8509ed4cf041693d73b6324adf1f617adf280ec9831",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 248,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p248-200dpi.png",
+      "sha256": "aa77a0536f0e5b353545b1d87db3cf213559a8bdf3efbeeddd1a85854960045c",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 250,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p250-200dpi.png",
+      "sha256": "e93c3a85ed9fbbd4c78a6291f0f57c98f9e634ca6f607642e50f449ac09fa278",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 251,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p251-200dpi.png",
+      "sha256": "b570227431e6f1abdf9d6c4b4ab358a76de821fece24b4e6b6e50c467f479b7a",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 252,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p252-200dpi.png",
+      "sha256": "f57430a37afa2c7673db313ecadfa9880354e8f48e9bea2a2c2bbf4823bb8938",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 253,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p253-200dpi.png",
+      "sha256": "1e3f726227e73275707359f375406e7e68f89a0f04fafff936e7cbe2c88d34fd",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 255,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p255-200dpi.png",
+      "sha256": "002dc653faf45eb34493dc964abef4d41f536429fd6aaf649d236d8240416431",
+      "role": "primary_or_boundary"
+    },
+    {
+      "pdf_page": 256,
+      "path": "audit/recuration_v2/evidence_images/UU-1-2023-p256-200dpi.png",
+      "sha256": "c8cad37eb9f8928c0614185988c4a22dd7b967376128ee6db7608c88628edd27",
+      "role": "primary_or_boundary"
+    }
+  ],
+  "limitations": [
+    "Single reviewer pass; no independent second human reviewer.",
+    "Source verification establishes correspondence to the supplied PDF, not legal-currentness or legal interpretation.",
+    "Mapping review is separate and remains governed by mapping_reconciliation_v2.jsonl."
+  ]
+}

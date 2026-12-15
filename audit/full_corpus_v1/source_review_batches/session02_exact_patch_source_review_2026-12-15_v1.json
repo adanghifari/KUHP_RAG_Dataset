@@ -1,0 +1,2088 @@
+{
+  "batch_id": "session02-exact-patches-v1-2026-12-15",
+  "reviewed_at": "2026-12-15T14:49:30+07:00",
+  "review_method": "The archived Sesi 2 draft documents single-pass visual comparison with rendered 200 dpi PDF images and records explicit visual correction patches. This batch applies only literal, unique text patches to those visually reviewed baselines, then checks source spans and image hashes. Ambiguous, structural, placeholder, and non-literal operations are excluded. No blind re-transcription or independent second review was performed; no legal-effect review was performed.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session02_exact_patches_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 134,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p134-200dpi.png",
+      "image_sha256": "b57a016636439cc59b16026bcb03dc821ffc9c837d14325bf8551c9c336b24bd"
+    },
+    {
+      "pdf_page": 135,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p135-200dpi.png",
+      "image_sha256": "17efd93964381e333a2fc2a77348bff0fc9daa88db5098daf36121164503410d"
+    },
+    {
+      "pdf_page": 136,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p136-200dpi.png",
+      "image_sha256": "e02b86b021cc5de6c49c9ba639aa7624a343b0327e759ef331693c885e67970b"
+    },
+    {
+      "pdf_page": 137,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p137-200dpi.png",
+      "image_sha256": "3f5db77de9dc2df2b3611c55a598599ff8491a39d13da886cb0da6f0ca845d1b"
+    },
+    {
+      "pdf_page": 138,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p138-200dpi.png",
+      "image_sha256": "df603f677d19cc9bf101da1a14b5b2caa8858ca5de71a5f17603e2439efcb5f9"
+    },
+    {
+      "pdf_page": 140,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p140-200dpi.png",
+      "image_sha256": "e4d3835d5a0ef4edc58d9cac082b2d9f9fdc13beb13e5fb3fe8a88dee5f4649b"
+    },
+    {
+      "pdf_page": 142,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p142-200dpi.png",
+      "image_sha256": "7237981d1e6c7b257bdd8ed2d489c5cd3be40eb44ea49cef11fae5821f036e1f"
+    },
+    {
+      "pdf_page": 144,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p144-200dpi.png",
+      "image_sha256": "31ad2917dbd3730bbaf3f1f63c49ec555f65b9bae8b81c234884af5c20661d98"
+    },
+    {
+      "pdf_page": 147,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p147-200dpi.png",
+      "image_sha256": "e43c85922c06952e64728d6f85de2d31933859ff82014b5460753380dc122f3c"
+    },
+    {
+      "pdf_page": 148,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p148-200dpi.png",
+      "image_sha256": "b5e45c498593ddd47d09039257b3bcf63f993b6ba1c83ab3d987517c77f06805"
+    },
+    {
+      "pdf_page": 151,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p151-200dpi.png",
+      "image_sha256": "3fb83d4793e6e8a742ca0a989fc1f3d7797cf58a1b75e7f38395b283729857aa"
+    },
+    {
+      "pdf_page": 152,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p152-200dpi.png",
+      "image_sha256": "d313e6450c7210b2c93dcdec8d970dfc7560ecbdb82d1d6cae9c5c3bc6020399"
+    },
+    {
+      "pdf_page": 154,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p154-200dpi.png",
+      "image_sha256": "9b063e7c5acd5b1ce2db7a91727e4639b98baf312227c1577f08b672fdf683c9"
+    },
+    {
+      "pdf_page": 155,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p155-200dpi.png",
+      "image_sha256": "19b330bb493495c38629fcd799d4b6ebc7f2f0a8ff5be62556bcd405b808ba9c"
+    },
+    {
+      "pdf_page": 156,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p156-200dpi.png",
+      "image_sha256": "e3ddb6dbf2f6b7329aee478467be6c62dd7b9da242fb62a4e0aeffa13d47b24d"
+    },
+    {
+      "pdf_page": 159,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p159-200dpi.png",
+      "image_sha256": "5b46045be22a450b3fa63959bba90251353d5fa2e912fb167b504e8fe9e44034"
+    },
+    {
+      "pdf_page": 160,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p160-200dpi.png",
+      "image_sha256": "a8b1b059da7662dc82a28c3ad2a3d9562f8a81c351df06f6add6842c2968deaa"
+    },
+    {
+      "pdf_page": 161,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p161-200dpi.png",
+      "image_sha256": "36eaeaddcdf1a1a8a278a465768b13c7f7749237d812c2434b477457895b8668"
+    },
+    {
+      "pdf_page": 162,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p162-200dpi.png",
+      "image_sha256": "68a9c3d28b24e5389d557a3b51f3997500951b452b83393be886c7ce30777889"
+    },
+    {
+      "pdf_page": 163,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p163-200dpi.png",
+      "image_sha256": "6d04768e47239a68dd35acd22172b9bc4825c1d2aef95042cd2231a09916e0b0"
+    },
+    {
+      "pdf_page": 169,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p169-200dpi.png",
+      "image_sha256": "fd878a08ab9db93a4151e28a3dd81f91886bbc2caaa0a8883974ea6843f67a52"
+    },
+    {
+      "pdf_page": 170,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p170-200dpi.png",
+      "image_sha256": "27ab22205ae2e24075358bbb2a9acb7544c861b676fefc75dc70899b93c59925"
+    },
+    {
+      "pdf_page": 171,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p171-200dpi.png",
+      "image_sha256": "e169bb59e0b4d235666d1e8f6fa09c636d28428d9d7d928e2545577df4045d70"
+    },
+    {
+      "pdf_page": 173,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p173-200dpi.png",
+      "image_sha256": "cac5237517d81ab061ad8da1b333e6210983de9eb8df009f92f298c8bd46832d"
+    },
+    {
+      "pdf_page": 174,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p174-200dpi.png",
+      "image_sha256": "074b04d7c32e37b084f48206ba81721870f7774b3083c7d51fe5c06009b68e4c"
+    },
+    {
+      "pdf_page": 175,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p175-200dpi.png",
+      "image_sha256": "6d4006af4612ac107e01d1d683eec5cf46e570e8cfe0109a0bd225197f2cc38c"
+    },
+    {
+      "pdf_page": 180,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p180-200dpi.png",
+      "image_sha256": "737daba607dc38f3573152ddc83084c6659e7169a7552b8a271a822566f71f0a"
+    },
+    {
+      "pdf_page": 181,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p181-200dpi.png",
+      "image_sha256": "b44fa43bb39259d564537868c6287591f90db1aae28d9fb9bfbef439465c1308"
+    },
+    {
+      "pdf_page": 182,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p182-200dpi.png",
+      "image_sha256": "adc3a676f909aba95aa7fc587861b856d4b675ca3945aa742cda747ee5e46cf3"
+    },
+    {
+      "pdf_page": 184,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p184-200dpi.png",
+      "image_sha256": "cd998050179c53cb9950101f8cd272ee209f78565ad7daf01aa8b06cf48cb28c"
+    },
+    {
+      "pdf_page": 185,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p185-200dpi.png",
+      "image_sha256": "9c905cfddfda7f66e575dfda50a0b797a7af77f9767dc5080868028d2284db67"
+    },
+    {
+      "pdf_page": 186,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p186-200dpi.png",
+      "image_sha256": "484804d06c5da387a797d5e2bafc31e231500a7fa668f6dbe4c9946f537f7b05"
+    },
+    {
+      "pdf_page": 188,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p188-200dpi.png",
+      "image_sha256": "8e54265223274a9a6794e8ffed621a2f95b67c774e659a25ca4b31cab0c1864a"
+    },
+    {
+      "pdf_page": 189,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p189-200dpi.png",
+      "image_sha256": "c3513d80a741a07e3c1b2743c021184d20064826707a0ce47a57964b791186a5"
+    },
+    {
+      "pdf_page": 190,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p190-200dpi.png",
+      "image_sha256": "71a43154309443c925790e6fae857b799fe40a12d750f49ed794281d014a6b4c"
+    },
+    {
+      "pdf_page": 192,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p192-200dpi.png",
+      "image_sha256": "cdaad05da40a59021efe6d0d4f5102e01a6e82facdb964aaeaee2772ce06508b"
+    },
+    {
+      "pdf_page": 193,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p193-200dpi.png",
+      "image_sha256": "d073ae4d7e46da9e9052201c974993491b3824ab51760c57a800bbb53749b38f"
+    },
+    {
+      "pdf_page": 194,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p194-200dpi.png",
+      "image_sha256": "c661b7809dd76291205c47327038676d1d345abea2e1f66ee6196de6ac6fa4b7"
+    },
+    {
+      "pdf_page": 195,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p195-200dpi.png",
+      "image_sha256": "fc3a44f6e675603298c71e7f10335ccff0db00c7f62afee8a0de882bd1e22d24"
+    },
+    {
+      "pdf_page": 198,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p198-200dpi.png",
+      "image_sha256": "e1d4de2261cedf82ce4723284115a211cd57a7f30fd1edd3c3483958db3902c5"
+    },
+    {
+      "pdf_page": 199,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p199-200dpi.png",
+      "image_sha256": "84ab3b15acd5a5960a3a8dabe28823c04425d6a0bd96a18893291d010a2f7bc5"
+    },
+    {
+      "pdf_page": 204,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p204-200dpi.png",
+      "image_sha256": "253c225401113e86bdbb962c328412e5f7552eef64c1b861e390a8e5a2c374bb"
+    },
+    {
+      "pdf_page": 206,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p206-200dpi.png",
+      "image_sha256": "e71c326d7b174bca39ae3c7846c590495fd7ae3120b0d1afd0c046d1ee0f39c0"
+    },
+    {
+      "pdf_page": 239,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p239-200dpi.png",
+      "image_sha256": "03ed36a7cd59ac0235a247c97d27af97174796cf741937747fac0c7036c1e173"
+    },
+    {
+      "pdf_page": 240,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p240-200dpi.png",
+      "image_sha256": "d86fe2b6f594d4545ef90f106bcaf56fca75858ff346df66655f0f1865a54bfa"
+    },
+    {
+      "pdf_page": 241,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p241-200dpi.png",
+      "image_sha256": "01bdced0a5dbd48805f7c579e0d9f22b3f50a86b53a85b1d0c3c811b695b6c90"
+    },
+    {
+      "pdf_page": 242,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p242-200dpi.png",
+      "image_sha256": "ef194f1c70611d32f0b37e5212150440393c8a9019f54bb6bdae373eac237e90"
+    },
+    {
+      "pdf_page": 243,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p243-200dpi.png",
+      "image_sha256": "f394669f8e48d077f14742341fe22600dee2c928b04d1cd09a2cf47f5eeb153e"
+    },
+    {
+      "pdf_page": 244,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p244-200dpi.png",
+      "image_sha256": "9ad11df4f3594fbbcb040d0d2be51d7f0eaf73009ef7a2f9b8c0dd1b957eebd5"
+    },
+    {
+      "pdf_page": 245,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p245-200dpi.png",
+      "image_sha256": "dae9204cae2f2bd17c970529422fb8126c30f4f387abbe7ce7c4821fb21aba61"
+    },
+    {
+      "pdf_page": 246,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p246-200dpi.png",
+      "image_sha256": "5df17ed80752960699a29cf5b72c95bc9ffdf0dde751eb23b984a8b601e981c2"
+    },
+    {
+      "pdf_page": 247,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p247-200dpi.png",
+      "image_sha256": "fc595e33319e407f9ac258069fae4b6617f2f6a49a561da717c82a1763c53734"
+    },
+    {
+      "pdf_page": 248,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p248-200dpi.png",
+      "image_sha256": "01ea1c3a82b287a3c292a60ee2a4cd4e2b256ce0ff28205ec664209e962badb9"
+    },
+    {
+      "pdf_page": 251,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p251-200dpi.png",
+      "image_sha256": "c729728908f4a42fdd02cb2b30648daf9ce9223e3fd835c5242eda6ecd0a544e"
+    },
+    {
+      "pdf_page": 252,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p252-200dpi.png",
+      "image_sha256": "f57430a37afa2c7673db313ecadfa9880354e8f48e9bea2a2c2bbf4823bb8938"
+    },
+    {
+      "pdf_page": 253,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p253-200dpi.png",
+      "image_sha256": "2612c596e1c604ffad6d8b63c57a08ef5da19d64865d5b6b362af07ad2793803"
+    },
+    {
+      "pdf_page": 254,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p254-200dpi.png",
+      "image_sha256": "1d8cbad7ec4afdee71d13aa53113b6fefa086adcbe665ad6226a79088e89c2dd"
+    },
+    {
+      "pdf_page": 255,
+      "image_path": "audit/full_corpus_v1/drafts/session_02_evidence/UU-1-2023-p255-200dpi.png",
+      "image_sha256": "ebbcf656e37188f71b9ea8ed8dee25df6a3d03222ae9927eb0ed2ab4cd761562"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-393",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        134,
+        135
+      ],
+      "expected_before_text_sha256": "534de58e4aa0dd39282254e976d643f7bd0123b0e7ccbcce712e8273078e3160",
+      "verified_pdf_pages": [
+        134,
+        135
+      ],
+      "image_pages": [
+        134,
+        135
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 134,
+          "line_start": 36,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 135,
+          "line_start": 1,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyimpan bahan atau alat yang\n                          diketahui digunakan untuk melakukan Tindak Pidana\n                      sebagaimana dimaksud dalam Pasal 392 ayat (l),\n                         dipidana dengan pidana penjara paling lama 1 (satu)\n                        tahun atau pidana denda paling banyak kategori II.\n\n\n\n\n                   (2) Bahan dan alat sebagaimana dimaksud pada ayat (1)\n                    dirampas untuk negara atau dirampas untuk\n                        dimusnahkan.\n\n                                Bagian Kedua\n                      Keterangan Palsu dalam Akta Autentik",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 1.000. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-398",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        136,
+        137
+      ],
+      "expected_before_text_sha256": "a34df714f228c477d49bd5b6aa99e3cf942f5874a473aec3979ae38e405af6d3",
+      "verified_pdf_pages": [
+        136,
+        137
+      ],
+      "image_pages": [
+        136,
+        137
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 136,
+          "line_start": 34,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 137,
+          "line_start": 1,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "(1) Setiap Orang dipidana dengan pidana penjara paling\n                      lama 5 (lima) tahun dan pidana denda paling banyak\n                            kategori V, jika:\n                      a. membuat secara tidak benar atau memalsu paspor,\n                            Surat perjalanan laksana paspor, atau Surat yang\n                          diberikan menurut ketentuan Undang-Undang\n                             tentang pemberian izin kepada orang asing untuk\n                        Masuk dan menetap di Indonesia; atau\n\n\n\n\n                      b. meminta untuk memberi Surat serupa atas nama\n                          palsu atau nama kecil yang palsu atau dengan\n                         menunjuk kepada keadaan palsu,\n                      dengan maksud untuk menggunakan atau meminta\n                       orang lain menggunakannya seolah-olah benar atau\n                            tidak palsu.\n                  (2) Setiap Orang yang menggunakan Surat yang tidak\n                        benar atau yang dipalsu sebagaimana dimaksud pada\n                       ayat (1) seolah-olah benar dan tidak dipalsu, atau\n                           seolah-olah isinya sesuai dengan kebenaran dipidana\n                        dengan pidana yang sama.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.992. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-402",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        138
+      ],
+      "expected_before_text_sha256": "4f8fb885fb8430d8f8772bbf8644da55357cff37afa7e763cafacdee4d17616f",
+      "verified_pdf_pages": [
+        138
+      ],
+      "image_pages": [
+        138
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 138,
+          "line_start": 12,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 4 (empat)\n                         tahun 6 (enam) Bulan atau pidana denda paling banyak\n                             kategori IV, Setiap Orang yang:\n                      a. melangsungkan perkawinan, padahal diketahui\n                       bahwa perkawinan yang ada menjadi penghalang\n                    yang sah untuk melangsungkan perkawinan\n                                 tersebut; atau\n                      b. melangsungkan perkawinan, padahal diketahui\n                         bahwa perkawinan yang ada dari pihak lain menjadi\n                         penghalang yang sah untuk melangsungkan\n                            perkawinan tersebut.\n                   (2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1)\n                      huruf a menyembunyikan kepada pihak yang lain\n                      bahwa perkawinan yang ada menjadi penghalang yang\n                 sah untuk melangsungkan perkawinan tersebut,\n                          dipidana dengan pidana penjara paling lama 6 (enam)\n                         tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); (l) -> (1). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.981. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-410",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        140
+      ],
+      "expected_before_text_sha256": "f8a1bc24620ac1d398e974b8aed7cdf7a9e246b5b7a62bc9cb2b98788179da0f",
+      "verified_pdf_pages": [
+        140
+      ],
+      "image_pages": [
+        140
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 140,
+          "line_start": 24,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "(1) Perbuatan sebagaimana dimaksud dalam Pasal 408\n                       tidak dipidana jika dilakukan oleh petugas yang\n                    berwenang dalam rangka pelaksanaan keluarga\n                       berencana, pencegahan penyakit infeksi menular\n                         seksual, atau untuk kepentingan pendidikan dan\n                        penyuluhan kesehatan.\n                  (2) Perbuatan sebagaimana dimaksud dalam Pasal 409\n                            tidak dipidana jika dilakukan untuk kepentingan ilmu\n                         pengetahuan / pendidikan.\n                   (3) Petugas yang berwenang sebagaimana dimaksud pada\n                     ayat (1) termasuk relawan yang kompeten yang\n                         ditugaskan oleh Pejabat yang berwenang.\n\n                               Bagian Keempat\n                                   Perzinaan",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); (l) -> (1); Pasal 4O9 -> Pasal 409. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.957. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-414",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        142
+      ],
+      "expected_before_text_sha256": "e11b0b6cc7ee20f198b295a9a39da6b941d8c8ef3922bac5f98451a99e17bfe5",
+      "verified_pdf_pages": [
+        142
+      ],
+      "image_pages": [
+        142
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 142,
+          "line_start": 10,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan perbuatan cabul\n                        terhadap orang lain yang berbeda atau sama jenis\n                          kelaminnya:\n                      a. di depan umum, dipidana dengan pidana penjara\n                             paling lama 1 (satu) tahun 6 (enam) Bulan atau\n                             pidana denda paling banyak kategori III;\n                      b. secara paksa dengan Kekerasan atau Ancaman\n                             Kekerasan, dipidana dengan pidana penjara paling\n                           lama 9 (sembilan) tahun; atau\n                        c. yang dipublikasikan sebagai muatan Pornografi,\n                          dipidana dengan pidana penjara paling lama\n                          9 (sembilan) tahun.\n                   (2) Setiap Orang dengan Kekerasan atau Ancaman\n                      Kekerasan memaksa orang lain untuk melakukan\n                        perbuatan cabul terhadap dirinya, dipidana dengan\n                          pidana penjara paling lama 9 (sembilan) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): memalsa -> memaksa. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.990. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-421",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        144
+      ],
+      "expected_before_text_sha256": "f5396079ab6a4661013c1b0f64888064c4e8a044c191a12d8669c754b3da2513",
+      "verified_pdf_pages": [
+        144
+      ],
+      "image_pages": [
+        144
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 144,
+          "line_start": 13,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Jika Tindak Pidana sebagaimana dimaksud dalam Pasal 419\n                   atau Pasal 420 dilakukan sebagai kebiasaan atau untuk\n                   menarik keuntungan sebagai mata pencaharian pidananya\n                     dapat ditambah 1/3 (satu per tiga).",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): l/3 -> 1/3. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.966. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-430",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        147,
+        148
+      ],
+      "expected_before_text_sha256": "a992c2691f6093c253981c9beaceab118705d92e7d135d7f8657c0f29ccb795e",
+      "verified_pdf_pages": [
+        147,
+        148
+      ],
+      "image_pages": [
+        147,
+        148
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 147,
+          "line_start": 35,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 148,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "Seorang ibu yang membuang atau meninggalkan anaknya\n                      tidak lama setelah dilahirkan karena takut kelahiran anak\n                       tersebut diketahui oleh orang lain, dengan maksud agar anak\n                       tersebut ditemukan orang lain atau dengan maksud melepas\n                    tanggung jawabnya atas anak yang dilahirkan, dipidana\n                     1/2 (satu per dua) dari pidana sebagaimana dimaksud dalam\n                       Pasal 429 ayat (1) dan ayat (2).",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (l) -> (1). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.982. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-440",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        151
+      ],
+      "expected_before_text_sha256": "a7d4bfb9adddc33a1142f4072e347435b72dbc39f6c49396415dc35e1c8dc585",
+      "verified_pdf_pages": [
+        151
+      ],
+      "image_pages": [
+        151
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 30,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Tindak Pidana sebagaimana dimaksud dalam Pasal 433,\n                     Pasal 434, dan Pasal 436 sampai dengan Pasal 438 tidak\n                       dituntut, jika tidak ada pengaduan dari Korban Tindak\n                       Pidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): sebagairnana -> sebagaimana. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.962. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-444",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        152
+      ],
+      "expected_before_text_sha256": "8ae157c03a1f3f46bc6a441c902269500c897c20837113caf6f3c7affca4d13e",
+      "verified_pdf_pages": [
+        152
+      ],
+      "image_pages": [
+        152
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 152,
+          "line_start": 24,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang memberitahukan hal khusus tentang\n                      suatu perusahaan tempatnya bekerja atau pernah\n                           bekerja yang harus dirahasiakannya, dipidana dengan\n                        pidana penjara paling lama 2 (dua) tahun atau pidana\n                        denda paling banyak kategori III.\n                   (2) Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                   hanya dapat dituntut atas pengaduan pengurus\n                        perusahaan tersebut.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.980. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-448",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        154
+      ],
+      "expected_before_text_sha256": "272accc800c420541f047cb85e1b9b0356b971e10c0cb10eaec6b6cdd4b639cc",
+      "verified_pdf_pages": [
+        154
+      ],
+      "image_pages": [
+        154
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 154,
+          "line_start": 5,
+          "line_end": 20
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 1 (satu)\n                      tahun atau pidana denda paling banyak kategori II,\n                            Setiap Orang yang:\n                      a. secara melawan hukum memaksa orang lain supaya\n                         melakukan, tidak melakukan, atau membiarkan\n                         sesuatu, dengan Kekerasan atau Ancaman\n                              Kekerasan, baik terhadap orang itu sendiri maupun\n                             orang lain; atau\n                      b. memaksa orang lain supaya melakukan, tidak\n                        melakukan, atau membiarkan sesuatu dengan\n                             ancaman pencemaran atau pencemaran tertulis.\n                   (2) Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                       huruf b hanya dapat dituntut atas pengaduan dari\n                        Korban Tindak Pidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): ancarnan -> ancaman; (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.976. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-450",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        155
+      ],
+      "expected_before_text_sha256": "02d7ce31263f323918f154ffa85661c662fb09acbaeb3fa4ba521c4289db7d0e",
+      "verified_pdf_pages": [
+        155
+      ],
+      "image_pages": [
+        155
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 155,
+          "line_start": 12,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Setiap Orang yang membawa seseorang dengan maksud\n                    untuk menempatkan orang tersebut secara melawan hukum\n                     di bawah kekuasaannya atau kekuasaan orang lain atau\n                  untuk menempatkan orang tersebut dalam keadaan tidak\n                       berdaya, dipidana karena penculikan dengan pidana penjara\n                        paling lama 12 (dua belas) tahun.\n\n                                      Paragraf 2\n                                Penyanderaan",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): menempatlan -> menempatkan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.978. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-453",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        156
+      ],
+      "expected_before_text_sha256": "247a937f1ae3cce9f5901d45b91ec9a9631f0c99b22e5429c901607a6b423132",
+      "verified_pdf_pages": [
+        156
+      ],
+      "image_pages": [
+        156
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 156,
+          "line_start": 14,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "(1)  Setiap Orang yang menyembunyikan Anak yang ditarik\n                       atau menarik sendiri dari kekuasaan sesuai dengan\n                         ketentuan peraturan perundang-undangan ditentukan\n                     atas dirinya atau dari pengawasan orang yang\n                        berwenang untuk itu, atau menariknya dari penyidikan\n                         Pejabat yang berwenang, dipidana dengan pidana\n                           penjara paling lama 4 (empat) tahun atau pidana denda\n                             paling banyak kategori III.\n                  (2) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                          dilakukan terhadap anak di bawah umur 12 (dua belas)\n                        tahun, dipidana dengan pidana penjara paling lama\n                       7 (tujuh) tahun.\n\n                                      Paragraf 3\n                          Melarikan Anak dan Perempuan",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (l) -> (1); (21 -> (2); tqluh -> tujuh. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.965. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-459",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        159
+      ],
+      "expected_before_text_sha256": "2a07081bbe9145eac9f98878bbcc3f1c6391b7aabc472ea0081b0766d9bdf1ae",
+      "verified_pdf_pages": [
+        159
+      ],
+      "image_pages": [
+        159
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 159,
+          "line_start": 13,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Setiap Orang yang dengan rencana terlebih dahulu\n                  merampas nyawa orang lain, dipidana karena pembunuhan\n                      berencana, dengan pidana mati atau pidana penjara seumur\n                     hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): 2O -> 20. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.969. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-460",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        159
+      ],
+      "expected_before_text_sha256": "48b3f7de750848d1ae95e8f4803961fb13eeeade44b60a39986c0d21eb27691c",
+      "verified_pdf_pages": [
+        159
+      ],
+      "image_pages": [
+        159
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 159,
+          "line_start": 19,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "(1) Seorang ibu yang merampas nyawa anaknya pada saat\n                     atau tidak lama setelah dilahirkan, karena takut\n                           kelahiran anak tersebut diketahui orang lain, dipidana\n                      karena pembunuhan anak sendiri, dengan pidana\n                           penjara paling lama 7 (tujuh) tahun.\n                  (2) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        dilakukan dengan rencana terlebih dahulu, dipidana\n                        dengan pidana penjara paling lama 9 (sembilan) tahun.\n                   (3) Orang lain yang turut serta melakukan Tindak Pidana\n                        sebagaimana dimaksud pada:\n                      a. ayat (1) dipidana dengan pidana yang sama dengan\n                               Pasal 458 ayat (1); atau\n                      b. ayat (2) dipidana dengan pidana yang sama dengan\n                               Pasal 459.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): tqluh -> tujuh; (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.979. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-462",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        160
+      ],
+      "expected_before_text_sha256": "7b6871a608c76a696daea5d8340629e5a9dd9c47b8f05c95ff1cf4963d2f0868",
+      "verified_pdf_pages": [
+        160
+      ],
+      "image_pages": [
+        160
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 160,
+          "line_start": 3,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Setiap Orang yang mendorong, membantu, atau memberi\n                      sarana kepada orang lain untuk bunuh diri dan orang\n                      tersebut mati karena bunuh diri, dipidana dengan pidana\n                      penjara paling lama 4 (empat) tahun.\n\n                                Bagian Kedua\n                                       Aborsi",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): sarErna -> sarana. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.970. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-463",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        160
+      ],
+      "expected_before_text_sha256": "043daf8877b749dbd31dfd86e3dbea377e97f6567102167da5156281294bdeff",
+      "verified_pdf_pages": [
+        160
+      ],
+      "image_pages": [
+        160
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 160,
+          "line_start": 12,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "(1) Setiap perempuan yang melakukan aborsi, dipidana\n                        dengan pidana penjara paling lama 4 (empat) tahun.\n                  (2) Ketentuan sebagaimana dimaksud pada ayat (1) tidak\n                       berlaku dalam hal perempuan merupakan Korban\n                         Tindak Pidana perkosaan atau Tindak Pidana kekerasan\n                          seksual lain yang menyebabkan kehamilan yang umur\n                        kehamilannya tidak melebihi 14 (empat belas) minggu\n                         atau memiliki indikasi kedaruratan medis.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); kedamratan -> kedaruratan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.964. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-466",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        161,
+        162
+      ],
+      "expected_before_text_sha256": "e4b255fd0052bf190edcce208565240849cbaadfcb7488abc543ff33cb98e937",
+      "verified_pdf_pages": [
+        161,
+        162
+      ],
+      "image_pages": [
+        161,
+        162
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 161,
+          "line_start": 29,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 162,
+          "line_start": 1,
+          "line_end": 2
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan penganiayaan, dipidana\n                     dengan pidana penjara paling lama 2 (dua) tahun\n                6 (enam) Bulan atau pidana denda paling banyak\n                            kategori III.\n                  (2) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                       mengakibatkan Luka Berat, dipidana dengan pidana\n                          penjara paling lama 5 (lima) tahun.\n                  (3) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        mengakibatkan matinya orang, dipidana dengan pidana\n                          penjara paling lama 7 (tujuh) tahun.\n                  (4) Termasuk dalam penganiayaan sebagaimana dimaksud\n                  pada ayat (1) adalah perbuatan yang merusak\n                           kesehatan.\n                  (5) Percobaan melakukan Tindak Pidana sebagaimana\n                       dimaksud pada ayat (1), tidak dipidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); (l) -> (1); tqjuh -> tujuh. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.967. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-467",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        162
+      ],
+      "expected_before_text_sha256": "4e15d7c870c00870e97d9a8c8cc39c4e9f56fbec60c42081f5d751f88c6fc9ce",
+      "verified_pdf_pages": [
+        162
+      ],
+      "image_pages": [
+        162
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 3,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan penganiayaan dengan\n                         rencana lebih dahulu, dipidana dengan pidana penjara\n                             paling lama 4 (empat) tahun.\n                  (2) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                       mengakibatkan Luka Berat, dipidana dengan pidana\n                           penjara paling lama 7 (tujuh) tahun.\n                   (3) Jika perbuatan sebagaimana dimaksud pada ayat (1)\n                        mengakibatkan matinya orang, dipidana dengan pidana\n                           penjara paling lama 9 (sembilan) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); tqjuh -> tujuh. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.966. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-471",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        163
+      ],
+      "expected_before_text_sha256": "2c2d1e7c893e77b584981fa97a616cb5eb21354f7f25fa679cde5f63d8546d04",
+      "verified_pdf_pages": [
+        163
+      ],
+      "image_pages": [
+        163
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 163,
+          "line_start": 5,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "(1)  Selain penganiayaan sebagaimana dimaksud dalam\n                         Pasal 467 dan Pasal 470, penganiayaan yang tidak\n                   menimbulkan penyakit atau halangan untuk\n                        menjalankan profesi jabatan atau mata pencaharian,\n                         dipidana karena penganiayaan ringan, dengan pidana\n                           penjara paling lama 6 (enam) Bulan atau pidana denda\n                             paling banyak kategori II.\n                   (2) Jika Tindak Pidana sebagaimana dimaksud pada\n                            ayat (1) dilakukan terhadap orang yang bekerja padanya\n                         atau menjadi bawahannya, pidananya dapat ditambah\n                          1/3 (satu per tiga).\n                   (3) Percobaan melakukan Tindak Pidana sebagaimana\n                       dimaksud pada ayat (1), tidak dipidana.\n\n                                Bagian Kedua\n                Penyerangan dan Perkelahian secara Berkelompok",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (l) -> (1); 47O -> 470; (21 -> (2); sslagaimana -> sebagaimana. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.955. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-482",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        169
+      ],
+      "expected_before_text_sha256": "9087ad80c5d68ccdb428c7c2299c33dfcf0ce54a34b2589537889b998f5159cf",
+      "verified_pdf_pages": [
+        169
+      ],
+      "image_pages": [
+        169
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 169,
+          "line_start": 18,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "(1)  Dipidana karena pemerasan dengan pidana penjara\n                          paling lama 9 (sembilan) tahun, Setiap Orang yang\n                        dengan maksud untuk menguntungkan diri sendiri atau\n                       orang lain secara melawan hukum, memaksa orang\n                        dengan Kekerasan atau Ancaman Kekerasan untuk:\n                      a. memberikan suatu Barang, yang sebagian atau\n                           seluruhnya milik orang tersebut atau milik orang\n                                      lain; atau\n                      b. memberi utang, membuat pengakuan utang, atau\n                         menghapuskan piutang.\n                   (2) Ketentuan sebagaimana dimaksud dalam Pasal 479\n                        ayat (2) sampai dengan ayat (4) berlaku juga bagi\n                        pemerasan sebagaimana dimaksud pada ayat (1).",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (l) -> (1); (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.976. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-483",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        169,
+        170
+      ],
+      "expected_before_text_sha256": "46687d123a3cb3ef9e055cff966d80ea456aa6fb1118151eab6a9a6ce3e4bbd9",
+      "verified_pdf_pages": [
+        169,
+        170
+      ],
+      "image_pages": [
+        169,
+        170
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 169,
+          "line_start": 33,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 170,
+          "line_start": 1,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "(1) Dipidana karena pengancaman dengan pidana penjara\n                            paling lama 4 (empat) tahun atau pidana denda paling\n                        banyak kategori IV, Setiap Orang yang dengan maksud\n                     untuk menguntungkan diri sendiri atau orang lain\n                           secara melawan hukum, dengan ancaman pencemaran\n                        atau pencemaran tertulis atau dengan ancaman akan\n                    membuka rahasia, memaksa orang supaya:\n\n\n\n                      a. memberikan suatu Barang yang sebagian atau\n                           seluruhnya milik orang tersebut atau milik orang\n                                      lain; atau\n                      b. memberi utang, membuat pengakuan utang, atau\n                         menghapuskan piutang.\n                  (2) Tindak Pidana sebagaimana dimaksud pada ayat (1)\n                       hanya dapat dituntut atas pengaduan Korban Tindak\n                           Pidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): ancarnan -> ancaman; sebag'an -> sebagian; (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.967. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-489",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        171
+      ],
+      "expected_before_text_sha256": "426c338e7554c6e3babc401924a5c334f7d52268120bf396c9adcf8f62f124e5",
+      "verified_pdf_pages": [
+        171
+      ],
+      "image_pages": [
+        171
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 171,
+          "line_start": 15,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Dalam hal perbuatan sebagaimana dimaksud dalam\n                      Pasal 486 dilakukan oleh orang yang menerima Barang dari\n                  orang lain yang karena terpaksa menyerahkan Barang\n                 padanya untuk disimpan atau oleh wali, pengampu,\n                   pengurus atau pelaksana Surat wasiat, pengurus lembaga\n                       sosial atau yayasan terhadap Barang yang dikuasainya,\n                     dipidana dengan pidana penjara paling lama 5 (lima) tahun\n                     atau pidana denda paling banyak kategori V.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): Da1am -> Dalam; Pasa1 -> Pasal. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.966. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-490",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        171
+      ],
+      "expected_before_text_sha256": "19e669929d1cbd6f7de2327b4ed1c9d8d95990a385ba7cb16d82c6b89e6c2b84",
+      "verified_pdf_pages": [
+        171
+      ],
+      "image_pages": [
+        171
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 171,
+          "line_start": 25,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Ketentuan sebagaimana dimaksud dalam Pasal 481 berlaku\n                  juga bagi Tindak Pidana sebagaimana dimaksud dalam\n                       Pasal 486 sampai dengan Pasal 489.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): bagr -> bagi. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.950. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-496",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        173
+      ],
+      "expected_before_text_sha256": "1deac3533529793b0433cd36c45010e8b6937a4f7008e67b37d158459e6ac7d0",
+      "verified_pdf_pages": [
+        173
+      ],
+      "image_pages": [
+        173
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 173,
+          "line_start": 5,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Setiap Orang yang memperoleh secara curang suatu jasa\n                   untuk diri sendiri atau orang lain dari pihak ketiga tanpa\n                   membayar penuh penggunaan jasa tersebut dipidana dengan\n                     pidana penjara paling lama 1 (satu) tahun atau pidana denda\n                        paling banyak kategori II.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): I (satu) -> 1 (satu). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.974. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-502",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        174,
+        175
+      ],
+      "expected_before_text_sha256": "f51e8dffb53dd23d3296f63627e7cdb9907785058df6f4f6f357fa7f9f62f3be",
+      "verified_pdf_pages": [
+        174,
+        175
+      ],
+      "image_pages": [
+        174,
+        175
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 174,
+          "line_start": 27,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 175,
+          "line_start": 1,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 5 (lima) tahun\n                    atau pidana denda paling banyak kategori V, Setiap Orang\n                    yang dengan maksud menguntungkan diri sendiri atau orang\n                         lain secara melawan hukum:\n                  a.  menjual, menukar, atau membebani dengan ikatan\n                          kredit suatu hak menggunakan tanah negara atau\n                       rumah, usaha tanaman atau pembibitan di atas tanah\n                        tempat orang menggunakan hak atas tanah tersebut,\n                         padahal orang lain berhak atau turut berhak atas tanah\n                         atau Barang tersebut;\n                  b.  menjual, menukar, atau membebani dengan ikatan\n                          kredit suatu hak menggunakan tanah negara atau\n                       rumah, usaha tanaman atau pembibitan di atas tanah\n                        tempat orang menggunakan hak atas tanah tersebut,\n                        padahal tanah atau Barang tersebut sudah dibebani\n                        dengan ikatan kredit, tetapi tidak memberitahukan hal\n                            tersebut kepada pihak yang lain;\n\n\n\n\n\n                       c  membebani dengan ikatan kredit suatu hak\n                      menggunakan tanah negara dengan menyembunyikan\n                    kepada pihak lain, padahal tanah tempat orang\n                      menggunakan hak tersebut sudah dijaminkan;\n                    d   menjaminkan atau menyewakan sebidang tanah tempat\n                         orang menggunakan hak atas tanah tersebut, padahal\n                      orang lain berhak atau turut berhak atas tanah\n                              tersebut;\n                       e   menyewakan, menjual atau menukarkan tanah yang\n                            telah digadaikan tanpa memberitahukan kepada pihak\n                        yang lain bahwa tanah itu telah digadaikan; atau\n                                         f.  menyewakan sebidang tanah tempat orang\n                     menggunakan hak atas tanah tersebut untuk jangka\n                    waktu tertentu, padahal tanah tersebut juga telah\n                        disewakan kepada orang lain.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): menggunalan -> menggunakan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.995. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-503",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        175
+      ],
+      "expected_before_text_sha256": "8c890c436dfb0e79d98480f2eea1c7ce833efab005e1dde9db67e895adf85f79",
+      "verified_pdf_pages": [
+        175
+      ],
+      "image_pages": [
+        175
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 175,
+          "line_start": 25,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menjual, menawarkan, atau\n                       menyerahkan Barang berupa makanan, minuman, atau\n                            obat, yang diketahuinya palsu dan menyembunyikan\n                        kepalsuan itu, dipidana dengan pidana penjara paling\n                       lama 5 (lima) tahun atau pidana denda paling banyak\n                             kategori V.\n                   (2) Jika Tindak Pidana sebagaimana dimaksud pada\n                       ayat (1) mengakibatkan Luka Berat atau penyakit,\n                          dipidana dengan pidana penjara paling lama 7 (tujuh)\n                           tahun.\n                   (3) Jika Tindak Pidana sebagaimana dimaksud pada\n                            ayat (1) mengakibatkan matinya orang, dipidana dengan\n                          pidana penjara paling lama 9 (sembilan) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); tqfuh -> tujuh. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.975. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-517",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        180
+      ],
+      "expected_before_text_sha256": "e862452319230eacce003a1a143307daf4979b490bee687b5121ca12dde0dba2",
+      "verified_pdf_pages": [
+        180
+      ],
+      "image_pages": [
+        180
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 180,
+          "line_start": 19,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Pengurus atau komisaris Korporasi yang dinyatakan pailit\n               atau yang diperintahkan melakukan pemberesan\n                    perusahaan berdasarkan putusan pengadilan secara curang\n                 mengurangi hak kreditur dengan cara sebagaimana\n                   dimaksud dalam Pasal 512, dipidana dengan pidana penjara\n                       paling lama 7 (tujuh) tahun atau pidana denda paling banyak\n                       kategori VI.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): dimalsud -> dimaksud. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.977. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-519",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        180,
+        181
+      ],
+      "expected_before_text_sha256": "f8653db0844f7aaf880b8f33dc441f192ec2efa88eab407b4da947dd1d8f35dc",
+      "verified_pdf_pages": [
+        180,
+        181
+      ],
+      "image_pages": [
+        180,
+        181
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 180,
+          "line_start": 40,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 181,
+          "line_start": 1,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun\n                   6 (enam) Bulan atau pidana denda paling banyak kategori III:\n\n\n\n\n                            a.   kreditur yang menyetujui tawaran perdamaian di sidang\n                       pengadilan karena telah mengadakan persetujuan\n                       dengan debitur atau dengan pihak ketiga dan meminta\n                       keuntungan khusus; atau\n                   b    debitur yang menyetujui tawaran perdamaian di sidang\n                       pengadilan karena telah mengadakan persetujuan\n                       dengan kreditur atau dengan pihak ketiga dan meminta\n                       keuntungan khusus.\n\n                               Bagian Keempat\n                          Penarikan Barang Tanpa Hak",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): persetqiuan -> persetujuan; menyetqjui -> menyetujui; Bagran -> Bagian. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.958. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-522",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        182
+      ],
+      "expected_before_text_sha256": "a8c1278b2df05eba0d28c71cb3a4ccefe6aca8336fbec4f3edf9928ad77365ad",
+      "verified_pdf_pages": [
+        182
+      ],
+      "image_pages": [
+        182
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 182,
+          "line_start": 28,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum merusak\n                 bangunan gedung untuk sarana, prasarana, dan/atau\n                           fasilitas pelayanan publik, dipidana dengan pidana penjara\n                      paling lama 3 (tiga) tahun atau pidana denda paling banyak\n                       kategori IV.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): pa-ling -> paling. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.970. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-530",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        184
+      ],
+      "expected_before_text_sha256": "2780b080e877cb17b564ada7b8de2ff4bbb9577f3424e07ad4054fe4e009fd3f",
+      "verified_pdf_pages": [
+        184
+      ],
+      "image_pages": [
+        184
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 184,
+          "line_start": 19,
+          "line_end": 35
+        }
+      ],
+      "verified_text": "Setiap Pejabat atau orang lain yang bertindak dalam suatu\n                     kapasitas Pejabat resmi, atau orang yang bertindak karena\n                    digerakkan atau sepengetahuan Pejabat publik melakukan\n                     perbuatan yang menimbulkan penderitaan fisik atau mental\n                  terhadap seseorang dengan tujuan untuk memperoleh\n                     informasi atau pengakuan dari orang tersebut atau orang\n                        ketiga, menghukumnya atas perbuatan yang dilakukan atau\n                    disangkakan telah dilakukan olehnya atau orang ketiga, atau\n                  melakukan intimidasi atau memaksa orang tersebut atau\n                   orang ketiga atas dasar suatu alasan diskriminasi dalam\n                     segala bentuknya, dipidana dengan pidana penjara paling\n                   lama 7 (tujuh) tahun.\n\n                                Bagian Ketiga\n                   Penyalahgunaan Jabatan atau Kewenangan",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): frsik -> fisik; orzrng -> orang. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.978. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-532",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        185
+      ],
+      "expected_before_text_sha256": "011549426b7b1aadfbf8f48c469f41d12e2a6709f70f3554a592ed75bcf30e8c",
+      "verified_pdf_pages": [
+        185
+      ],
+      "image_pages": [
+        185
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 185,
+          "line_start": 8,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 4 (empat)\n                         tahun, Pejabat yang:\n                      a. mempunyai tugas sebagai penyidik Tindak Pidana\n                           tidak memenuhi permintaan untuk menyatakan\n                       bahwa ada orang yang dirampas kemerdekaannya\n                               secara melawan hukum atau tidak memberitahukan\n                               hal tersebut dengan segera kepada atasannya; atau\n                      b. dalam menjalankan tugasnya, mengetahui bahwa\n                         ada orang yang dirampas kemerdekaannya secara\n                      melawan hukum, tidak memberitahukan hal\n                          tersebut dengan segera kepada Pejabat yang\n                             bertugas sebagai penyidik Tindak Pidana.\n                  (2) in both occurrences Pejabat yang karena kealpaannya tidak memenuhi\n                      kewajiban sebagaimana dimaksud pada ayat (1),\n                          dipidana dengan pidana penjara paling lama 6 (enam)\n                        Bulan atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2) in both occurrences. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.961. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-535",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        186
+      ],
+      "expected_before_text_sha256": "d6236edb3003727d044ed165272cc193a192cc42f0827a0073ccc7c9de070acc",
+      "verified_pdf_pages": [
+        186
+      ],
+      "image_pages": [
+        186
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 186,
+          "line_start": 18,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 1 (satu) tahun\n                  6 (enam) Bulan, Pejabat yang:\n                  a.  melampaui kewenangannya atau tanpa memperhatikan\n                      tata cara sesuai dengan ketentuan peraturan\n                       perundang-undangan, memaksa Masuk ke dalam\n                    rumah atau ruangan atau pekarangan yang tertutup\n                     yang dipakai oleh orang lain, atau secara melawan\n                   hukum berada di tempat tersebut, tidak segera pergi\n                             setelah ditegur oleh atau atas nama orang yang berhak;\n                         atau\n                  b. pada waktu menggeledah rumah melampaui\n                      kewenangannya atau tanpa memperhatikan tata cara\n                     sesuai dengan ketentuan peraturan perundang-\n                     undangan, memeriksa, menyita Surat, buku, atau\n                       Barang bukti lainnya.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): atari -> atau. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.989. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-543",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        188,
+        189
+      ],
+      "expected_before_text_sha256": "00dce7d80f6bad58b9def62e99c717dd2f57d2de082f02e62aa3eba919286179",
+      "verified_pdf_pages": [
+        188,
+        189
+      ],
+      "image_pages": [
+        188,
+        189
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 188,
+          "line_start": 33,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 189,
+          "line_start": 1,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang di darat atau di air sekitar pantai\n                     atau di muara sungai melakukan Kekerasan atau\n                    Ancaman Kekerasan terhadap orang atau Barang di\n                        tempat tersebut setelah terlebih dahulu menyeberangi\n                           lautan, dipidana dengan pidana penjara paling lama\n                         12 (dua belas) tahun.\n\n\n\n                  (2) Setiap Orang yang menggunakan Kapal melakukan\n                       Kekerasan atau Ancaman Kekerasan terhadap Kapal\n                          lain atau terhadap orang atau Barang di perairan\n                           Indonesia untuk menguasai orang atau menguasai atau\n                         memiliki Kapal atau Barang secara melawan hukum,\n                        dipidana dengan pidana yang sama dengan pidana\n                        sebagaimana dimaksud pada ayat (1).",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 1.000. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-544",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        189
+      ],
+      "expected_before_text_sha256": "06c00ddb10017fafcda14f572581c5b79d7c9f5abd7ab14594162e47177cf28d",
+      "verified_pdf_pages": [
+        189
+      ],
+      "image_pages": [
+        189
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 189,
+          "line_start": 13,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan perbuatan sebagaimana\n                dimaksud dalam Pasal 542 dan Pasal 543 yang\n                     mengakibatkan:\n                  a.  Luka Berat dipidana dengan pidana penjara paling lama\n                         15 (lima belas) tahun; atau\n                  b.  matinya orang dipidana dengan pidana penjara seumur\n                        hidup atau pidana penjara paling lama 20 (dua puluh)\n                          tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): 2O -> 20. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.979. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-545",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        189
+      ],
+      "expected_before_text_sha256": "69e57e0b0b25b543ac9fe7baaeefec990844a6a763285a2cf80254e6b2fc7e50",
+      "verified_pdf_pages": [
+        189
+      ],
+      "image_pages": [
+        189
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 189,
+          "line_start": 23,
+          "line_end": 36
+        }
+      ],
+      "verified_text": "Setiap Orang yang:\n                  a.  bekerja sebagai Nakhoda atau melakukan profesi\n                          sebagai Nakhoda pada Kapal, padahal diketahui bahwa\n                         Kapal tersebut digunakan untuk melakukan perbuatan\n                        sebagaimana dimaksud dalam Pasal 542 dan Pasal 543,\n                     dipidana dengan pidana penjara paling lama\n                         12 (dua belas) tahun; atau\n                  b.  bekerja sebagai Anak Buah Kapal, padahal diketahui\n                   bahwa Kapal tersebut digunakan untuk melakukan\n                         perbuatan sebagaimana dimaksud dalam Pasal 542 dan\n                           Pasal 543, dipidana dengan pidana penjara paling lama\n                      9 (sembilan) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): Nalhoda -> Nakhoda. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.986. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-546",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        189,
+        190
+      ],
+      "expected_before_text_sha256": "9822a74b81b0d9dbc507e8e3a97e8ce2e05474e9a6c45cac44cec7c9ab77f721",
+      "verified_pdf_pages": [
+        189,
+        190
+      ],
+      "image_pages": [
+        189,
+        190
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 189,
+          "line_start": 37,
+          "line_end": 49
+        },
+        {
+          "pdf_page": 190,
+          "line_start": 1,
+          "line_end": 5
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyerahkan Kapal Indonesia ke\n                     dalam kekuasaan orang yang melakukan perbuatan\n                        sebagaimana dimaksud dalam Pasal 542 dan Pasal 543,\n                     dipidana dengan pidana penjara paling lama\n                         10 (sepuluh) tahun.\n                  (2) Dalam hal perbuatan sebagaimana dimaksud pada\n                       ayat (1) dilakukan oleh Nakhoda, dipidana dengan\n                         pidana penjara paling lama 12 (dua belas) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.981. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-556",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        192,
+        193
+      ],
+      "expected_before_text_sha256": "32e8dcd78e909c385f8c9183b001847dc117bcb2689b72da548917849e55883d",
+      "verified_pdf_pages": [
+        192,
+        193
+      ],
+      "image_pages": [
+        192,
+        193
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 192,
+          "line_start": 25,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 193,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 1 (satu)\n                      tahun atau pidana denda paling banyak kategori II,\n                             setiap Penumpang Kapal Indonesia yang:\n                      a. tidak menurut perintah Nakhoda yang diberikan\n                     untuk kepentingan keamanan atau untuk\n                         menegakkan ketertiban dan disiplin di atas Kapal;\n                      b. tidak   memberi  pertolongan menurut\n                        kemampuannya kepada Nakhoda ketika mengetahui\n                    bahwa kemerdekaan Nakhoda untuk bergerak\n                             dirampas; atau\n                       c. tidak memberitahukan kepada Nakhoda pada saat\n                         yang tepat ketika mengetahui ada niat dari orang\n                                lain yang berada di atas Kapal untuk melakukan\n                            penyerangan di Kapal.\n                  (2) Ketentuan sebagaimana dimaksud pada ayat (1) huruf c\n                            tidak berlaku jika penyerangan di Kapal tidak terjadi.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2); tedadi -> terjadi. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.980. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-562",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        194
+      ],
+      "expected_before_text_sha256": "721a1885da6ac92cfd455039bfbbb7a7ff1df0ee0593a9087f44982b0472fab3",
+      "verified_pdf_pages": [
+        194
+      ],
+      "image_pages": [
+        194
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 194,
+          "line_start": 12,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "(1)  Nakhoda Kapal Indonesia yang tidak dalam keadaan\n                       terpaksa dan tanpa sepengetahuan pemilik atau\n                    Pengusaha Kapal, melakukan atau membiarkan\n                     dilakukan perbuatan yang diketahuinya akan\n                      menimbulkan kemungkinan bagi Ikpal atau Barang\n                      muatannya untuk ditarik, dihentikan, atau ditahan,\n                         dipidana dengan pidana penjara paling lama 1 (satu)\n                         tahun 6 (enam) Bulan atau pidana denda paling banyak\n                             kategori III.\n                   (2) Setiap Penumpang Kapal yang tidak dalam keadaan\n                    terpaksa dan tanpa sepengetahuan Nakhoda\n                     melakukan atau membiarkan dilakukan perbuatan\n                        sebagaimana dimaksud pada ayat (1), dipidana dengan\n                          pidana penjara paling lama 1 (satu) tahun atau pidana\n                        denda paling banyak kategori II.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (l) -> (1). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.989. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-568",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        195
+      ],
+      "expected_before_text_sha256": "c8e3b9d1edb8e2c6a415a79827527e506da205e997f4910d603b4355c847218a",
+      "verified_pdf_pages": [
+        195
+      ],
+      "image_pages": [
+        195
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 195,
+          "line_start": 26,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Nakhoda Kapal Indonesia yang tanpa alasan yang sah\n                menolak permintaan untuk mengangkut tersangka,\n                     terdakwa, terpidana, narapidana, dan/ atau Barang yang\n                 berhubungan dengan perkara pidana sesuai dengan\n                 ketentuan peraturan perundang-undangan, dipidana\n                  dengan pidana penjara paling lama 1 (satu) tahun atau\n                     pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): kategori IIL -> kategori II.. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.978. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-576",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        198
+      ],
+      "expected_before_text_sha256": "8dd657469d5bb7bc188e1084370a175bd65555b448c6b54bc3fafc047fa105d3",
+      "verified_pdf_pages": [
+        198
+      ],
+      "image_pages": [
+        198
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 198,
+          "line_start": 10,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang karena kealpaannya\n                        rusak, hancur, atau tidak dapat dipakai bangunan\n                     untuk pengamanan lalu lintas udara atau gagalnya\n                        usaha untuk pengamanan bangunan tersebut, dipidana\n                        dengan pidana penjara paling lama 3 (tiga) tahun.\n                  (2) Jika Tindak Pidana sebagaimana dimaksud pada\n                       ayat (1) mengakibatkan bahaya bagi keamanan lalu\n                            lintas udara, dipidana dengan pidana penjara paling\n                       lama 5 (lima) tahun.\n                   (3) Jika Tindak Pidana sebagaimana dimaksud pada\n                            ayat (1) mengakibatkan matinya orang, dipidana dengan\n                         pidana penjara paling lama 7 (tujuh) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.988. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-577",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        198,
+        199
+      ],
+      "expected_before_text_sha256": "1984bce29ffb80533badb9b67a348dceb0c3d0d3a4fd918fd3bb3e82212e0d40",
+      "verified_pdf_pages": [
+        198,
+        199
+      ],
+      "image_pages": [
+        198,
+        199
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 198,
+          "line_start": 24,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 199,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "(1)  Setiap Orang yang secara melawan hukum merusak,\n                        menghancurkan, mengambil, atau memindahkan tanda\n                   atau  alat  untuk  pengamanan penerbangan,\n                        menggagalkan bekerjanya tanda atau alat tersebut, atau\n                     memasang tanda atau alat yang keliru, dipidana dengan\n                         pidana penjara paling lama 7 (tujuh) tahun.\n                       (2)  Jika Tindak Pidana sebagaimana dimaksud pada ayat\n                                  (1) menimbulkan bahaya bagi keamanan penerbangan,\n                     dipidana dengan pidana penjara paling lama\n                       9 (sembilan) tahun.\n                   (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat\n                                   (1) mengakibatkan kecelakaan Pesawat Udara, dipidana\n                     dengan pidana penjara paling lama 12 (dua belas)\n                          tahun.\n                   (4) Jika Tindak Pidana sebagaimana dimaksud pada\n                            ayat (1) mengakibatkan matinya orang, dipidana dengan\n                         pidana penjara paling lama 15 (lima belas) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (l) -> (1); l2l -> (2); tqiuh -> tujuh. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.972. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-592",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        204
+      ],
+      "expected_before_text_sha256": "a03d01152ecdf4516a53ac093c6c92cb1cbbc0b577fd65d83e4802b7ec80057a",
+      "verified_pdf_pages": [
+        204
+      ],
+      "image_pages": [
+        204
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 204,
+          "line_start": 16,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menjadikan kebiasaan untuk\n                      membeli, menukar, menerima jaminan atau gadai,\n                    menyimpan, atau menyembunyikan benda yang\n                           diperoleh dari Tindak Pidana, dipidana dengan pidana\n                           penjara paling lama 6 (enam) tahun atau pidana denda\n                             paling banyak kategori V.\n                  (2) Jika pelaku Tindak Pidana sebagaimana dimaksud pada\n                         ayat (1) melakukan perbuatan tersebut sebagai mata\n                         pencaharian, dapat dijatuhi pidana tambahan berupa\n                        pencabutan hak sebagaimana dimaksud dalam Pasal 86\n                          huruf a, huruf b, huruf c, dan/atau huruf g.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): (21 -> (2). The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.987. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-598",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        206
+      ],
+      "expected_before_text_sha256": "81f551205bd76c9f7d4c690569cbf0435108b985ec12a0d3503bf4d502a46669",
+      "verified_pdf_pages": [
+        206
+      ],
+      "image_pages": [
+        206
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 206,
+          "line_start": 11,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Dipidana karena genosida, Setiap Orang yang dengan\n                 maksud menghancurkan atau memusnahkan seluruh atau\n                   sebagian kelompok bangsa, ras, etnis, agama, atau\n                     kepercayaan dengan cara:\n                  a.  membunuh anggota kelompok;\n                  b.  mengakibatkan penderitaan fisik atau mental berat\n                          terhadap anggota kelompok;\n                   c.  menciptakan kondisi kehidupan kelompok yang\n                       diperhitungkan akan mengakibatkan kemusnahan\n                          secara fisik, baik seluruh maupun sebagian;\n                  d.  memaksakan tindakan yang bertujuan mencegah\n                           kelahiran dalam kelompok; atau\n                  e.  memindahkan secara paksa Anak dari kelompok ke\n                        kelompok lain,\n                  dengan pidana mati, pidana penjara seumur hidup, atau\n                     pidana penjara paling singkat 5 (lima) tahun dan paling lama\n                   20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): sslagian -> sebagian. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.989. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-1:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        239
+      ],
+      "expected_before_text_sha256": "7c976105700765b98677f8934da8a84bacdfef46bd5fa400ec7215be0d5d0e85",
+      "verified_pdf_pages": [
+        239
+      ],
+      "image_pages": [
+        239
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 239,
+          "line_start": 33,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Ketentuan ini mengandung asas legalitas yang menentukan bahwa\n             suatu perbuatan merupakan Tindak Pidana jika ditentukan oleh atau\n           didasarkan pada peraturan perundang-undangan. Peraturan\n             perundang-undangan dalam ketentuan ini adalah Undang-Undang dan\n              Peraturan Daerah. Asas legalitas merupakan asas pokok dalam hukum\n            pidana. Oleh karena itu, peraturan perundang-undangan yang\n            mengandung ancaman pidana harus sudah ada sebelum Tindak Pidana\n                dilakukan. Hal ini berarti bahwa ketentuan pidana tidak boleh berlaku\n                surut.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): menenhrkan -> menentukan; merupa.kan -> merupakan; dilalrukan -> dilakukan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.957. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-2:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        240
+      ],
+      "expected_before_text_sha256": "8759227475f70fa571b5de8c405665a915ddae5ca81fe0f1d4ba56dbee2e6bce",
+      "verified_pdf_pages": [
+        240
+      ],
+      "image_pages": [
+        240
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 240,
+          "line_start": 16,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"hukum yang hidup dalam masyarakat adalah\n          hukum adat yang menentukan bahwa seseorang yang melakukan\n             perbuatan tertentu patut dipidana. Hukum yang hidup di dalam\n             masyarakat dalam pasal ini berkaitan dengan hukum tidak tertulis yang\n           masih berlaku dan berkembang dalam kehidupan masyarakat di\n               Indonesia. Untuk memperkuat keberlakuan hukum yang hidup dalam\n             masyarakat tersebut, Peraturan Daerah mengatur mengenai Tindak\n              Pidana adat tersebut.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): masyarakaf -> masyarakat; melalrukan -> melakukan; tidak tertr:lis -> tidak tertulis. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.952. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-5",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        241,
+        242
+      ],
+      "expected_before_text_sha256": "3abcc091b0a32f62d398e2d0cb9d80d9b4314a71371ec9cabd2adf6b52f6f4fa",
+      "verified_pdf_pages": [
+        241,
+        242
+      ],
+      "image_pages": [
+        241,
+        242
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 241,
+          "line_start": 32,
+          "line_end": 41
+        },
+        {
+          "pdf_page": 242,
+          "line_start": 4,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Ketentuan ini dimaksudkan untuk melindungi kepentingan hukum negara\n           atau kepentingan nasional tertentu di luar negeri.\n         Penentuan kepentingan nasional tertenhr yang ingin dilindungi dalam\n           ketentuan ini, menggunakan perumusan yang limitatif dan terbuka. Artinya,\n          ruang lingkup kepentingan nasional yang akan dilindungi ditentukan secara\n             limitatif, tetapi jenis Tindak Pidananya tidak ditentukan secara pasti.\n         Penentuan jenis Tindak Pidana yang dipandang menyerang atau\n         membahayakan kepentingan nasional diserahkan dalam praktik secara\n           terbuka dalam batas yang telah ditentukan sebagai Tindak Pidana menurut\n        hukum pidana Indonesia.\n         Perumusan limitatif yang terbuka ini dimaksudkan untuk memberikan\n              fleksibilitas praktik dan dalam perkembangan formulasi Tindak Pidana oleh\n          pembentuk Undang-Undang pada masa yang akan datang. Fleksibilitas itu\n           tetap dalam batas kepastian menurut ketentuan peraturan perundang-\n          undangan. Penentuan Tindak Pidana yang menyerang kepentingan nasional\n          hanya terbatas pada perbuatan tertentu yang sungguh-sungguh melanggar\n           kepentingan hukum nasional yang dilindungi. Pelaku hanya dituntut atas\n          Tindak Pidana menurut hukum pidana Indonesia.\n           Pelaku Tindak Pidana yang dikenai ketentuan ini adalah Setiap Orang, baik\n         warga negara Indonesia maupun orang asing, yang melakukan Tindak\n           Pidana di luar wilayah Negara Kesatuan Republik Indonesia.\n           Alasan penerapan asas nasional pasif, karena pada umumnya Tindak Pidana\n         yang merugikan kepentingan hukum suatu negara, oleh negara tempat\n          Tindak Pidana dilakukan tidak selalu dianggap sebagai suatu perbuatan\n          yang harus dilarang dan diancam dengan pidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): yErng -> yang; pa.da -> pada; negara,.oleh -> negara, oleh; dilalnrkan -> dilakukan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.986. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-10",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        243
+      ],
+      "expected_before_text_sha256": "2212fa494541b691f89f26d59e413a9c8465c7f5711af4d8a9f6fe13d164864e",
+      "verified_pdf_pages": [
+        243
+      ],
+      "image_pages": [
+        243
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 243,
+          "line_start": 5,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "Waktu Tindak Pidana dalam ketentuan ini, misalnya:\n         a. saat perbuatan fisik dilakukan;\n         b. saat bekerjanya alat atau bahan untuk menyempurnakan Tindak\n               Pidana; atau\n         c. saat timbulnya akibat Tindak Pidana.\n          Ketentuan ini tidak membedakan antara Tindak Pidana formil dan Tindak\n           Pidana materiel.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): beke{anya -> bekerjanya; menyemprrnakan -> menyempurnakan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.951. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-11",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        243
+      ],
+      "expected_before_text_sha256": "50ae4a6f1b44ef0ea3956c5e01f9c267832108d9c44297590a5a21bf15ffb6c6",
+      "verified_pdf_pages": [
+        243
+      ],
+      "image_pages": [
+        243
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 243,
+          "line_start": 14,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Tempat Tindak Pidana dalam ketentuan ini, misalnya:\n         a. tempat perbuatan fisik dilakukan;\n         b. tempat bekerjanya alat atau bahan untuk menyempurnakan Tindak\n               Pidana; atau\n         c. tempat terjadinya akibat dari perbuatan yang dapat dipidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): {isik -> fisik. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.969. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-13:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        243
+      ],
+      "expected_before_text_sha256": "ac15c4861fea94f8ab60bbe579d4659afc28734b57b33df07dce76f9498f7925",
+      "verified_pdf_pages": [
+        243
+      ],
+      "image_pages": [
+        243
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 243,
+          "line_start": 24,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Permufakatan jahat untuk melakukan Tindak Pidana hanya dijatuhi\n              pidana terhadap Tindak Pidana yang sangat serius.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): dlfatutri -> dijatuhi. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.933. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-15:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        244
+      ],
+      "expected_before_text_sha256": "4be29b51f8d9242d1b705d8deb4973dd38dd7e2fb7aa5099e1febbe65736118e",
+      "verified_pdf_pages": [
+        244
+      ],
+      "image_pages": [
+        244
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 244,
+          "line_start": 7,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"sarana\" adalah segala sesuatu yang dapat\n               dipakai sebagai alat dalam mencapai tujuan.\n              Persiapan melakukan Tindak Pidana hanya dijatuhi pidana bagi Tindak\n            Pidana yang sangat serius. Dengan demikian, kriteria persiapan\n            melakukan Tindak Pidana ditekankan pada sifat bahayanya Tindak\n              Pidana, misalnya mengimpor bahan kimia atau bahan peledak untuk\n              persiapan melakukan Tindak Pidana.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): diljatuhi -> dijatuhi. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.981. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-20:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        245
+      ],
+      "expected_before_text_sha256": "ac9477176a47a97a2b244231aca6251c486e8c94964b78da4e2e8f1ac6bdff43",
+      "verified_pdf_pages": [
+        245
+      ],
+      "image_pages": [
+        245
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 245,
+          "line_start": 5,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Yang dimaksud \"dengan perantaraan alat\", misalnya remote control yang\n             digunakan secara tidak langsung untuk melakukan Tindak Pidana.\n            Dalam hal menyuruh melakukan, orang yang disuruh untuk melakukan\n             Tindak Pidana tidak dipidana karena tidak ada unsur kesalahan.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): remote antrol -> remote control; disr.rruh -> disuruh. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.943. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-20:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        245
+      ],
+      "expected_before_text_sha256": "06d0791288eefe845141557f1245058f5ceefed5e964587768800563e92e5722",
+      "verified_pdf_pages": [
+        245
+      ],
+      "image_pages": [
+        245
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 245,
+          "line_start": 19,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"menggerakkan orang lain supaya melakukan\n              Tindak Pidana\", termasuk membujuk, menganjurkan, memancing, atau\n             memikat orang lain dengan cara tertentu.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): menggerald<an -> menggerakkan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.952. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-21:ayat-1:huruf-a",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        245
+      ],
+      "expected_before_text_sha256": "21ed57edb35656f93f82e6b035de3f2b89ecff6a810db37721309619d5edf73a",
+      "verified_pdf_pages": [
+        245
+      ],
+      "image_pages": [
+        245
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 245,
+          "line_start": 26,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, pembantuan dilakukan sebelum dan sejak\n                pelaksanaan Tindak Pidana dengan memberikan kesempatan,\n                   sarana, maupun keterangan.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): dilalrukan -> dilakukan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.941. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-22",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        246
+      ],
+      "expected_before_text_sha256": "89790886da8183e4ad77e32a517f583a951955e232fcd23bb6206a2c4342e086",
+      "verified_pdf_pages": [
+        246
+      ],
+      "image_pages": [
+        246
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 246,
+          "line_start": 10,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"keadaan pribadi\" adalah keadaan di mana pelaku\n          atau pembantu berumur lebih tua atau muda, memiliki jabatan tertentu,\n           menjalani profesi tertentu, atau mengalami gangguan mental.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): meng.lami -> mengalami. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.963. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-32",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        247
+      ],
+      "expected_before_text_sha256": "025c2838c186a9afa82fa009d298e596f6fb33e956d8a600774858951b5a6e6b",
+      "verified_pdf_pages": [
+        247
+      ],
+      "image_pages": [
+        247
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 247,
+          "line_start": 15,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, harus ada hubungan yang bersifat hukum publik\n          antara yang memberikan perintah dan yang melaksanakan perintah.\n           Ketentuan ini tidak berlaku untuk hubungan yang bersifat keperdataan.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): ketenhran -> ketentuan; bersilat -> bersifat. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.926. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-33",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        247
+      ],
+      "expected_before_text_sha256": "c16900fc01ba1b27705302cb84336554aa95c056bac74128e39d0470bf4a09be",
+      "verified_pdf_pages": [
+        247
+      ],
+      "image_pages": [
+        247
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 247,
+          "line_start": 20,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Yang dimaksud dengan \"keadaan darurat, misalnya:\n         a. ketika Kapal di tengah laut tenggelam, terjadi perebutan pelampung\n                  antara 2 (dua) orang yang menyebabkan salah satu meninggal;\n         b. tindakan dokter yang menghadapi situasi ibu hamil dengan risiko tinggi,\n             apakah dokter akan menyelamatkan ibu dengan risiko bayi meninggal\n               atau menyelamatkan bayi dengan risiko ibu meninggal; atau\n          c. pemadam kebakaran yang menghadapi situasi pilihan antara\n            menyelamatkan rumah sekitar dengan merobohkan rumah yang\n                terbakar.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): daruraf -> darurat; arftara -> antara; piJihan -> pilihan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.957. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-34",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        247
+      ],
+      "expected_before_text_sha256": "085a92f21dad6e29ce8172da36ae9fb3a4d6126b6b07750602b67958753ff9ed",
+      "verified_pdf_pages": [
+        247
+      ],
+      "image_pages": [
+        247
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 247,
+          "line_start": 31,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Ketentuan ini mengatur tentang pembelaan terpaksa yang mensyaratkan\n          4 (empat) keadaan, yaitu:\n         a. harus ada serangan atau ancaman serangan yang melawan hukum yang\n                 bersifat seketika;\n         b. pembelaan dilakukan karena tidak ada jalan lain (subsidiaritas) untuk\n             menghalau serangan;\n          c. pembelaan hanya dapat dilakukan terhadap kepentingan yang\n              ditentukan secara limitatif yaitu kepentingan hukum diri sendiri atau\n              orang lain, kehormatan dalam arti kesusilaan, atau harta benda; dan\n         d. keseimbangan antara pembelaan yang dilakukan dan serangan yang\n               diterima (proporsionalitas).",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): ancarnan -> ancaman. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.987. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-36:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        248
+      ],
+      "expected_before_text_sha256": "46a8b8d80d3dc522aedb4161cf62bd6700b223aa85362d3db186bb407b6a10bc",
+      "verified_pdf_pages": [
+        248
+      ],
+      "image_pages": [
+        248
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 248,
+          "line_start": 7,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Ketentuan ini menegaskan prinsip tiada pidana tanpa kesalahan. Secara\n                doktriner, bentuk kesalahan dapat berupa kesengajaan dan kealpaan.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): kesalaha:r -> kesalahan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.941. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-37:huruf-b",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        248
+      ],
+      "expected_before_text_sha256": "f7abdaf77ee10e13a84cbf7939415ed03de5127403d1b49c5f66f5baf210539d",
+      "verified_pdf_pages": [
+        248
+      ],
+      "image_pages": [
+        248
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 248,
+          "line_start": 29,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "Ketentuan ini mengandung asas pertanggungjawaban pengganti\n              (vicarious liability yang menentukan bahwa Setiap Orang bertanggung\n             jawab atas perbuatan yang dilakukan oleh orang lain yang melakukan\n              pekerjaan atau perbuatan untuknya atau dalam batas perintahnya,\n            misalnya pimpinan perusahaan yang bertanggung jawab atas\n              perbuatan bawahannya.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): pertanggungiawaban -> pertanggungjawaban; ubaious liabilitgl -> vicarious liability. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.927. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-48",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        251
+      ],
+      "expected_before_text_sha256": "3dc5ed81685202b84aa25b32cd57ecac30765c47b832419235b42c0d10fc65f7",
+      "verified_pdf_pages": [
+        251
+      ],
+      "image_pages": [
+        251
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 251,
+          "line_start": 16,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "Mengenai kedudukan sebagai pelaku Tindak Pidana dan  sifat\n          pertanggungiawaban pidana dari Korporasi terdapat kemungkinan sebagai\n            berikut:\n         a. dalam ketentuan ini \"lingkup usaha atau kegiatan\" termasuk juga\n               kegiatan usaha yang pada umumnya dilakukan oleh Korporasi;\n         b. Korporasi sebagai pelaku Tindak Pidana dan pengurus yang bertanggung\n              jawab; atau\n         c. Korporasi sebagai pelaku Tindak Pidana dan juga sebagai yang\n              bertanggung jawab.\n          Oleh karena itu, jika suatu Tindak Pidana dilakukan oleh dan untuk suatu\n          Korporasi maka penuntutannya dapat dilakukan dan pidananya dapat\n          dijatuhkan terhadap Korporasi sendiri, atau Korporasi dan pengurusnya,\n           atau pengurusnya saja.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): terdapa.t -> terdapat. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.989. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-54:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        252
+      ],
+      "expected_before_text_sha256": "fb2094ef5f0a97b62c4a15e5d2acbd44b1f87b07f725cf95a4ee0223d73e7e9f",
+      "verified_pdf_pages": [
+        252
+      ],
+      "image_pages": [
+        252
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 252,
+          "line_start": 23,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Ketentuan ini memuat pedoman pemidanaan yang sangat membantu\n            hakim dalam mempertimbangkan takaran atau berat ringannya pidana\n             yang akan dijatuhkan.\n           Dengan mempertimbangkan hal-hal yang dirinci dalam pedoman\n               tersebut diharapkan pidana yang dijatuhkan bersifat proporsional dan\n              dapat dipahami baik oleh masyarakat maupun terpidana. Rincian dalam\n              ketentuan ini tidak bersifat limitatif artinya hakim dapat menambahkan\n              pertimbangan lain selain yang tercantum pada ayat (1) ini.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): dljatuhkan -> dijatuhkan; limitatii -> limitatif. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.968. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-57",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        253
+      ],
+      "expected_before_text_sha256": "81a80b07cf9b52e0eab526e076ed2075dde40a7122abfdd25efc7866c1b7d2f9",
+      "verified_pdf_pages": [
+        253
+      ],
+      "image_pages": [
+        253
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 253,
+          "line_start": 9,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Meskipun hakim mempunyai pilihan dalam menghadapi rumusan pidana\n         yang bersifat alternatif, namun dalam melakukan pilihan tersebut hakim\n           senantiasa berorientasi pada tujuan pemidanaan, dengan mendahulukan\n          atau mengutamakan jenis pidana yang lebih ringan jika hal tersebut telah\n         memenuhi tujuan pemidanaan.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): melalrukan -> melakukan; tqluan -> tujuan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.947. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-66:ayat-1:huruf-d",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        254
+      ],
+      "expected_before_text_sha256": "0d08b484f576e11d33181768ce44a44e982c2c8759bf75d1b30355f88e32cba4",
+      "verified_pdf_pages": [
+        254
+      ],
+      "image_pages": [
+        254
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 254,
+          "line_start": 29,
+          "line_end": 31
+        }
+      ],
+      "verified_text": "Ganti rugi dalam ketentuan ini sama dengan restitusi sebagaimana\n                 diatur dalam peraturan perundang-undangan yang mengatur\n                mengenai perlindungan saksi dan korban.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): sebegeimana -> sebagaimana. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.952. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-67",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        255
+      ],
+      "expected_before_text_sha256": "60980a988a99c1aab2e514f5352b7fb370ba3b65386b9012b58816022a735c7d",
+      "verified_pdf_pages": [
+        255
+      ],
+      "image_pages": [
+        255
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 255,
+          "line_start": 12,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Dalam ketentuan ini, Tindak Pidana yang dapat diancam dengan pidana\n         yang bersifat khusus adalah Tindak Pidana yang sangat serius atau yang\n            luar biasa, antara lain, Tindak Pidana narkotika, Tindak Pidana terorisme,\n         Tindak Pidana korupsi, dan Tindak Pidana berat terhadap hak asasi\n          manusia. Untuk itu, pidana mati dicantumkan dalam bagian tersendiri\n          untuk menunjukkan bahwa jenis pidana ini benar-benar bersifat khusus.\n           Jika dibandingkan dengan jenis pidana yang lain, pidana mati merupakan\n            jenis pidana yang paling berat. Oleh karena itu, harus selalu diancamkan\n           secara alternatif dengan jenis pidana lainnya yakni pidana penjara seumur\n          hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): seulnur -> seumur. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.990. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:penjelasan:pasal-69:ayat-1",
+      "ledger_path": "data/curated/explanations.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        255
+      ],
+      "expected_before_text_sha256": "21e3194465ee5c1fa891b82593cabe2b97c3cf4eca598c7ce7713d5114c248f6",
+      "verified_pdf_pages": [
+        255
+      ],
+      "image_pages": [
+        255
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 255,
+          "line_start": 26,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Ketentuan ini mengatur mengenai masa menjalani pidana penjara paling\n              singkat 15 (lima belas) tahun sebelum diubah dari pidana penjara\n            seumur hidup menjadi pidana penjara 20 (dua puluh) tahun yang\n               dihitung sebagai masa menjalani pidana setelah perubahan.",
+      "finding": "Prior Sesi 2 single-pass visual review recorded explicit text correction(s): penrbahan -> perubahan. The exact, unique corrections were applied to the reviewed baseline text; the resulting text matches the cited PDF span at token ratio 0.972. Image hashes, scope, and span pages were checked. No independent second review was performed."
+    }
+  ]
+}

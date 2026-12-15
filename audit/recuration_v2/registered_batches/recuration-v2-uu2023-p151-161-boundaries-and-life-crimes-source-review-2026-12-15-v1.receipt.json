@@ -1,0 +1,29 @@
+{
+  "batch_id": "recuration-v2-uu2023-p151-161-boundaries-and-life-crimes-source-review-2026-12-15-v1",
+  "batch_sha256": "70733021be909b56b8c239d10cb4dff8db367b6a4abbf0e1edb86b756d64f08b",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages151_161_life_crimes_boundaries_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-439",
+    "UU-1-2023:pasal-441",
+    "UU-1-2023:pasal-442",
+    "UU-1-2023:pasal-445",
+    "UU-1-2023:pasal-449",
+    "UU-1-2023:pasal-451",
+    "UU-1-2023:pasal-452",
+    "UU-1-2023:pasal-454",
+    "UU-1-2023:pasal-455",
+    "UU-1-2023:pasal-456",
+    "UU-1-2023:pasal-457",
+    "UU-1-2023:pasal-458",
+    "UU-1-2023:pasal-461",
+    "UU-1-2023:pasal-465"
+  ],
+  "unit_count": 14,
+  "scope_sha256_after_registration": "7a5bccdb343c4e7b61e83067bc80890cc8d5bac24493a017f771c3aa42c0e6a8",
+  "status_counts_after_registration": {
+    "verified_source": 1687,
+    "needs_review": 72
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

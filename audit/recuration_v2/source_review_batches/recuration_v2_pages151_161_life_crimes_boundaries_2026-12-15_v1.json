@@ -1,0 +1,508 @@
+{
+  "batch_id": "recuration-v2-uu2023-p151-161-boundaries-and-life-crimes-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original PDF pages at 200 dpi and visually inspected complete article wording, ayat/huruf labels, sanctions, page boundaries, and adjacent headings. Exact source wording transcribed from page images; text-layer spans are retained as locators. Single-pass source verification; no second reviewer was performed.",
+  "source_images": [
+    {
+      "pdf_page": 151,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-151.png",
+      "sha256": "9140d7580d5146ad8b1d1da15e957777af544d1561f4222a31022c1bf9c74cfb",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 152,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-152.png",
+      "sha256": "f5cec31587932e1d700631c17696ae50de678bf4d0ac782fa0de8a4125c21af5",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 153,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-153.png",
+      "sha256": "6ae6ae50972e43f4b368f36d79a6523ac1f62474c8d05d4d7868b32962e7d7b6",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 154,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-154.png",
+      "sha256": "3a2e3f22c1c29b27ed2b048dfbe8a1b2d43235181ccad12efacc96584d160b54",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 155,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-155.png",
+      "sha256": "486f037ab72cb03f83cc2ae8f55e75ae7b0f77579721923931305fdab528248d",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 156,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-156.png",
+      "sha256": "c21a91d6f675179ef70e0793a9494a1926c2962cf1fc73305e10d8b131aff0a0",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 157,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-157.png",
+      "sha256": "f8bf1a9ea0742354a6f419dbf95088ec8276d21141abc65838effcfcc4e489f4",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 158,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-158.png",
+      "sha256": "543cd0adf5ddfc8ab8565395665add827f0f9ec4ad58d7c7b807b5246bcd60c7",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 159,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-159.png",
+      "sha256": "eed94e90acb4e56b061dc8467b78f84dd868283a5ba3ecfe6dcbd77e06825de6",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 160,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-160.png",
+      "sha256": "365ba2397dde380a586785c4b8356ce3c5b676687e0e0369bdcf571ba332d99f",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 161,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-161.png",
+      "sha256": "8df5cde9dae7c5dd68d6b08eff5484c9b2197e16a793df67d13691b945447019",
+      "role": "primary"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-439",
+      "before_text_sha256": "9c9b5d25b64ea4680bbc6517aea3ccd73631b5f608c51e6eaab7a0a395e8cf6e",
+      "before_source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 7,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan pencemaran atau pencemaran tertulis terhadap orang yang sudah mati, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II. (2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1) melakukan Tindak Pidana tersebut dalam menjalankan profesinya dan pada waktu itu belum lewat 2 (dua) tahun sejak adanya putusan pemidanaan yang telah memperoleh kekuatan hukum tetap karena melakukan Tindak Pidana yang sama, dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) tidak dituntut jika tidak ada pengaduan suami atau istrinya, atau dari salah seorang keluarga sedarah atau semenda dalam garis lurus atau menyamping sampai derajat kedua dari orang yang sudah mati tersebut. (4) Dalam masyarakat matriarkat pengaduan dapat juga dilakukan oleh orang lain yang menjalankan Kekuasaan Ayah.",
+      "verified_pdf_pages": [
+        151
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 7,
+          "line_end": 27
+        }
+      ],
+      "source_image_pages": [
+        151
+      ],
+      "finding": "The page image confirms four complete numbered paragraphs; the final label is (4), not the OCR-like “(41). Section headings below the article are excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-441",
+      "before_text_sha256": "dea371837ecb8cf29c6db1d09fe520f3cc14787fe4d6faadbeb4e6f0c4ca921e",
+      "before_source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 35,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 152,
+          "line_start": 1,
+          "line_end": 3
+        }
+      ],
+      "verified_text": "(1) Ketentuan pidana sebagaimana dimaksud dalam Pasal 433 sampai dengan Pasal 439 dapat ditambah 1/3 (satu per tiga) jika dilakukan dengan sarana teknologi informasi. (2) Ketentuan pidana sebagaimana dimaksud dalam Pasal 433, Pasal 434, dan Pasal 436 dapat ditambah 1/3 (satu per tiga), jika yang dihina atau difitnah adalah seorang Pejabat yang sedang menjalankan tugasnya yang sah.",
+      "verified_pdf_pages": [
+        151
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 151,
+          "line_start": 35,
+          "line_end": 44
+        }
+      ],
+      "source_image_pages": [
+        151
+      ],
+      "finding": "The page image contains both complete ayat on p.151. The prior p.152 span covered only the next article header/footer and is removed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-442",
+      "before_text_sha256": "5eb9a86e91ba1dd6c61eefc0676bddf351fb2adaa9371971c4ea1234c1e9a863",
+      "before_source_spans": [
+        {
+          "pdf_page": 152,
+          "line_start": 4,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Setiap Orang sebagaimana dimaksud dalam Pasal 434 dan Pasal 436 sampai dengan Pasal 439 dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.",
+      "verified_pdf_pages": [
+        152
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 152,
+          "line_start": 4,
+          "line_end": 8
+        }
+      ],
+      "source_image_pages": [
+        152
+      ],
+      "finding": "The full article ends before the BAB XVIII heading on the same page; heading excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-445",
+      "before_text_sha256": "a861ffbbdb41cf25c3a44d4ccfdcf48eb6886cbba9d224dd77afac81a906c79c",
+      "before_source_spans": [
+        {
+          "pdf_page": 152,
+          "line_start": 34,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 153,
+          "line_start": 1,
+          "line_end": 8
+        }
+      ],
+      "verified_text": "Setiap Orang sebagaimana dimaksud dalam Pasal 443 dan Pasal 444 dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf f.",
+      "verified_pdf_pages": [
+        152
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 152,
+          "line_start": 34,
+          "line_end": 38
+        }
+      ],
+      "source_image_pages": [
+        152,
+        153
+      ],
+      "finding": "The full article is visible on p.152 and ends before the BAB XIX teaser; no article text continues onto p.153."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-449",
+      "before_text_sha256": "362686f1b5c4dfcf65186704bf1a0893796e3a82e8b55ac7f504d5bfac023829",
+      "before_source_spans": [
+        {
+          "pdf_page": 154,
+          "line_start": 21,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 155,
+          "line_start": 1,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV, Setiap Orang yang mengancam dengan: a. Kekerasan secara terang terangan dengan tenaga bersama yang dilakukan terhadap orang atau Barang; b. suatu Tindak Pidana yang mengakibatkan bahaya bagi keamanan umum terhadap orang atau Barang; c. perkosaan atau dengan perbuatan cabul; d. suatu Tindak Pidana terhadap nyawa orang; e. penganiayaan berat; atau f. pembakaran. (2) Jika ancaman sebagaimana dimaksud pada ayat (1) dilakukan secara tertulis dan dengan syarat tertentu, dipidana dengan pidana penjara paling lama 3 (tiga) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        154
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 154,
+          "line_start": 21,
+          "line_end": 38
+        }
+      ],
+      "source_image_pages": [
+        154,
+        155
+      ],
+      "finding": "The p.154 image confirms the full article, including “mengakibatkan bahaya” in huruf b and all of ayat (2). The prior p.155 overflow was section heading/page furniture."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-451",
+      "before_text_sha256": "70189b69aaffe203917788056b51e52723a48ae9e235beecc979dfd319c8678e",
+      "before_source_spans": [
+        {
+          "pdf_page": 155,
+          "line_start": 23,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "Setiap Orang yang menahan orang dengan Kekerasan atau Ancaman Kekerasan dengan maksud untuk menempatkan orang tersebut secara melawan hukum di bawah kekuasaannya atau kekuasaan orang lain atau untuk menempatkan orang tersebut dalam keadaan tidak berdaya, dipidana karena penyanderaan, dengan pidana penjara paling lama 12 (dua belas) tahun.",
+      "verified_pdf_pages": [
+        155
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 155,
+          "line_start": 23,
+          "line_end": 30
+        }
+      ],
+      "source_image_pages": [
+        155
+      ],
+      "finding": "The complete article is visible on p.155; the following Bagian heading is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-452",
+      "before_text_sha256": "4a7c59a0d5de763ddcefb8baccfee49a9b23db7be38db97b9622808576949c0b",
+      "before_source_spans": [
+        {
+          "pdf_page": 155,
+          "line_start": 38,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 156,
+          "line_start": 1,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menarik Anak dari kekuasaan sesuai dengan ketentuan peraturan perundang-undangan yang ditentukan atas dirinya atau dari pengawasan orang yang berwenang untuk itu, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) dilakukan dengan tipu muslihat, Kekerasan atau Ancaman Kekerasan, atau terhadap anak yang belum berumur 12 (dua belas) tahun, dipidana dengan pidana penjara paling lama 8 (delapan) tahun atau pidana denda paling banyak kategori V.",
+      "verified_pdf_pages": [
+        155,
+        156
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 155,
+          "line_start": 38,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 156,
+          "line_start": 4,
+          "line_end": 9
+        }
+      ],
+      "source_image_pages": [
+        155,
+        156
+      ],
+      "finding": "The source splits ayat (1) and ayat (2) across pp.155–156. The p.156 image confirms the continuation; the next paragraph heading is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-454",
+      "before_text_sha256": "0fb771c199b3a7a19aec97db7878641ad8188c60023839f511b1d926f8dfd348",
+      "before_source_spans": [
+        {
+          "pdf_page": 156,
+          "line_start": 31,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 157,
+          "line_start": 1,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang membawa pergi Anak di luar kemauan Orang Tua atau walinya, tetapi dengan persetujuan Anak itu sendiri, dengan maksud untuk memastikan penguasaan terhadap Anak tersebut, baik di dalam maupun di luar perkawinan, dipidana karena melarikan Anak, dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Setiap Orang yang membawa pergi perempuan dengan tipu muslihat, Kekerasan atau Ancaman Kekerasan, dengan maksud untuk memastikan penguasaan terhadap perempuan tersebut, baik di dalam maupun di luar perkawinan, dipidana karena melarikan perempuan dengan pidana penjara paling lama 9 (sembilan) tahun. (3) Tindak Pidana sebagaimana dimaksud pada ayat (1) hanya dapat dituntut atas pengaduan Anak, Orang Tua, atau walinya. (4) Tindak Pidana sebagaimana dimaksud pada ayat (2) hanya dapat dituntut atas pengaduan perempuan atau suaminya. (5) Jika yang membawa lari mengawini perempuan yang dibawa pergi dan perkawinan tersebut dilaksanakan sesuai dengan ketentuan peraturan perundang-undangan mengenai perkawinan, tidak dapat dijatuhi pidana sebelum perkawinan tersebut dinyatakan batal.",
+      "verified_pdf_pages": [
+        156,
+        157
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 156,
+          "line_start": 31,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 157,
+          "line_start": 4,
+          "line_end": 14
+        }
+      ],
+      "source_image_pages": [
+        156,
+        157
+      ],
+      "finding": "The article continues from ayat (1)–(2) on p.156 to ayat (3)–(5) on p.157. The printed images confirm labels and wording; the next Bagian is excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-455",
+      "before_text_sha256": "33c498aced82e7d56fc52a321e739eb383f49a5c1b83ddf78825e89b45cee962",
+      "before_source_spans": [
+        {
+          "pdf_page": 157,
+          "line_start": 17,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan perekrutan, pengangkutan, penampungan, pengiriman, pemindahan, atau penerimaan seseorang dengan Ancaman Kekerasan, penggunaan Kekerasan, penculikan, penyekapan, pemalsuan, penipuan, penyalahgunaan kekuasaan atau posisi rentan, penjeratan utang, atau memberi bayaran atau manfaat walaupun memperoleh persetujuan dari orang yang memegang kendali atas orang lain, untuk tujuan mengeksploitasi orang tersebut di wilayah Negara Kesatuan Republik Indonesia, dipidana karena melakukan Tindak Pidana perdagangan orang, dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VII. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan orang tereksploitasi, pelaku dipidana dengan pidana yang sama.",
+      "verified_pdf_pages": [
+        157
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 157,
+          "line_start": 17,
+          "line_end": 35
+        }
+      ],
+      "source_image_pages": [
+        157
+      ],
+      "finding": "The p.157 image confirms ayat (1) and ayat (2) both belong to Pasal 455; the text-layer output had merged/reordered the ayat (2) label."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-456",
+      "before_text_sha256": "7a6cd1168cfec2426ccf6cd086fd498f87bae19f3e5a0d07991d43b24665914e",
+      "before_source_spans": [
+        {
+          "pdf_page": 157,
+          "line_start": 38,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 158,
+          "line_start": 1,
+          "line_end": 7
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan salah satu Tindak Pidana sebagaimana dimaksud dalam Pasal 446 dan Pasal 450 sampai dengan Pasal 455 dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a, huruf b, huruf c, dan/atau huruf d.",
+      "verified_pdf_pages": [
+        157
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 157,
+          "line_start": 38,
+          "line_end": 43
+        }
+      ],
+      "source_image_pages": [
+        157,
+        158
+      ],
+      "finding": "The complete article is visible on p.157 before the BAB XX teaser. Its prior p.158 span contained only the next page heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-457",
+      "before_text_sha256": "bbc9e388243805685441e753c3291c003e179fc5ce4953b1b8f172f2687762d7",
+      "before_source_spans": [
+        {
+          "pdf_page": 158,
+          "line_start": 8,
+          "line_end": 33
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan perbuatan yang bertujuan mencari keuntungan, baik secara langsung maupun tidak langsung, untuk diri sendiri atau untuk orang lain dengan membawa seseorang atau kelompok orang, baik secara terorganisasi maupun tidak terorganisasi, atau memerintahkan orang lain untuk membawa seseorang atau kelompok orang, baik secara terorganisasi maupun tidak terorganisasi, yang tidak memiliki hak secara sah untuk memasuki Wilayah Indonesia atau keluar dari Wilayah Indonesia dan/atau masuk wilayah negara lain, yang orang tersebut tidak memiliki hak untuk memasuki wilayah tersebut secara sah, baik dengan menggunakan dokumen sah maupun dokumen palsu, atau tanpa menggunakan dokumen perjalanan, baik melalui pemeriksaan imigrasi maupun tidak, dipidana karena penyelundupan manusia dengan pidana penjara paling singkat 5 (lima) tahun dan paling lama 15 (lima belas) tahun atau pidana denda paling sedikit kategori V dan paling banyak kategori VII.",
+      "verified_pdf_pages": [
+        158
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 158,
+          "line_start": 8,
+          "line_end": 26
+        }
+      ],
+      "source_image_pages": [
+        158
+      ],
+      "finding": "The full article is visible on p.158 and ends before BAB XXI; page header and subsequent chapter text are excluded."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-458",
+      "before_text_sha256": "4003ae6099bfbe4be18c510bcdf47461f5b8460eaab9f8034440285a31dcf240",
+      "before_source_spans": [
+        {
+          "pdf_page": 158,
+          "line_start": 34,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 159,
+          "line_start": 1,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang merampas nyawa orang lain, dipidana karena pembunuhan, dengan pidana penjara paling lama 15 (lima belas) tahun. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan terhadap ibu, Ayah, istri, suami, atau anaknya, pidananya dapat ditambah 1/3 (satu per tiga). (3) Pembunuhan yang diikuti, disertai, atau didahului oleh suatu Tindak Pidana yang dilakukan dengan maksud untuk mempersiapkan atau mempermudah pelaksanaannya, atau untuk melepaskan diri sendiri atau peserta lainnya dari pidana dalam hal tertangkap tangan, atau untuk memastikan penguasaan Barang yang diperolehnya secara melawan hukum, dipidana dengan pidana penjara seumur hidup atau pidana penjara paling lama 20 (dua puluh) tahun.",
+      "verified_pdf_pages": [
+        158,
+        159
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 158,
+          "line_start": 34,
+          "line_end": 40
+        },
+        {
+          "pdf_page": 159,
+          "line_start": 3,
+          "line_end": 11
+        }
+      ],
+      "source_image_pages": [
+        158,
+        159
+      ],
+      "finding": "The article continues from ayat (1)–(2) on p.158 to ayat (3) on p.159. The visual source confirms 1/3, correcting OCR noise."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-461",
+      "before_text_sha256": "2f503263ebd10c1153acf30b32f939bfdd64f1f189200b3370bba1b2466cab67",
+      "before_source_spans": [
+        {
+          "pdf_page": 159,
+          "line_start": 35,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 160,
+          "line_start": 1,
+          "line_end": 2
+        }
+      ],
+      "verified_text": "Setiap Orang yang merampas nyawa orang lain atas permintaan orang itu sendiri yang jelas dinyatakan dengan kesungguhan hati, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun.",
+      "verified_pdf_pages": [
+        159
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 159,
+          "line_start": 35,
+          "line_end": 39
+        }
+      ],
+      "source_image_pages": [
+        159,
+        160
+      ],
+      "finding": "The full article is visible on p.159; p.160 starts Pasal 462, so the prior continuation span is removed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-465",
+      "before_text_sha256": "f7373cf82dbc10468fa282831fa62c6688db8ae8eb00166e3f8d740290757409",
+      "before_source_spans": [
+        {
+          "pdf_page": 161,
+          "line_start": 6,
+          "line_end": 28
+        }
+      ],
+      "verified_text": "(1) Dokter, bidan, paramedis, atau apoteker yang melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 464, pidananya dapat ditambah 1/3 (satu per tiga). (2) Dokter, bidan, paramedis, atau apoteker yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a dan huruf f. (3) Dokter, bidan, paramedis, atau apoteker yang melakukan aborsi karena indikasi kedaruratan medis atau terhadap Korban Tindak Pidana perkosaan atau Tindak Pidana kekerasan seksual lain yang menyebabkan kehamilan sebagaimana dimaksud dalam Pasal 463 ayat (2), tidak dipidana.",
+      "verified_pdf_pages": [
+        161
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 161,
+          "line_start": 6,
+          "line_end": 21
+        }
+      ],
+      "source_image_pages": [
+        161
+      ],
+      "finding": "The full three-ayat article is visible on p.161 before BAB XXII; headings and the following Pasal 466 text are excluded."
+    }
+  ]
+}

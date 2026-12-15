@@ -1,0 +1,223 @@
+{
+  "validator": "validate_recurated_scope_v2.py",
+  "status": "PASS",
+  "interpretation": "Versioned scope and evidence integrity only. This does not establish the entire corpus, legal currency, active RAG readiness, or retrieval quality.",
+  "summary": {
+    "base_targets": 1758,
+    "v2_targets": 1759,
+    "status_counts": {
+      "verified_source": 1759
+    },
+    "canonical_recurated_records": 37,
+    "resolved_frozen_holds": 12,
+    "source_review_evidence_records": 37,
+    "recurated_normative_records": 145,
+    "normative_review_evidence_records": 145,
+    "registered_visual_batches": 15,
+    "registered_explanation_review_batches": 1,
+    "recurated_amendment_text_records": 55,
+    "amendment_text_review_evidence_records": 55,
+    "registered_amendment_text_review_batches": 1,
+    "resolved_article_context_mappings": 31,
+    "remaining_needs_review": 0,
+    "mapping_ambiguities_in_v2_scope": 0
+  },
+  "checks": [
+    {
+      "name": "base frozen scope hash unchanged",
+      "status": "PASS",
+      "observed": "9ef3147a5fd196f51f6fb958e63daf78422d4027aad33f3804298d5e894d2dc3",
+      "expected": "9ef3147a5fd196f51f6fb958e63daf78422d4027aad33f3804298d5e894d2dc3"
+    },
+    {
+      "name": "recurated scope manifest hash",
+      "status": "PASS",
+      "observed": "537dc9733af6cdb3548e28babec9286e806817b7af186815fbd51e668aca4aa3",
+      "expected": "537dc9733af6cdb3548e28babec9286e806817b7af186815fbd51e668aca4aa3"
+    },
+    {
+      "name": "v2 explicitly not active",
+      "status": "PASS",
+      "observed": "prepared_not_active",
+      "expected": "prepared_not_active"
+    },
+    {
+      "name": "scope count and unique ids",
+      "status": "PASS",
+      "observed": {
+        "rows": 1759,
+        "unique_ids": 1759
+      },
+      "expected": 1759
+    },
+    {
+      "name": "scope kind counts",
+      "status": "PASS",
+      "observed": {
+        "article": 624,
+        "amendment_item": 55,
+        "explanation": 1080
+      },
+      "expected": {
+        "article": 624,
+        "amendment_item": 55,
+        "explanation": 1080
+      }
+    },
+    {
+      "name": "current status counts reconcile",
+      "status": "PASS",
+      "observed": {
+        "verified_source": 1759
+      },
+      "expected": {
+        "verified_source": 1759
+      }
+    },
+    {
+      "name": "no machine status assigned",
+      "status": "PASS",
+      "observed": 0,
+      "expected": 0
+    },
+    {
+      "name": "canonical explanation/evidence ID coverage",
+      "status": "PASS",
+      "observed": {
+        "records": 37,
+        "proofs": 37,
+        "unique_records": 37,
+        "same_ids": true
+      },
+      "expected": 37
+    },
+    {
+      "name": "2026 amendment text/evidence ID coverage",
+      "status": "PASS",
+      "observed": {
+        "records": 55,
+        "proofs": 55,
+        "unique_records": 55,
+        "same_ids": true
+      },
+      "expected": 55
+    },
+    {
+      "name": "recurated normative/evidence ID coverage",
+      "status": "PASS",
+      "observed": {
+        "records": 145,
+        "proofs": 145,
+        "unique_records": 145,
+        "same_ids": true
+      },
+      "expected": 145
+    },
+    {
+      "name": "supersession records are unique",
+      "status": "PASS",
+      "observed": 16,
+      "expected": 16
+    },
+    {
+      "name": "superseded ids exist in frozen scope",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "all frozen holds explicitly resolved in v2",
+      "status": "PASS",
+      "observed": {
+        "resolutions": 12,
+        "hold_ids": 12,
+        "unresolved": []
+      },
+      "expected": 12
+    },
+    {
+      "name": "source hashes match frozen manifest",
+      "status": "PASS",
+      "observed": {
+        "UU-1-2023": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+        "UU-1-2026": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389"
+      },
+      "expected": {
+        "UU-1-2023": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+        "UU-1-2026": "30093fb70627df6a22327bb58a959502634d4efc110cd931291dd135b6eef389"
+      }
+    },
+    {
+      "name": "registered v2 visual batch hashes and receipts",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "registered explanation batch hashes and receipts",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "2026 amendment text proof, spans, images and separate mapping status",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "registered amendment-text batches and receipts",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "mapping reconciliation coverage and provenance",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "no unresolved in-scope explanation mappings",
+      "status": "PASS",
+      "observed": 0,
+      "expected": 0
+    },
+    {
+      "name": "source spans and source text-layer excerpts",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "visual source image hashes",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "verified status and proof records",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "normative/amendment mapping integrity",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "scope rows match canonical records",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    },
+    {
+      "name": "supersession destinations reconcile",
+      "status": "PASS",
+      "observed": [],
+      "expected": []
+    }
+  ]
+}

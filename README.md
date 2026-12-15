@@ -2,28 +2,20 @@
 
 Ekstraksi lokal dari [UU No. 1 Tahun 2023 tentang KUHP](https://peraturan.bpk.go.id/Details/234935/uu-no-1-tahun-2023) dan [UU No. 1 Tahun 2026 tentang Penyesuaian Pidana](https://peraturan.bpk.go.id/Details/337869/uu-no-1-tahun-2026). Repositori ini terpisah dari aplikasi LLM dan belum berisi data fine-tuning.
 
-Panduan navigasi file, status audit, dan tahapan kesiapan RAG: [PROJECT_GUIDE.md](PROJECT_GUIDE.md).
+Panduan navigasi file, status audit, dan tahapan kesiapan RAG: [PROJECT_GUIDE.md](PROJECT_GUIDE.md). Riwayat rilis: [CHANGELOG.md](CHANGELOG.md).
 
-## Status
+## Status terbaru — 15 Desember 2026
 
-**Dataset belum siap untuk menjadi korpus RAG aktif.** Ekstraksi halaman dan inventaris struktur lengkap, tetapi verifikasi bunyi seluruh target dan status keberlakuan hukumnya belum selesai.
+**Snapshot RAG v2 lulus validator dan siap diindeks untuk prototipe bersitasi.** Status ini hanya untuk korpus v2 bertanggal 15 Desember 2026 dan bukan sertifikasi bebas kesalahan atau persetujuan produksi.
 
-Checkpoint terbaru 14 Desember 2026:
+- 623 record pasal, termasuk dua pasal utuh yang dibatalkan MK dan tetap disimpan dengan `legal_status=not_in_force_as_of_snapshot`.
+- 937 record penjelasan; lima record untuk Penjelasan Pasal 240 ditandai tidak mengikat.
+- 5 efek hukum: tiga putusan MK dan dua pemberitahuan penghapusan Pasal 615/616.
+- 1.928 chunk; seluruh record paket berstatus review `verified_source`, tanpa `needs_review` atau `machine_agreement`.
+- Scope recuration v2: 1.759 target, seluruhnya `verified_source`; validator paket 24 pemeriksaan, 0 gagal. Audit full-corpus v1 memiliki `audit_consistency: PASS`, tetapi `rag_acceptance: NOT_PASSED` (177 `needs_review`, 12 hold) untuk scope lama.
+- Review teks masih single-pass; pemeriksa independen kedua dan benchmark retrieval menyeluruh belum ada. Putusan 282/PUU-XXIII/2025 diterapkan; perkara 439/PUU-XXIV/2026 dicatat sebagai watchlist pada tanggal snapshot.
 
-- Diagnostik full-corpus membandingkan 1.758 unit pada 403 halaman; OCR Tesseract `ind` selesai tanpa kegagalan halaman. Run bersifat diagnostik dan tidak mengubah status kurasi.
-- Gate penerimaan `machine_agreement` tetap `NOT_PASSED`: antrean diagnostik turun hanya 0,86% (927 menjadi 919), di bawah ambang 25% yang dipraregistrasikan. Tidak ada kandidat `machine_agreement` yang dipromosikan.
-- Status scope: 412 `verified_source`, 0 `machine_agreement`, dan 1.346 `needs_review` dari 1.758 unit. Verified mencakup 66 pasal dan 346 penjelasan. Source-review ledger berisi 373 review single-pass (30 pasal, 343 penjelasan); belum ada second reviewer.
-- Antrean terbuka: 614 kandidat kesepakatan mesin, 383 selisih kritis, 334 selisih biasa, dan 15 boundary.
-- Ada 12 target hold dalam 10 isu locator/cakupan. Hold terbaru: Pasal 474 Ayat (5) menunjuk teks yang tercetak di bawah Pasal 474 Ayat (3) pada p.323; status tetap `needs_review` sampai recuration versioned.
-- Sejak checkpoint p.344, 84 unit tambahan diperiksa visual dalam tujuh batch (p.263: 12; p.262: 11; pp.283–284: 12; pp.294–295: 12; pp.297–298: 12; pp.299–301: 12; pp.321–323: 13). Ditemukan salah baca OCR dan locator yang membawa header/label tetangga. Tiga belas locator pada batch terakhir diperbaiki melalui errata append-only; batch dan review asli tetap dipertahankan.
-- `validate_full_corpus_audit.py`: 93 pemeriksaan konsistensi lulus; `rag_acceptance` tetap `NOT_PASSED`. `validate_curated.py` lulus pemeriksaan struktur/span saja. Kedua hasil ini tidak menyatakan teks seluruh korpus atau status hukum telah terverifikasi.
-
-Dataset belum siap menjadi korpus RAG aktif. Sisa bunyi hukum, batas unit, pemetaan penjelasan, rekonsiliasi perubahan 2026, audit independen, dan pemeriksaan keberlakuan hukum masih harus diselesaikan. Rencana berurutan ada di `NEXT_TASKS.md`.
-
-Riwayat antrean 1.686 unit yang sempat tertimpa nama snapshot-nya telah direkonstruksi deterministik dan hash isinya cocok dengan hasil validasi sebelumnya. Snapshot pasca-insiden 1.675 unit dipertahankan dengan nama unik; snapshot aktif terbaru berisi 1.346 unit. Snapshot aktif: `audit/full_corpus_v1/review_queue_after_agreement_uu2023_p321-323_pasals466-473_v1.jsonl`. Insiden dan perbaikannya dicatat di `audit/full_corpus_v1/SNAPSHOT_RECOVERY.md`.
-
-Rincian, antrean per-unit, artefak, hash, dan batasan ada pada [indeks audit](audit/INDEX.md) dan [review queue](audit/full_corpus_v1/review_queue_manifest.json), [laporan full-corpus](audit/full_corpus_v1/README.md), dan [laporan audit agreement](audit/full_corpus_v1/agreement_audit/REPORT.md). Perbandingan diagnostik tidak meluluskan promosi otomatis.
-
+Mulai gunakan [paket RAG v2](data/rag/v2/README.md), khususnya [chunks.jsonl](data/rag/v2/chunks.jsonl). Rincian keputusan dan batas penggunaan ada di [audit rilis](audit/recuration_v2/RELEASE_AUDIT_2026-12-15.md). Repo dataset tidak menyimpan embeddings atau indeks. Setelah hash chunk berubah, indeks di repo aplikasi pendamping harus dibangun ulang dan dicocokkan terhadap manifest.
 ## Struktur
 
 ```text
@@ -34,10 +26,11 @@ sources/                                                                dua PDF 
 data/pages/                                                            arsip teks mentah per halaman
 data/candidates/                                                       kandidat ekstraksi
 data/curated/                                                          unit, status review, dan pemetaan
-data/rag/                                                              kandidat chunk dan pilot terbatas
+data/rag/v2/                                                           snapshot aktif untuk indexing RAG; schema dan manifest tersedia
+data/rag/                                                              artefak candidate/pilot historis
 data/reference/                                                        referensi pilot
 
-audit/full_corpus_v1/                                                  antrean dan ledger aktif
+audit/full_corpus_v1/                                                  ledger/provenance dan antrean historis; bukan queue aktif snapshot v2
 audit/full_corpus_v1/source_review_batches/                            bukti review visual append-only
 audit/full_corpus_v1/csv_comparison_diagnostic_v1/                     diagnostik CSV, bukan status terminal
 audit/automation_v2/, audit/tesseract_ind_pilot/                       riwayat diagnostik/pilot yang dipertahankan
@@ -53,23 +46,34 @@ Folder dalam `archive/` adalah bahan eksperimen dan bukan sumber status kurasi a
 
 ## Bangun ulang
 
-Gunakan Python 3.12 dan `pip install -r requirements.txt`. Kedua PDF sumber sudah tersedia dalam `sources/`. Program menolak berkas bila SHA-256 atau jumlah halaman tidak sesuai dengan manifest. Jika mengganti PDF dengan salinan dari tautan resmi, periksa hash dan versi dokumennya sebelum membangun ulang dataset.
+### Snapshot RAG v2
+
+Node.js 20 atau lebih baru, tanpa dependensi npm. Jalankan dari root repo:
+
+```powershell
+node scripts/build_rag_snapshot_v2.mjs .
+node scripts/validate_rag_snapshot_v2.mjs .
+```
+
+Validator memeriksa hash masukan/keluaran, cakupan konsolidasi, metadata sitasi, dan kelengkapan rentang chunk. Hasilnya ditulis ke `audit/recuration_v2/rag_snapshot_v2/validation.json` dan disalin ke paket. Lihat [panduan paket](data/rag/v2/README.md) sebelum membangun snapshot baru.
+
+### Ekstraksi sumber awal dan artefak historis
+
+Alur ekstraksi awal menggunakan Python 3.12 dan `pip install -r requirements.txt`. Perintah berikut membangun ulang artefak ekstraksi awal; perintah ini **bukan** pembangun snapshot v2:
 
 ```powershell
 python scripts/build_full_rag_dataset.py --manifest source_manifest.json --source-root sources --output . --pilot data/reference/pilot_articles.jsonl
 ```
 
-Program memakai lapisan teks PDF PyMuPDF dan pengurutan posisi. Ia **tidak** menulis ulang teks hukum dengan LLM. `raw_text` tersimpan per halaman dan per pasal, sehingga kesalahan dapat dilacak ke PDF. Judul pasal yang salah baca OCR dinormalisasi hanya untuk menemukan batas unit; teks normatifnya tetap belum dikoreksi otomatis.
+Alur awal memakai lapisan teks PDF PyMuPDF dan pengurutan posisi; teks hukum tidak ditulis ulang oleh LLM. Untuk korpus yang digunakan aplikasi, bangun dan validasi snapshot v2 dengan perintah di atas.
 
 ## Cara menggunakan
 
-Untuk aplikasi hukum saat ini, muat hanya `verified_pilot_chunks.jsonl` dan tampilkan tautan serta halaman sumber. Jika memakai `candidate_chunks.jsonl` untuk eksperimen pencarian, tampilkan status `needs_review` dan jangan menyajikan isi tersebut sebagai kutipan hukum yang telah diverifikasi. UU 1/2026 juga mengatur hal di luar KUHP, sehingga arsip lengkapnya tidak otomatis menjadi korpus KUHP aktif.
+Untuk aplikasi RAG, muat record dari data/rag/v2/chunks.jsonl. Gunakan field text untuk retrieval, dan tampilkan citation.label, citation.official_urls, serta citation.pdf_pages pada jawaban. Lihat data/rag/v2/README.md untuk skema dan batasan.
 
-Langkah berikutnya adalah memeriksa OCR, menyambungkan penjelasan ke pasal, memetakan setiap operasi perubahan 2026 ke pasal 2023, dan mengecek status resmi terkait sebelum membuat snapshot KUHP aktif yang lebih luas. Urutan kerja dan kriteria selesainya ada di [NEXT_TASKS.md](NEXT_TASKS.md); temuan awal ada di [laporan audit](audit/QA_REPORT.md).
+data/rag/candidate_chunks.jsonl dan verified_pilot_chunks.jsonl adalah artefak historis/pilot; keduanya bukan snapshot konsolidasi saat ini. Snapshot v2 hanya berlaku per 15 Desember 2026 dan terbatas pada KUHP dalam UU 1/2023, perubahan KUHP di UU 1/2026, serta tiga putusan yang ditinjau dan dua pemberitahuan penghapusan; bukan inventaris seluruh putusan.
 
-
-
-## Kurasi Task 1–2 (13 Desember 2026)
+## Kurasi Task 1–2 (checkpoint historis 13 Desember 2026)
 
 | Keluaran | Jumlah/status |
 | --- | --- |
@@ -131,7 +135,9 @@ Untuk membangun ulang OCR pembanding 42 halaman Pasal VII UU 2026, gunakan direk
 
 Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan prioritas review; tidak diterapkan sebagai koreksi otomatis. Lanjutkan review visual dengan menambah bukti ke audit/visual_findings.jsonl atau audit/amendment_text_visual_findings_2026.jsonl, lalu jalankan ulang seluruh pipeline. Task 1, 2, 4, dan 5 belum selesai; pemetaan struktural Task 3 telah selesai. Fine-tuning belum dikerjakan.
 
-## Audit pemetaan Task 3 (13 Desember 2026)
+> Bagian mulai di bawah ini mencatat audit dan eksperimen historis sebelum snapshot RAG v2. Angka/status di dalamnya bukan status korpus aktif; gunakan ringkasan di atas dan `data/rag/v2/manifest.json`.
+
+## Riwayat audit pemetaan Task 3 — checkpoint 13 Desember 2026
 
 `data/curated/amendments_2026.jsonl` memuat 55/55 butir Pasal VII dengan target, operasi dan subunit yang telah dicocokkan visual pada PDF. `audit/amendment_visual_reviews_2026.jsonl` menyimpan jejak halaman 9–50 per butir. Empat bunyi penjelasan yang berubah tersedia di `data/curated/explanation_changes_2026.jsonl` setelah perbandingan kedua PDF. Bangun ulang matriks dari root repository:
 
@@ -140,7 +146,7 @@ Gambar hasil render disimpan lokal. OCR sekunder dipakai untuk menentukan priori
 
 `mapping_review_status=verified_source` hanya berlaku untuk target, operasi, subunit, dan batas butir. Satu butir normatif mempunyai `text_2026_verified` setelah audit visual; 50 butir normatif lain masih menunggu. Ke-55 baris tetap `review_status=needs_review` karena bunyi lama, seluruh item, atau status hukum efektif belum selesai diperiksa. Pasal 599A adalah sisipan, tanpa teks lama pada 2023. Jangan memuat matriks sebagai snapshot KUHP efektif atau indeks RAG aktif. Sisa audit teks ada pada Task 1; pemeriksaan status hukum dan konsolidasi versi ada pada Task 4.
 
-## Pilot Tesseract Indonesia
+## Riwayat pilot Tesseract Indonesia
 
 Pilot telah dieksekusi pada branch `experiment/tesseract-ind-pilot`: 48 unit awal dan 24 unit tambahan, mencakup 73 halaman sumber. Tesseract `ind`, LSTM, 200 dpi, PSM 6 dipilih dari empat konfigurasi calibration. Pada 72 unit berpasangan, antrean selisih turun dari 47 menjadi 40 (14,9%); setelah memasukkan 30 ID sampel audit yang sama, cakupan review menjadi 71 versus 70 unit. Ini belum membuktikan penghematan waktu manusia.
 
@@ -162,7 +168,7 @@ python -m unittest discover -s tests -v
 
 `run_tesseract_pilot.py` adalah entry point persiapan/preflight; `execute_tesseract_pilot.py` menjalankan OCR. Model lokal, gambar, dan cache berada di `plan/`, yang diabaikan Git. Ledger gold dan sampel visual adalah bukti audit yang harus tetap tersedia; menjalankan ulang OCR tidak membuat transkripsi visual secara otomatis. Asal commit upstream model yang diberikan pengguna belum terautentikasi; SHA-256 dan tipe float LSTM tercatat.
 
-## Eksekusi otomatisasi V2
+## Riwayat eksperimen otomatisasi V2
 
 Cakupan V2 dibekukan pada 1.758 target: 624 pasal, 55 butir dan 1.079 unit penjelasan termasuk dua penjelasan umum. Ke-24 unit penjelasan other_provisions dikecualikan dengan alasan. Ini inventaris, bukan hasil pembandingan seluruh korpus.
 

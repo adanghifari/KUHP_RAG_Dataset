@@ -1,0 +1,147 @@
+{
+  "batch_id": "recuration-v2-uu2023-p149-150-defamation-source-review-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi and visually inspected complete legal text, labels, penalties, neighboring headings, and page boundaries. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 149,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-149.png",
+      "sha256": "3ae9ed30318568f59904116f321dd20ae2f97740d306aa109211cce69bc2e2a8",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 150,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-150.png",
+      "sha256": "f0598ca574f5229595e3bdaea45e6550c8907b6f438a1e6a337f1a497a6321a4",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 151,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-151.png",
+      "sha256": "9140d7580d5146ad8b1d1da15e957777af544d1561f4222a31022c1bf9c74cfb",
+      "role": "boundary_context"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-435",
+      "before_text_sha256": "3a8110a6535aadd06e98f2a5f82b424e3a6d3faf63a3c294a77ab5ea7b25f653",
+      "before_source_spans": [
+        {
+          "pdf_page": 149,
+          "line_start": 29,
+          "line_end": 47
+        },
+        {
+          "pdf_page": 150,
+          "line_start": 1,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "(1) Jika putusan pengadilan yang telah memperoleh kekuatan hukum tetap menyatakan orang yang dihina bersalah atas hal yang dituduhkan sebagaimana dimaksud dalam Pasal 434, tidak dapat dipidana karena fitnah.\n(2) Jika dengan putusan pengadilan yang telah memperoleh kekuatan hukum tetap orang yang dihina dibebaskan dari hal yang dituduhkan, putusan tersebut dianggap sebagai bukti sempurna bahwa hal yang dituduhkan tersebut tidak benar.\n(3) Jika penuntutan pidana terhadap yang dihina telah dimulai karena hal yang dituduhkan padanya, penuntutan karena fitnah ditangguhkan sampai ada putusan pengadilan yang telah memperoleh kekuatan hukum tetap mengenai hal yang dituduhkan.",
+      "verified_pdf_pages": [
+        149
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 149,
+          "line_start": 29,
+          "line_end": 44
+        }
+      ],
+      "source_image_pages": [
+        149
+      ],
+      "finding": "Visual review of p.149 confirms the complete three-ayat text. Corrected OCR “Iitnah” and “frtnah” to the clearly printed “fitnah”. Excluded the “Bagian Ketiga...” continuation cue, page furniture, and footer; boundary confirmed against p.150."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-436",
+      "before_text_sha256": "946316cc9af9c896a105e1a42b38cc42e2d538f39b9444cf8ded23fa278c041b",
+      "before_source_spans": [
+        {
+          "pdf_page": 150,
+          "line_start": 7,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "Penghinaan yang tidak bersifat pencemaran atau pencemaran tertulis yang dilakukan terhadap orang lain baik Di Muka Umum dengan lisan atau tulisan, maupun di muka orang yang dihina tersebut secara lisan atau dengan perbuatan atau dengan tulisan yang dikirimkan atau diterimakan kepadanya, dipidana karena penghinaan ringan dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "verified_pdf_pages": [
+        150
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 150,
+          "line_start": 7,
+          "line_end": 15
+        }
+      ],
+      "source_image_pages": [
+        150
+      ],
+      "finding": "Visual review of p.150 confirms the complete sentence and penalty. Excluded the following “Bagian Keempat / Pengaduan Fitnah” heading, which begins Pasal 437 section context."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-437",
+      "before_text_sha256": "369cae0b3ec1eef2b5a5cad9379d6ad190006db775bd9a5b6728c5083041cf5a",
+      "before_source_spans": [
+        {
+          "pdf_page": 150,
+          "line_start": 20,
+          "line_end": 37
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang mengajukan pengaduan atau pemberitahuan palsu secara tertulis atau meminta orang lain menuliskan pengaduan atau pemberitahuan palsu kepada Pejabat yang berwenang tentang orang lain sehingga kehormatan atau nama baik orang tersebut diserang, dipidana karena melakukan pengaduan fitnah, dengan pidana penjara paling lama 3 (tiga) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV.\n(2) Setiap Orang sebagaimana dimaksud pada ayat (1) dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf a dan/atau huruf b.",
+      "verified_pdf_pages": [
+        150
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 150,
+          "line_start": 20,
+          "line_end": 33
+        }
+      ],
+      "source_image_pages": [
+        150
+      ],
+      "finding": "Visual review of p.150 confirms both ayat and penalty details. Corrected OCR “litnah” to printed “fitnah” and malformed “(21” to “(2)”. Excluded the following “Bagian Kelima / Persangkaan Palsu” heading."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-438",
+      "before_text_sha256": "ccc9a34fb3803436955a1c75bebad2df161afcec5d338797540ab4c52845774a",
+      "before_source_spans": [
+        {
+          "pdf_page": 150,
+          "line_start": 38,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 151,
+          "line_start": 1,
+          "line_end": 6
+        }
+      ],
+      "verified_text": "Setiap Orang yang dengan suatu perbuatan menimbulkan persangkaan palsu terhadap orang lain bahwa orang tersebut melakukan suatu Tindak Pidana, dipidana karena menimbulkan persangkaan palsu, dengan pidana penjara paling lama 3 (tiga) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori IV.",
+      "verified_pdf_pages": [
+        150
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 150,
+          "line_start": 38,
+          "line_end": 44
+        }
+      ],
+      "source_image_pages": [
+        150
+      ],
+      "finding": "Visual review of p.150 confirms the complete sentence and penalty. Excluded the following “Bagian Keenam...” continuation cue, page furniture, and p.151 matter; p.151 confirms the next unit starts with Pasal 439."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

@@ -1,0 +1,30 @@
+{
+  "batch_id": "recuration-v2-uu2023-p176-185-creditor-property-official-crimes-source-review-2026-12-15-v1",
+  "batch_sha256": "2fc73b0584463150e99f4875228dc19d21de0114f8c081f72c40b0cdeee90195",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages176_185_creditor_property_official_crimes_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-506",
+    "UU-1-2023:pasal-507",
+    "UU-1-2023:pasal-509",
+    "UU-1-2023:pasal-510",
+    "UU-1-2023:pasal-511",
+    "UU-1-2023:pasal-515",
+    "UU-1-2023:pasal-516",
+    "UU-1-2023:pasal-518",
+    "UU-1-2023:pasal-520",
+    "UU-1-2023:pasal-521",
+    "UU-1-2023:pasal-523",
+    "UU-1-2023:pasal-525",
+    "UU-1-2023:pasal-526",
+    "UU-1-2023:pasal-528",
+    "UU-1-2023:pasal-531"
+  ],
+  "unit_count": 15,
+  "scope_sha256_after_registration": "d331f8532008d70c7d454567e8a782f0fac98b7bfd0524f6559cab94435aa549",
+  "status_counts_after_registration": {
+    "verified_source": 1658,
+    "needs_review": 101
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

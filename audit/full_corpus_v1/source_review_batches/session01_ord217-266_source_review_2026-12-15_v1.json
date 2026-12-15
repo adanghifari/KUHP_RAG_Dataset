@@ -1,0 +1,1368 @@
+{
+  "batch_id": "session01-ord217-266-source-review-2026-12-15-v1",
+  "reviewed_at": "2026-12-15T14:48:00+07:00",
+  "review_method": "Archived Sesi 1 drafts document a single-pass direct visual source review with candidate text visible. This batch carries forward that reviewed transcription and image evidence. Current preparation performs conservative locator alignment to PyMuPDF page lines and excludes low-confidence/stale rows. It is not a blind re-transcription or an independent second review; no legal-effect review was performed.",
+  "source_pdf": "sources/UU Nomor 1 Tahun 2023.pdf",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "queue_snapshot": "review_queue_after_session01_ord217-266_2026-12-15_v1.jsonl",
+  "images": [
+    {
+      "pdf_page": 88,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p088-200dpi.png",
+      "image_sha256": "82c2e0406df2ca7eb211cef1caed52400e245f13df96cf1477b0bf652ac878f3"
+    },
+    {
+      "pdf_page": 89,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p089-200dpi.png",
+      "image_sha256": "0dfa8afa64503f375ad9f8eea2a14378cb9214c68fbbcd498f405be42446461b"
+    },
+    {
+      "pdf_page": 90,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p090-200dpi.png",
+      "image_sha256": "c01ed251be808345a2461a73ce30477bb8e6709ca6dfc5f3761a7b6a4e5186fe"
+    },
+    {
+      "pdf_page": 91,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p091-200dpi.png",
+      "image_sha256": "0db195c4d1fafaf7a3e447714edb011a1398741f0630828213fa09e6712e9f32"
+    },
+    {
+      "pdf_page": 92,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p092-200dpi.png",
+      "image_sha256": "547563023487f2cd66a0c9ffc97b8ed83739c557254f3760dd8958664c44f768"
+    },
+    {
+      "pdf_page": 93,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p093-200dpi.png",
+      "image_sha256": "2ace7e8641ba1056863ebd50841be60be7fefdaeeedcdf56d326227f838231e2"
+    },
+    {
+      "pdf_page": 94,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p094-200dpi.png",
+      "image_sha256": "2b07c02a019c009ab41b6ba9ba47f3c6d4b36767bb0f2588b8e404ce5e234739"
+    },
+    {
+      "pdf_page": 95,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p095-200dpi.png",
+      "image_sha256": "7edfe096efaf4a406f10e3dfaef32cb520933615b85d5f48b674ee0dfb658785"
+    },
+    {
+      "pdf_page": 96,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p096-200dpi.png",
+      "image_sha256": "98149dc3043701e049de4cd24b1e35d579c5ac89b7b3f11c86e5415cab52774f"
+    },
+    {
+      "pdf_page": 97,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p097-200dpi.png",
+      "image_sha256": "aaa93a8912b54ea4605ee0caf1a12baf34b829bbb356b2d9110d911f7dc513f0"
+    },
+    {
+      "pdf_page": 98,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p098-400dpi.png",
+      "image_sha256": "582f14d0963fec38860924ab73091d6a5e9cf39af19a4397b0cd87a5fff1f309"
+    },
+    {
+      "pdf_page": 99,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p099-200dpi.png",
+      "image_sha256": "370a0ff611300973a1e9d137d3093fbc0732b82e30a9428f471fa6802072ca44"
+    },
+    {
+      "pdf_page": 100,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p100-200dpi.png",
+      "image_sha256": "acee77ddbbd3b3ebed14b669f46f7e3783713131d01080df3ddbf1ac2346038e"
+    },
+    {
+      "pdf_page": 101,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p101-200dpi.png",
+      "image_sha256": "7a32d14e934f24005eb7b6088931a2e9a3391e750685643c9e824217462738e8"
+    },
+    {
+      "pdf_page": 102,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p102-200dpi.png",
+      "image_sha256": "8117a7f46eeaac6085b8430d4370b73a4ba3a3ff42d8c75b9fcc22a81410e9f3"
+    },
+    {
+      "pdf_page": 103,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p103-200dpi.png",
+      "image_sha256": "0e08ec8cc92dafcc15da425fb26a4f097840859b29e43dc7ecdb5748f22675a1"
+    },
+    {
+      "pdf_page": 104,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p104-200dpi.png",
+      "image_sha256": "f36da979296c602f3a4368b0e036ad7873f3e3063b261dd39294ea0832698e01"
+    },
+    {
+      "pdf_page": 105,
+      "image_path": "audit/full_corpus_v1/review_drafts/session_01/evidence/UU-1-2023-p105-200dpi.png",
+      "image_sha256": "deeb5174a03375ad3ef654ca6beec0d86c46b1d2bda6e2a01637908de1b0af4b"
+    }
+  ],
+  "reviews": [
+    {
+      "unit_id": "UU-1-2023:pasal-265",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        88
+      ],
+      "expected_before_text_sha256": "5b7aae969dc664daf7f765edda69ac77cd9c859964fbdf081462a931d9b370c8",
+      "verified_pdf_pages": [
+        88
+      ],
+      "image_pages": [
+        88
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 8,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang mengganggu ketenteraman lingkungan dengan: a. membuat hingar-bingar atau berisik tetangga pada Malam; atau b. membuat seruan atau tanda-tanda bahaya palsu.",
+      "finding": "Prior Sesi 1 visual finding(s): Spasi ganda pada kategori denda dirapikan; isi dan urutan butir cocok dengan citra p.88. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-266",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        88
+      ],
+      "expected_before_text_sha256": "9216bcf7fb8a2bf4ab303cfba74d267abd257e8496d73dbd161fa58afbbf3c24",
+      "verified_pdf_pages": [
+        88
+      ],
+      "image_pages": [
+        88
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 15,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Setiap Orang yang membuat kekacauan sehingga mengganggu rapat umum yang sah, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 266 cocok dengan citra p.88. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-267",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        88
+      ],
+      "expected_before_text_sha256": "9920d8e43331dc031afe1defef0ca2fda167151a4f8d51f230b5da9c9870ee00",
+      "verified_pdf_pages": [
+        88
+      ],
+      "image_pages": [
+        88
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 20,
+          "line_end": 23
+        }
+      ],
+      "verified_text": "Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan merintangi atau membubarkan rapat umum yang sah, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Judul Paragraf 9 setelah pasal dikeluarkan dari teks; bunyi Pasal 267 cocok dengan citra p.88. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-268",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        88
+      ],
+      "expected_before_text_sha256": "a607e3f29df6747a0a93a611db84866abdfa82dacf3f5cea3a617981aab043bc",
+      "verified_pdf_pages": [
+        88
+      ],
+      "image_pages": [
+        88
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 29,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Setiap Orang yang merintangi, menghalang-halangi, atau mengganggu jalan Masuk ke pemakaman, pengangkutan jenazah ke pemakaman, atau upacara pemakaman jenazah, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): OCR “jenazalr” dan pemisahan “j enazah” dikoreksi menjadi “jenazah” sesuai citra p.88. Locator alignment audit matched 0.929 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-269",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        88
+      ],
+      "expected_before_text_sha256": "1496cbd33d4506cf0214ff70c438e038c28d44054a87dea2517ec7ee98366392",
+      "verified_pdf_pages": [
+        88
+      ],
+      "image_pages": [
+        88
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 88,
+          "line_start": 35,
+          "line_end": 45
+        }
+      ],
+      "verified_text": "Setiap Orang yang menodai atau secara melawan hukum merusak atau menghancurkan makam atau tanda-tanda yang ada di atas makam, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 269 cocok dengan citra p.88 setelah perapian spasi. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-272",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        89
+      ],
+      "expected_before_text_sha256": "bae0f49e70b5058a25c93276d6590f41ad1fbd71913353b8d4a5246d379f3427",
+      "verified_pdf_pages": [
+        89
+      ],
+      "image_pages": [
+        89
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 89,
+          "line_start": 16,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang memalsukan atau membuat palsu ijazah atau sertifikat kompetensi dan dokumen yang menyertainya, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V. (2) Setiap Orang yang menggunakan ijazah, sertifikat kompetensi, gelar akademik, profesi, atau vokasi palsu, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V. (3) Setiap Orang yang menerbitkan dan/atau memberikan ijazah, sertifikat kompetensi, gelar akademik, profesi, atau vokasi palsu dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun atau pidana denda paling banyak kategori VI.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dipulihkan dari “(21”, angka 10 dan kategori VI dikoreksi dari salah baca “1O” dan “VL”; heading Bagian Keenam/Paragraf 1 dikeluarkan sesuai citra p.89. Locator alignment audit matched 0.968 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-273",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        89,
+        90
+      ],
+      "expected_before_text_sha256": "c2c8a0b82d56d31eba7d675078f4b564a8fbd9331cacad4f078f6ea705d12606",
+      "verified_pdf_pages": [
+        89
+      ],
+      "image_pages": [
+        89
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 89,
+          "line_start": 38,
+          "line_end": 44
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa izin meminjamkan uang atau Barang dalam bentuk gadai, jual beli dengan boleh dibeli kembali, atau perjanjian komisi sebagai mata pencaharian, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): Citra p.89 terbaca “meminjamkan uang”; frasa itu hilang pada ekstraksi kandidat dan dipulihkan. Pasal 273 berakhir pada p.89; heading Paragraf 2 dikeluarkan. Locator alignment audit matched 0.975 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-274",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        90
+      ],
+      "expected_before_text_sha256": "7fe597ed21366162a43071cefb4664f75bc4ad1da4482545077b42a50468102b",
+      "verified_pdf_pages": [
+        90
+      ],
+      "image_pages": [
+        90
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 9,
+          "line_end": 19
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang tanpa izin mengadakan pesta atau keramaian untuk umum di jalan umum atau di tempat umum, dipidana dengan pidana denda paling banyak kategori II. (2) Setiap Orang yang melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1) yang mengakibatkan terganggunya kepentingan umum, menimbulkan keonaran, atau huru-hara dalam masyarakat, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2), rujukan ayat (1), serta tanda baca dikoreksi dari salah baca OCR; heading Paragraf 3 bukan bagian teks Pasal 274. Locator alignment audit matched 0.970 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-275",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        90
+      ],
+      "expected_before_text_sha256": "2f0d01acfc990272c8a908ccfa38ceff830341f905a8323daa02a832914a4f05",
+      "verified_pdf_pages": [
+        90
+      ],
+      "image_pages": [
+        90
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 25,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang: a. tanpa izin menjalankan pekerjaan yang menurut ketentuan peraturan perundang-undangan harus memiliki izin; atau b. melampaui wewenang yang diizinkan dalam menjalankan pekerjaan menurut ketentuan peraturan perundang-undangan.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 275 cocok dengan citra p.90 setelah tata letak dirapikan; heading Paragraf 4 setelahnya dikeluarkan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-276",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        90,
+        91
+      ],
+      "expected_before_text_sha256": "cd6e111a244a896f64fe8754b40aa24754f15e24fd40c4bcdb8939c7fe3e5973",
+      "verified_pdf_pages": [
+        90
+      ],
+      "image_pages": [
+        90
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 90,
+          "line_start": 38,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa izin memberi kepada atau menerima dari narapidana suatu Barang, dipidana dengan pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 276 selesai pada p.90. Fragmen heading Bagian Ketujuh dikeluarkan; p.91 hanya dipakai untuk pemeriksaan batas. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-277",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        91
+      ],
+      "expected_before_text_sha256": "c7959937268593385d4432c5a23eb364396fa74f57b30461711c8804b878b159",
+      "verified_pdf_pages": [
+        91
+      ],
+      "image_pages": [
+        91
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 91,
+          "line_start": 10,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang: a. berjalan atau berkendaraan di atas tanah pembenihan, penanaman, atau yang disiapkan untuk itu yang merupakan milik orang lain; atau b. tanpa hak berjalan atau berkendaraan di atas tanah yang oleh pemiliknya dilarang Masuk atau sudah diberi larangan Masuk dengan jelas.",
+      "finding": "Prior Sesi 1 visual finding(s): Judul BAB VI dan Bagian Kesatu yang terambil setelah Pasal 277 dikeluarkan; bunyi pasal cocok dengan citra p.91. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-278",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        91,
+        92
+      ],
+      "expected_before_text_sha256": "fa89d8adcfc17c61416e7dec3547d7c480880a719d4828f276ce21b687d368ab",
+      "verified_pdf_pages": [
+        91,
+        92
+      ],
+      "image_pages": [
+        91,
+        92
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 91,
+          "line_start": 26,
+          "line_end": 46
+        },
+        {
+          "pdf_page": 92,
+          "line_start": 4,
+          "line_end": 22
+        }
+      ],
+      "verified_text": "(1) Dipidana karena penyesatan proses peradilan dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. memalsukan, membuat, atau mengajukan bukti palsu untuk dipergunakan dalam proses peradilan; b. mengarahkan saksi untuk memberikan keterangan palsu di sidang pengadilan; c. mengubah, merusak, menyembunyikan, menghilangkan, atau menghancurkan alat bukti; d. mengubah, merusak, menyembunyikan, menghilangkan, atau menghancurkan Barang, alat, atau sarana yang dipakai untuk melakukan Tindak Pidana atau menjadi obyek Tindak Pidana, atau hasil yang dapat menjadi bukti fisik dilakukannya Tindak Pidana, atau menariknya dari pemeriksaan yang dilakukan Pejabat yang berwenang setelah Tindak Pidana terjadi; atau e. menampilkan diri seolah-olah sebagai pelaku Tindak Pidana, sehingga yang bersangkutan menjalani proses peradilan pidana. (2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan: a. dalam proses peradilan, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori VI; dan b. oleh aparat penegak hukum atau petugas pengadilan, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun atau pidana denda paling banyak kategori VI. (3) Apabila perbuatan sebagaimana dimaksud pada ayat (2) mengakibatkan seseorang: a. yang seharusnya bersalah, dinyatakan tidak bersalah; b. yang seharusnya tidak bersalah, dinyatakan bersalah; atau c. dikenakan pasal yang lebih ringan atau lebih berat dari yang seharusnya, pidananya dapat ditambah 1/3 (satu per tiga) dari pidana sebagaimana dimaksud pada ayat (2).",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dipulihkan dari “(21”, “tqiuh” dikoreksi menjadi “tujuh”, dan teks ayat (2)–(3) disusun ulang menurut urutan citra pp.91–92. Heading Bagian Kedua setelah pasal dikeluarkan. Locator alignment audit matched 0.996 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-280",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        92,
+        93
+      ],
+      "expected_before_text_sha256": "a41c67f4122ba2299d939732ea94771930f75f3a740c4f813649e4c612ad636d",
+      "verified_pdf_pages": [
+        92,
+        93
+      ],
+      "image_pages": [
+        92,
+        93
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 92,
+          "line_start": 40,
+          "line_end": 45
+        },
+        {
+          "pdf_page": 93,
+          "line_start": 3,
+          "line_end": 15
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana denda paling banyak kategori II, Setiap Orang yang pada saat sidang pengadilan berlangsung: a. tidak mematuhi perintah pengadilan yang dikeluarkan untuk kepentingan proses peradilan; b. bersikap tidak hormat terhadap aparat penegak hukum, petugas pengadilan, atau persidangan padahal telah diperingatkan oleh hakim; c. menyerang integritas aparat penegak hukum, petugas pengadilan, atau persidangan dalam sidang pengadilan; atau d. tanpa izin pengadilan memublikasikan proses persidangan secara langsung. (2) Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf b atau huruf c hanya dapat dituntut berdasarkan aduan. (3) Pengaduan sebagaimana dimaksud pada ayat (1) dapat dilakukan secara tertulis oleh hakim.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 280 berlanjut dari p.92 ke p.93; label ayat (2) dipulihkan dari “(21”. Urutan butir dan kalimat lintas halaman mengikuti citra sumber. Locator alignment audit matched 0.990 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-281",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        93
+      ],
+      "expected_before_text_sha256": "94d34fed9e84abdbf0350f34a46e8428941223e09310f7947815c14b0d33f2e5",
+      "verified_pdf_pages": [
+        93
+      ],
+      "image_pages": [
+        93
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 93,
+          "line_start": 18,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "Setiap Orang yang menghalang-halangi, mengintimidasi, atau memengaruhi Pejabat yang melaksanakan tugas penyidikan, penuntutan, pemeriksaan di sidang pengadilan, atau putusan pengadilan dengan maksud untuk memaksa atau membujuknya agar melakukan atau tidak melakukan tugasnya dipidana dengan pidana penjara paling lama 7 (tujuh) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori VI.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 281 cocok dengan citra p.93 setelah perapian tata letak. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-282",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        93,
+        94
+      ],
+      "expected_before_text_sha256": "473e7b76c37e41734c0e01f5a3feea19ab293c97285c2789c7f479f4ec728959",
+      "verified_pdf_pages": [
+        93,
+        94
+      ],
+      "image_pages": [
+        93,
+        94
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 93,
+          "line_start": 28,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 94,
+          "line_start": 5,
+          "line_end": 11
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III, Setiap Orang yang: a. menyembunyikan orang yang melakukan Tindak Pidana atau orang yang dituntut atau dijatuhi pidana; atau b. memberikan pertolongan kepada orang yang melakukan Tindak Pidana untuk melarikan diri dari penyidikan, penuntutan, atau pelaksanaan putusan pidana oleh Pejabat yang berwenang. (2) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) adalah Tindak Pidana yang diancam dengan pidana penjara 5 (lima) tahun atau lebih, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda kategori IV. (3) Ketentuan sebagaimana dimaksud pada ayat (1) tidak berlaku jika perbuatan tersebut dilakukan dengan maksud untuk menghindarkan dari penuntutan terhadap keluarga sedarah atau semenda dalam garis lurus derajat kedua atau dalam garis menyamping derajat ketiga, terhadap istri atau suami, atau terhadap mantan istri atau suaminya.",
+      "finding": "Prior Sesi 1 visual finding(s): OCR mencampur urutan judul ayat (2) dengan akhir ayat (1); label ayat (1), (2), dan (3) serta kelanjutan pasal dipulihkan menurut citra pp.93–94. “der4iat” dikoreksi menjadi “derajat”. Locator alignment audit matched 0.957 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-283",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        94
+      ],
+      "expected_before_text_sha256": "66cd731eb22722dd68ac2a5dc326fb9b84fd420b06fba6c8bf25f99d5cf0dbf7",
+      "verified_pdf_pages": [
+        94
+      ],
+      "image_pages": [
+        94
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 94,
+          "line_start": 14,
+          "line_end": 18
+        }
+      ],
+      "verified_text": "Setiap Orang yang mencegah, menghalang halangi, atau menggagalkan pemeriksaan jenazah untuk kepentingan peradilan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): Kata “pemeriksaat” pada kandidat dikoreksi menjadi “pemeriksaan” dari citra p.94. Bentuk “menghalang halangi” ditranskripsikan sesuai cetakan sumber. Locator alignment audit matched 0.966 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-284",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        94
+      ],
+      "expected_before_text_sha256": "d1f3eb213ab7a6a7eed22e7b4697343dc431da5834acdcea241611b6e0807772",
+      "verified_pdf_pages": [
+        94
+      ],
+      "image_pages": [
+        94
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 94,
+          "line_start": 22,
+          "line_end": 27
+        }
+      ],
+      "verified_text": "Setiap Orang yang melepaskan atau memberi pertolongan ketika seseorang meloloskan diri dari penahanan yang dilakukan atas perintah Pejabat yang berwenang atau meloloskan diri dari pidana penjara atau pidana tutupan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 284 cocok dengan citra p.94. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-285",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        94,
+        95
+      ],
+      "expected_before_text_sha256": "0941ae20bde0146dfef7f1ae90276ede19e46174dd220bd321580373cd8270e8",
+      "verified_pdf_pages": [
+        94
+      ],
+      "image_pages": [
+        94
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 94,
+          "line_start": 31,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum tidak datang pada saat dipanggil sebagai saksi, ahli, atau juru bahasa, atau tidak memenuhi suatu kewajiban yang harus dipenuhi sesuai dengan ketentuan peraturan perundang-undangan, dipidana dengan: a. pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II, bagi perkara pidana; atau b. pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, bagi perkara lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 285 selesai pada p.94; fragmen judul Pasal 286 di footer bukan bagian pasal. Teks cocok dengan citra p.94. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-286",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        95
+      ],
+      "expected_before_text_sha256": "bf72393f74f835c0fd9be35943e4f6210eb1db611d80a857f2441fc4a9e7ba9d",
+      "verified_pdf_pages": [
+        95
+      ],
+      "image_pages": [
+        95
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 95,
+          "line_start": 5,
+          "line_end": 16
+        }
+      ],
+      "verified_text": "Setiap Orang yang telah dinyatakan pailit atau dinyatakan dalam keadaan tidak mampu membayar utang, atau menjadi istri atau suami orang yang pailit dalam perkawinan dengan persatuan Harta Kekayaan, atau sebagai pengurus atau komisaris suatu persekutuan perdata, perkumpulan, atau yayasan yang telah dinyatakan pailit, yang tidak hadir setelah dipanggil secara sah berdasarkan peraturan perundang-undangan untuk memberikan keterangan, atau tidak mau memberikan keterangan yang diminta, atau memberikan keterangan yang tidak benar, dipidana dengan pidana penjara paling lama 1 (satu) tahun 3 (tiga) Bulan atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 286 cocok dengan citra p.95 setelah tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-287",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        95
+      ],
+      "expected_before_text_sha256": "75bfa431096f9ec8c14f4170ff264f3b6c28031e0b00b8787df2355d25b60f0d",
+      "verified_pdf_pages": [
+        95
+      ],
+      "image_pages": [
+        95
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 95,
+          "line_start": 19,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "Setiap Orang yang tidak memenuhi perintah Pejabat yang berwenang dalam proses peradilan untuk menyerahkan Surat yang dianggap palsu atau dipalsukan atau yang harus dipakai untuk dibandingkan dengan Surat lain yang diduga palsu atau dipalsukan atau yang kebenarannya disangkal atau tidak diakui, dipidana dengan: a. pidana penjara paling lama 9 (sembilan) Bulan atau pidana denda paling banyak kategori II, bagi perkara pidana; atau b. pidana penjara paling lama 6 (enam) Bulan atau pidana denda paling banyak kategori II, bagi perkara lain.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 287 cocok dengan citra p.95 setelah tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-288",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        95,
+        96
+      ],
+      "expected_before_text_sha256": "e11fb4a1ac4dea707e46fd67acc780d2b53a58fcbc421fdfbae7c21c7c533a56",
+      "verified_pdf_pages": [
+        95
+      ],
+      "image_pages": [
+        95
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 95,
+          "line_start": 32,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa alasan yang sah tidak datang menghadap atau dalam hal yang diizinkan tidak meminta wakilnya menghadap, jika dipanggil di muka pengadilan untuk didengar sebagai keluarga sedarah atau keluarga semenda, suami atau istri, wali atau wali pengawas, pengampu atau pengampu pengawas dalam perkara orang yang akan ditaruh atau yang sudah ditaruh di bawah pengampuan atau dalam perkara orang yang akan dimasukkan atau sudah dimasukkan ke rumah sakit jiwa, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 288 selesai pada p.95. p.96 hanya menjadi konteks batas dan memulai Pasal 289 yang tidak termasuk worklist; tidak ada teks Pasal 289 yang dimasukkan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-289",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        96
+      ],
+      "expected_before_text_sha256": "129498bd7982b4b62ff7ecc5c62554d51e34da9f601c10159fd76eec6a3baf5f",
+      "verified_pdf_pages": [
+        96
+      ],
+      "image_pages": [
+        96
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 96,
+          "line_start": 6,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori V, Setiap Orang yang: a. menarik Barang yang disita berdasarkan peraturan perundang-undangan atau yang dititipkan atas perintah pengadilan atau menyembunyikan Barang, padahal diketahui bahwa Barang tersebut berada dalam sitaan atau titipan; atau b. merusak, menghancurkan, atau membuat tidak dapat dipakai suatu Barang yang disita berdasarkan ketentuan peraturan perundang-undangan. (2) Penyimpan Barang yang melakukan, membiarkan dilakukan, atau membantu melakukan perbuatan sebagaimana dimaksud pada ayat (1), dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V. (3) Jika perbuatan sebagaimana dimaksud pada ayat (2) terjadi karena kealpaan penyimpan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dipulihkan dari salah baca “(21” pada citra p.96; seluruh pasal berakhir pada halaman ini. Locator alignment audit matched 0.992 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-290",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        96
+      ],
+      "expected_before_text_sha256": "10899ea3714cfdf82c588e0aded6ed647a5107deb1ad28df6cc5830875205e96",
+      "verified_pdf_pages": [
+        96
+      ],
+      "image_pages": [
+        96
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 96,
+          "line_start": 28,
+          "line_end": 32
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum menjual, menyewakan, memiliki, menggadaikan, atau menggunakan benda sitaan bukan untuk kepentingan proses peradilan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 290 cocok dengan citra p.96 setelah tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-291",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        96,
+        97
+      ],
+      "expected_before_text_sha256": "85d30b6cbc46f65b2458cd16892eba254103e9c0a7f6de3be4bf3aa3d9344690",
+      "verified_pdf_pages": [
+        96,
+        97
+      ],
+      "image_pages": [
+        96,
+        97
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 96,
+          "line_start": 35,
+          "line_end": 44
+        },
+        {
+          "pdf_page": 97,
+          "line_start": 2,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang berdasarkan ketentuan peraturan perundang-undangan harus memberikan keterangan di atas sumpah atau keterangan tersebut menimbulkan akibat hukum, memberikan keterangan palsu di atas sumpah, baik dengan lisan maupun tulisan, yang dilakukan sendiri atau oleh kuasanya yang khusus ditunjuk untuk itu yang diberikan dalam pemeriksaan perkara dalam proses peradilan, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) merugikan tersangka, terdakwa, atau pihak lawan, pidananya dapat ditambah 1/3 (satu per tiga).",
+      "finding": "Prior Sesi 1 visual finding(s): Ayat (2) berlanjut ke p.97. Frasa dan angka “pidananya dapat ditambah 1/3 (satu per tiga)” dibaca dari citra; OCR pada kandidat mencampur footer dan salah membaca pecahan. Locator alignment audit matched 0.976 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-292",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        97
+      ],
+      "expected_before_text_sha256": "8203b7a124c2111530437c9127c022bf73eafa4ba5d8295472142884796f52b8",
+      "verified_pdf_pages": [
+        97
+      ],
+      "image_pages": [
+        97
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 97,
+          "line_start": 7,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyebutkan identitas pelapor, saksi, atau Korban atau hal lain yang memberikan kemungkinan dapat diketahuinya identitas tersebut padahal telah diberitahukan kepadanya identitas tersebut harus dirahasiakan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV. (2) Ketentuan sebagaimana dimaksud pada ayat (1) hanya berlaku jika keharusan untuk merahasiakan identitas pelapor, saksi, atau Korban disebutkan secara tegas dalam Undang-Undang.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (1) dan (2) dipulihkan dari salah baca OCR; heading Bagian Ketiga setelah pasal dikeluarkan. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-293",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        97,
+        98
+      ],
+      "expected_before_text_sha256": "70874facafc356b66a76617242d40643a2341f7dd9d727b9daa8bbcf884ac504",
+      "verified_pdf_pages": [
+        97
+      ],
+      "image_pages": [
+        97
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 97,
+          "line_start": 23,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang merusak gedung pengadilan, Ruang sidang pengadilan, atau alat perlengkapan sidang pengadilan yang mengakibatkan hakim tidak dapat menyelenggarakan sidang pengadilan, dipidana dengan pidana penjara paling lama 4 (empat) tahun. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan pada saat sidang pengadilan sedang berlangsung yang menyebabkan sidang pengadilan tidak dapat dilanjutkan, dipidana dengan pidana penjara paling lama 5 (lima) tahun. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan aparat penegak hukum yang sedang menjalankan tugasnya atau saksi saat memberikan keterangannya mengalami Luka Berat, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun. (4) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya aparat penegak hukum yang sedang menjalankan tugasnya atau saksi saat memberikan keterangannya, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dan rujukan ayat (1) dikoreksi dari OCR; Pasal 293 selesai pada p.97. p.98 hanya konteks batas, dimulai dengan Bagian Keempat. Locator alignment audit matched 0.985 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-294",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        98
+      ],
+      "expected_before_text_sha256": "bf3da2f91aa8add9a75c9e101a542cc3714a655c4c834cc25ffe8e3eaa0521a4",
+      "verified_pdf_pages": [
+        98
+      ],
+      "image_pages": [
+        98
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 98,
+          "line_start": 7,
+          "line_end": 12
+        }
+      ],
+      "verified_text": "Dipidana dengan pidana penjara paling lama 7 (tujuh) tahun, Setiap Orang yang melakukan Kekerasan langsung kepada: a. saksi saat memberikan keterangannya; atau b. aparat penegak hukum atau petugas pengadilan yang sedang menjalankan tugasnya yang mengakibatkan saksi tidak dapat memberikan keterangannya.",
+      "finding": "Prior Sesi 1 visual finding(s): Pada citra p.98, kata “tujuh” terlihat jelas; kandidat salah baca menjadi “tqjuh”. Locator alignment audit matched 0.975 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-295",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        98,
+        99
+      ],
+      "expected_before_text_sha256": "93813e516db6b4beadf6274d2367fadf92cf1e2d9c271c59ede6f7ab8c08cf23",
+      "verified_pdf_pages": [
+        98
+      ],
+      "image_pages": [
+        98
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 98,
+          "line_start": 15,
+          "line_end": 40
+        }
+      ],
+      "verified_text": "(1) Dipidana dengan pidana penjara paling singkat 1 (satu) tahun dan paling lama 5 (lima) tahun dan pidana denda paling sedikit kategori II dan paling banyak kategori V, Setiap Orang yang: a. menggunakan Kekerasan, Ancaman Kekerasan, atau cara lain terhadap saksi dan/atau Korban sehingga tidak dapat memberikan keterangannya dalam proses peradilan; atau b. Pejabat berwenang yang mengakibatkan saksi dan/atau Korban tidak memperoleh pelindungan sesuai dengan ketentuan peraturan perundang-undangan sehingga saksi dan/atau Korban tidak dapat memberikan keterangannya dalam proses peradilan. (2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf a mengakibatkan Luka Berat pada saksi dan/atau Korban, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V. (3) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) huruf a mengakibatkan matinya saksi dan/atau Korban, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 12 (dua belas) tahun dan pidana denda paling sedikit kategori V dan paling banyak kategori VII.",
+      "finding": "Prior Sesi 1 visual finding(s): Bagian butir b dan ayat (2) bercampur dalam ekstraksi; transkripsi mengikuti urutan citra p.98. Citra 400 dpi diperiksa untuk memastikan bacaan butir b dan batas antarayat; p.99 hanya konteks batas karena memulai Pasal 296. Tidak menambah kata yang tidak tampak pada sumber. Locator alignment audit matched 0.971 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-296",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        99
+      ],
+      "expected_before_text_sha256": "935e618a7c75e2fbeed45c7886d5e3c35b962d06b4070f7b63446d735177a8d9",
+      "verified_pdf_pages": [
+        99
+      ],
+      "image_pages": [
+        99
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 99,
+          "line_start": 5,
+          "line_end": 10
+        }
+      ],
+      "verified_text": "Setiap Orang yang menghalang-halangi saksi dan/atau Korban yang mengakibatkan tidak memperoleh pelindungan atau haknya, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit kategori III dan paling banyak dan paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Angka “tujuh” dipulihkan dari “tqiuh”. Citra 400 dpi p.99 menegaskan bahwa frasa tercetak berulang “dan paling banyak”; pengulangan dipertahankan sebagai bunyi sumber, bukan dikoreksi secara editorial. Locator alignment audit matched 0.978 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-297",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        99
+      ],
+      "expected_before_text_sha256": "2b26aff708fa0a8612e0af0033ce27341b8b63de6ab6ba9bf0eb198f90c0a2db",
+      "verified_pdf_pages": [
+        99
+      ],
+      "image_pages": [
+        99
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 99,
+          "line_start": 15,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "Setiap Orang yang menyebabkan saksi, Korban, dan/atau keluarganya kehilangan pekerjaan karena saksi dan/atau Korban memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 297 cocok dengan citra p.99 setelah bentuk “dan/atau” dan tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-298",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        99
+      ],
+      "expected_before_text_sha256": "b61451e53ce01af0bd6f26547b28b359988df9d31f91f9e6f541e0d21f96a016",
+      "verified_pdf_pages": [
+        99
+      ],
+      "image_pages": [
+        99
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 99,
+          "line_start": 26,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Setiap Pejabat yang tidak memenuhi hak saksi dan/atau Korban padahal saksi dan/atau Korban telah memberikan kesaksian yang benar dalam proses peradilan, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): Kata “kesaksian” dipulihkan dari “kesalsian” pada kandidat sesuai citra p.99. Locator alignment audit matched 0.974 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-299",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        99,
+        100
+      ],
+      "expected_before_text_sha256": "ced2f50f178d2774784beee19eef0fcfaf49312e1c2681e23ba3ccc87502c2d8",
+      "verified_pdf_pages": [
+        99
+      ],
+      "image_pages": [
+        99
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 99,
+          "line_start": 35,
+          "line_end": 41
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum memberitahukan keberadaan saksi dan/atau Korban yang sedang dilindungi dalam suatu tempat kediaman sementara atau tempat kediaman baru, dipidana dengan pidana penjara paling singkat 2 (dua) tahun dan paling lama 7 (tujuh) tahun dan pidana denda paling sedikit kategori III dan paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Kata “dalam” dipulihkan dari pemenggalan OCR “da-lam”; angka “tujuh” diperbaiki. Pasal 299 selesai pada p.99; BAB VII di halaman berikutnya dikeluarkan. Locator alignment audit matched 0.961 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-300",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        100
+      ],
+      "expected_before_text_sha256": "1507a5e8d88cf8ca25b0686b94d52cdd1f6407c9106259aa9083e87e81d482ef",
+      "verified_pdf_pages": [
+        100
+      ],
+      "image_pages": [
+        100
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 100,
+          "line_start": 16,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "Setiap Orang Di Muka Umum yang: a. melakukan perbuatan yang bersifat permusuhan; b. menyatakan kebencian atau permusuhan; atau c. menghasut untuk melakukan permusuhan, Kekerasan, atau diskriminasi, terhadap agama, kepercayaan orang lain, golongan, atau kelompok atas dasar agama atau kepercayaan di Indonesia, dipidana dengan pidana penjara paling lama 3 (tiga) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): Frasa setelah “menghasut untuk melakukan” dibaca sebagai “permusuhan, Kekerasan, atau diskriminasi” dari citra p.100; heading Bab/Bagian sebelum pasal dikeluarkan. Locator alignment audit matched 0.982 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-301",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        100,
+        101
+      ],
+      "expected_before_text_sha256": "c1168393ec4feb4e927e0e255bd1a2c51b645afa1cb4ffe8e8ca5c3069911e99",
+      "verified_pdf_pages": [
+        100
+      ],
+      "image_pages": [
+        100
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 100,
+          "line_start": 28,
+          "line_end": 45
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menyiarkan, mempertunjukkan, menempelkan tulisan atau gambar, atau memperdengarkan suatu rekaman, termasuk menyebarluaskan melalui sarana teknologi informasi yang berisi Tindak Pidana sebagaimana dimaksud dalam Pasal 300, dengan maksud agar isi tulisan, gambar, atau rekaman tersebut diketahui atau lebih diketahui oleh umum, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V. (2) Jika Setiap Orang sebagaimana dimaksud pada ayat (1) melakukan perbuatan tersebut dalam menjalankan profesinya dan pada waktu itu belum lewat 2 (dua) tahun sejak adanya putusan pemidanaan yang telah memperoleh kekuatan hukum tetap karena melakukan Tindak Pidana yang sama maka dapat dijatuhi pidana tambahan berupa pencabutan hak sebagaimana dimaksud dalam Pasal 86 huruf f.",
+      "finding": "Prior Sesi 1 visual finding(s): Rujukan “Pasal 300” dipulihkan dari “Pasal 3OO”; label ayat (2) dan kata “maka” dipulihkan dari salah baca OCR. Fragmen “Pasal 302...” setelah teks bukan bagian Pasal 301. Locator alignment audit matched 0.974 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-302",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        101
+      ],
+      "expected_before_text_sha256": "513500d11e5b248951985c5d10e92e3c453f03bd38d6c47d62e70d6307c5b094",
+      "verified_pdf_pages": [
+        101
+      ],
+      "image_pages": [
+        101
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 101,
+          "line_start": 7,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang Di Muka Umum menghasut dengan maksud agar seseorang menjadi tidak beragama atau berkepercayaan yang dianut di Indonesia, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III. (2) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang menjadi tidak beragama atau berkepercayaan atau berpindah agama atau kepercayaan yang dianut di Indonesia, dipidana dengan pidana penjara paling lama 4 (empat) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dipulihkan dari “(21”; “atau” menggantikan salah baca “atarr”; heading Bagian Kedua dikeluarkan. Locator alignment audit matched 0.949 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-303",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        101
+      ],
+      "expected_before_text_sha256": "fc3822e5e06da692a1d338be3a9c9c9343896ca5505b13ba97c9add7e6550049",
+      "verified_pdf_pages": [
+        101
+      ],
+      "image_pages": [
+        101
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 101,
+          "line_start": 24,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang membuat gaduh di dekat tempat untuk menjalankan ibadah pada waktu ibadah sedang berlangsung, dipidana dengan pidana denda paling banyak kategori I. (2) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan mengganggu, merintangi, atau membubarkan pertemuan keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 2 (dua) tahun atau pidana denda paling banyak kategori III. (3) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan mengganggu, merintangi, atau membubarkan orang yang sedang melaksanakan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2), kata “kepercayaan”, dan “orang” dipulihkan dari salah baca OCR; teks ayat (3) disusun menurut urutan citra p.101. Locator alignment audit matched 0.969 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-304",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        101,
+        102
+      ],
+      "expected_before_text_sha256": "048a7010c2e67f2564fdf019fc1f458b1d18f1f189ff9852e471c1ddc1bb9659",
+      "verified_pdf_pages": [
+        101
+      ],
+      "image_pages": [
+        101
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 101,
+          "line_start": 42,
+          "line_end": 46
+        }
+      ],
+      "verified_text": "Setiap Orang yang Di Muka Umum melakukan penghinaan terhadap orang yang sedang menjalankan atau memimpin penyelenggaraan ibadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori III.",
+      "finding": "Prior Sesi 1 visual finding(s): “ibadah” dan “denda” dipulihkan dari salah baca OCR pada citra p.101. Pasal 304 selesai di p.101; p.102 memulai Pasal 305. Locator alignment audit matched 0.947 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-305",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        102
+      ],
+      "expected_before_text_sha256": "4b48590ff02c6ae77e925bdfc7618dc041b1c6210855eed5f2e4212eb03a6cba",
+      "verified_pdf_pages": [
+        102
+      ],
+      "image_pages": [
+        102
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 102,
+          "line_start": 12,
+          "line_end": 24
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang menodai bangunan tempat beribadah atau upacara keagamaan atau kepercayaan atau benda yang dipakai untuk beribadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 1 (satu) tahun atau pidana denda paling banyak kategori II. (2) Setiap Orang yang secara melawan hukum merusak atau membakar bangunan tempat beribadah atau upacara keagamaan atau kepercayaan atau benda yang dipakai untuk beribadah atau upacara keagamaan atau kepercayaan, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (1) dan (2) dipulihkan dari OCR yang menyisipkan karakter; BAB VIII dan heading paragraf setelah pasal dikeluarkan. Locator alignment audit matched 0.988 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-306",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        102,
+        103
+      ],
+      "expected_before_text_sha256": "8ed11f7a8e536bf43ac2220b56105eafa4c73db925fd79dee93e3b0903886fb0",
+      "verified_pdf_pages": [
+        102
+      ],
+      "image_pages": [
+        102
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 102,
+          "line_start": 38,
+          "line_end": 47
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa hak memasukkan ke wilayah Negara Kesatuan Republik Indonesia, membuat, menerima, mencoba memperoleh, menyerahkan atau mencoba menyerahkan, menguasai, membawa, mempunyai persediaan, memiliki, menyimpan, mengangkut, menyembunyikan, mempergunakan, atau mengeluarkan dari wilayah Negara Kesatuan Republik Indonesia senjata api, amunisi, bahan peledak, atau bahan-bahan lainnya yang berbahaya, gas air mata, atau peluru karet, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 306 cocok dengan citra p.102 setelah tata letak dirapikan. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-307",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        103
+      ],
+      "expected_before_text_sha256": "20638fdc5a29dd1f6411ff50b5883194d041856be6e6bd2199ef4b6bcb2714f7",
+      "verified_pdf_pages": [
+        103
+      ],
+      "image_pages": [
+        103
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 103,
+          "line_start": 6,
+          "line_end": 25
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang tanpa hak memasukkan ke wilayah Negara Kesatuan Republik Indonesia, membuat, menerima, mencoba memperoleh, menyerahkan atau mencoba menyerahkan, menguasai, membawa, mempunyai persediaan, memiliki, menyimpan, mengangkut, menyembunyikan, mempergunakan, atau mengeluarkan dari wilayah Negara Kesatuan Republik Indonesia senjata pemukul, penikam, atau penusuk, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun. (2) Ketentuan sebagaimana dimaksud pada ayat (1), dikecualikan bagi senjata pemukul, penikam, atau penusuk yang nyata-nyata digunakan untuk pertanian, untuk pekerjaan rumah tangga, untuk kepentingan melakukan pekerjaan dengan sah, atau yang nyata-nyata mempunyai tujuan sebagai Barang pusaka atau Barang kuno.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dipulihkan dari “(21”; heading Paragraf 2 setelah Pasal 307 dikeluarkan. Locator alignment audit matched 0.989 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-308",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        103
+      ],
+      "expected_before_text_sha256": "a2741e7306120de682870782bd41212ed7da4b32c895acd2dd1e7cc310112b3f",
+      "verified_pdf_pages": [
+        103
+      ],
+      "image_pages": [
+        103
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 103,
+          "line_start": 28,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan perbuatan yang mengakibatkan kebakaran, ledakan, atau banjir sehingga membahayakan keamanan umum bagi orang atau Barang, dipidana dengan pidana penjara paling lama 9 (sembilan) tahun. (2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan Luka Berat orang lain, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun. (3) Dalam hal perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Label ayat (2) dipulihkan dari “(21”; teks Pasal 308 cocok dengan citra p.103. Locator alignment audit matched 0.986 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-309",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        103,
+        104
+      ],
+      "expected_before_text_sha256": "bba0951bd5cf391024fa368859664d2bfaf79adc80306cf82d62f41782871387",
+      "verified_pdf_pages": [
+        103
+      ],
+      "image_pages": [
+        103
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 103,
+          "line_start": 41,
+          "line_end": 43
+        }
+      ],
+      "verified_text": "Setiap Orang yang melakukan permufakatan jahat dan persiapan untuk melakukan Tindak Pidana sebagaimana dimaksud dalam Pasal 308 dipidana.",
+      "finding": "Prior Sesi 1 visual finding(s): Pasal 309 selesai pada p.103; fragmen Pasal 310 setelahnya dikeluarkan dari teks. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-310",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        104
+      ],
+      "expected_before_text_sha256": "44e647ea2e98c4a8c7c7be43fab6c7a259301a8ebe87a05ab68641d9631efa35",
+      "verified_pdf_pages": [
+        104
+      ],
+      "image_pages": [
+        104
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 104,
+          "line_start": 5,
+          "line_end": 9
+        }
+      ],
+      "verified_text": "Setiap Orang yang secara melawan hukum merusak, menghancurkan, atau membuat tidak dapat dipakai bangunan untuk menahan air atau bangunan untuk menyalurkan air yang mengakibatkan bahaya banjir, dipidana dengan pidana penjara paling lama 7 (tujuh) tahun.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 310 cocok dengan citra p.104. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-311",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        104
+      ],
+      "expected_before_text_sha256": "62fc666b1f8cace95ea18fe8e847f3a18e6b4588739196facc34a46e43c9c77f",
+      "verified_pdf_pages": [
+        104
+      ],
+      "image_pages": [
+        104
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 104,
+          "line_start": 12,
+          "line_end": 17
+        }
+      ],
+      "verified_text": "Setiap Orang yang karena kealpaannya mengakibatkan terjadinya kebakaran, ledakan, atau banjir yang mengakibatkan bahaya umum bagi Barang, bahaya bagi nyawa orang lain, atau mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 5 (lima) tahun atau pidana denda paling banyak kategori V.",
+      "finding": "Prior Sesi 1 visual finding(s): Kata “ledakan” dipulihkan dari “ledalan”, dan frasa “mengakibatkan matinya orang” dipulihkan dari bagian yang kosong pada OCR. Locator alignment audit matched 0.952 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-312",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        104
+      ],
+      "expected_before_text_sha256": "07e30c923eabdc264b09c2e9d0ad1d35e5a783459e317bbe3f2c3436ef887336",
+      "verified_pdf_pages": [
+        104
+      ],
+      "image_pages": [
+        104
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 104,
+          "line_start": 24,
+          "line_end": 30
+        }
+      ],
+      "verified_text": "Setiap Orang yang pada waktu terjadi kebakaran atau akan terjadi kebakaran, menyembunyikan atau membuat tidak dapat dipakai perkakas atau alat pemadam kebakaran atau dengan cara apa pun merintangi atau menghalangi pekerjaan memadamkan kebakaran, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): “waktu” dipulihkan dari “waltu”; seluruh kalimat Pasal 312 cocok dengan citra p.104. Locator alignment audit matched 0.980 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-313",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        104,
+        105
+      ],
+      "expected_before_text_sha256": "6e54a0ee62ffe09cd405e466c3cdfd5edb7cf8eb79633a0ea160f4667853a42c",
+      "verified_pdf_pages": [
+        104
+      ],
+      "image_pages": [
+        104
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 104,
+          "line_start": 33,
+          "line_end": 39
+        }
+      ],
+      "verified_text": "Setiap Orang yang pada waktu terjadi banjir atau akan terjadi banjir menyembunyikan atau membuat tidak dapat dipakai bahan untuk tanggul atau perkakas, menggagalkan usaha memperbaiki tanggul atau bangunan pengairan lain, atau merintangi usaha untuk mencegah atau membendung banjir, dipidana dengan pidana penjara paling lama 6 (enam) tahun atau pidana denda paling banyak kategori IV.",
+      "finding": "Prior Sesi 1 visual finding(s): “terjadi” dipulihkan dari “te{adi”. Pasal 313 selesai pada p.104; p.105 hanya konteks batas dan memulai Pasal 314 di luar worklist. Locator alignment audit matched 0.981 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-314",
+      "ledger_path": "data/curated/normative_units.jsonl",
+      "id_field": "unit_id",
+      "status_field": "review_status",
+      "text_field": "text",
+      "expected_scope_pdf_pages": [
+        105
+      ],
+      "expected_before_text_sha256": "a754ca6455ab795371a2dd44984e584b4210ebc3c2ff87d640c05cff26282dc7",
+      "verified_pdf_pages": [
+        105
+      ],
+      "image_pages": [
+        105
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 105,
+          "line_start": 10,
+          "line_end": 13
+        }
+      ],
+      "verified_text": "Setiap Orang yang tanpa izin Pejabat yang berwenang membakar benda milik sendiri yang dapat mengakibatkan bahaya umum, dipidana dengan pidana denda paling banyak kategori II.",
+      "finding": "Prior Sesi 1 visual finding(s): Teks Pasal 314 cocok dengan citra p.105; halaman sumber unit dipersempit ke p.105. Locator alignment audit matched 1.000 of text tokens and covered both ends; the source span is derived from the printed article heading, page folios, and next structural boundary. No independent second review was performed."
+    }
+  ]
+}

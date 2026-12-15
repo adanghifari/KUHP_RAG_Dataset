@@ -1,0 +1,204 @@
+{
+  "batch_id": "recuration-v2-uu2023-p162-165-assault-sexual-violence-2026-12-15-v1",
+  "batch_version": "recuration_v2_visual_batch_v1",
+  "law_id": "UU-1-2023",
+  "source_sha256": "975fc86cfa63204ee21810cb7a99918c3a16b5fd47e58dadd9562c5ff3f1dfa0",
+  "reviewed_at": "2026-12-15",
+  "reviewer": "OpenAI assistant (direct visual inspection of rendered source PDF)",
+  "review_method": "Rendered original source pages at 200 dpi, plus a 400 dpi zoom crop for punctuation/boundary detail. Visually inspected complete wording, labels, penalties, cross-page continuations, and neighboring units. Single-pass source verification only.",
+  "source_images": [
+    {
+      "pdf_page": 162,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-162.png",
+      "sha256": "e3b608caa436c3190a44e0bfe090a47b0a3419eff613e5aa39043a588cee3c6e",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 163,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-163.png",
+      "sha256": "c1728c61cf991de00c01bf500c8af0fe1d27e40b8670e812ebc05d06a1556371",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 164,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-164.png",
+      "sha256": "0a0b9c90e67412b9042ec1e40a05ede70f5ac7f8426fe0193c87d4946ee6baec",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 165,
+      "path": "audit/recuration_v2/source_review_images/UU-1-2023-p-165.png",
+      "sha256": "d053ea72cee60913faeed196b1562261a50ec344a3bb60872c59db587dc8d1e8",
+      "role": "primary"
+    },
+    {
+      "pdf_page": 163,
+      "path": "audit/recuration_v2/source_review_images/crop-p163-472-163.png",
+      "sha256": "4b5c9791363bba279e707cf03a80e9a7116c8109f3cc8c23e482de0360a57dc1",
+      "role": "zoom"
+    }
+  ],
+  "units": [
+    {
+      "unit_id": "UU-1-2023:pasal-468",
+      "before_text_sha256": "5594dcb0cc04dfc7d6fce31e2d81697d22d9a54b94d5a993bd4cf7cb47f9b309",
+      "before_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 14,
+          "line_end": 21
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melukai berat orang lain, dipidana karena penganiayaan berat, dengan pidana penjara paling lama 8 (delapan) tahun.\n(2) Jika perbuatan sebagaimana dimaksud pada ayat (1) mengakibatkan mati, dipidana dengan pidana penjara paling lama 10 (sepuluh) tahun.",
+      "verified_pdf_pages": [
+        162
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 14,
+          "line_end": 20
+        }
+      ],
+      "source_image_pages": [
+        162
+      ],
+      "finding": "Visual review of p.162 confirms both ayat. Corrected OCR labels “(l)” and “(21)” to “(1)” and “(2)”, and restored the visibly printed phrase “mengakibatkan” omitted by the source text layer. Boundary excludes Pasal 469."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-469",
+      "before_text_sha256": "bbc96d74326fc55f9ca298d2489d5b88425737d9ba5209c276014ada244a9780",
+      "before_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 22,
+          "line_end": 29
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang melakukan penganiayaan berat dengan rencana lebih dahulu, dipidana dengan pidana penjara paling lama 12 (dua belas) tahun.\n(2) Jika Tindak Pidana sebagaimana dimaksud pada ayat (1) mengakibatkan matinya orang, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.",
+      "verified_pdf_pages": [
+        162
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 22,
+          "line_end": 28
+        }
+      ],
+      "source_image_pages": [
+        162
+      ],
+      "finding": "Visual review of p.162 confirms both ayat, their order, and the 12/15-year penalties. Corrected the OCR line-order/label corruption around ayat (2); boundary excludes Pasal 470."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-470",
+      "before_text_sha256": "545cc937992bc0dd0453e83f928c28066cd48b7c372fb0c9e549d81ce091e8fc",
+      "before_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 30,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 163,
+          "line_start": 1,
+          "line_end": 4
+        }
+      ],
+      "verified_text": "Tindak Pidana sebagaimana dimaksud dalam Pasal 466 sampai dengan Pasal 469, pidananya dapat ditambah 1/3 (satu per tiga), jika Tindak Pidana tersebut dilakukan:\na. terhadap Pejabat ketika atau karena menjalankan tugasnya yang sah;\nb. dengan memberikan bahan yang berbahaya bagi nyawa atau kesehatan; atau\nc. terhadap ibu atau Ayah.",
+      "verified_pdf_pages": [
+        162
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 162,
+          "line_start": 30,
+          "line_end": 38
+        }
+      ],
+      "source_image_pages": [
+        162
+      ],
+      "finding": "Visual review of p.162 confirms the full lead-in, 1/3 increase, and letters a–c. Excluded the Pasal 471 continuation cue and page furniture; no page-163 continuation belongs to this unit."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-472",
+      "before_text_sha256": "5dd8183093e7f349a3464b548e55bd68861e09904a675ff34d8acffb712669ca",
+      "before_source_spans": [
+        {
+          "pdf_page": 163,
+          "line_start": 23,
+          "line_end": 38
+        }
+      ],
+      "verified_text": "Setiap Orang yang turut serta dalam penyerangan atau perkelahian yang melibatkan beberapa orang, selain tanggung jawab masing masing terhadap Tindak Pidana yang khusus dilakukan, dipidana dengan:\na. pidana penjara paling lama 2 (dua) tahun 6 (enam) Bulan atau pidana denda paling banyak kategori III, jika penyerangan atau perkelahian tersebut mengakibatkan Luka Berat; atau\nb. pidana penjara paling lama 4 (empat) tahun, jika penyerangan atau perkelahian tersebut mengakibatkan matinya orang.",
+      "verified_pdf_pages": [
+        163
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 163,
+          "line_start": 23,
+          "line_end": 34
+        }
+      ],
+      "source_image_pages": [
+        163
+      ],
+      "finding": "Visual review of p.163 confirms the full sentence and both penalty alternatives. Excluded the following “Bagian Ketiga / Perkosaan” heading; p.163 remains the full source page evidence."
+    },
+    {
+      "unit_id": "UU-1-2023:pasal-473",
+      "before_text_sha256": "e837569d4745197ab53dfad335d095aaf022d99f5f1e8228eaf1697b9f85a929",
+      "before_source_spans": [
+        {
+          "pdf_page": 163,
+          "line_start": 39,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 164,
+          "line_start": 1,
+          "line_end": 48
+        },
+        {
+          "pdf_page": 165,
+          "line_start": 1,
+          "line_end": 34
+        }
+      ],
+      "verified_text": "(1) Setiap Orang yang dengan Kekerasan atau Ancaman Kekerasan memaksa seseorang bersetubuh dengannya, dipidana karena melakukan perkosaan, dengan pidana penjara paling lama 12 (dua belas) tahun.\n(2) Termasuk Tindak Pidana perkosaan dan dipidana sebagaimana dimaksud pada ayat (1) meliputi perbuatan:\na. persetubuhan dengan seseorang dengan persetujuannya, karena orang tersebut percaya bahwa orang itu merupakan suami/istrinya yang sah;\nb. persetubuhan dengan Anak;\nc. persetubuhan dengan seseorang, padahal diketahui bahwa orang lain tersebut dalam keadaan pingsan atau tidak berdaya; atau\nd. persetubuhan dengan penyandang disabilitas mental dan/atau disabilitas intelektual dengan memberi atau menjanjikan uang atau Barang, menyalahgunakan wibawa yang timbul dari hubungan keadaan, atau dengan penyesatan menggerakkannya untuk melakukan atau membiarkan dilakukan persetubuhan dengannya, padahal tentang keadaan disabilitas itu diketahui.\n(3) Dianggap juga melakukan Tindak Pidana perkosaan, jika dalam keadaan sebagaimana dimaksud pada ayat (1) dan ayat (2) dengan cara:\na. memasukkan alat kelamin ke dalam anus atau mulut orang lain;\nb. memasukkan alat kelamin orang lain ke dalam anus atau mulutnya sendiri; atau\nc. memasukkan bagian tubuhnya yang bukan alat kelamin atau suatu benda ke dalam alat kelamin atau anus orang lain.\n(4) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1), ayat (2) huruf c, ayat (2) huruf d, dan ayat (3) dilakukan terhadap Anak, dipidana dengan pidana penjara paling singkat 3 (tiga) tahun dan paling lama 15 (lima belas) tahun dan pidana denda paling sedikit kategori IV dan paling banyak kategori VII.\n(5) Ketentuan sebagaimana dimaksud pada ayat (4) berlaku juga bagi Setiap Orang yang memaksa Anak untuk melakukan Tindak Pidana sebagaimana dimaksud pada ayat (1), ayat (2) huruf c, ayat (2) huruf d, dan ayat (3) dengan orang lain.\n(6) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) dilakukan dalam ikatan perkawinan, tidak dilakukan penuntutan kecuali atas pengaduan Korban.\n(7) Jika salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) mengakibatkan Luka Berat, dipidana dengan pidana penjara paling lama 15 (lima belas) tahun.\n(8) Jika salah satu Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (3) mengakibatkan matinya orang, pidananya dapat ditambah 1/3 (satu per tiga) dari ancaman pidana sebagaimana dimaksud pada ayat (1).\n(9) Jika Korban sebagaimana dimaksud pada ayat (4) adalah Anak kandung, Anak tiri, atau Anak dibawah perwaliannya, pidananya dapat ditambah 1/3 (satu per tiga) dari ancaman pidana sebagaimana dimaksud pada ayat (4).\n(10) Dalam hal Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (9) dilakukan secara bersama-sama dan bersekutu, atau dilakukan terhadap seseorang dalam keadaan bahaya, keadaan darurat, situasi konflik, bencana, atau perang, pidananya dapat ditambah 1/3 (satu per tiga).\n(11) Tindak Pidana sebagaimana dimaksud pada ayat (1) sampai dengan ayat (10) merupakan Tindak Pidana kekerasan seksual.",
+      "verified_pdf_pages": [
+        163,
+        164,
+        165
+      ],
+      "verified_source_spans": [
+        {
+          "pdf_page": 163,
+          "line_start": 39,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 164,
+          "line_start": 4,
+          "line_end": 43
+        },
+        {
+          "pdf_page": 165,
+          "line_start": 4,
+          "line_end": 29
+        }
+      ],
+      "source_image_pages": [
+        163,
+        164,
+        165
+      ],
+      "finding": "Visual review of pp.163–165 confirms all 11 ayat and the complete boundary. Restored text-layer omissions in ayat (2) huruf d and corrected visibly corrupted ayat labels/line order, including “(21)”, “(41)”, “(l)” and malformed cross-page spans. Excluded page furniture, continuation cues, and the following BAB XXIII heading. Single-pass source verification only."
+    }
+  ],
+  "status_effect": "verified_source",
+  "scope": "source text and boundaries only; does not establish current legal effect or RAG acceptance"
+}

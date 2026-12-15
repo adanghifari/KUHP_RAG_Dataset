@@ -62,7 +62,10 @@ def status_index(root: Path, scope: dict[str, Any]) -> dict[str, tuple[str, str]
             current = row.get("text_2026_review_status") or row.get("text_2023_review_status") or row.get("mapping_review_status")
         if current != target.get("baseline_review_status"):
             evidence = review_by_id.get(unit_id)
-            text_hash = hashlib.sha256(row.get("text", "").encode("utf-8")).hexdigest()
+            text_value = row.get("text", "")
+            if relative.endswith("amendments_2026.jsonl"):
+                text_value = row.get("text_2026_candidate") or row.get("text_2026_verified") or ""
+            text_hash = hashlib.sha256(text_value.encode("utf-8")).hexdigest()
             image_refs = (evidence.get("images") or [{"image_path": evidence.get("image_path"),
                                                        "image_sha256": evidence.get("image_sha256"),
                                                        "pdf_page": (evidence.get("pdf_pages") or [None])[0]}]) if evidence else []
@@ -95,6 +98,8 @@ def build(root: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     statuses = status_index(root, scope)
     source_reviews_path = root / "audit/full_corpus_v1/source_reviews.jsonl"
     source_reviews = read_jsonl(source_reviews_path) if source_reviews_path.exists() else []
+    retractions_path = root / "audit/full_corpus_v1/source_review_retractions.jsonl"
+    retractions = read_jsonl(retractions_path) if retractions_path.exists() else []
     comparisons = read_jsonl(root / "audit/full_corpus_v1/comparisons.jsonl")
     candidates = {row["unit_id"]: row for row in comparisons if row.get("mode") == "candidate"}
     if len(candidates) != 1758:
@@ -144,6 +149,9 @@ def build(root: Path) -> tuple[list[dict[str, Any]], dict[str, Any]]:
         "comparisons_sha256": sha256_bytes((root / "audit/full_corpus_v1/comparisons.jsonl").read_bytes()),
         "source_reviews_sha256": sha256_bytes(source_reviews_path.read_bytes()) if source_reviews_path.exists() else None,
         "source_review_records": len(source_reviews),
+        "source_review_retractions_sha256": sha256_bytes(retractions_path.read_bytes()) if retractions_path.exists() else None,
+        "source_review_retraction_records": len(retractions),
+        "active_source_review_records": len(source_reviews) - len(retractions),
         "review_queue_sha256": sha256_bytes(payload),
         "review_queue_rows": len(entries),
         "unique_unit_ids": len({row["unit_id"] for row in entries}),

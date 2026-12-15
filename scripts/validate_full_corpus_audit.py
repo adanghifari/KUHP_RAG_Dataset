@@ -113,6 +113,13 @@ def validate(root: Path) -> dict[str, Any]:
     source_reviews = read_jsonl(source_review_path) if source_review_path.exists() else []
     source_review_by_id = {review.get("unit_id"): review for review in source_reviews}
     duplicate_source_review_ids = len(source_review_by_id) != len(source_reviews)
+    retraction_path = run_dir / "source_review_retractions.jsonl"
+    source_retractions = read_jsonl(retraction_path) if retraction_path.exists() else []
+    retraction_by_id = {event.get("unit_id"): event for event in source_retractions}
+    duplicate_retraction_ids = len(retraction_by_id) != len(source_retractions)
+    retracted_ids = set(retraction_by_id)
+    active_source_reviews = [review for review in source_reviews if review.get("unit_id") not in retracted_ids]
+    active_source_review_by_id = {review.get("unit_id"): review for review in active_source_reviews}
     source_review_issues: list[str] = []
     for review in source_reviews:
         unit_id = review.get("unit_id")
@@ -127,24 +134,64 @@ def validate(root: Path) -> dict[str, Any]:
             and item.get("image_sha256") == sha256(root / item["image_path"])
             for item in image_refs)
         image_pages = {item.get("pdf_page") for item in image_refs}
-        valid = bool(
-            target and ledger_row
-            and review.get("review_status") == "verified_source"
-            and review.get("previous_review_status") == target.get("baseline_review_status") == "needs_review"
-            and ledger_row.get("review_status") == "verified_source"
-            and review.get("source_sha256") == target.get("source_sha256") == pdf_hashes.get(target.get("law_id"))
-            and review.get("scope_pdf_pages", review.get("pdf_pages")) == target.get("pdf_pages")
-            and set(review.get("pdf_pages", [])).issubset(set(target.get("pdf_pages", [])))
-            and review.get("before_text_sha256") == hashlib.sha256(review.get("previous_text", "").encode("utf-8")).hexdigest()
-            and review.get("verified_text") == ledger_row.get("text")
-            and review.get("verified_text_sha256") == hashlib.sha256(ledger_row.get("text", "").encode("utf-8")).hexdigest()
-            and image_evidence_valid
-            and set(review.get("pdf_pages", [])).issubset(image_pages)
-        )
-        if not valid:
-            source_review_issues.append(str(unit_id))
+        ledger_text = ledger_row.get("text", "")
+        if relative and relative.endswith("amendments_2026.jsonl"):
+            ledger_text = ledger_row.get("text_2026_candidate") or ledger_row.get("text_2026_verified") or ""
+        if unit_id in retracted_ids:
+            event = retraction_by_id[unit_id]
+            text_field = event.get("text_field", "text")
+            restored_text = event.get("restored_text", "")
+            restored_hash = hashlib.sha256(restored_text.encode("utf-8")).hexdigest()
+            ledger_text_matches_restoration = ledger_row is not None and ledger_row.get(text_field) == restored_text
+            ledger_status_matches_restoration = ledger_row is not None and ledger_row.get(event.get("status_field", "review_status")) == "needs_review"
+            evidence_text_valid = (
+                review.get("verified_text_sha256") == hashlib.sha256(review.get("verified_text", "").encode("utf-8")).hexdigest()
+                and review.get("before_text_sha256") == hashlib.sha256(review.get("previous_text", "").encode("utf-8")).hexdigest()
+                and event.get("previous_verified_text_sha256") == review.get("verified_text_sha256")
+                and event.get("restored_text_sha256") == restored_hash == review.get("before_text_sha256")
+                and restored_text == review.get("previous_text")
+            )
+            evidence_valid = bool(
+                target and ledger_row
+                and review.get("review_status") == "verified_source"
+                and review.get("previous_review_status") == target.get("baseline_review_status") == "needs_review"
+                and review.get("source_sha256") == target.get("source_sha256") == pdf_hashes.get(target.get("law_id"))
+                and review.get("scope_pdf_pages", review.get("pdf_pages")) == target.get("pdf_pages")
+                and set(review.get("pdf_pages", [])).issubset(set(target.get("pdf_pages", [])))
+                and event.get("source_review_id") == review.get("review_id")
+                and event.get("batch_id") == review.get("batch_id")
+                and event.get("batch_sha256") == review.get("batch_sha256")
+                and event.get("source_sha256") == review.get("source_sha256")
+                and event.get("restored_review_status") == "needs_review"
+                and event.get("restoration_performed") is True
+                and event.get("append_only") is True
+                and event.get("restored_pdf_pages") == ledger_row.get("pdf_pages")
+                and event.get("restored_source_spans") == ledger_row.get("source_spans")
+                and ledger_text_matches_restoration and ledger_status_matches_restoration
+                and evidence_text_valid and image_evidence_valid
+                and set(review.get("pdf_pages", [])).issubset(image_pages)
+            )
+            if not evidence_valid:
+                source_review_issues.append(str(unit_id))
+        else:
+            valid = bool(
+                target and ledger_row
+                and review.get("review_status") == "verified_source"
+                and review.get("previous_review_status") == target.get("baseline_review_status") == "needs_review"
+                and ledger_row.get("review_status") == "verified_source"
+                and review.get("source_sha256") == target.get("source_sha256") == pdf_hashes.get(target.get("law_id"))
+                and review.get("scope_pdf_pages", review.get("pdf_pages")) == target.get("pdf_pages")
+                and set(review.get("pdf_pages", [])).issubset(set(target.get("pdf_pages", [])))
+                and review.get("before_text_sha256") == hashlib.sha256(review.get("previous_text", "").encode("utf-8")).hexdigest()
+                and review.get("verified_text") == ledger_text
+                and review.get("verified_text_sha256") == hashlib.sha256(ledger_text.encode("utf-8")).hexdigest()
+                and image_evidence_valid
+                and set(review.get("pdf_pages", [])).issubset(image_pages)
+            )
+            if not valid:
+                source_review_issues.append(str(unit_id))
     add(checks, "source-review evidence IDs unique", not duplicate_source_review_ids, len(source_reviews) - len(source_review_by_id), 0)
-    add(checks, "source-review evidence matches PDF, image, and ledger text", not source_review_issues, source_review_issues, [])
+    add(checks, "source-review evidence matches PDF, image, and ledger text or valid retraction", not source_review_issues, source_review_issues, [])
     hold_path = run_dir / "source_review_holds.jsonl"
     source_holds = read_jsonl(hold_path) if hold_path.exists() else []
     hold_ids = [hold.get("unit_id") for hold in source_holds]
@@ -185,7 +232,7 @@ def validate(root: Path) -> dict[str, Any]:
             and hold.get("review_status") == "needs_review"
             and ledger_row.get("review_status") == "needs_review"
             and hold.get("status_change_performed") is False
-            and unit_id not in source_review_by_id
+            and unit_id not in active_source_review_by_id
             and hold.get("law_id") == target.get("law_id")
             and hold.get("source_sha256") == target.get("source_sha256") == pdf_hashes.get(target.get("law_id"))
             and set(hold.get("evidence_pdf_pages", [])).issubset(set(target.get("pdf_pages", [])))
@@ -204,13 +251,173 @@ def validate(root: Path) -> dict[str, Any]:
         {"hold_ids": hold_ids, "issues": hold_issues, "duplicate_ids": duplicate_hold_ids},
         {"unique_hold_ids": len(hold_ids), "all_statuses_unchanged": True},
     )
+    retraction_issues: list[str] = []
+    seen_retraction_event_ids: set[str] = set()
+    for event in source_retractions:
+        unit_id = event.get("unit_id")
+        review = source_review_by_id.get(unit_id)
+        target = scope_by_id.get(unit_id)
+        hold = next((item for item in source_holds if item.get("unit_id") == unit_id), None)
+        ledger_row = ledgers.get(target.get("input_record"), {}).get(unit_id) if target else None
+        event_id = event.get("retraction_id")
+        if not event_id or event_id in seen_retraction_event_ids:
+            retraction_issues.append(f"duplicate/missing retraction ID: {event_id}")
+        seen_retraction_event_ids.add(event_id)
+        try:
+            datetime.fromisoformat(event.get("retracted_at", ""))
+            timestamp_valid = True
+        except (TypeError, ValueError):
+            timestamp_valid = False
+        text_field = event.get("text_field", "text")
+        status_field = event.get("status_field", "review_status")
+        restored_text = event.get("restored_text", "")
+        restored_hash = hashlib.sha256(restored_text.encode("utf-8")).hexdigest()
+        valid_event = bool(
+            unit_id and review and target and hold and ledger_row
+            and event.get("source_review_id") == review.get("review_id")
+            and event.get("batch_id") == review.get("batch_id")
+            and event.get("batch_sha256") == review.get("batch_sha256")
+            and event.get("source_sha256") == review.get("source_sha256") == target.get("source_sha256")
+            and review.get("review_status") == event.get("previous_review_status") == "verified_source"
+            and event.get("restored_review_status") == "needs_review"
+            and target.get("baseline_review_status") == "needs_review"
+            and event.get("append_only") is True
+            and event.get("restoration_performed") is True
+            and event.get("previous_verified_text_sha256") == review.get("verified_text_sha256")
+            and restored_text == review.get("previous_text")
+            and event.get("restored_text_sha256") == restored_hash == review.get("before_text_sha256")
+            and ledger_row.get(text_field) == restored_text
+            and ledger_row.get(status_field) == "needs_review"
+            and ledger_row.get("pdf_pages") == event.get("restored_pdf_pages")
+            and ledger_row.get("source_spans") == event.get("restored_source_spans")
+            and event.get("restored_pdf_pages") == event.get("previous_pdf_pages")
+            and hold.get("disposition") == event.get("hold_disposition") == "hold_no_status_change"
+            and hold.get("reason") == event.get("hold_reason")
+            and timestamp_valid
+            and bool(event.get("reason"))
+        )
+        if not valid_event:
+            retraction_issues.append(str(unit_id))
+    add(checks, "source-review retractions reconcile with immutable review, hold, and restored ledger", not duplicate_retraction_ids and not retraction_issues,
+        {"records": len(source_retractions), "unique_units": len(retraction_by_id), "issues": retraction_issues},
+        {"records": len(source_retractions), "all_events_reconcile": True})
     batch_dir = run_dir / "source_review_batches"
     batch_artifacts = sorted(batch_dir.glob("*.json")) if batch_dir.exists() else []
     batch_by_identity: dict[tuple[str, str], dict[str, Any]] = {}
+    batch_by_id: dict[str, tuple[Path, dict[str, Any], str]] = {}
     batch_issues: list[str] = []
+    reconciliation_path = run_dir / "source_review_batch_artifact_reconciliations.jsonl"
+    batch_reconciliations = read_jsonl(reconciliation_path) if reconciliation_path.exists() else []
+    reconciliation_by_id = {row.get("batch_id"): row for row in batch_reconciliations}
+    reconciliation_issues: list[str] = []
+    valid_reconciliation_ids: set[str] = set()
+    seen_reconciliation_ids: set[str] = set()
+    for rec in batch_reconciliations:
+        batch_id = rec.get("batch_id")
+        rec_id = rec.get("reconciliation_id")
+        if not batch_id or batch_id in seen_reconciliation_ids:
+            reconciliation_issues.append(f"duplicate/missing reconciled batch ID: {batch_id}")
+        seen_reconciliation_ids.add(batch_id)
+        if not rec_id or any(row.get("reconciliation_id") == rec_id for row in batch_reconciliations if row is not rec):
+            reconciliation_issues.append(f"duplicate/missing reconciliation ID: {rec_id}")
+        batch_entry = None
+        if batch_id in batch_by_id:
+            batch_entry = batch_by_id[batch_id]
+        else:
+            for candidate_path in batch_artifacts:
+                candidate = read_json(candidate_path)
+                if candidate.get("batch_id") == batch_id:
+                    candidate_hash = sha256(candidate_path)
+                    batch_entry = (candidate_path, candidate, candidate_hash)
+                    batch_by_id[batch_id] = batch_entry
+                    break
+        if batch_entry is None:
+            reconciliation_issues.append(f"reconciled batch artifact missing: {batch_id}")
+            continue
+        batch_path, batch, batch_hash = batch_entry
+        linked = [review for review in source_reviews if review.get("batch_id") == batch_id]
+        linked_by_id = {review.get("unit_id"): review for review in linked}
+        items = batch.get("reviews", [])
+        items_by_id = {item.get("unit_id"): item for item in items}
+        expected_hashes = {review.get("batch_sha256") for review in linked}
+        original_hash = rec.get("original_registered_batch_sha256")
+        rec_path = Path(rec.get("current_artifact_path", ""))
+        try:
+            resolved_rec_path = (root / rec_path).resolve()
+            path_is_inside_root = resolved_rec_path.is_relative_to(root)
+        except (OSError, ValueError):
+            path_is_inside_root = False
+            resolved_rec_path = root
+        page_images = {image.get("pdf_page"): image for image in batch.get("images", [])}
+        all_images_hash = True
+        for image in batch.get("images", []):
+            image_path = image.get("image_path")
+            if not image_path or not (root / image_path).is_file() or sha256(root / image_path) != image.get("image_sha256"):
+                all_images_hash = False
+        item_fields_match = True
+        for unit_id, item in items_by_id.items():
+            review = linked_by_id.get(unit_id)
+            if not review:
+                item_fields_match = False
+                continue
+            review_images = {image.get("pdf_page"): image for image in review.get("images", [])}
+            target = scope_by_id.get(unit_id)
+            item_text_hash_ok = review.get("verified_text_sha256") == hashlib.sha256(review.get("verified_text", "").encode("utf-8")).hexdigest()
+            before_text_hash_ok = review.get("before_text_sha256") == hashlib.sha256(review.get("previous_text", "").encode("utf-8")).hexdigest()
+            expected_image_hashes = {page: page_images.get(page, {}).get("image_sha256") for page in item.get("image_pages", [])}
+            review_image_hashes = {page: review_images.get(page, {}).get("image_sha256") for page in item.get("image_pages", [])}
+            field_ok = bool(
+                review.get("batch_id") == batch_id
+                and review.get("batch_sha256") == original_hash
+                and review.get("source_sha256") == batch.get("source_sha256") == rec.get("source_pdf_sha256")
+                and review.get("verified_text") == item.get("verified_text")
+                and review.get("pdf_pages") == item.get("verified_pdf_pages")
+                and review.get("scope_pdf_pages", review.get("pdf_pages")) == item.get("expected_scope_pdf_pages")
+                and review.get("before_text_sha256") == item.get("expected_before_text_sha256")
+                and review.get("verified_source_spans") == item.get("verified_source_spans")
+                and review.get("finding") == item.get("finding")
+                and review_image_hashes == expected_image_hashes
+                and target is not None
+                and item.get("ledger_path") == target.get("input_record")
+                and item_text_hash_ok and before_text_hash_ok
+            )
+            item_fields_match = item_fields_match and field_ok
+        required_semantic_fields = {
+            "unit_id", "verified_text", "verified_pdf_pages", "expected_scope_pdf_pages",
+            "expected_before_text_sha256", "verified_source_spans", "image_pages", "finding",
+            "verified_text_sha256", "before_text_sha256", "image_hashes",
+        }
+        rec_valid = bool(
+            rec.get("reconciliation_type") == "legacy_batch_artifact_hash_reconciliation"
+            and rec.get("original_batch_bytes_recovered") is False
+            and original_hash and expected_hashes == {original_hash}
+            and rec.get("current_artifact_path") == batch_path.relative_to(root).as_posix()
+            and rec.get("current_artifact_sha256") == batch_hash
+            and path_is_inside_root and resolved_rec_path == batch_path.resolve()
+            and set(rec.get("unit_ids", [])) == set(linked_by_id) == set(items_by_id)
+            and rec.get("unit_count") == len(items) == len(linked)
+            and set(rec.get("semantic_fields_checked", [])) >= required_semantic_fields
+            and rec.get("all_semantic_fields_reconciled") is True
+            and rec.get("all_referenced_images_rehashed") is True
+            and all_images_hash and item_fields_match
+            and rec.get("source_review_records_modified") is False
+            and rec.get("curated_text_or_status_changed") is False
+            and rec.get("append_only") is True
+            and bool(rec.get("reason")) and bool(rec.get("reviewer")) and bool(rec.get("reconciled_at"))
+        )
+        if rec_valid:
+            valid_reconciliation_ids.add(batch_id)
+        else:
+            reconciliation_issues.append(f"reconciliation does not fully reconcile: {batch_id}")
+    add(checks, "legacy batch artifact hash reconciliations are explicit and semantically complete",
+        not reconciliation_issues and len(reconciliation_by_id) == len(batch_reconciliations),
+        {"records": len(batch_reconciliations), "valid_records": len(valid_reconciliation_ids), "issues": reconciliation_issues},
+        {"records": len(batch_reconciliations), "all_records_valid": True})
+
     for batch_path in batch_artifacts:
         batch = read_json(batch_path)
         batch_hash = sha256(batch_path)
+        batch_by_id[batch.get("batch_id")] = (batch_path, batch, batch_hash)
         identity = (batch.get("batch_id"), batch_hash)
         if identity in batch_by_identity:
             batch_issues.append(f"duplicate batch identity: {batch_path.name}")
@@ -220,24 +427,43 @@ def validate(root: Path) -> dict[str, Any]:
         linked_by_id = {review.get("unit_id"): review for review in linked}
         if len(expected) != len(batch.get("reviews", [])) or set(expected) != set(linked_by_id):
             batch_issues.append(f"batch review IDs do not reconcile: {batch_path.name}")
+        rec = reconciliation_by_id.get(batch.get("batch_id"))
+        rec_for_batch_is_valid = batch.get("batch_id") in valid_reconciliation_ids
         for unit_id, item in expected.items():
             review = linked_by_id.get(unit_id)
             if not review:
                 continue
             expected_images = {image["pdf_page"]: image for image in batch.get("images", [])}
             review_images = {image.get("pdf_page"): image for image in review.get("images", [])}
+            hash_link_valid = review.get("batch_sha256") == batch_hash or bool(
+                rec_for_batch_is_valid
+                and rec
+                and rec.get("original_registered_batch_sha256") == review.get("batch_sha256")
+                and rec.get("current_artifact_sha256") == batch_hash
+                and unit_id in rec.get("unit_ids", [])
+            )
             if not (
-                review.get("batch_sha256") == batch_hash
+                hash_link_valid
                 and review.get("verified_text") == item.get("verified_text")
                 and review.get("pdf_pages") == item.get("verified_pdf_pages")
-                and review.get("scope_pdf_pages") == item.get("expected_scope_pdf_pages")
+                and review.get("scope_pdf_pages", review.get("pdf_pages")) == item.get("expected_scope_pdf_pages")
                 and {page: review_images.get(page, {}).get("image_sha256") for page in item.get("image_pages", [])}
                 == {page: expected_images.get(page, {}).get("image_sha256") for page in item.get("image_pages", [])}
             ):
                 batch_issues.append(f"batch content/provenance mismatch: {unit_id}")
     known_batch_keys = set(batch_by_identity)
     for review in source_reviews:
-        if review.get("batch_id") and (review.get("batch_id"), review.get("batch_sha256")) not in known_batch_keys:
+        if not review.get("batch_id"):
+            continue
+        identity = (review.get("batch_id"), review.get("batch_sha256"))
+        rec = reconciliation_by_id.get(review.get("batch_id"))
+        rec_covers_review = bool(
+            review.get("batch_id") in valid_reconciliation_ids
+            and rec
+            and rec.get("original_registered_batch_sha256") == review.get("batch_sha256")
+            and review.get("unit_id") in rec.get("unit_ids", [])
+        )
+        if identity not in known_batch_keys and not rec_covers_review:
             batch_issues.append(f"source-review batch artifact missing or hash mismatch: {review.get('unit_id')}")
     add(checks, "source-review batch files match linked provenance", not batch_issues, batch_issues, [])
 
@@ -361,7 +587,7 @@ def validate(root: Path) -> dict[str, Any]:
                 status_mismatches.append({"unit_id": record_id, "frozen": str(frozen_status), "current": str(current_status)})
     add(checks, "scope IDs resolve to curated ledgers", not missing_ledger_rows, missing_ledger_rows[:10], [])
     add(checks, "status changes from frozen scope have source-review evidence", not status_mismatches, status_mismatches[:10], [])
-    expected_verified_source = 39 + len(source_reviews)
+    expected_verified_source = 39 + len(active_source_reviews)
     expected_status_counts = {"verified_source": expected_verified_source, "machine_agreement": 0, "needs_review": 1758 - expected_verified_source}
     normalized_status_counts = {key: status_counts.get(key, 0) for key in expected_status_counts}
     add(checks, "current terminal/review status counts", expected_verified_source <= 1758 and normalized_status_counts == expected_status_counts, normalized_status_counts, expected_status_counts)
@@ -448,7 +674,19 @@ def validate(root: Path) -> dict[str, Any]:
     queue_id_set = {row.get("unit_id") for row in queue_rows}
     add(checks, "every open source-review hold remains in current queue", set(hold_ids).issubset(queue_id_set), sorted(set(hold_ids) - queue_id_set), [])
     queue_class_counts = Counter(row.get("candidate_class") for row in queue_rows)
-    add(checks, "review queue and source-review manifest hashes", queue_hash == queue_manifest.get("review_queue_sha256") and queue_manifest.get("source_reviews_sha256") == sha256(source_review_path) and queue_manifest.get("source_review_records") == len(source_reviews) and queue_manifest.get("status_promotion_performed") is False, {"queue_sha256": queue_hash, "source_reviews_sha256": sha256(source_review_path), "source_review_records": len(source_reviews), "promotion": queue_manifest.get("status_promotion_performed")}, {"queue_sha256": queue_manifest.get("review_queue_sha256"), "source_reviews_sha256": queue_manifest.get("source_reviews_sha256"), "source_review_records": len(source_reviews), "promotion": False})
+    retraction_hash = sha256(retraction_path) if retraction_path.exists() else None
+    queue_manifest_valid = (
+        queue_hash == queue_manifest.get("review_queue_sha256")
+        and queue_manifest.get("source_reviews_sha256") == sha256(source_review_path)
+        and queue_manifest.get("source_review_records") == len(source_reviews)
+        and queue_manifest.get("source_review_retractions_sha256") == retraction_hash
+        and queue_manifest.get("source_review_retraction_records") == len(source_retractions)
+        and queue_manifest.get("active_source_review_records") == len(active_source_reviews)
+        and queue_manifest.get("status_promotion_performed") is False
+    )
+    add(checks, "review queue and source-review/retraction manifest hashes", queue_manifest_valid,
+        {"queue_sha256": queue_hash, "source_reviews_sha256": sha256(source_review_path), "source_review_records": len(source_reviews), "retraction_sha256": retraction_hash, "retraction_records": len(source_retractions), "active_source_reviews": len(active_source_reviews), "promotion": queue_manifest.get("status_promotion_performed")},
+        {"queue_sha256": queue_manifest.get("review_queue_sha256"), "source_reviews_sha256": queue_manifest.get("source_reviews_sha256"), "source_review_records": len(source_reviews), "retraction_sha256": retraction_hash, "retraction_records": len(source_retractions), "active_source_reviews": len(active_source_reviews), "promotion": False})
     snapshot_manifest_paths = sorted(run_dir.glob("review_queue_*_v1_manifest.json"))
     baseline_needs_review_ids = {
         target["unit_id"] for target in scope_targets
@@ -459,10 +697,11 @@ def validate(root: Path) -> dict[str, Any]:
     add(
         checks,
         "queue snapshot manifests discovered",
-        bool(snapshot_manifest_paths) and len(source_review_ids) == len(set(source_review_ids)),
-        {"snapshots": len(snapshot_manifest_paths), "source_review_ids_unique": len(source_review_ids) == len(set(source_review_ids))},
-        {"snapshots_at_least": 1, "source_review_ids_unique": True},
+        bool(snapshot_manifest_paths) and len(source_review_ids) == len(set(source_review_ids)) and not duplicate_retraction_ids,
+        {"snapshots": len(snapshot_manifest_paths), "source_review_ids_unique": len(source_review_ids) == len(set(source_review_ids)), "retraction_ids_unique": not duplicate_retraction_ids},
+        {"snapshots_at_least": 1, "source_review_ids_unique": True, "retraction_ids_unique": True},
     )
+    review_index_by_id = {record.get("unit_id"): index for index, record in enumerate(source_reviews)}
     for snapshot_manifest_path in snapshot_manifest_paths:
         snapshot_name = snapshot_manifest_path.name.removesuffix("_manifest.json") + ".jsonl"
         snapshot_path = run_dir / snapshot_name
@@ -472,27 +711,55 @@ def validate(root: Path) -> dict[str, Any]:
         snapshot_source_count = snapshot_manifest.get("source_review_records")
         if snapshot_source_count is None:
             snapshot_source_count = len(baseline_needs_review_ids) - len(snapshot_rows)
-        expected_snapshot_ids = baseline_needs_review_ids - set(source_review_ids[:snapshot_source_count])
+        snapshot_source_count = int(snapshot_source_count)
+        snapshot_prefix_ids = set(source_review_ids[:snapshot_source_count])
+        generated_at = snapshot_manifest.get("generated_at_asia_jakarta")
+        try:
+            snapshot_time = datetime.fromisoformat(generated_at) if generated_at else None
+        except (TypeError, ValueError):
+            snapshot_time = None
+        effective_retracted_ids = set()
+        for unit_id, event in retraction_by_id.items():
+            index = review_index_by_id.get(unit_id)
+            if index is None or index >= snapshot_source_count or unit_id not in snapshot_prefix_ids:
+                continue
+            try:
+                event_time = datetime.fromisoformat(event.get("retracted_at", ""))
+            except (TypeError, ValueError):
+                continue
+            # Legacy snapshots without a creation time predate the retraction ledger.
+            if snapshot_time is not None and event_time <= snapshot_time:
+                effective_retracted_ids.add(unit_id)
+        snapshot_active_ids = snapshot_prefix_ids - effective_retracted_ids
+        expected_snapshot_ids = baseline_needs_review_ids - snapshot_active_ids
+        active_snapshot_source_count = len(snapshot_active_ids)
         snapshot_classes = Counter(row.get("candidate_class") for row in snapshot_rows)
         snapshot_statuses = snapshot_manifest.get("status_counts", {})
         expected_snapshot_statuses = {
-            "verified_source": baseline_verified_count + snapshot_source_count,
-            "needs_review": len(baseline_needs_review_ids) - snapshot_source_count,
+            "verified_source": baseline_verified_count + active_snapshot_source_count,
+            "needs_review": len(baseline_needs_review_ids) - active_snapshot_source_count,
         }
         recorded_classes = snapshot_manifest.get("candidate_class_counts_for_needs_review")
         classes_reconcile = recorded_classes is None or recorded_classes == dict(snapshot_classes)
+        retraction_meta_reconcile = (
+            snapshot_manifest.get("source_review_retraction_records") is None
+            or snapshot_manifest.get("source_review_retraction_records") == len(effective_retracted_ids)
+        ) and (
+            snapshot_manifest.get("active_source_review_records") is None
+            or snapshot_manifest.get("active_source_review_records") == active_snapshot_source_count
+        )
         snapshot_ok = (
             snapshot_path.exists()
+            and 0 <= snapshot_source_count <= len(source_review_ids)
             and sha256(snapshot_path) == snapshot_manifest.get("review_queue_sha256")
             and len(snapshot_rows) == snapshot_manifest.get("review_queue_rows")
             and len(snapshot_ids) == len(set(snapshot_ids))
             and set(snapshot_ids) == expected_snapshot_ids
             and all(row.get("review_status") == "needs_review" for row in snapshot_rows)
-            and snapshot_source_count <= len(source_review_ids)
-            and snapshot_source_count == len(baseline_needs_review_ids) - len(snapshot_rows)
             and snapshot_statuses == expected_snapshot_statuses
             and snapshot_manifest.get("status_promotion_performed") is False
             and classes_reconcile
+            and retraction_meta_reconcile
         )
         add(
             checks,
@@ -502,18 +769,23 @@ def validate(root: Path) -> dict[str, Any]:
                 "rows": len(snapshot_rows),
                 "unique_ids": len(set(snapshot_ids)),
                 "source_review_records": snapshot_source_count,
+                "active_source_review_records": active_snapshot_source_count,
+                "effective_retractions": len(effective_retracted_ids),
                 "queue_sha256": sha256(snapshot_path) if snapshot_path.exists() else None,
                 "status_counts": snapshot_statuses,
                 "classes_reconcile": classes_reconcile,
+                "retraction_meta_reconcile": retraction_meta_reconcile,
             },
             {
                 "rows": len(expected_snapshot_ids),
                 "unique_ids": len(expected_snapshot_ids),
                 "source_review_records": snapshot_source_count,
+                "active_source_review_records": active_snapshot_source_count,
                 "queue_sha256": snapshot_manifest.get("review_queue_sha256"),
                 "status_counts": expected_snapshot_statuses,
                 "status_promotion_performed": False,
                 "candidate_classes_reconcile": True,
+                "retraction_metadata_reconciles": True,
             },
         )
     recovery_path = run_dir / "snapshot_recovery_log.json"

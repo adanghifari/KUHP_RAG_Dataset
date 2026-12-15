@@ -1,0 +1,28 @@
+{
+  "batch_id": "recuration-v2-uu2023-p202-210-aircraft-publications-crimes-2026-12-15-v1",
+  "batch_sha256": "79101c2f1bc648f2f756bd77bbabe8b8a6303cd5c8a91b170df4367f223b8fe4",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages202_210_aircraft_crimes_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-587",
+    "UU-1-2023:pasal-588",
+    "UU-1-2023:pasal-589",
+    "UU-1-2023:pasal-590",
+    "UU-1-2023:pasal-593",
+    "UU-1-2023:pasal-594",
+    "UU-1-2023:pasal-596",
+    "UU-1-2023:pasal-597",
+    "UU-1-2023:pasal-599",
+    "UU-1-2023:pasal-600",
+    "UU-1-2023:pasal-603",
+    "UU-1-2023:pasal-605",
+    "UU-1-2023:pasal-606"
+  ],
+  "unit_count": 13,
+  "scope_sha256_after_registration": "5ed1691bd12ba6e794bd74a97e2afd84b6fc8cebe11479a50e13d65239502de8",
+  "status_counts_after_registration": {
+    "verified_source": 1632,
+    "needs_review": 127
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}

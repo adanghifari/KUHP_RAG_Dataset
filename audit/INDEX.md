@@ -1,9 +1,10 @@
 # Indeks artefak audit
 
-Repositori menyimpan artefak berdasarkan tahap. `full_corpus_v1` adalah jalur audit aktif; eksperimen segmentasi V2 telah dikelompokkan di `archive/experiments/extraction_v2/`. Artefak historis lain dipertahankan agar provenance dan hasil acceptance terdahulu tetap dapat ditelusuri.
+Repositori menyimpan artefak berdasarkan tahap. Snapshot RAG v2 di `data/rag/v2/` lulus validator untuk indexing prototipe. `full_corpus_v1` menyimpan provenance/gate historis yang tetap `rag_acceptance: NOT_PASSED` (177 needs_review, 12 hold); antreannya bukan status langsung snapshot v2. Gunakan `audit/recuration_v2/RELEASE_AUDIT_2026-12-15.md` untuk status rilis dan `data/rag/v2/manifest.json` untuk jumlah kanonis. Artefak lama dipertahankan untuk audit.
 
 | Lokasi | Isi | Status sekarang |
 | --- | --- | --- |
+| `recuration_v2/RELEASE_AUDIT_2026-12-15.md` | Keputusan rilis, pass/fail v2, batas audit, dan perbedaan status v1/v2 | Rujukan ringkas status dataset yang berlaku untuk snapshot 15 Desember 2026 |
 | `QA_REPORT.md` | Ekstraksi awal dan kurasi Task 1–3 | Catatan sumber historis; baca bersama checkpoint di bawah |
 | `tesseract_ind_pilot/` | Pilot OCR bahasa Indonesia pada 72 unit/73 halaman | Diagnostik terbatas; tidak mengubah status utama |
 | `automation_v2/REPORT.md` | Perkembangan V2–V4, holdout dan status acceptance | V4 gagal gate; cek addendum 14 Desember |
@@ -12,7 +13,7 @@ Repositori menyimpan artefak berdasarkan tahap. `full_corpus_v1` adalah jalur au
 | `full_corpus_v1/agreement_audit/REPORT.md` | Sampel agreement 30 unit dan hasil visual | 30/30 cocok teramati; sampel assistant single-pass, bukan bukti seluruh korpus |
 | `full_corpus_v1/validation.json` | Rekonsiliasi 93 pemeriksaan hash, ID, status, kelas, antrean, holds, recovery, sampel, snapshot, locator addenda, dan span | Konsistensi lulus; acceptance tetap belum lulus |
 | `full_corpus_v1/work_assignments_4_sessions_v1/` | Manifest dan empat daftar ID immutable untuk membagi snapshot 1.346 `needs_review` menjadi 339/337/334/336 unit; hash antrean sumber tercatat | Penugasan awal tanpa perubahan status; buat versi baru bila queue berubah setelah gate/review |
-| `full_corpus_v1/review_queue.jsonl` | Antrean terkini untuk seluruh 1.346 status `needs_review` | 15 boundary, 383 critical, 334 ordinary, 614 kandidat agreement; tidak mengubah status |
+| `full_corpus_v1/review_queue.jsonl` | Antrean historis pada checkpoint 14 Desember: 1.346 unit `needs_review` | Bukan antrean aktif setelah snapshot RAG v2; angka hanya konteks audit lama |
 | `full_corpus_v1/csv_comparison_diagnostic_v1/REPORT.md` | Pembandingan diagnostik tiga CSV terhadap unit aktif | 288/558 Pasal 2023 exact; 6/55 atau 16/55 Pasal VII 2026 bergantung field alignment; gabungan duplikat; tidak mengubah status; queue tetap 1.346 |
 | `full_corpus_v1/csv_comparison_diagnostic_v1/inputs/` | Salinan CSV masukan dengan hash SHA-256 | Input pemeriksaan tersimpan; asal metode ekstraksi belum diketahui |
 | `full_corpus_v1/source_reviews.jsonl` | Bukti verifikasi sumber langsung per unit setelah run diagnostik | 373 review: 30 pasal, 343 penjelasan; before/after, halaman, hash teks/PDF/gambar; single-pass |
@@ -22,7 +23,7 @@ Repositori menyimpan artefak berdasarkan tahap. `full_corpus_v1` adalah jalur au
 | `full_corpus_v1/source_review_holds.jsonl` | Konflik locator/struktur yang harus tetap terbuka sampai recuration | 12 target dalam 10 isu, termasuk Pasal 474 Ayat (5) p.323; hash citra utama/konteks dan alasan tercatat |
 | `full_corpus_v1/SNAPSHOT_RECOVERY.md` | Catatan pemulihan snapshot 1.686 unit setelah nama berkas tertimpa | SHA-256 hasil rekonstruksi cocok dengan validasi sebelumnya |
 | `full_corpus_v1/source_review_batches/agreement_uu2023_p321-323_pasals466-473_v1.json` | Batch terbaru: 13 penjelasan Pasal 466-473 pada pp.321-323 | Teks/status dipertahankan; 13 locator baris dikoreksi via addendum append-only |
-| `full_corpus_v1/review_queue_after_agreement_uu2023_p321-323_pasals466-473_v1.jsonl` | Snapshot aktif setelah batch pp.321-323 | 1.346 needs_review; manifest/hash direkonsiliasi |
+| `full_corpus_v1/review_queue_after_agreement_uu2023_p321-323_pasals466-473_v1.jsonl` | Snapshot checkpoint setelah batch pp.321-323 | 1.346 needs_review pada checkpoint tersebut; bukan queue aktif v2 |
 | `full_corpus_v1/source_review_batches/agreement_p344_pasals612-621_v1.json` | Batch sumber terbaru: Pasal 612–621 UU 1/2023 pada p.344 | 10 unit single-pass; p.345 tidak memiliki unit antrean dan Pasal 622–624 sudah memiliki bukti visual terdahulu |
 | `full_corpus_v1/source_review_batches/agreement_p275_pasals162-175_v1.json` | Batch sumber terbaru: Pasal 162–175 UU 1/2023 pada p.275 | 14 unit single-pass; koreksi spillover Pasal 175 dan penyempitan locator ke p.275 |
 | `full_corpus_v1/source_review_batches/boundary_p323_pasal473_ayats5-8_11_v1.json` | Batch sebelumnya untuk enam unit penjelasan pada klaster pp.322–323 | Satu koreksi tanda kutip; single-pass; hold Pasal 474 Ayat (5) tetap terbuka |
@@ -56,6 +57,6 @@ Repositori menyimpan artefak berdasarkan tahap. `full_corpus_v1` adalah jalur au
 | `scripts/register_source_review_locator_addendum.py` | Registrasi errata locator untuk batch yang immutable | Mengubah span saja; teks/status tetap dan ledger errata append-only |
 | `scripts/compare_csv_comparison_diagnostic_v1.py` | Pembandingan CSV per unit dengan normalisasi konservatif | Read-only terhadap ledger/status; membuat ringkasan, hash teks, dan hasil per unit |
 | `full_corpus_v1/run_manifest.json` | Hash sumber, cakupan, config dan status run | Preflight/run tercatat; status promotion false |
-| `automation_v2/execution_state.json` | Ringkasan machine-readable status kerja | Sumber status terstruktur terkini |
+| `automation_v2/execution_state.json` | Ringkasan status eksperimen automation_v2 | Status hanya berlaku untuk eksperimen tersebut, bukan snapshot RAG aktif |
 
 Sebelum menggunakan data, periksa status ledger di `data/curated/`, `NEXT_TASKS.md`, dan laporan full-corpus. `comparison_class` tidak sama dengan `review_status`.

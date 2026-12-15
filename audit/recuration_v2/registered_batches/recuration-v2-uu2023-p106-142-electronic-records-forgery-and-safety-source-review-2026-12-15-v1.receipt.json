@@ -1,0 +1,24 @@
+{
+  "batch_id": "recuration-v2-uu2023-p106-142-electronic-records-forgery-and-safety-source-review-2026-12-15-v1",
+  "batch_sha256": "9737c007f2be805ad0f94a490bb4390a849a565696be93153d77417b644349b6",
+  "batch_path": "audit/recuration_v2/source_review_batches/recuration_v2_pages106_142_selected_articles_2026-12-15_v1.json",
+  "unit_ids": [
+    "UU-1-2023:pasal-320",
+    "UU-1-2023:pasal-332",
+    "UU-1-2023:pasal-350",
+    "UU-1-2023:pasal-359",
+    "UU-1-2023:pasal-391",
+    "UU-1-2023:pasal-395",
+    "UU-1-2023:pasal-400",
+    "UU-1-2023:pasal-404",
+    "UU-1-2023:pasal-413"
+  ],
+  "unit_count": 9,
+  "scope_sha256_after_registration": "36a87d4b9d63209469ecfc564cfd6e59fc4ff345909ec998339260c205e5b484",
+  "status_counts_after_registration": {
+    "verified_source": 1720,
+    "needs_review": 39
+  },
+  "registered_at": "2026-12-15",
+  "append_only": true
+}
